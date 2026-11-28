@@ -373,7 +373,7 @@
       "week": "2026-W47"
     },
     "facebook-handoff": {
-      "finished_at": "2026-11-27T18:31:23.263930Z",
+      "finished_at": "2026-11-28T18:31:24.012851Z",
       "queued": 1,
       "reason": "queued"
     },
@@ -2744,6 +2744,11 @@
           "published_at": "2026-11-28T18:17:58.545759Z",
           "status": "published",
           "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3fct5oxh32v"
+        },
+        "facebook_sheet": {
+          "at": "2026-11-28T18:31:25.495752Z",
+          "status": "queued",
+          "via": "make.com"
         }
       },
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
