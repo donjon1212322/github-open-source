@@ -2732,7 +2732,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-28T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-11-28T18:17:58.545759Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3fct5oxh32v"
         }
       },
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
@@ -8468,7 +8471,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-28T18:43:57.801202+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
@@ -10564,7 +10568,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-28T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advanced DWM blur effects.",
