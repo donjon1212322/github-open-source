@@ -318,16 +318,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-28",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1795878828.4686406,
-      3741
+      1795889629.1364617,
+      1690
     ],
     [
-      1795878831.6064665,
-      1365
+      1795889632.2185235,
+      1314
     ]
   ],
   "last_runs": {
@@ -434,9 +434,9 @@
       "telegram_message_id": 3655
     },
     "publish:us_midday": {
-      "finished_at": "2026-11-27T18:14:06.894388Z",
-      "repo": "pierridotite/mobile-agent-testers",
-      "telegram_message_id": 3653
+      "finished_at": "2026-11-28T18:13:57.801560Z",
+      "repo": "lsernau/grh-lean",
+      "telegram_message_id": 3657
     },
     "publish:us_morning": {
       "finished_at": "2026-11-28T15:13:56.721161Z",
@@ -8458,6 +8458,103 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "lsernau/grh-lean": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-11-25T20:42:55Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-28T18:43:57.801202+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+      "description_fp": "78a847a5ed787953",
+      "forks": 123,
+      "full_name": "lsernau/grh-lean",
+      "generated": {
+        "article_markdown": "## What it is\n\n`lsernau/grh-lean` is a research artifact containing a Lean 4 proof of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions. Built on top of Mathlib, it relies solely on standard axioms like `propext`, `Classical.choice`, and `Quot.sound`. The repository splits the work into two editions: a readable edition of roughly 300,000 lines and a compact edition of around 76,000 lines.\n\n## Why it matters\n\nFormal verification of major mathematical conjectures tests the limits of modern proof assistants and AI collaboration. This artifact demonstrates how large-scale mathematical proofs can be structured and machine-checked in Lean 4, offering a concrete codebase for researchers studying analytic number theory and formal methods.\n\n## Key features\n\n- Readable edition spanning about 300,000 lines for detailed study\n- Compact edition reduced to about 76,000 lines\n- Built on Mathlib using standard foundational axioms\n- Independent Lake project structure for each edition\n- Verification script to print and check used axioms\n\n## Quick start\n\nTo build the project locally using Lean v4.35.0 and the specified Mathlib commit, run:\n\n```bash\nlake exe cache get\nlake build\n```\n\n## Who should try it\n\nResearchers and engineers experienced with Lean 4 and formal verification who want to inspect machine-checked number theory proofs.\n\n## Verdict\n\nA fascinating glimpse into AI-assisted formal mathematics, best approached as a research reference rather than a standard library.",
+        "article_title": "lsernau/grh-lean: Formal Proof of the Generalized Riemann Hypothesis in Lean 4",
+        "card_hook": "Prove the Riemann Hypothesis in Lean 4",
+        "card_subline": "A machine-checked proof of the Generalized Riemann Hypothesis built on Mathlib",
+        "category": "DevTools",
+        "discussion_question": "Have you experimented with formalizing proofs in Lean 4 yet?",
+        "hook": "A short Lean 4 proof of the Generalized Riemann Hypothesis across 76,000 to 300,000 lines.",
+        "key_features": [
+          "Includes a readable edition spanning about 300,000 lines of code",
+          "Provides a compact edition reducing the proof to about 76,000 lines",
+          "Relies only on standard axioms including propext and Classical.choice",
+          "Builds via Lake with explicit version pins for Lean and Mathlib",
+          "Includes a script to print and verify axioms used in the build"
+        ],
+        "llm_used": true,
+        "quick_start": "lake exe cache get && lake build",
+        "safety": "ok",
+        "safety_reason": "Legitimate academic research artifact and formal proof.",
+        "scene": "You are staring at a massive formal verification project in Lean 4, wondering how complex mathematical proofs scale across thousands of lines.",
+        "social_text": "Explore a machine-checked Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions.",
+        "summary": "This project provides a formalization of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions in Lean 4. Built on top of Mathlib using standard axioms, it offers both a readable edition and a compact edition. The proofs were developed using Claude and are structured as independent Lake projects.",
+        "surfaces": {
+          "Facebook_body": "Checking complex mathematical proofs by hand is time-consuming and prone to human error. A new project offers a way to verify advanced number theory using computer logic, providing a fully checked formal proof of a famous mathematical hypothesis.\n\nBuilt for researchers and developers working with automated theorem proving, the project provides both a detailed 300,000-line readable edition and a compressed 76,000-line edition. It relies entirely on standard logical axioms and builds using standard tooling with explicit version pins.\n\nWhile not yet ready to replace standard textbooks, it serves as an impressive research artifact for those exploring how automated tools can assist with advanced mathematics.",
+          "Facebook_headline": "Check complex math proofs automatically",
+          "Facebook_lead": "Computer scientists and mathematicians can now use a new set of formal proofs to verify advanced number theory automatically.",
+          "bluesky_headline": "Verify advanced math using computer logic",
+          "bluesky_lead": "A verified proof of a famous mathematical hypothesis, written in Lean 4 with AI assistance.",
+          "devto_body": "## What it is\n\ngrh-lean is an open-source formalization of the Riemann Hypothesis and the Generalized Riemann Hypothesis for Dirichlet L-functions in Lean 4. Built on top of Mathlib using standard axioms, it provides an extensive computer-verified proof developed with AI assistance.\n\n## How it works\n\nThe repository is structured as independent Lake projects. It relies strictly on standard axioms, including propositional extensionality and classical choice. You can inspect the exact axioms used via the provided verification script.\n\n## Key features\n\n- Readable edition spanning roughly 300,000 lines.\n- Compact edition reducing the proof to about 76,000 lines.\n- Standard axiom compliance.\n- Built via Lake with explicit version pins for Lean and Mathlib.\n- Includes an axiom-checking verification script.\n\n## Getting started\n\nClone the repository and ensure you have Lean 4 and the correct Mathlib version installed via Lake. Build the project locally using standard Lake commands to verify the proofs on your machine.\n\n## When not to use it\n\nThis is a research artifact and formal verification experiment. It is not optimized for standard curriculum use or production mathematics textbooks.",
+          "seo_description": "Explore a formal computer-verified proof of the Generalized Riemann Hypothesis in Lean 4, featuring readable and compact editions for researchers.",
+          "seo_query": "Generalized Riemann Hypothesis Lean 4 proof",
+          "seo_title": "Riemann Hypothesis formal proof in Lean 4 - grh-lean",
+          "telegraph_angle": "Explain how AI assistance is accelerating advanced mathematical formalization and the trade-offs between readable and compact proof editions."
+        },
+        "tension": "Verifying deep mathematical theorems requires immense manual effort and careful management of axiom dependencies.",
+        "turn": "This repository supplies a complete machine-checked proof artifact for the Generalized Riemann Hypothesis, though it remains unreviewed by human mathematicians.",
+        "verdict": "An impressive research artifact for formal verification enthusiasts, but not ready for production math textbooks.",
+        "who_for": "Mathematicians and developers working with formal verification in Lean 4.",
+        "why_now": "Formalizing advanced number theory in proof assistants is scaling rapidly with AI assistance."
+      },
+      "hn_points": 561,
+      "homepage": "",
+      "id": 1472319077,
+      "image_url": "https://i.ibb.co/zHm4mNDh/lsernau-grh-lean-preview-d5264156d1a4.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Lean",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [],
+      "name": "grh-lean",
+      "open_issues": 5,
+      "published_at": "2026-11-28T18:13:57.801226Z",
+      "pushed_at": "2026-11-25T20:45:04Z",
+      "readme_fp": "386f636ba465f959",
+      "repo_id": 1472319077,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 45.94,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 1124,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3657",
+      "telegram_message_id": 3657,
+      "telegraph_url": "https://telegra.ph/lsernaugrh-lean-Formal-Proof-of-the-Generalized-Riemann-Hypothesis-in-Lean-4-11-28",
+      "topics": [],
+      "updated_at": "2026-11-28T18:12:12Z",
+      "url": "https://github.com/lsernau/grh-lean",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "ly05010419/macnativegames": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -15443,82 +15540,6 @@
       ],
       "updated_at": "2026-11-28T00:22:39Z",
       "url": "https://github.com/google/elephant-goldfish-model"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-11-25T20:42:55Z",
-      "default_branch": "main",
-      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "disabled": false,
-      "fork": false,
-      "forks": 118,
-      "forks_count": 118,
-      "full_name": "lsernau/grh-lean",
-      "has_readme": true,
-      "hn_points": 561,
-      "homepage": "",
-      "id": 1472319077,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Lean",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [],
-      "name": "grh-lean",
-      "non_software_reason": "",
-      "open_issues": 5,
-      "open_issues_count": 5,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-25T20:45:04Z",
-      "readme": "",
-      "readme_excerpt": "# GRH for Dirichlet L-functions, in Lean 4\n\nResearch artifact. Not maintained and not accepting contributions.\n\nA Lean 4 proof of the Riemann Hypothesis and of the Generalized Riemann\nHypothesis for Dirichlet L-functions, built on Mathlib and using only the\naxioms `propext`, `Classical.choice` and `Quot.sound`.\n\nThe proof is based on Levent Alpöge's, with Claude (https://alpo.ge/remark.pdf).\nThis repository is a shorter version, produced in collaboration with my\ncolleagues at Anthropic, and Claude.\n\n## Two editions\n\n- `grh/`: readable edition, about 300,000 lines. Start at `grh/GUIDE.md`.\n- `grh-compact/`: the same five theorems, about 76,000 lines.\n\nEach folder is its own Lake project with its own README.\n\n## Build\n\nNeeds Lean v4.35.0 and Mathlib at commit 56a00585. In either folder:\n\n    lake exe cache get\n    lake build\n    lake env lean scripts/PrintAxioms.lean\n\nA build takes one to two hours on 12 cores with 24 GB of memory (about\n85 minutes more if the Mathlib cache is missing).\n\n## Status\n\nThe proof has passed machine checks only, listed in each folder's README.\nNo mathematician has read it through, and no paper comes with it.\n\n## License\n\nApache 2.0, Copyright 2026 Anthropi",
-      "readme_len": 1273,
-      "repo_id": 1472319077,
-      "score": 45.94,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.2,
-        "appeal": 0.111,
-        "burst": 0.63,
-        "community": 0.148,
-        "content": 0.0,
-        "corroboration": 0.852,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 54.76,
-        "forks_rate": 0.538,
-        "freshness": 0.111,
-        "growth": 0.611,
-        "growth_measured": 0,
-        "popularity": 0.148,
-        "reliability": 0.556,
-        "stars_per_day": 485.89
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          1047,
-          118
-        ]
-      ],
-      "stargazers_count": 1047,
-      "stars": 1047,
-      "topics": [],
-      "updated_at": "2026-11-28T00:03:57Z",
-      "url": "https://github.com/lsernau/grh-lean"
     },
     {
       "archived": false,
@@ -25693,8 +25714,8 @@
     "lsernau/grh-lean": {
       "first_seen_at": "2026-11-28T00:25:51.953056Z",
       "full_name": "lsernau/grh-lean",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-28T00:25:51.953058Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-28T18:13:57.801521Z",
       "repo_id": 1472319077,
       "sources": [
         "github_search",
@@ -25703,8 +25724,8 @@
       "star_history": [
         [
           "2026-11-28",
-          1047,
-          118
+          1124,
+          123
         ]
       ]
     },
