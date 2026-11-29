@@ -331,16 +331,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-28",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1795889629.1364617,
-      1690
+      1795914829.0680485,
+      3883
     ],
     [
-      1795889632.2185235,
-      1314
+      1795914838.0413961,
+      1399
     ]
   ],
   "last_runs": {
@@ -442,9 +442,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-11-28T01:14:04.470848Z",
-      "repo": "alesha-pro/llm.asm",
-      "telegram_message_id": 3655
+      "finished_at": "2026-11-29T01:14:03.718225Z",
+      "repo": "pithings/unkernel",
+      "telegram_message_id": 3659
     },
     "publish:us_midday": {
       "finished_at": "2026-11-28T18:13:57.801560Z",
@@ -10747,6 +10747,106 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "pithings/unkernel": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 11,
+      "created_at": "2026-11-12T22:06:00Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-29T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "description_fp": "264cc9d8fc882622",
+      "forks": 234,
+      "full_name": "pithings/unkernel",
+      "generated": {
+        "article_markdown": "## What it is\n\nunkernel is a project that compiles a full Linux 7.x kernel into a WebAssembly module. Unlike traditional emulators that might just provide a shell-like interface, this project includes a real MMU, scheduler, and TCP/IP stack. It executes the kernel code natively within the Wasm runtime while emulating an aarch64 CPU for user-space binaries. This allows you to run standard Linux distributions like Alpine or Debian directly inside a web browser or a Node.js process.\n\n## Why it matters\n\nFor years, bringing Linux-based tools to the web meant either building a WASM-ported version of your specific binary or relying on heavy, server-side containers. unkernel changes this by providing a generic, standards-compliant environment. Because it runs the actual Linux kernel code, you get access to standard features like `/proc`, `epoll`, and `cgroups` without needing to rewrite your application logic. It effectively turns the browser into a portable, persistent Linux machine that requires zero server infrastructure.\n\n## Key features\n\n*   **Native-like Performance:** The kernel path runs at Wasm speeds, with syscalls like `getppid` and `read` executing in the nanosecond range.\n*   **Full Distro Support:** Because it emulates aarch64, you can use standard package managers like `apk` or `apt` to install real-world tools.\n*   **Persistent Storage:** Changes to the root file system are saved to a persistent ext4 disk image, allowing for stateful environments across browser sessions.\n*   **Zero-Dependency SDK:** The TypeScript SDK allows you to embed the kernel into any web application, making it easy to create interactive documentation or sandboxed coding environments.\n*   **Hardware Interop:** Supports framebuffer and ALSA, enabling the execution of graphical and audio-based Linux applications.\n\n## Quick start\n\nTo boot an Alpine Linux environment immediately on your machine, ensure you have Node.js installed and run:\n\n```bash\nnpx unkernel\n```\n\n## Who should try it\n\nThis project is ideal for developers building interactive web-based IDEs, technical documentation platforms, or anyone needing to ship a CLI tool that requires a Linux environment to run. If you are building a tool that relies on complex Linux system calls and you want to avoid the friction of server-side hosting, this is a powerful solution. However, if your workload is extremely CPU-intensive, you should be aware that the Wasm overhead will be noticeable compared to native execution.\n\n## Verdict\n\nunkernel is a remarkable bridge between the web and the Linux ecosystem. It is stable enough for demos, sandboxed testing, and lightweight CLI execution. While it isn't a replacement for a high-performance production server, it is an excellent tool for making Linux-based workflows accessible anywhere a browser runs.",
+        "article_title": "How to Run a Real Linux Kernel in the Browser with unkernel",
+        "card_hook": "Linux inside your browser",
+        "card_subline": "A real Linux kernel compiled to WebAssembly that runs unmodified aarch64 binaries",
+        "category": "DevTools",
+        "discussion_question": "Would you use this to provide a 'try it now' experience for your CLI tool, or is the browser-based Linux environment too heavy for your users?",
+        "hook": "Run a full Linux kernel in your browser or Node.js with unkernel, which boots Alpine Linux in under a second.",
+        "key_features": [
+          "Boots Alpine Linux to a shell in under 300ms.",
+          "Supports standard aarch64 binaries including Node, Python, and OpenSSL.",
+          "Implements a real MMU for proper fork, mmap, and copy-on-write behavior.",
+          "Provides persistent storage via ext4 disk images in IndexedDB.",
+          "Includes a TypeScript SDK for embedding Linux environments into web apps.",
+          "Supports guest graphics and sound via /dev/fb0 and ALSA."
+        ],
+        "llm_used": true,
+        "quick_start": "npx unkernel",
+        "safety": "ok",
+        "safety_reason": "This is a virtualization/emulation tool for running Linux environments in the browser. It is a legitimate developer tool.",
+        "scene": "You are trying to demo a CLI tool or a Linux-based runtime to a client, but you are stuck waiting for a cloud VM to provision or dealing with complex container permissions.",
+        "social_text": "Run a real Linux kernel in your browser. unkernel boots Alpine in under a second and runs unmodified aarch64 binaries without a server.",
+        "summary": "unkernel is a Linux 7.x kernel compiled into a single WebAssembly module that uses a real MMU and scheduler. It runs unmodified aarch64 binaries by emulating the CPU while executing kernel syscalls, file I/O, and networking natively within the Wasm environment. This allows standard distributions like Alpine and Debian to boot directly in the browser or via a TypeScript SDK without virtualization or server-side dependencies.",
+        "surfaces": {
+          "Facebook_body": "Have you ever wanted to run command-line tools directly inside a web browser without installing complex software on your computer? Now you can boot a complete operating system in less than a second, right on your screen.\n\nThis system compiles a standard operating system into a portable format that runs natively in web browsers and JavaScript environments. It handles file storage, networking, and memory management just like a real computer, letting standard programs execute smoothly without needing a dedicated server.\n\nIt is built specifically for developers and technical hobbyists who need to test command-line tools, package managers, or full environments directly inside web applications or local scripts. While it is not meant to replace heavy cloud servers for intensive computing tasks, it provides a fast and portable way to spin up sandboxed environments for demonstrations and lightweight tooling.",
+          "Facebook_headline": "Run a full Linux operating system inside your web browser",
+          "Facebook_lead": "Turn any web page or app into a complete Linux environment that starts up instantly. Test command-line tools without installing anything on your computer.",
+          "bluesky_headline": "Boot Linux in your browser in under a second",
+          "bluesky_lead": "Run standard command-line tools and operating systems directly in web apps or Node.js without setup.",
+          "devto_body": "## What it is\n\nunkernel is an open-source TypeScript project that compiles a Linux 7.x kernel into a single WebAssembly module. It boots standard distributions like Alpine Linux to a shell in under 300ms, running unmodified aarch64 binaries inside the browser or Node.js.\n\n## How it works\n\nInstead of traditional virtualization, unkernel emulates the CPU while executing kernel syscalls, file I/O, and networking natively within the WebAssembly environment. It features a real Memory Management Unit supporting fork, mmap, and copy-on-write behavior, alongside persistent storage through ext4 disk images saved in IndexedDB.\n\n## Key features\n\n- Boots Alpine Linux to a working shell in less than 300ms.\n- Executes standard aarch64 binaries including Python, Node, and OpenSSL.\n- Real MMU implementation for proper memory handling.\n- Persistent storage backed by browser IndexedDB.\n- TypeScript SDK for seamless web app integration.\n\n## Getting started\n\nClone the repository from GitHub and install it via your preferred package manager. Use the TypeScript SDK to initialize and boot the kernel instance inside your web application or Node.js script.\n\n## When not to use it\n\nDo not use unkernel as a replacement for your primary development server when handling heavy compute workloads. It is optimized for sandboxed tooling, demos, and lightweight portable environments.",
+          "seo_description": "Learn how unkernel boots a real Linux kernel in WebAssembly under a second. Ideal for developers needing browser-based Linux environments.",
+          "seo_query": "run linux kernel in browser webassembly",
+          "seo_title": "Run Linux in the Browser - unkernel WebAssembly Linux",
+          "telegraph_angle": "Explore the architectural breakthrough of running a real Linux kernel in WebAssembly and the implications for browser-based developer tooling."
+        },
+        "tension": "Every second spent setting up a remote environment or debugging cross-platform binary compatibility is a second you aren't shipping code, and the overhead of traditional virtualization is too heavy for a simple web-based demo.",
+        "turn": "unkernel lets you bring the entire Linux user space into the client's browser, allowing you to run native binaries instantly without a server, though it remains limited by the performance overhead of Wasm compared to bare metal.",
+        "verdict": "An impressive technical achievement for portable Linux environments; use it for demos and sandboxed tooling, but don't expect it to replace your primary development server for heavy compute.",
+        "who_for": "Developers who need to run Linux CLI tools, package managers, or full OS environments directly in the browser or Node.js.",
+        "why_now": "Recent advancements in WebAssembly and browser APIs like JSPI have finally made running a full, non-emulated Linux kernel performant enough for practical use."
+      },
+      "homepage": "https://unkernel.dev",
+      "id": 1455879258,
+      "image_url": "https://i.ibb.co/5hG1jhby/pithings-unkernel-preview-e2e3e826c0de.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "TypeScript",
+      "license": {
+        "key": "gpl-2.0",
+        "name": "GNU General Public License v2.0",
+        "node_id": "MDc6TGljZW5zZTg=",
+        "spdx_id": "GPL-2.0",
+        "url": "https://api.github.com/licenses/gpl-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/architecture.svg",
+        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/performance.svg",
+        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/logo-wordmark.svg"
+      ],
+      "name": "unkernel",
+      "open_issues": 33,
+      "published_at": "2026-11-29T01:14:03.717843Z",
+      "pushed_at": "2026-11-28T22:45:49Z",
+      "readme_fp": "03936b478e6bfa60",
+      "repo_id": 1455879258,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 57.89,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 3507,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3659",
+      "telegram_message_id": 3659,
+      "telegraph_url": "https://telegra.ph/How-to-Run-a-Real-Linux-Kernel-in-the-Browser-with-unkernel-11-29",
+      "topics": [],
+      "updated_at": "2026-11-29T01:13:07Z",
+      "url": "https://github.com/pithings/unkernel",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "pixel679-cmyk/windows-titlebar-blur-customizer": {
       "articles": {},
       "card_style": "",
@@ -14514,89 +14614,6 @@
       ],
       "updated_at": "2026-11-28T20:05:18Z",
       "url": "https://github.com/sous-labs/songe"
-    },
-    {
-      "archived": false,
-      "contributors_count": 11,
-      "created_at": "2026-11-12T22:06:00Z",
-      "default_branch": "main",
-      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
-      "disabled": false,
-      "fork": false,
-      "forks": 229,
-      "forks_count": 229,
-      "full_name": "pithings/unkernel",
-      "has_readme": true,
-      "homepage": "https://unkernel.dev",
-      "id": 1455879258,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "license": {
-        "key": "gpl-2.0",
-        "name": "GNU General Public License v2.0",
-        "node_id": "MDc6TGljZW5zZTg=",
-        "spdx_id": "GPL-2.0",
-        "url": "https://api.github.com/licenses/gpl-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/architecture.svg",
-        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/performance.svg",
-        "https://raw.githubusercontent.com/pithings/unkernel/main/assets/logo-wordmark.svg"
-      ],
-      "name": "unkernel",
-      "non_software_reason": "",
-      "open_issues": 32,
-      "open_issues_count": 32,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-28T22:45:49Z",
-      "readme": "",
-      "readme_excerpt": "<h1 align=\"center\"><img alt=\"unkernel\" src=\"assets/logo-wordmark.svg\" width=\"400\"></h1>\n\n**A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.**\n\n<p align=\"center\">\n  <a href=\"https://unkernel.dev/\"><b>Try it</b></a> ·\n  <a href=\"#-performance\">Performance</a> ·\n  <a href=\"#-a-real-kernel\">Features</a> ·\n  <a href=\"#-run-it-from-the-terminal\">CLI</a> ·\n  <a href=\"#-how-it-works\">How it works</a> ·\n  <a href=\"#-benchmarks\">Benchmarks</a> ·\n  <a href=\"#-use-it-from-javascript\">JavaScript SDK</a>\n</p>\n\nunkernel is Linux 7.x built as a single wasm module with a real MMU. The\nkernel (syscalls, scheduler, memory management, ext4, TCP/IP) is compiled\ncode, not emulated, so programs get Linux's own behavior down to the edge\ncases. Only user programs are emulated: unmodified aarch64 (arm64) Linux\nbinaries, so Alpine and Debian packages run as they are.\n\n[Open a page](#-try-it-in-the-browser) and you have a Linux machine with a\nshell, a package manager, a persistent disk, internet access, and a screen\nwith sound. It runs entirely on your device, with nothing to install and no\nserver, and every layer is open source. [How it works](#-how-it-works)\nexplains ",
-      "readme_len": 36447,
-      "repo_id": 1455879258,
-      "score": 57.89,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 16.1,
-        "appeal": 0.593,
-        "burst": 0.648,
-        "community": 0.259,
-        "content": 0.463,
-        "corroboration": 0.426,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 122.0,
-        "forks_rate": 0.87,
-        "freshness": 0.704,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 1533.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-27",
-          1948,
-          107
-        ],
-        [
-          "2026-11-28",
-          2210,
-          128
-        ]
-      ],
-      "stargazers_count": 3481,
-      "stars": 3481,
-      "topics": [],
-      "updated_at": "2026-11-29T00:21:01Z",
-      "url": "https://github.com/pithings/unkernel"
     },
     {
       "archived": false,
@@ -29441,8 +29458,8 @@
     "pithings/unkernel": {
       "first_seen_at": "2026-11-21T00:25:24.801827Z",
       "full_name": "pithings/unkernel",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-29T00:25:34.782974Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-29T01:14:03.718150Z",
       "repo_id": 1455879258,
       "sources": [
         "github_search"
@@ -29460,8 +29477,8 @@
         ],
         [
           "2026-11-29",
-          3481,
-          229
+          3507,
+          234
         ]
       ]
     },
