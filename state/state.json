@@ -330,17 +330,17 @@
   },
   "dead_letters": [],
   "gemini_daily": {
-    "day": "2026-11-28",
-    "units": 30
+    "day": "2026-11-29",
+    "units": 6
   },
   "gemini_window": [
     [
-      1795914829.0680485,
-      3883
+      1795965227.0692227,
+      3949
     ],
     [
-      1795914838.0413961,
-      1399
+      1795965231.0509653,
+      1422
     ]
   ],
   "last_runs": {
@@ -452,9 +452,9 @@
       "telegram_message_id": 3657
     },
     "publish:us_morning": {
-      "finished_at": "2026-11-28T15:13:56.721161Z",
-      "repo": "pixel679-cmyk/windows-titlebar-blur-customizer",
-      "telegram_message_id": 3656
+      "finished_at": "2026-11-29T15:13:56.226877Z",
+      "repo": "xiaoyouchr/ghost-downloader-3",
+      "telegram_message_id": 3660
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -14014,6 +14014,130 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "xiaoyouchr/ghost-downloader-3": {
+      "articles": {},
+      "card_style": "",
+      "category": "CLI",
+      "contributors_count": 20,
+      "created_at": "2023-08-16T04:23:44Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-29T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "description_fp": "",
+      "forks": 1397,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "generated": {
+        "article_markdown": "## What it is\n\nGhost-Downloader-3 is a cross-platform download manager built with Python, PyQt, and PySide6. It is designed to aggregate various download protocols—including HTTP, BitTorrent, Magnet links, FTP, M3U8, MPEG-DASH, and eD2k—into a single desktop and mobile application. Instead of relying on disparate utilities for different types of media or archives, users get a unified interface that runs natively on Windows, macOS, Linux, and Android.\n\n## Why it matters\n\nDownloading files across different protocols usually means context-switching between command-line tools, torrent clients, and browser extensions. Ghost-Downloader-3 removes this friction by combining stream sniffing, torrent management, and direct HTTP downloads into one environment. Features like real-browser TLS fingerprinting help bypass anti-bot checks, while the aria2-compatible RPC API allows developers to integrate it into existing automation workflows.\n\n## Key features\n\n- Aggregate multiple protocols including HTTP, BitTorrent, FTP, M3U8, and MPEG-DASH in one tool.\n- Intercept browser downloads and sniff media streams automatically via a companion extension.\n- Record live M3U8 streams directly on Android devices with background download persistence.\n- Modify active task URLs, headers, or proxy configurations mid-download without restarting.\n- Automate workflows using the built-in `ghd` command-line tool or the aria2-compatible RPC API.\n\n## Quick start\n\nYou can interact with the downloader via its command-line interface after enabling it in settings. To inspect a URL or torrent without starting an immediate download:\n\n```sh\nghd probe \"https://example.com/a.torrent\"\n```\n\n## Who should try it\n\nThis project fits developers, system administrators, and power users who frequently pull large datasets, archives, or media streams from diverse sources and want a single dashboard or CLI to manage them.\n\n## Verdict\n\nGhost-Downloader-3 replaces a fragmented toolchain with a cohesive, cross-platform utility. It brings real utility to heavy download workflows, though minimal users who only grab occasional web files may find it more complex than necessary.",
+        "article_title": "Ghost-Downloader-3: A Multi-Protocol Cross-Platform Download Manager",
+        "card_hook": "A cross-platform download manager for everything",
+        "card_subline": "Handle HTTP, BitTorrent, FTP, and live streams across Windows, macOS, Linux, and Android",
+        "category": "CLI",
+        "discussion_question": "Which protocol do you find yourself downloading files from most often?",
+        "hook": "Download from HTTP, BitTorrent, FTP, and streaming sources across Windows, macOS, Linux, and Android in one unified app.",
+        "key_features": [
+          "Manage HTTP, Magnet/BT, FTP, M3U8, MPEG-DASH, eD2k, YouTube, and Bilibili inside a single interface",
+          "Sniff media streams and intercept downloads directly from a companion browser extension",
+          "Record live M3U8 streams with background downloading support on Android devices",
+          "Control downloads programmatically using an aria2-compatible RPC API or the ghd command-line tool",
+          "Modify URLs, headers, or proxies mid-download without losing current progress"
+        ],
+        "llm_used": true,
+        "quick_start": "ghd probe \"https://example.com/a.torrent\"",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source multi-protocol download manager and client.",
+        "scene": "You are trying to grab a live M3U8 stream, pull a heavy torrent, and fetch a release archive, ending up with three different tools open at once.",
+        "social_text": "Manage HTTP, BitTorrent, FTP, and live streams across four platforms with a unified Python-based download manager.",
+        "summary": "Ghost-Downloader-3 is built on Python and Qt to serve as a comprehensive desktop and mobile download manager. It integrates protocol handlers for HTTP, BitTorrent, Magnet links, FTP, M3U8, and MPEG-DASH within a single native interface. Rather than juggling multiple command-line utilities or browser extensions, users manage complex streams and multi-part files through an asynchronous engine that supports real-browser TLS fingerprinting and aria2-compatible RPC control.",
+        "surfaces": {
+          "Facebook_body": "Stop jumping between different tools every time you need to download a large file, grab a video stream, or manage a torrent. Instead of keeping a handful of separate programs open, you can now handle all your file transfers in one unified application on your computer or phone.\n\nThis downloader brings together regular web links, file sharing networks, and live video streams into a single clean screen. If a stream starts playing in your browser, you can catch it directly. You can even record live video feeds in the background on your phone, or adjust links and connections mid-download without losing your progress.\n\nIt is built for anyone who regularly deals with a wide variety of downloads and wants a single, organized place to keep track of everything without fuss.",
+          "Facebook_headline": "Manage all your downloads in one place",
+          "Facebook_lead": "Stop juggling separate tools for files, torrents, and video streams. Get a single manager that handles everything across your devices.",
+          "bluesky_headline": "Download any file or video stream in one app",
+          "bluesky_lead": "Combine regular downloads, torrents, and video streams into a single desktop and mobile manager.",
+          "devto_body": "## What it is\n\nGhost-Downloader-3 is a Python-based, cross-platform download manager featuring a native graphical interface. It aggregates multiple download protocols including HTTP, BitTorrent, Magnet links, FTP, M3U8, and MPEG-DASH into a single asynchronous engine.\n\n## How it works\n\nThe project uses Python and Qt to provide both a desktop application and an Android-compatible interface. It includes support for real-browser TLS fingerprinting to handle protected sources, and exposes an aria2-compatible RPC API alongside a command-line tool named ghd for programmatic control.\n\n## Key features\n\n- Unified handling of HTTP, Magnet, BT, FTP, M3U8, and MPEG-DASH streams.\n- Browser extension integration to sniff media and intercept downloads.\n- Background recording of live M3U8 streams on Android.\n- URL, header, and proxy modification mid-download.\n\n## Getting started\n\nClone the repository from GitHub and install dependencies via Python's package manager:\n\n```bash\ngit clone https://github.com/XiaoYouChR/Ghost-Downloader-3.5\ncd Ghost-Downloader-3\npip install -r requirements.txt\npython main.py\n```\n\n## When not to use it\n\nIf you only ever fetch simple HTTP links in your browser, this manager is heavy overkill compared to native browser download tools.",
+          "seo_description": "Manage files, torrents, and video streams in one open-source app. Built in Python for developers and power users across multiple operating systems.",
+          "seo_query": "open-source multi protocol download manager",
+          "seo_title": "Unified Open-Source Download Manager - Ghost-Downloader-3",
+          "telegraph_angle": "Explain how a unified multi-protocol downloader consolidates fragmented file transfer tasks, focusing on the trade-offs between an all-in-one manager and specialized single-purpose tools."
+        },
+        "tension": "Each utility uses a separate interface, drops state when connections fluctuate, and lacks a unified way to script or monitor progress.",
+        "turn": "Ghost-Downloader-3 brings all those protocols into a single app with a CLI and an aria2-compatible RPC API, though it still requires a CPU supporting AVX instruction sets for Qt 6.6+.",
+        "verdict": "An exceptionally capable multi-protocol downloader for power users, though overkill if you only ever fetch simple HTTP links.",
+        "who_for": "Developers and power users who manage diverse file transfers and video streams across multiple operating systems.",
+        "why_now": "With video streams, torrents, and direct archives scattered across different specialized tools, developers need a unified, cross-platform manager with programmatic CLI and RPC controls."
+      },
+      "homepage": "https://gd.xychr.com/",
+      "id": 679086250,
+      "image_url": "https://i.ibb.co/FkZKPNkb/xiaoyouchr-ghost-downloader-3-readme-preview-89a1b4fd35da.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/banner.webp",
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/ad/Swiftproxy.webp",
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/ad/IPStar.webp",
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-recording-light.webp",
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-tasks-light.webp",
+        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-notification-light.webp",
+        "https://pbs.twimg.com/profile_images/1970235828552265728/tCvxOrZY_400x400.jpg",
+        "https://signpath.org/assets/favicon-50x50.png"
+      ],
+      "name": "Ghost-Downloader-3",
+      "open_issues": 119,
+      "published_at": "2026-11-29T15:13:56.226341Z",
+      "pushed_at": "2026-11-29T14:36:01Z",
+      "readme_fp": "9065449f57db2033",
+      "repo_id": 679086250,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 57.19,
+      "slot": "us_morning",
+      "sources": [
+        "telegram:open_source_friend"
+      ],
+      "stars": 20919,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3660",
+      "telegram_message_id": 3660,
+      "telegraph_url": "https://telegra.ph/Ghost-Downloader-3-A-Multi-Protocol-Cross-Platform-Download-Manager-11-29",
+      "topics": [
+        "async",
+        "asyncio",
+        "bittorent",
+        "bt",
+        "cross-platform",
+        "download-manager",
+        "downloader",
+        "fluent-design",
+        "ftp",
+        "http3",
+        "magnet",
+        "pyqt",
+        "pyside6",
+        "python",
+        "qt",
+        "quic",
+        "react",
+        "software",
+        "streaming"
+      ],
+      "updated_at": "2026-11-29T15:09:09Z",
+      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "yetone/magpie": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -14768,114 +14892,6 @@
       "topics": [],
       "updated_at": "2026-11-29T00:18:20Z",
       "url": "https://github.com/storytold/wordcraft"
-    },
-    {
-      "archived": false,
-      "contributors_count": 19,
-      "created_at": "2023-08-16T04:23:44Z",
-      "default_branch": "main",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "disabled": false,
-      "fork": false,
-      "forks": 1340,
-      "forks_count": 1340,
-      "full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "has_readme": true,
-      "homepage": "https://gd.xychr.com/",
-      "id": 679086250,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/banner.webp",
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/ad/Swiftproxy.webp",
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/ad/IPStar.webp",
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-recording-light.webp",
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-tasks-light.webp",
-        "https://raw.githubusercontent.com/XiaoYouChR/Ghost-Downloader-3/main/.github/assets/android-notification-light.webp",
-        "https://pbs.twimg.com/profile_images/1970235828552265728/tCvxOrZY_400x400.jpg",
-        "https://signpath.org/assets/favicon-50x50.png"
-      ],
-      "name": "Ghost-Downloader-3",
-      "non_software_reason": "",
-      "open_issues": 126,
-      "open_issues_count": 126,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-28T12:41:25Z",
-      "readme": "",
-      "readme_excerpt": "<h4 align=\"right\">\n  <a href=\"README_zh.md\">简体中文</a> | English\n</h4>\n\n<table>\n  <thead>\n    <tr>\n      <th colspan=\"2\" align=\"left\">Sponsor</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td align=\"center\" valign=\"middle\" width=\"346\">\n        <a href=\"https://www.swiftproxy.net/?ref=GhostDownloader\"><img width=\"320\" alt=\"Swiftproxy AD\" src=\".github/assets/ad/Swiftproxy.webp\" /></a>\n      </td>\n      <td valign=\"middle\">\n        <a href=\"https://www.swiftproxy.net/?ref=GhostDownloader\">Swiftproxy</a> – Premium Global Residential Proxy Network<br />\n        Swiftproxy provides 90M+ real residential IPs across 220+ locations worldwide, helping users access global content and manage location-specific network connections. With rotating and static residential proxies, flexible geo-targeting, and HTTP(S)/SOCKS5 support, Swiftproxy is ideal for cross-region downloads, network testing, and browser automation. Free testing available, with 10% off using code <code>PROXY90</code>.\n      </td>\n    </tr>\n    <tr>\n      <td align=\"center\" valign=\"middle\" width=\"346\">\n        <a href=\"https://ipstar.io/?referrer=ghost\"><img width=\"320\" alt=\"IPStar AD\" src=\".github/assets/ad/IPStar.webp\" /></a>",
-      "readme_len": 19466,
-      "repo_id": 679086250,
-      "score": 57.19,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1200.8,
-        "appeal": 0.593,
-        "burst": 0.13,
-        "community": 0.37,
-        "content": 0.907,
-        "corroboration": 0.426,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 189.0,
-        "forks_rate": 0.87,
-        "freshness": 0.259,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 1399.0
-      },
-      "source_name": "telegram:open_source_friend",
-      "sources": [
-        "telegram:open_source_friend"
-      ],
-      "star_history": [
-        [
-          "2026-11-27",
-          19102,
-          1151
-        ],
-        [
-          "2026-11-28",
-          19842,
-          1258
-        ]
-      ],
-      "stargazers_count": 20501,
-      "stars": 20501,
-      "topics": [
-        "async",
-        "asyncio",
-        "bittorent",
-        "bt",
-        "cross-platform",
-        "download-manager",
-        "downloader",
-        "fluent-design",
-        "ftp",
-        "http3",
-        "magnet",
-        "pyqt",
-        "pyside6",
-        "python",
-        "qt",
-        "quic",
-        "react",
-        "software",
-        "streaming"
-      ],
-      "updated_at": "2026-11-29T00:25:00Z",
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
     },
     {
       "archived": false,
@@ -34505,8 +34521,8 @@
     "xiaoyouchr/ghost-downloader-3": {
       "first_seen_at": "2026-11-27T00:27:19.576709Z",
       "full_name": "XiaoYouChR/Ghost-Downloader-3",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-29T00:25:34.808231Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-29T15:13:56.226813Z",
       "repo_id": 679086250,
       "sources": [
         "telegram:open_source_friend"
@@ -34524,8 +34540,8 @@
         ],
         [
           "2026-11-29",
-          20501,
-          1340
+          20919,
+          1397
         ]
       ]
     },
