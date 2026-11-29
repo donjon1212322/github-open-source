@@ -10844,7 +10844,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-29T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-11-29T18:17:52.345229Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3htbvaqax2u"
         }
       },
       "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
@@ -14073,7 +14076,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-29T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "The only downloader you need. 下载器的集大成者。",
