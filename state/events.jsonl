@@ -992,3 +992,4 @@
 {"minutes_late": 325.9, "schedule": "23 18 * * *", "ts": "2026-11-28T23:48:54.897063Z", "type": "late_schedule_ignored"}
 {"minutes_late": 137.1, "schedule": "47 */3 * * *", "ts": "2026-11-29T00:04:08.289231Z", "type": "late_schedule_ignored"}
 {"discovered": 482, "enriched": 120, "passed_gate": 77, "queued": 28, "rejections": {"blocklist:collection of viral videos": 1, "blocklist:jailbreak": 1, "curation_repo": 1, "description_not_english": 5, "farm_template:free_platform_template": 10, "narrow:topic:awesome-list": 1, "narrow:topic:plugin": 1, "no_community": 5, "no_license": 14, "no_push_date": 2, "no_readme": 2, "not_software:topic:awesome": 1, "not_software:topic:learning": 1, "readme_not_english": 7, "stars<100": 11, "velocity_too_high": 1}, "ts": "2026-11-29T00:25:34.834247Z", "type": "collect_completed"}
+{"deleted": 0, "ts": "2026-11-29T00:47:52.358796Z", "type": "moderation_completed", "updates": 2}
