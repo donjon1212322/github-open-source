@@ -1,5 +1,52 @@
 {
-  "active_poll": {},
+  "active_poll": {
+    "axis": "job",
+    "chat_id": "@GitHub_Open_Source",
+    "clusters": [
+      "d3d12",
+      "agent-skills",
+      "rust"
+    ],
+    "gemini_fallback": true,
+    "message_id": 3662,
+    "opened_at": "2026-11-29T18:14:30.013949Z",
+    "option_keys": [
+      "job_d3d12_1",
+      "job_agent-skills_2",
+      "job_rust_3"
+    ],
+    "option_map": {
+      "job_agent-skills_2": "nexu-io/opengame",
+      "job_d3d12_1": "xcl-dev/xcl",
+      "job_rust_3": "storytold/wordcraft"
+    },
+    "option_topics": {
+      "job_agent-skills_2": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek"
+      ],
+      "job_d3d12_1": [
+        "d3d12",
+        "gdk",
+        "rdna2",
+        "xbox"
+      ],
+      "job_rust_3": []
+    },
+    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3637\">neonclipping</a></b>\n   ⭐ 2 096 — Turn long streams into 9:16 captioned clips locally in 97 seconds with zero cloud fees.\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3648\">archify</a></b>\n   ⭐ 100 380 — Turn your codebase into interactive diagrams and 1080p walkthrough videos directly from Claude Code or Cursor.\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3651\">victory-fork</a></b>\n   ⭐ 3 280 — Run an Xbox Series title natively on Windows with 11 fps using an experimental Rust compatibility layer.\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3647\">leonida</a></b>\n   ⭐ 2 336 — Leonida recompiles Xbox Series GTA VI binaries to run natively on Windows and Linux via Vulkan translation.\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3652\">Stream-Tube-Desktop</a></b>\n   ⭐ 1 619 — Stream Tube brings an ad-free YouTube client to Windows in a native 25 MB Rust binary.\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ Which job we cover next week — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #python #rust #weekly",
+    "question": "Which of these would save you time this week? We will cover the winning job with a real open-source tool next week.",
+    "repos": {
+      "job_agent-skills_2": "nexu-io/opengame",
+      "job_d3d12_1": "xcl-dev/xcl",
+      "job_rust_3": "storytold/wordcraft"
+    },
+    "simplified": true,
+    "type": "job"
+  },
   "audience_profile": {
     "axes": {
       "job": {
@@ -331,7 +378,7 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-29",
-    "units": 6
+    "units": 9
   },
   "gemini_window": [
     [
@@ -378,12 +425,12 @@
       "started_at": "2026-11-29T00:23:48.438774Z"
     },
     "digest": {
-      "finished_at": "2026-11-22T16:13:51.827504Z",
+      "finished_at": "2026-11-29T18:14:30.333365Z",
       "gemini_fallback": true,
-      "poll_message_id": 3633,
-      "poll_type": "reality_check",
-      "telegram_message_id": 3632,
-      "week": "2026-W47"
+      "poll_message_id": 3662,
+      "poll_type": "job",
+      "telegram_message_id": 3661,
+      "week": "2026-W48"
     },
     "facebook-handoff": {
       "finished_at": "2026-11-28T18:31:24.012851Z",
