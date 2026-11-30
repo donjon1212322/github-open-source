@@ -6057,7 +6057,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-30T18:44:04.322850+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
@@ -10019,7 +10020,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-30T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
@@ -13262,7 +13264,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-11-30T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-11-30T18:17:54.605441Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3kdquu2sy2g"
         }
       },
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
