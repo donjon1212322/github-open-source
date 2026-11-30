@@ -384,17 +384,17 @@
   },
   "dead_letters": [],
   "gemini_daily": {
-    "day": "2026-11-29",
-    "units": 27
+    "day": "2026-11-30",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796001230.351478,
-      3971
+      1796051643.0918033,
+      4022
     ],
     [
-      1796001234.290641,
-      1461
+      1796051646.7412956,
+      1440
     ]
   ],
   "last_runs": {
@@ -505,9 +505,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-11-29T15:13:56.226877Z",
-      "repo": "xiaoyouchr/ghost-downloader-3",
-      "telegram_message_id": 3660
+      "finished_at": "2026-11-30T15:14:13.771634Z",
+      "repo": "nexu-io/opengame",
+      "telegram_message_id": 3666
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -9910,6 +9910,131 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "nexu-io/opengame": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 17,
+      "created_at": "2026-11-25T10:35:45Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-30T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "description_fp": "0ed13f1ef8085740",
+      "forks": 610,
+      "full_name": "nexu-io/opengame",
+      "generated": {
+        "article_markdown": "## What it is\n\nOpenGame is an open-source project designed to turn local coding agents into functional game studios. Instead of starting from an empty directory, it provides a structured environment complete with 25 playable templates, automated testing tools, and direct export pipelines for multiple game platforms and ad networks.\n\n## Why it matters\n\nBuilding games with AI typically involves cobbling together raw code snippets that lack proper engine integration, asset management, or publishing pathways. OpenGame bridges that gap by giving agents specific handbooks, tools, and templates so they can generate cohesive, runnable projects rather than isolated scripts.\n\n## Key features\n\n- Connects with 22 local coding agents including Claude Code and DeepSeek.\n- Includes 25 built-in playable templates spanning 3D, voxel, and anime styles.\n- Automates balance simulation, logic checks, and headless playtesting.\n- Publishes directly to platforms like TapTap, WeChat, and itch.io.\n- Exports playable ads for 9 major ad networks.\n\n## Quick start\n\nInstall the main entry skill using the Skills CLI:\n\n```sh\nnpx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame\n```\n\n## Who should try it\n\nIndie developers, prototyping teams, and engineers experimenting with local AI agents who want to bypass repetitive setup phases and move straight to gameplay iteration.\n\n## Verdict\n\nOpenGame provides a pragmatic structure for agent-driven game prototyping. While complex custom mechanics will still demand traditional development effort, it significantly accelerates the path from an initial prompt to a playable, exportable build.",
+        "article_title": "OpenGame: Build and Publish Games Using Local AI Agents",
+        "card_hook": "Turn your AI agent into a game studio",
+        "card_subline": "Build, remix, and publish 3D and mini-games using 22 local coding agents",
+        "category": "AI",
+        "discussion_question": "Which game template did you remix first?",
+        "hook": "Turn Claude Code or DeepSeek into a 3D game studio with 25 built-in templates and 8-platform publishing.",
+        "key_features": [
+          "Connect 22 local coding agents including Claude Code, Codex, and DeepSeek",
+          "Remix 25 built-in playable 3D, voxel, and anime game templates",
+          "Automate logic checks, balance simulation, and headless playtesting",
+          "Publish directly to 8 game platforms like TapTap, WeChat, and itch.io",
+          "Export 9:16 playable ads to 9 ad networks including AppLovin and Meta"
+        ],
+        "llm_used": true,
+        "quick_start": "npx skills add https://github.com/nexu-io/opengame/tree/skills --skill opengame",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source game development and agent orchestration toolkit.",
+        "scene": "You prompt your coding agent to build a prototype game, and it writes disconnected scripts that break inside a missing engine ecosystem.",
+        "social_text": "Turn your local AI coding agent into a full-stack game studio with 25 templates and automated publishing.",
+        "summary": "OpenGame operates as an open-source bridge connecting local coding agents to a complete game development pipeline. It leverages 25 built-in playable templates spanning Three.js and HTML5, providing the underlying structure for automated logic checks, balancing simulation, and headless playtesting. The system integrates directly with existing developer workflows to handle everything from initial code generation to cross-platform publishing.",
+        "surfaces": {
+          "Facebook_body": "Building games from scratch takes weeks of design, coding, and testing before anyone can even try them out. This open-source tool changes that by connecting your everyday coding assistant directly to a complete game creation pipeline. Instead of starting with a blank screen, you can choose from 25 built-in templates covering 3D, voxel, and anime styles, then let the system handle logic checks, playtesting, and balancing automatically.\n\nOnce your game is ready, you can publish it directly to eight different gaming platforms or export playable advertisements for mobile networks without manual formatting. It is designed for indie creators and developers who want to rapidly prototype browser-based games or mini-games using local artificial intelligence. While custom complex mechanics still require manual coding, this toolkit removes the tedious setup phase so you can focus on the core experience and ship faster.",
+          "Facebook_headline": "Create and publish mini-games using AI",
+          "Facebook_lead": "Turn plain text prompts into playable 3D games and publish them directly to eight different platforms without complex software.",
+          "bluesky_headline": "Build and publish 3D browser games with AI",
+          "bluesky_lead": "Turn your coding assistant into a full game studio using 25 built-in templates.",
+          "devto_body": "## What it is\n\nOpenGame is an open-source TypeScript toolkit designed to bridge local coding agents with a full-stack game development pipeline. Built for developers and indie creators, it provides the structural scaffolding needed to turn text prompts into playable browser games.\n\n## How it works\n\nThe project connects local coding assistants like Claude Code and DeepSeek to a headless playtesting and simulation engine. It utilizes 25 built-in templates spanning Three.js and HTML5, automating logic checks and balance simulations during the build process.\n\n## Key features\n\n- Connects with 22 local coding agents including Claude Code and DeepSeek\n- Includes 25 built-in playable 3D, voxel, and anime templates\n- Automated logic checks, balance simulation, and headless playtesting\n- Cross-platform publishing to eight networks including itch.io and WeChat\n- Export capabilities for 9:16 playable ads across nine ad networks\n\n## Getting started\n\nTo get started with OpenGame, clone the repository from GitHub and ensure you have your local coding assistant configured. Install the dependencies using npm and launch your first development session using the documented CLI commands.\n\n## When not to use it\n\nOpenGame is not suited for projects requiring heavy custom game engines or deeply complex native mechanics that fall outside standard web and browser technologies, as custom mechanics still require hands-on coding.",
+          "seo_description": "Turn your coding assistant into a 3D game studio with built-in templates and cross-platform publishing for indie developers and creators.",
+          "seo_query": "open source AI game builder",
+          "seo_title": "Open-source AI game builder - create browser games",
+          "telegraph_angle": "Explain the workflow of using local coding agents for browser game production, focusing on the trade-offs between automated scaffolding and manual custom mechanics."
+        },
+        "tension": "Manually bridging agent-generated code with game engines wastes hours on boilerplate setup, asset pipelines, and platform-specific export configs.",
+        "turn": "OpenGame hooks your agent directly into a standardized studio workflow with pre-built templates and automated publishing pipelines, though you still need to refine the generated gameplay logic yourself.",
+        "verdict": "An effective toolkit for rapidly scaffolding and publishing browser-based or mobile mini-games via AI, though complex custom mechanics still require hands-on coding.",
+        "who_for": "Developers and indie game creators looking to prototype or ship games using local AI agents.",
+        "why_now": "The maturation of local coding agents and standardized MCP tooling now makes it practical to drive full-stack game production from a single prompt."
+      },
+      "homepage": "",
+      "id": 1471624301,
+      "image_url": "https://i.ibb.co/4Z90fjKp/nexu-io-opengame-readme-preview-eacea97532fa.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "TypeScript",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/tidebreaker/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/starlight-bastion/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/skyline-courier/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/neon-drift/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/comet-guard/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/harbor-skirmish/cover.webp",
+        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/glyph-garden/cover.webp"
+      ],
+      "name": "opengame",
+      "open_issues": 88,
+      "published_at": "2026-11-30T15:14:13.771202Z",
+      "pushed_at": "2026-11-30T15:08:15Z",
+      "readme_fp": "6bafe6e0f05f2790",
+      "repo_id": 1471624301,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 66.28,
+      "slot": "us_morning",
+      "sources": [
+        "telegram:github_repos"
+      ],
+      "stars": 4019,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3666",
+      "telegram_message_id": 3666,
+      "telegraph_url": "https://telegra.ph/OpenGame-Build-and-Publish-Games-Using-Local-AI-Agents-11-30",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "codex",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "game-development",
+        "game-engine",
+        "indie-game",
+        "local-first",
+        "mcp",
+        "mini-games",
+        "playable-ads",
+        "threejs",
+        "unity",
+        "unreal-engine",
+        "vibe-coding",
+        "wechat-minigame"
+      ],
+      "updated_at": "2026-11-30T15:11:32Z",
+      "url": "https://github.com/nexu-io/opengame",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "nyblnet/bento": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -14832,115 +14957,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 16,
-      "created_at": "2026-11-25T10:35:45Z",
-      "default_branch": "main",
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-      "disabled": false,
-      "fork": false,
-      "forks": 546,
-      "forks_count": 546,
-      "full_name": "nexu-io/opengame",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1471624301,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/tidebreaker/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/starlight-bastion/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/skyline-courier/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/neon-drift/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/comet-guard/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/harbor-skirmish/cover.webp",
-        "https://raw.githubusercontent.com/nexu-io/opengame/main/templates/games/glyph-garden/cover.webp"
-      ],
-      "name": "opengame",
-      "non_software_reason": "",
-      "open_issues": 83,
-      "open_issues_count": 83,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-29T20:28:37Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/readme/opengame-logo.svg\" width=\"400\" alt=\"OpenGame\"></p>\n\n<p align=\"center\"><strong>The First Super Game Agent — Open-Source Full-Stack AI Game Studio</strong></p>\n\n<p align=\"center\">\n  <img src=\"docs/readme/opengame-hero.webp\" width=\"100%\" alt=\"OpenGame — The First Super Game Agent. Remix, re-style, test, and publish playable 3D, anime, pixel, and 9:16 mini-games from 25 built-in playable templates across 22 local AI agents.\">\n</p>\n\n<p align=\"center\">\n  <a href=\"package.json\"><img src=\"docs/readme/badges/node.svg\" alt=\"Node.js 22.18+\"></a>\n  <a href=\"LICENSE\"><img src=\"docs/readme/badges/license.svg\" alt=\"Apache 2.0 license\"></a>\n  <a href=\"https://github.com/nexu-io/open-design\"><img src=\"docs/readme/badges/built-by-opendesign.svg\" alt=\"Built by OpenDesign\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://go.open-design.ai/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=opengame&amp;utm_content=readme_en\"><img src=\"docs/readme/badges/opendesign-go.svg\" alt=\"OpenDesign Go model subscriptions\" /></a>\n  <a href=\"https://discord.com/invite/M7NnHS9gNa\"><img src=\"docs/readme/badges/discord.svg\" alt=\"Join the OpenGame Discord\" /></a>\n  <a hr",
-      "readme_len": 45977,
-      "repo_id": 1471624301,
-      "score": 66.28,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.6,
-        "appeal": 0.926,
-        "burst": 0.648,
-        "community": 0.556,
-        "content": 0.5,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 185.0,
-        "forks_rate": 0.889,
-        "freshness": 0.556,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 1309.0
-      },
-      "source_name": "telegram:github_repos",
-      "sources": [
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          2233,
-          361
-        ],
-        [
-          "2026-11-29",
-          2967,
-          455
-        ]
-      ],
-      "stargazers_count": 3542,
-      "stars": 3542,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-game-generator",
-        "claude-code",
-        "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
-      ],
-      "updated_at": "2026-11-30T00:24:11Z",
-      "url": "https://github.com/nexu-io/opengame"
-    },
     {
       "archived": false,
       "contributors_count": 4,
@@ -29659,8 +29675,8 @@
     "nexu-io/opengame": {
       "first_seen_at": "2026-11-28T00:25:51.945797Z",
       "full_name": "nexu-io/opengame",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-30T00:25:43.433393Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-30T15:14:13.771577Z",
       "repo_id": 1471624301,
       "sources": [
         "github_search",
@@ -29679,8 +29695,8 @@
         ],
         [
           "2026-11-30",
-          3542,
-          546
+          4019,
+          610
         ]
       ]
     },
