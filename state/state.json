@@ -385,16 +385,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-29",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1795965227.0692227,
-      3949
+      1796001230.351478,
+      3971
     ],
     [
-      1795965231.0509653,
-      1422
+      1796001234.290641,
+      1461
     ]
   ],
   "last_runs": {
@@ -493,9 +493,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-11-29T01:14:03.718225Z",
-      "repo": "pithings/unkernel",
-      "telegram_message_id": 3659
+      "finished_at": "2026-11-30T01:13:59.762215Z",
+      "repo": "trustno1-coder/victory-nvidia",
+      "telegram_message_id": 3664
     },
     "publish:us_midday": {
       "finished_at": "2026-11-29T18:13:48.558238Z",
@@ -12980,6 +12980,109 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "trustno1-coder/victory-nvidia": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 333,
+      "created_at": "2026-11-25T23:35:29Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-30T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
+      "description_fp": "bd7365c25288fbab",
+      "forks": 2916,
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "generated": {
+        "article_markdown": "## What it is\n\nVIctory-NVIDIA is a compatibility layer designed to run Xbox Series game builds on Windows desktop environments powered by NVIDIA RTX hardware. Rather than bundling proprietary game files or vendor binaries, the project provides the translation logic, settings menus, and graphics API hooks required to execute console binaries on standard PC hardware.\n\n## Why it matters\n\nBridging console titles to desktop architectures involves navigating disparate shader models, graphics APIs, and hardware feature sets. This project automates the orchestration between Direct3D 12 runtimes, upscaling libraries, and frame generation modules, reducing the manual setup overhead typically associated with custom compatibility tooling.\n\n## Key features\n\n- Translate Xbox Series shaders for Windows environments on initial launch\n- Support DLSS frame generation up to 6x on RTX 50 series hardware\n- Integrate AMD FSR 3 frame generation as an alternative fallback path\n- Provide an F1 settings menu and F3 statistics panel for runtime monitoring\n- Download required Microsoft D3D12 Agility SDK runtimes automatically on Windows 10\n\n## Quick start\n\nTo specify a target graphics adapter before launching the executable, configure the environment variable in PowerShell:\n\n```powershell\n$env:VICTORY_ADAPTER = 'RTX 5070'\n.\\victory.exe\n```\n\n## Who should try it\n\nThis project fits developers, graphics programmers, and technical enthusiasts examining low-level translation layers, API interception, and hardware-specific upscaling implementations.\n\n## Verdict\n\nAn ambitious toolkit that simplifies graphics pipeline translation, though it requires strict attention to log files and hardware prerequisites to achieve stable performance.",
+        "article_title": "VIctory-NVIDIA: Xbox Series Compatibility Layer with DLSS Support",
+        "card_hook": "Xbox compatibility layer for NVIDIA RTX",
+        "card_subline": "Play Xbox Series titles on PC with DLSS upscaling, frame generation, and custom settings menus",
+        "category": "DevTools",
+        "discussion_question": "Which frame generation backend do you default to when testing translation layers?",
+        "hook": "Run Xbox Series games on NVIDIA RTX hardware with DLSS frame generation and custom compatibility layers.",
+        "key_features": [
+          "Translate Xbox Series shaders for Windows environments on initial launch",
+          "Support DLSS frame generation up to 6x on RTX 50 series hardware",
+          "Integrate AMD FSR 3 frame generation as an alternative fallback path",
+          "Provide an F1 settings menu and F3 statistics panel for runtime monitoring",
+          "Download required Microsoft D3D12 Agility SDK runtimes automatically on Windows 10"
+        ],
+        "llm_used": true,
+        "quick_start": "$env:VICTORY_ADAPTER = 'RTX 5070'\n.\\victory.exe",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate compatibility layer and graphics tool for running software on alternative hardware.",
+        "scene": "You drop the executable into your game directory, launch it on Windows 10, and watch the screen go black because the default graphics runtime lacks shader model 6.6 support.",
+        "social_text": "Run Xbox Series game builds on NVIDIA RTX hardware with built-in DLSS frame generation and translation tooling.",
+        "summary": "This compatibility layer sits on top of Direct3D 12 translation primitives to bridge Xbox Series game builds onto Windows desktop environments. It intercepts low-level hardware calls, translates shaders on initial startup, and hooks into NVIDIA Streamline libraries to manage frame generation and upscaling dynamically. Users supply their own game dumps and let the executable handle runtime configuration through environment variables and local caching paths.",
+        "surfaces": {
+          "Facebook_body": "Running console games on desktop hardware usually requires complex translation layers and deep technical setup. A new toolkit bridges this gap by translating low-level graphics calls directly onto standard desktop graphics cards, allowing developers and enthusiasts to experiment with platform compatibility.\n\nThe system intercepts console code on startup, translates shaders, and hooks into advanced upscaling libraries to manage frame generation dynamically. Users supply their own game files and configure runtime options through environment variables and local caches.\n\nThis project is built specifically for developers and hardware enthusiasts who want to study graphics pipelines and experiment with translation layers. It requires patience, spare hardware, and manual log inspection to get working properly. If you are curious about how console games run on different hardware, this toolkit provides a hands-on way to explore the underlying graphics technology.",
+          "Facebook_headline": "Run Xbox Series games on your PC graphics card",
+          "Facebook_lead": "Want to run console games on your desktop? A new compatibility tool bridges console code to PC graphics cards, using frame generation for smooth motion.",
+          "bluesky_headline": "Play Xbox Series games on your PC graphics card",
+          "bluesky_lead": "A new tool translates console graphics pipelines for desktop hardware using frame generation.",
+          "devto_body": "## What it is\n\nVIctory-NVIDIA is an open-source compatibility layer written in Rust that translates Xbox Series game builds to run on Windows desktop environments powered by NVIDIA RTX hardware. It bridges Direct3D 12 translation primitives and integrates with Streamline libraries to handle upscaling and frame generation.\n\n## How it works\n\nThe software intercepts low-level hardware calls from user-supplied game dumps. On initial startup, it translates shaders for Windows environments and caches them locally. During runtime, it hooks into modern upscaling SDKs to manage frame generation dynamically, supporting multi-frame generation paths.\n\n## Key features\n\n- Translates Xbox Series shaders for Windows on initial launch\n- Supports DLSS frame generation up to 6x on compatible hardware\n- Includes AMD FSR 3 frame generation as a fallback path\n- Provides an F1 settings menu and an F3 statistics panel for runtime monitoring\n- Automatically downloads required Microsoft D3D12 Agility SDK runtimes on Windows 10\n\n## Getting started\n\nClone the repository and ensure you have Rust installed. Supply your own game dumps and configure runtime parameters using local environment variables.\n\n## When not to use it\n\nThis project is not a plug-and-play game launcher. It is an intricate toolkit best suited for technical evaluation, log inspection, and developers experimenting with graphics pipelines.",
+          "seo_description": "Learn how VIctory-NVIDIA translates Xbox Series game builds to run on Windows desktop hardware with DLSS frame generation support.",
+          "seo_query": "xbox series compatibility layer pc",
+          "seo_title": "Xbox Series Compatibility Layer for PC - VIctory-NVIDIA",
+          "telegraph_angle": "Explain the technical architecture of translating console graphics pipelines to desktop hardware and discuss the practical limitations."
+        },
+        "tension": "Translating console titles on desktop hardware typically means wrestling with missing runtime versions, manual DLL placement, and opaque crashes without centralized log paths.",
+        "turn": "This project bundles automated dependency fetching for NVIDIA and Microsoft runtimes directly into the startup sequence, while leaving core game files entirely separate.",
+        "verdict": "An intricate toolkit for technical evaluation of graphics pipelines, best suited for developers with spare hardware and patience for manual log inspection.",
+        "who_for": "Developers and enthusiasts experimenting with platform compatibility layers and graphics pipelines.",
+        "why_now": "Recent advancements in DLSS frame generation multi-frame capabilities and Agility SDK runtimes make high-framerate translation practical on modern desktop GPUs."
+      },
+      "homepage": "",
+      "id": 1472451283,
+      "image_url": "https://i.ibb.co/mrZdQqZ8/trustno1-coder-VIctory-NVIDIA-preview-fef27c3c4cb0.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "VIctory-NVIDIA",
+      "open_issues": 1745,
+      "published_at": "2026-11-30T01:13:59.761818Z",
+      "pushed_at": "2026-11-29T22:54:50Z",
+      "readme_fp": "2d7b261a65684f31",
+      "repo_id": 1472451283,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 66.63,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 9440,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3664",
+      "telegram_message_id": 3664,
+      "telegraph_url": "https://telegra.ph/VIctory-NVIDIA-Xbox-Series-Compatibility-Layer-with-DLSS-Support-11-30",
+      "topics": [
+        "compatibility-layer",
+        "directx-12",
+        "dlss",
+        "frame-generation",
+        "nvidia",
+        "rust"
+      ],
+      "updated_at": "2026-11-30T01:13:35Z",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "tt-a1i/archify": {
       "articles": {},
       "card_style": "",
@@ -14658,88 +14761,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 333,
-      "created_at": "2026-11-25T23:35:29Z",
-      "default_branch": "main",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "disabled": false,
-      "fork": false,
-      "forks": 2902,
-      "forks_count": 2902,
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1472451283,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "VIctory-NVIDIA",
-      "non_software_reason": "",
-      "open_issues": 1700,
-      "open_issues_count": 1700,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-29T22:54:50Z",
-      "readme": "",
-      "readme_excerpt": "# VIctory on NVIDIA\n\n> **Reporting a problem?** Please attach **both** logs from the run that went\n> wrong. Without them we can only guess. Paste `%LOCALAPPDATA%` into the address\n> bar of File Explorer for the default paths below. With `VICTORY_HOME` set,\n> look for `logs` there. `victory.exe config` shows the active `data_dir` for crash logs.\n>\n> 1. **The play log**, in `%LOCALAPPDATA%\\victory\\logs\\`: the newest\n>    `victory-nvidia-play-<date>-<time>-<number>.log` (from `victory.exe`) or\n>    `victory-nvidia-<date>-<time>.log` (from the script launcher). The window\n>    shows its path at the start, on the line `Log: ...`.\n> 2. **The crash log**: `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\crashes.log`, and,\n>    if there is one from that run, the newest `victory-<date>-<time>-<number>.crash.log`\n>    in `%LOCALAPPDATA%\\VIctory\\data\\7952987A\\temp\\`.\n>\n> Also say which GPU, Windows version (10 or 11) and release you used.\n>\n> Many errors already have an answer in\n> [docs/troubleshooting.md](docs/troubleshooting.md): look there first.\n\n## Frame generation: what your card supports\n\n| Your card | Frame generation | Limits |\n| --- | --- | --- |\n| GeForce RTX 40 and RTX 50 | **DLSS frame gen",
-      "readme_len": 36344,
-      "repo_id": 1472451283,
-      "score": 66.63,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.0,
-        "appeal": 0.444,
-        "burst": 0.648,
-        "community": 0.833,
-        "content": 0.241,
-        "corroboration": 0.944,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 719.23,
-        "forks_rate": 0.889,
-        "freshness": 0.667,
-        "growth": 0.833,
-        "growth_measured": 0,
-        "popularity": 0.926,
-        "reliability": 0.5,
-        "stars_per_day": 2326.71
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          3206,
-          1114
-        ]
-      ],
-      "stargazers_count": 9388,
-      "stars": 9388,
-      "topics": [
-        "compatibility-layer",
-        "directx-12",
-        "dlss",
-        "frame-generation",
-        "nvidia",
-        "rust"
-      ],
-      "updated_at": "2026-11-30T00:24:02Z",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
-    },
     {
       "archived": false,
       "contributors_count": 16,
@@ -34889,8 +34910,8 @@
     "trustno1-coder/victory-nvidia": {
       "first_seen_at": "2026-11-28T00:25:51.948872Z",
       "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-30T00:25:43.391030Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-30T01:13:59.762161Z",
       "repo_id": 1472451283,
       "sources": [
         "github_search",
@@ -34904,8 +34925,8 @@
         ],
         [
           "2026-11-30",
-          9388,
-          2902
+          9440,
+          2916
         ]
       ]
     },
