@@ -385,16 +385,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-30",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1796051643.0918033,
-      4022
+      1796062431.8049405,
+      3914
     ],
     [
-      1796051646.7412956,
-      1440
+      1796062435.444883,
+      1402
     ]
   ],
   "last_runs": {
@@ -498,11 +498,9 @@
       "telegram_message_id": 3664
     },
     "publish:us_midday": {
-      "finished_at": "2026-11-29T18:13:48.558238Z",
-      "published": false,
-      "published_today": "",
-      "reason": "sunday_digest_slot",
-      "repo": ""
+      "finished_at": "2026-11-30T18:14:04.323235Z",
+      "repo": "jakeschincariol/day-trader-skill",
+      "telegram_message_id": 3667
     },
     "publish:us_morning": {
       "finished_at": "2026-11-30T15:14:13.771634Z",
@@ -6048,6 +6046,107 @@
       ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "jakeschincariol/day-trader-skill": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-10-20T14:17:54Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-11-30T18:44:04.322850+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
+      "description_fp": "27f00f1309ab6990",
+      "forks": 2479,
+      "full_name": "Jakeschincariol/day-trader-skill",
+      "generated": {
+        "article_markdown": "## What it is\n\nThe day-trader-skill repository provides eleven modular skills designed to run inside Claude environments or via Claude Code. Rather than acting as a black-box trading bot, it functions as an inspectable local pipeline where each script handles a single discrete task: scanning thousands of charts, pulling breaking news, tracking SEC filings, evaluating entries, planning exits, and calculating position sizes.\n\n## Why it matters\n\nManual day trading requires simultaneous monitoring of price action, news catalysts, and strict risk math. This toolkit offloads the repetitive mechanics of data gathering and simulation to local Python scripts using free public endpoints from Yahoo Finance and Nasdaq Trader. It keeps you firmly in the loop by enforcing manual approvals and defaulting strictly to paper trading accounts.\n\n## Key features\n\n- Scan thousands of charts for opening-range breakouts and flags\n- Monitor breaking news and SEC filings for watched tickers\n- Simulate 10,000 historical and randomized trade sessions before execution\n- Calculate exact position sizes based on user-defined risk limits\n- Enforce automated risk checks that pass or block orders locally\n\n## Quick start\n\nYou can install the tools globally into Claude Code or copy them locally:\n\n```bash\ngit clone https://github.com/Jakeschincariol/day-trader-skill.git\ncp -r day-trader-skill/trader-* ~/.claude/skills/\n```\n\n## Who should try it\n\nThis project fits developers who are already experimenting with Claude workflows, understand programmatic risk management, and want an inspectable codebase to analyze market setups without risking real capital.\n\n## Verdict\n\nA remarkably thorough and well-tested toolkit for algorithmic research. It brings impressive discipline to local chat environments, but remember that simulations are not guarantees and public data feeds can occasionally lag.",
+        "article_title": "Jakeschincariol day-trader-skill: Claude Skills for Day Trading and Risk Analysis",
+        "card_hook": "Claude skills for day trading",
+        "card_subline": "Scan charts, track news, and simulate risk before placing orders",
+        "category": "DevTools",
+        "discussion_question": "Which step of your current trading routine do you trust the least?",
+        "hook": "Eleven modular Claude skills scan charts, track news, and simulate day trades before you risk any capital.",
+        "key_features": [
+          "Scan thousands of charts for opening-range breakouts and flags",
+          "Monitor breaking news and SEC filings for watched tickers",
+          "Simulate 10,000 historical and randomized trade sessions before execution",
+          "Calculate exact position sizes based on user-defined risk limits",
+          "Enforce automated risk checks that pass or block orders locally"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/Jakeschincariol/day-trader-skill.git\ncp -r day-trader-skill/trader-* ~/.claude/skills/",
+        "safety": "ok",
+        "safety_reason": "The software is an educational and analytical developer utility that relies on paper trading by default and requires explicit manual confirmation for any brokerage interaction.",
+        "scene": "You sit watching charts at 10:15 AM, juggling terminal windows, news feeds, and manual calculator checks while trying to catch an opening range breakout.",
+        "social_text": "Eleven modular Claude skills scan charts, track news, and simulate day trades locally before you risk a dollar.",
+        "summary": "This repository provides a pipeline of eleven specialized skills that integrate directly into chat environments or Claude Code. Each skill executes a specific step of the trading workflow by reading from public data sources like Yahoo Finance and SEC EDGAR, storing intermediate state as JSON files in a local directory, and passing structured context downstream. Paper trading is configured by default and orders require manual approval at every stage.",
+        "surfaces": {
+          "Facebook_body": "If you want to explore day trading without risking your hard-earned savings, a new set of open-source tools can help you test strategies safely. These eleven specialized modules handle the heavy lifting of stock research, chart scanning, breaking news monitoring, and trade simulation before you ever place a real order.\n\nThe system works by connecting to public financial data sources to read company filings and market charts. It stores information locally and processes each step of your trading workflow through a chat assistant. Every simulation runs with paper trading configured by default, meaning all orders require your manual approval at every stage.\n\nThis project is built for developers and traders who want to automate their research pipeline and enforce strict risk management using local chat environments. It provides a structured way to test market hypotheses, though you should treat its simulations as educational reality checks rather than financial guarantees.",
+          "Facebook_headline": "Practice day trading safely with AI tools",
+          "Facebook_lead": "Automate your stock research, chart scanning, and risk management with eleven chat-based skills that simulate trades before you risk any capital.",
+          "bluesky_headline": "Test day trades before risking real money",
+          "bluesky_lead": "Eleven modular skills scan charts, track news, and simulate sessions using public data.",
+          "devto_body": "## What it is\n\nday-trader-skill is a Python-based repository containing eleven modular skills designed to integrate directly into chat environments or Claude Code. It provides a complete pipeline for stock chart scanning, news tracking, and paper trading simulations.\n\n## How it works\n\nThe pipeline executes trading workflows by reading public data from sources like Yahoo Finance and SEC EDGAR. Intermediate state is stored as local files, passing structured context downstream between modules to evaluate market conditions and calculate position sizes.\n\n## Key features\n\n- Scan thousands of charts for opening-range breakouts and flags\n- Monitor breaking news and SEC filings for watched tickers\n- Simulate 10000 historical and randomized trade sessions\n- Calculate exact position sizes based on custom risk limits\n- Enforce automated local risk checks that block or pass orders\n\n## Getting started\n\nTo use day-trader-skill, clone the repository locally and configure your environment to connect your chat assistant to the provided modular skills. Ensure you keep paper trading enabled for initial testing.\n\n## When not to use it\n\nDo not use this repository if you expect automated live execution without manual oversight, or if you treat backtest simulations as guaranteed profit generators.",
+          "seo_description": "Explore an open-source Python tool with eleven skills to scan charts, track news, and simulate day trades locally before risking capital.",
+          "seo_query": "open source day trading simulation python tool",
+          "seo_title": "Open Source Day Trading Simulation Skills - Python Tool",
+          "telegraph_angle": "Explain the architecture of the eleven modular trading skills and the safety mechanisms required for local paper trading simulations."
+        },
+        "tension": "Split focus leads to missed entry windows, inconsistent risk math, and emotional exits that violate your predetermined trading rules.",
+        "turn": "This plugin links eleven discrete python tools into your chat workflow to automate scanning and simulation, though market data can still lag or rate-limit.",
+        "verdict": "An exceptionally structured toolset for disciplined developers, provided you treat its simulations as reality checks rather than guarantees.",
+        "who_for": "Developers who want to automate day-trading research and risk management via Claude.",
+        "why_now": "The maturity of agentic workflows and accessible public market data make local, inspectable trading pipelines practical for individual developers."
+      },
+      "homepage": "",
+      "id": 1427126014,
+      "image_url": "https://i.ibb.co/DPBKnjNg/Jakeschincariol-day-trader-skill-preview-f524fbbf16af.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "day-trader-skill",
+      "open_issues": 77,
+      "published_at": "2026-11-30T18:14:04.322875Z",
+      "pushed_at": "2026-10-20T14:18:00Z",
+      "readme_fp": "b381a4f47670319a",
+      "repo_id": 1427126014,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 49.59,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 10250,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3667",
+      "telegram_message_id": 3667,
+      "telegraph_url": "https://telegra.ph/Jakeschincariol-day-trader-skill-Claude-Skills-for-Day-Trading-and-Risk-Analysis-11-30",
+      "topics": [
+        "backtesting",
+        "claude",
+        "claude-skills",
+        "day-trading",
+        "stock-market"
+      ],
+      "updated_at": "2026-11-30T18:09:23Z",
+      "url": "https://github.com/Jakeschincariol/day-trader-skill",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "jev-chat/jev-chat-jarvis": {
       "articles": {
@@ -15551,95 +15650,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 179,
-      "created_at": "2026-10-01T14:24:46Z",
-      "default_branch": "main",
-      "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
-      "disabled": false,
-      "fork": false,
-      "forks": 4761,
-      "forks_count": 4761,
-      "full_name": "storytold/effectcraft",
-      "has_readme": true,
-      "homepage": "https://getartcraft.com/apps/effectcraft",
-      "id": 1400136506,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/images/effectcraft-hero.png",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/images/effectcraft-graph-editor.png",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/images/effectcraft-3d.png",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/images/effectcraft-render-queue.png",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/brand/artcraft-mark.svg",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/docs/brand/artcraft-logo.svg",
-        "https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png",
-        "https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png"
-      ],
-      "name": "effectcraft",
-      "non_software_reason": "",
-      "open_issues": 1416,
-      "open_issues_count": 1416,
-      "owner_repo_count": 3,
-      "pushed_at": "2026-11-29T23:05:46Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\r\n  <a href=\"https://getartcraft.com/\">\r\n    <picture>\r\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/artcraft-logo-white.svg\">\r\n      <img alt=\"ArtCraft\" src=\"docs/brand/artcraft-logo.svg\" width=\"200\">\r\n    </picture>\r\n  </a>\r\n</p>\r\n\r\n\r\n<p align=\"center\">\r\n  <img src=\"assets/app-icon/hicolor/256x256/apps/ai.storyteller.effectcraft.png\" width=\"128\" height=\"128\" alt=\"EffectCraft icon: an engraved unicorn on a pink tile\">\r\n</p>\r\n\r\n<h1 align=\"center\">EffectCraft</h1>\r\n\r\n<p align=\"center\">\r\n  <b>Motion graphics and visual effects; an open-source, professional motion graphics and visual effects studio, built in pure Rust.</b>\r\n</p>\r\n\r\n<p align=\"center\">\r\n  A free, open-source compositor: compositions, layers,\r\n  keyframes, 308 effects, layer styles, expressions, 3D cameras and lights, and a render queue, native on macOS,\r\n  Windows and Linux, and in the browser. Young, moving fast, and already usable.\r\n</p>\r\n\r\n<p align=\"center\">\r\n  <img alt=\"Status: young and moving fast\" src=\"https://img.shields.io/badge/status-young%20and%20moving%20fast-e0368f?style=flat-square\">\r\n  <img alt=\"Written in Rust\" src=\"https://img.shields.io/badge/rust-1.95%2B-b02",
-      "readme_len": 27640,
-      "repo_id": 1400136506,
-      "score": 54.19,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 59.4,
-        "appeal": 0.148,
-        "burst": 0.074,
-        "community": 0.833,
-        "content": 0.63,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 80.13,
-        "forks_rate": 0.889,
-        "freshness": 0.704,
-        "growth": 0.519,
-        "growth_measured": 0,
-        "popularity": 0.889,
-        "reliability": 0.5,
-        "stars_per_day": 157.82
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-26",
-          9228,
-          4743
-        ]
-      ],
-      "stargazers_count": 9377,
-      "stars": 9377,
-      "topics": [
-        "art",
-        "compositing",
-        "compositing-software",
-        "motion-graphics",
-        "rust"
-      ],
-      "updated_at": "2026-11-30T00:22:23Z",
-      "url": "https://github.com/storytold/effectcraft"
-    },
-    {
-      "archived": false,
       "contributors_count": 144,
       "created_at": "2026-03-08T13:52:57Z",
       "default_branch": "main",
@@ -16094,86 +16104,6 @@
       ],
       "updated_at": "2026-11-30T00:24:02Z",
       "url": "https://github.com/Root0ne/gguf-radar"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-10-20T14:17:54Z",
-      "default_branch": "main",
-      "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
-      "disabled": false,
-      "fork": false,
-      "forks": 2460,
-      "forks_count": 2460,
-      "full_name": "Jakeschincariol/day-trader-skill",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1427126014,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "day-trader-skill",
-      "non_software_reason": "",
-      "open_issues": 77,
-      "open_issues_count": 77,
-      "owner_repo_count": 2,
-      "pushed_at": "2026-10-20T14:18:00Z",
-      "readme": "",
-      "readme_excerpt": "# The Day Trader skill\n\n11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.\n\nFree, MIT, no signup, no API key. The tools are plain Python that read free\npublic data: Yahoo Finance charts, Nasdaq Trader's symbol lists, SEC EDGAR\nand the House Clerk.\n\nOne scans thousands of charts for setups. Another tracks breaking news on\nevery stock you watch. One watches a setup bar by bar and tells you the moment\nto get in, and another sets your stop and your target before you do. And the\ncraziest one is the Time Machine: before you risk a dollar, it replays the\nrest of the session 10,000 times from the stock's own recent bars, plus every\npast day the same setup fired, and tells you the honest odds.\n\nAnd no trade goes through until you say yes. Nothing in this pack can place\nan order on its own. Paper trading is the default.\n\n> **Looking for the original Trader skill?** Copy an investor's 13F, the\n> stock screener, tax lots and rebalancing live in\n> [github.com/Jakeschincariol/trader-skill](https://github.com/Jakeschincariol/trader-skill).\n> This repo is its day-trading sequel: the Trader s",
-      "readme_len": 11216,
-      "repo_id": 1427126014,
-      "score": 49.59,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 40.4,
-        "appeal": 0.148,
-        "burst": 0.074,
-        "community": 0.167,
-        "content": 0.185,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 60.86,
-        "forks_rate": 0.889,
-        "freshness": 0.0,
-        "growth": 0.833,
-        "growth_measured": 0,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 251.25
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-26",
-          9630,
-          2311
-        ]
-      ],
-      "stargazers_count": 10156,
-      "stars": 10156,
-      "topics": [
-        "backtesting",
-        "claude",
-        "claude-skills",
-        "day-trading",
-        "stock-market"
-      ],
-      "updated_at": "2026-11-30T00:13:07Z",
-      "url": "https://github.com/Jakeschincariol/day-trader-skill"
     },
     {
       "archived": false,
@@ -25703,8 +25633,8 @@
     "jakeschincariol/day-trader-skill": {
       "first_seen_at": "2026-11-11T04:25:29.588817Z",
       "full_name": "Jakeschincariol/day-trader-skill",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-30T00:25:43.416840Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-11-30T18:14:04.323192Z",
       "repo_id": 1427126014,
       "sources": [
         "github_search"
@@ -25717,8 +25647,8 @@
         ],
         [
           "2026-11-30",
-          10156,
-          2460
+          10250,
+          2479
         ]
       ]
     },
@@ -33876,8 +33806,8 @@
     "storytold/effectcraft": {
       "first_seen_at": "2026-11-06T06:53:27.353884Z",
       "full_name": "storytold/effectcraft",
-      "last_decision": "queued",
-      "last_seen_at": "2026-11-30T00:25:43.402921Z",
+      "last_decision": "duplicate:same_description_or_readme",
+      "last_seen_at": "2026-11-30T18:13:50.822940Z",
       "repo_id": 1400136506,
       "sources": [
         "github_search"
@@ -33890,8 +33820,8 @@
         ],
         [
           "2026-11-30",
-          9377,
-          4761
+          9414,
+          4766
         ]
       ]
     },
