@@ -5279,7 +5279,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-01T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-12-01T18:17:54.567891Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3mu7s5zz62k"
         }
       },
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
@@ -11849,7 +11852,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-01T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
@@ -14356,7 +14360,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-01T18:44:05.032731+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
