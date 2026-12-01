@@ -393,16 +393,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-11-30",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1796062431.8049405,
-      3914
+      1796087631.252576,
+      3953
     ],
     [
-      1796062435.444883,
-      1402
+      1796087634.975383,
+      1427
     ]
   ],
   "last_runs": {
@@ -503,9 +503,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-11-30T01:13:59.762215Z",
-      "repo": "trustno1-coder/victory-nvidia",
-      "telegram_message_id": 3664
+      "finished_at": "2026-12-01T01:14:00.564338Z",
+      "repo": "gary23w/f-ck_data_brokers",
+      "telegram_message_id": 3669
     },
     "publish:us_midday": {
       "finished_at": "2026-11-30T18:14:04.323235Z",
@@ -5250,6 +5250,118 @@
       ],
       "views_measured_24h": 98,
       "views_measured_24h_age": 25.2,
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
+    "gary23w/f-ck_data_brokers": {
+      "articles": {},
+      "card_style": "neon_terminal",
+      "category": "CLI",
+      "contributors_count": 13,
+      "created_at": "2026-11-26T17:53:07Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-01T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description_fp": "94fde66d4845c898",
+      "forks": 335,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "generated": {
+        "article_markdown": "## What it is\n\nf*ck_data_brokers.py is a zero-dependency Python script designed to automate the process of removing your personal information from commercial data brokers. Operating entirely locally, it compiles lists of registered brokers, drafts legally grounded opt-out requests, and helps track responses over time.\n\n## Why it matters\n\nCommercial data scrapers and people-search sites have scaled up profiling aggressively. Manually tracking down every entity that holds your personal details is practically impossible. This tool levels the playing field by providing a repeatable, automated mechanism to demand data deletion under regulations like GDPR, CCPA, and PIPEDA.\n\n## Key features\n\n- Generates legally grounded deletion letters citing specific regional legislation.\n- Operates as an MCP server for local AI assistants.\n- Includes an offline HTML sending dashboard for email dispatch.\n- Categorizes broker responses and drafts appropriate follow-up replies.\n- Supports automated weekly scheduling via cron or task schedulers.\n\n## Quick start\n\nDownload the script and run it in your terminal:\n\n```\npython fuck_data_brokers.py\n```\n\n## Who should try it\n\nThis tool is well-suited for developers and privacy-conscious users who want a structured, automated way to clear their personal data from broker networks without relying on expensive commercial subscription services.\n\n## Verdict\n\nIt is a pragmatic and powerful utility for data privacy. While it cannot bypass CAPTCHAs or force non-compliant brokers to act instantly, it removes the tedious boilerplate work from the deletion process.",
+        "article_title": "Automate Data Broker Deletion Requests with f*ck_data_brokers.py",
+        "card_hook": "Delete your data from brokers automatically",
+        "card_subline": "A free Python tool that drafts removal requests, handles email replies, and quotes local privacy laws",
+        "category": "CLI",
+        "discussion_question": "How do you usually handle data brokers that demand a photo of your ID?",
+        "hook": "A single Python script automatically sends legally compliant opt-out and deletion requests to hundreds of data brokers.",
+        "key_features": [
+          "Generates legally grounded deletion letters citing CCPA, GDPR, PIPEDA, LGPD, and other local frameworks",
+          "Operates as an MCP server allowing local AI assistants to orchestrate the removal process",
+          "Provides an offline HTML sending dashboard for manual email dispatch and tracking",
+          "Parses broker responses to categorize excuses and draft appropriate follow-up replies",
+          "Automates weekly batch processing via cron or task scheduler integrations"
+        ],
+        "llm_used": true,
+        "quick_start": "python fuck_data_brokers.py",
+        "safety": "ok",
+        "safety_reason": "Legitimate open source privacy utility for automating data deletion requests.",
+        "scene": "You search your own name online and find your phone number, address, and relatives listed across a dozen commercial profiles you never agreed to join.",
+        "social_text": "A free Python script that automates opt-out and deletion requests to data brokers using local compliance letters.",
+        "summary": "This single-file utility operates locally on your machine without external dependencies or paid APIs. It retrieves lists of registered data brokers, formats tailored removal requests citing applicable regional legislation, and assists in managing the correspondence loop. Users can interact via an interactive command-line menu, an HTML-based sending interface, or an MCP server configuration for local AI assistants.",
+        "surfaces": {
+          "Facebook_body": "Protecting your privacy online often feels like an impossible chore, requiring hours of manual paperwork to remove your personal records from hundreds of obscure databases. This open-source utility automates the entire process by generating and sending legally compliant deletion requests directly from your computer.\n\nOperating entirely on your local machine without paid subscriptions or external cloud services, the tool retrieves broker registries and drafts tailored letters citing regional privacy laws. You can interact with it through a simple menu, an offline web dashboard, or even your local assistant software to coordinate the correspondence loop.\n\nWhile you will still need to manage incoming replies and follow-ups, this script handles the heavy lifting of initiating contact across the web. It is built for privacy-conscious individuals and developers who want to purge their personal information from commercial databases without relying on expensive third-party subscription services.",
+          "Facebook_headline": "Remove your personal records from data broker databases",
+          "Facebook_lead": "Take back your digital footprint by automatically sending legal removal requests to hundreds of companies trading your personal information.",
+          "bluesky_headline": "Delete your personal data from broker databases automatically",
+          "bluesky_lead": "A single Python script sends legally compliant opt-out requests to hundreds of data brokers.",
+          "devto_body": "## What it is\n\nf*ck_data_brokers is a single-file Python utility designed to automate the generation and dispatch of legal opt-out and deletion requests to hundreds of registered data brokers. Operating locally with zero external dependencies or paid APIs, it helps privacy-conscious developers purge their personal records from commercial databases.\n\n## How it works\n\nThe script retrieves lists of known data brokers, drafts tailored removal requests citing regional legislation such as CCPA, GDPR, PIPEDA, and LGPD, and manages the correspondence loop. It can run via an interactive command-line menu, an offline HTML sending dashboard, or an integrated model context protocol server for local AI assistants.\n\n## Key features\n\n- Generates legally grounded deletion letters citing major regional privacy frameworks\n- Operates as a local server allowing AI assistants to orchestrate removal processes\n- Provides an offline HTML dashboard for manual email dispatch and tracking\n- Parses broker responses to draft appropriate follow-up replies\n- Supports weekly batch processing via cron or task scheduler integrations\n\n## Getting started\n\nClone the repository from GitHub and ensure you have Python installed. Because the script relies on local execution, review the configuration options and run the main script to start your first batch of removal requests.\n\n## When not to use it\n\nDo not use this tool if you are unwilling to monitor your inbox and manage incoming correspondence, as data brokers frequently require manual follow-ups and verification responses.",
+          "seo_description": "Use this free Python script to automatically send legally compliant opt-out and deletion requests to hundreds of data brokers from your local machine.",
+          "seo_query": "open source data broker deletion script",
+          "seo_title": "Remove Personal Data From Brokers - Open Source Privacy Tool",
+          "telegraph_angle": "Explain the mechanics of automated privacy compliance and the trade-offs of managing broker correspondence locally."
+        },
+        "tension": "Manually tracking down hundreds of obscure data brokers, deciphering their stall tactics, and filling out individual web forms consumes countless hours with no guarantee of compliance.",
+        "turn": "This Python script automates the generation and tracking of legal opt-out letters, though you still have to contend with manual CAPTCHAs and stubborn companies demanding identity verification.",
+        "verdict": "An exceptionally practical tool for reclaiming your digital footprint, ideal for anyone willing to invest a little time managing replies.",
+        "who_for": "Privacy-conscious developers and individuals looking to purge their personal records from data broker databases.",
+        "why_now": "The proliferation of automated scraping tools and AI-driven profiling has exponentially increased the volume of personal data collected and commercialized by obscure brokers."
+      },
+      "hn_points": 262,
+      "homepage": "https://agent.garrettstimpson.ca/remove",
+      "id": 1473500322,
+      "image_url": "https://i.ibb.co/xP5ht9y/gary23w-f-ck-data-brokers-preview-b9338fd1340d.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "f-ck_data_brokers",
+      "open_issues": 23,
+      "published_at": "2026-12-01T01:14:00.563988Z",
+      "pushed_at": "2026-11-30T23:31:18Z",
+      "readme_fp": "",
+      "repo_id": 1473500322,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 68.98,
+      "slot": "us_evening",
+      "sources": [
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 3317,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3669",
+      "telegram_message_id": 3669,
+      "telegraph_url": "https://telegra.ph/Automate-Data-Broker-Deletion-Requests-with-fck-data-brokerspy-12-01",
+      "topics": [
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "gdpr",
+        "lgpd",
+        "mcp",
+        "mcp-server",
+        "opt-out",
+        "personal-data",
+        "pipeda",
+        "privacy",
+        "privacy-tools",
+        "python"
+      ],
+      "updated_at": "2026-12-01T01:12:34Z",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -15248,97 +15360,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 13,
-      "created_at": "2026-11-26T17:53:07Z",
-      "default_branch": "main",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "disabled": false,
-      "fork": false,
-      "forks": 334,
-      "forks_count": 334,
-      "full_name": "gary23w/f-ck_data_brokers",
-      "has_readme": true,
-      "hn_points": 262,
-      "homepage": "https://agent.garrettstimpson.ca/remove",
-      "id": 1473500322,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "f-ck_data_brokers",
-      "non_software_reason": "",
-      "open_issues": 23,
-      "open_issues_count": 23,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-30T23:31:18Z",
-      "readme": "",
-      "readme_excerpt": "<a href=\"https://madebyhuman.iamjarl.com\"><img src=\"https://madebyhuman.iamjarl.com/badges/made-white.svg\" alt=\"Made by Human\" width=\"180\" height=\"60\"></a>\n\n# f*ck_data_brokers.py\n\n[![Tests](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml/badge.svg)](https://github.com/gary23w/f-ck_data_brokers/actions/workflows/tests.yml)\n[![Stars](https://img.shields.io/github/stars/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/stargazers)\n[![Forks](https://img.shields.io/github/forks/gary23w/f-ck_data_brokers?style=flat)](https://github.com/gary23w/f-ck_data_brokers/forks)\n[![License](https://img.shields.io/github/license/gary23w/f-ck_data_brokers)](LICENSE)\n[![Last commit](https://img.shields.io/github/last-commit/gary23w/f-ck_data_brokers)](https://github.com/gary23w/f-ck_data_brokers/commits/main)\n\n[![Join the Agent Garrett Discord](https://img.shields.io/badge/Discord-Join%20Agent%20Garrett-5865F2?logo=discord&logoColor=white)](https://agent.garrettstimpson.ca/discord)\n\nI remove people's data from data brokers. It is one of my main part-time jobs, and it has been a wild ride.\n\nAll I want to do is help people. In the world of AI, ",
-      "readme_len": 18540,
-      "repo_id": 1473500322,
-      "score": 68.98,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.3,
-        "appeal": 0.148,
-        "burst": 0.648,
-        "community": 0.667,
-        "content": 0.63,
-        "corroboration": 0.963,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 78.15,
-        "forks_rate": 0.865,
-        "freshness": 0.815,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 773.08
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-01",
-          3304,
-          334
-        ]
-      ],
-      "stargazers_count": 3304,
-      "stars": 3304,
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "updated_at": "2026-12-01T00:25:21Z",
-      "url": "https://github.com/gary23w/f-ck_data_brokers"
-    },
-    {
-      "archived": false,
       "contributors_count": 188,
       "created_at": "2026-11-22T16:08:49Z",
       "default_branch": "main",
@@ -24359,8 +24380,8 @@
     "gary23w/f-ck_data_brokers": {
       "first_seen_at": "2026-12-01T00:27:22.791093Z",
       "full_name": "gary23w/f-ck_data_brokers",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-01T00:27:22.791095Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-01T01:14:00.564289Z",
       "repo_id": 1473500322,
       "sources": [
         "hacker_news",
@@ -24369,8 +24390,8 @@
       "star_history": [
         [
           "2026-12-01",
-          3304,
-          334
+          3317,
+          335
         ]
       ]
     },
