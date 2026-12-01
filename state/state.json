@@ -393,16 +393,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-01",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1796138033.6414075,
-      3694
+      1796148836.768627,
+      2560
     ],
     [
-      1796138058.1052275,
-      1340
+      1796148840.3572142,
+      1385
     ]
   ],
   "last_runs": {
@@ -508,9 +508,9 @@
       "telegram_message_id": 3669
     },
     "publish:us_midday": {
-      "finished_at": "2026-11-30T18:14:04.323235Z",
-      "repo": "jakeschincariol/day-trader-skill",
-      "telegram_message_id": 3667
+      "finished_at": "2026-12-01T18:14:05.033133Z",
+      "repo": "wangdev0/ebti",
+      "telegram_message_id": 3671
     },
     "publish:us_morning": {
       "finished_at": "2026-12-01T15:14:24.186740Z",
@@ -14346,6 +14346,114 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "wangdev0/ebti": {
+      "articles": {},
+      "card_style": "neon_terminal",
+      "category": "Data",
+      "contributors_count": 2,
+      "created_at": "2026-11-30T16:12:36Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-01T18:44:05.032731+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "description_fp": "8650523366e9f9dc",
+      "forks": 131,
+      "full_name": "Wangdev0/ebti",
+      "generated": {
+        "article_markdown": "## What it is\n\nEbti is an open-source market event engine designed to consolidate fragmented financial records into a single, coherent log. Whether pulling data from Solana, Robinhood Chain, or local brokerage CSV files, the tool translates diverse schemas into a standardized record format consisting of an account, an action, an asset, a timestamp, and a verifiable proof.\n\n## Why it matters\n\nDevelopers building analytics or tracking tools across multiple chains and traditional systems often waste hours writing custom ingestion scripts. Ebti provides a consistent textual and JSONL representation for trades, mints, and buys, removing the friction of comparing disparate data sources while ensuring history remains unmodified.\n\n## Key features\n\n- Reads Solana wallet balance changes and formats them into readable events.\n- Parses Robinhood Chain transactions including mints, swaps, and listings.\n- Imports standard CSV brokerage files alongside blockchain venues.\n- Validates record integrity by recomputable content hashes.\n- Outputs human-readable summaries or raw queries via CLI commands.\n\n## Quick start\n\nRun the demo using Node 22 or newer:\n\n```bash\nnpm install\nnpm test\nnpm run demo\n```\n\nTo build your own event log from multiple sources, use the CLI build command:\n\n```bash\nnpx ebti build --out out/events.jsonl \\\n  --solana fixtures/solana.json \\\n  --robinhood fixtures/robinhood.json \\\n  --file fixtures/trades.csv\n```\n\n## Who should try it\n\nDevelopers and data engineers dealing with multi-venue asset tracking who want a lightweight, transparent way to normalize and verify disparate transaction histories.\n\n## Verdict\n\nEbti delivers a clean approach to multi-chain and file aggregation. It is ideal for teams needing straightforward verification across mixed financial records, provided you handle asset decimals correctly.",
+        "article_title": "Ebti: Unified Market Event Engine for Solana, Chains, and Files",
+        "card_hook": "Unified logs for chains and files",
+        "card_subline": "Combine Solana, Robinhood Chain, and spreadsheets into one recomputable event stream",
+        "category": "Data",
+        "discussion_question": "Which external data source causes you the most schema pain when unifying crypto and traditional logs?",
+        "hook": "Turn Solana trades, Robinhood Chain mints, and broker CSVs into a unified, verifiable event log with proofs.",
+        "key_features": [
+          "Reads Solana wallet balance changes and formats them into readable events",
+          "Parses Robinhood Chain transactions including mints, swaps, and listings",
+          "Imports standard CSV brokerage files alongside blockchain venues",
+          "Validates record integrity by recomputing content hashes",
+          "Outputs human-readable summaries or raw queries via CLI commands"
+        ],
+        "llm_used": true,
+        "quick_start": "npx ebti build --out out/events.jsonl --solana fixtures/solana.json --robinhood fixtures/robinhood.json --file fixtures/trades.csv",
+        "safety": "ok",
+        "safety_reason": "The project is an open-source market event normalization and verification utility.",
+        "scene": "You spend an afternoon writing custom parsers just to align a Solana transaction log with a CSV export from a traditional brokerage.",
+        "social_text": "Combine Solana, Robinhood Chain, and local files into a single verifiable event log with Ebti.",
+        "summary": "Ebti normalizes disparate transaction formats from different financial networks and local files into a single, structured log. Each entry maps actions like swaps or mints to a standard schema containing timestamps, accounts, and assets. By hashing the underlying record, the tool generates a verifiable proof tied directly to the original source signature or line number.",
+        "surfaces": {
+          "Facebook_body": "Tracking money across multiple blockchain networks and traditional spreadsheets gets messy fast. Different platforms use entirely different formats, making it hard to see the complete picture of your financial activity.\n\nThis open-source tool solves that problem by gathering transactions from various sources and converting them into a single, clean list. It standardizes details like timestamps, accounts, and assets so every trade, swap, or import looks the same. Best of all, it generates a verifiable proof for each entry by hashing the original data, ensuring nothing was altered.\n\nWhether you are building a multi-chain portfolio tracker, setting up an analytics pipeline, or creating an audit tool, this project simplifies data collection. It is designed specifically for developers who need reliable financial data normalization without setting up heavy infrastructure.",
+          "Facebook_headline": "Combine all your financial data into one simple list",
+          "Facebook_lead": "Stop juggling spreadsheets and blockchain networks. Bring all your financial transactions into a single, verifiable log so you can track everything in one place.",
+          "bluesky_headline": "Combine all financial data into one verifiable log",
+          "bluesky_lead": "Turn blockchain trades and broker CSVs into a single structured format with cryptographic proofs.",
+          "devto_body": "## What it is\n\nEbti is an open-source market event engine written in TypeScript that normalizes disparate transaction formats from different financial networks and local files into a single, structured log. It maps actions like swaps or mints to a standard schema containing timestamps, accounts, and assets, while generating a verifiable proof tied directly to the original source.\n\n## How it works\n\nThe engine ingests raw data from multiple venues, including Solana wallet balance changes, Robinhood Chain transactions, and standard CSV brokerage files. By hashing the underlying record, the tool generates a verifiable proof tied to the original source signature or line number, allowing you to validate record integrity by recomputing content hashes.\n\n## Key features\n\n- Reads Solana wallet balance changes and formats them into readable events\n- Parses Robinhood Chain transactions including mints, swaps, and listings\n- Imports standard CSV brokerage files alongside blockchain venues\n- Validates record integrity by recomputing content hashes\n- Outputs human-readable summaries or raw queries via CLI commands\n\n## Getting started\n\nTo get started with Ebti, clone the repository from Wangdev0/ebti and install the dependencies in your TypeScript environment. Use the provided CLI commands to import your data sources and generate unified logs.\n\n## When not to use it\n\nDo not use Ebti if you require heavy enterprise database infrastructure with complex relational mapping, or if you are working with financial networks that are not supported by the current parsers without writing custom integration logic first.",
+          "seo_description": "Convert blockchain trades, crypto mints, and broker CSVs into a single structured log with verifiable proofs using this open-source tool.",
+          "seo_query": "convert financial data and blockchain trades into unified log",
+          "seo_title": "Normalize financial data and verify trades - open-source engine",
+          "telegraph_angle": "Explain how the tool solves the problem of financial data fragmentation and who benefits from its verifiable logging approach."
+        },
+        "tension": "Every data source uses completely different structures, making it tedious to correlate actions, track assets accurately, and guarantee nobody tampered with the historical rows.",
+        "turn": "Ebti reads Solana, Robinhood Chain, and local spreadsheets into a single unified sentence format with cryptographic verification, though it relies on you supplying the correct decimal configurations for custom assets.",
+        "verdict": "An efficient tool for developers wrangling multi-venue financial data who need strict verification without heavy infrastructure.",
+        "who_for": "Developers building multi-chain portfolio trackers, analytics pipelines, or audit tools.",
+        "why_now": "As financial activity fragments across multiple layer-1 chains and traditional brokerage files, aggregating and verifying events locally requires a lightweight, format-agnostic normalization layer."
+      },
+      "homepage": "",
+      "id": 1478103803,
+      "image_url": "https://i.ibb.co/qF9bZWvC/Wangdev0-ebti-preview-f8c5ce3df3f0.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "TypeScript",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Wangdev0/ebti/main/assets/logo-light.png"
+      ],
+      "name": "ebti",
+      "open_issues": 7,
+      "published_at": "2026-12-01T18:14:05.032753Z",
+      "pushed_at": "2026-12-01T10:49:09Z",
+      "readme_fp": "7bb9b7ff4db0b4f4",
+      "repo_id": 1478103803,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 53.92,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1160,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3671",
+      "telegram_message_id": 3671,
+      "telegraph_url": "https://telegra.ph/Ebti-Unified-Market-Event-Engine-for-Solana-Chains-and-Files-12-01",
+      "topics": [
+        "blockchain",
+        "cli",
+        "cryptocurrency",
+        "defi",
+        "ethereum",
+        "market-data",
+        "open-source",
+        "solana",
+        "trading",
+        "typescript"
+      ],
+      "updated_at": "2026-12-01T17:19:50Z",
+      "url": "https://github.com/Wangdev0/ebti",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "wangzan101/mika": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -16317,93 +16425,6 @@
       "topics": [],
       "updated_at": "2026-12-01T00:25:16Z",
       "url": "https://github.com/HKUDS/CLI-Anything"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-11-30T16:12:36Z",
-      "default_branch": "main",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "disabled": false,
-      "fork": false,
-      "forks": 129,
-      "forks_count": 129,
-      "full_name": "Wangdev0/ebti",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1478103803,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Wangdev0/ebti/main/assets/logo-light.png"
-      ],
-      "name": "ebti",
-      "non_software_reason": "",
-      "open_issues": 0,
-      "open_issues_count": 0,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-30T17:12:00Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/logo.png\" />\n    <img src=\"assets/logo-light.png\" alt=\"Ebti\" width=\"400\" />\n  </picture>\n</p>\n\n<h1 align=\"center\">Ebti</h1>\n\n<p align=\"center\">\n  <strong>One story for every market.</strong><br />\n  Solana, Robinhood Chain, and a spreadsheet become the same kind of sentence.\n</p>\n\n<p align=\"center\">\n  <img alt=\"License\" src=\"https://img.shields.io/badge/license-MIT-blue\" />\n  <img alt=\"Node\" src=\"https://img.shields.io/badge/node-%3E%3D22-339933\" />\n  <img alt=\"Tests\" src=\"https://github.com/Wangdev0/ebti/actions/workflows/test.yml/badge.svg\" />\n</p>\n\nA trade on Solana, a mint on Robinhood Chain, and a buy in a brokerage file do not look alike. Ebti reads all three and writes one line you can read:\n\n> 2026-11-30 00:00 UTC — 7EqQ…F6nL on Solana swapped 2 SOL for 250 USDC.\n\nEach line still has a proof. Change the record, and the proof no longer matches.\n\n## Try it\n\nNode 22 or newer.\n\n```bash\nnpm install\nnpm test\nnpm run demo\n```\n\nThe demo builds one log from the three samples and checks it. You will see who did what, then: `All 8 records match their proof.`\n\nYour own files:\n\n```bash\nnpx ebt",
-      "readme_len": 4535,
-      "repo_id": 1478103803,
-      "score": 53.92,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 0.3,
-        "appeal": 0.148,
-        "burst": 0.648,
-        "community": 0.148,
-        "content": 0.519,
-        "corroboration": 0.444,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 129.0,
-        "forks_rate": 0.865,
-        "freshness": 0.556,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.111,
-        "reliability": 0.5,
-        "stars_per_day": 664.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-01",
-          664,
-          129
-        ]
-      ],
-      "stargazers_count": 664,
-      "stars": 664,
-      "topics": [
-        "blockchain",
-        "cli",
-        "cryptocurrency",
-        "defi",
-        "ethereum",
-        "market-data",
-        "open-source",
-        "solana",
-        "trading",
-        "typescript"
-      ],
-      "updated_at": "2026-12-01T00:22:43Z",
-      "url": "https://github.com/Wangdev0/ebti"
     },
     {
       "archived": false,
@@ -37442,8 +37463,8 @@
     "wangdev0/ebti": {
       "first_seen_at": "2026-12-01T00:27:22.770655Z",
       "full_name": "Wangdev0/ebti",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-01T00:27:22.770657Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-01T18:14:05.033091Z",
       "repo_id": 1478103803,
       "sources": [
         "github_search"
@@ -37451,8 +37472,8 @@
       "star_history": [
         [
           "2026-12-01",
-          664,
-          129
+          1160,
+          131
         ]
       ]
     },
