@@ -392,17 +392,17 @@
   },
   "dead_letters": [],
   "gemini_daily": {
-    "day": "2026-11-30",
-    "units": 30
+    "day": "2026-12-01",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796087631.252576,
-      3953
+      1796138033.6414075,
+      3694
     ],
     [
-      1796087634.975383,
-      1427
+      1796138058.1052275,
+      1340
     ]
   ],
   "last_runs": {
@@ -513,9 +513,9 @@
       "telegram_message_id": 3667
     },
     "publish:us_morning": {
-      "finished_at": "2026-11-30T15:14:13.771634Z",
-      "repo": "nexu-io/opengame",
-      "telegram_message_id": 3666
+      "finished_at": "2026-12-01T15:14:24.186740Z",
+      "repo": "quill400/windows-image-viewer",
+      "telegram_message_id": 3670
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -11839,6 +11839,124 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "quill400/windows-image-viewer": {
+      "articles": {},
+      "card_style": "",
+      "category": "Desktop",
+      "contributors_count": 2,
+      "created_at": "2026-11-27T15:36:56Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-01T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "description_fp": "a031d2287f18f125",
+      "forks": 2,
+      "full_name": "Quill400/windows-image-viewer",
+      "generated": {
+        "article_markdown": "## What it is\n\nWindows Image Viewer is a C++ desktop application built on the Qt framework. It serves as a lightweight alternative to the default Windows photo apps, focusing on speed and local file management. It does not attempt to sync your photos to the cloud or index your entire drive; it simply opens the folder you point it at and provides the tools to sort, edit, and view your media.\n\n## Why it matters\n\nModern OS photo viewers often prioritize cloud integration and \"smart\" features over raw performance. When you are just trying to triage a folder of screenshots or organize a project asset directory, this bloat gets in the way. This project brings back the utility of a fast, keyboard-driven interface where you can move files with a single keystroke.\n\n## Key features\n\n* **Qt-based performance:** Built with C++ and Qt, it remains responsive even when browsing large directories.\n* **Keyboard-first workflow:** Almost every action, from rotating an image to moving a file to a specific folder, is bound to a shortcut.\n* **Quick organization:** You can configure destination folders and use number keys to move or copy files instantly.\n* **Optional multimedia:** It includes libmpv integration, allowing you to view videos (like WebM) without switching applications.\n* **Built-in editing:** Perform basic tasks like cropping, rotating, and resizing without opening a secondary image editor.\n\n## Quick start\n\nDownload the latest release from the repository, extract the archive, and run the executable:\n\n```bash\n# No installation required, just extract and run\nWindows Image Viewer & Photo Manager 4.1.5.exe\n```\n\n## Who should try it\n\nThis is for developers, designers, or anyone who spends time cleaning up local directories and wants a tool that stays out of the way. If you prefer keyboard shortcuts over clicking through context menus, this will feel familiar.\n\n## Verdict\n\nIt is a straightforward, functional tool. It won't replace a professional-grade photo editor, but for the task of browsing and organizing local files, it is significantly faster and less intrusive than the default Windows alternatives.",
+        "article_title": "Managing Local Images with the Windows Image Viewer",
+        "card_hook": "Fast image browsing for Windows",
+        "card_subline": "A lightweight, open-source C++ viewer with built-in folder management and basic editing tools",
+        "category": "Desktop",
+        "discussion_question": "Do you prefer a dedicated image viewer or just using your file explorer's preview pane?",
+        "hook": "A lightweight, C++ based image viewer for Windows that prioritizes keyboard-driven file management and speed.",
+        "key_features": [
+          "Native Qt-based interface for responsive image navigation",
+          "Built-in editing suite for cropping, rotating, and resizing",
+          "Quick-copy and move shortcuts for sorting large directories",
+          "Optional libmpv integration for WebM and video file support",
+          "Configurable keyboard shortcuts for all navigation and management tasks"
+        ],
+        "llm_used": true,
+        "quick_start": "Windows Image Viewer & Photo Manager 4.1.5.exe",
+        "safety": "ok",
+        "safety_reason": "The project is a standard open-source image viewer application.",
+        "scene": "You open a folder of 500 unsorted screenshots, and your default Windows photo app takes three seconds to load each thumbnail or forces you into a cloud-syncing wizard.",
+        "social_text": "Stop fighting your OS photo app. This lightweight C++ viewer handles folder sorting, basic edits, and video playback without the cloud bloat.",
+        "summary": "This C++ application uses the Qt framework to provide a native Windows interface for image viewing and file management. It integrates libmpv for optional video playback and handles standard tasks like cropping, rotating, and resizing directly within the viewer. It replaces heavier, proprietary photo apps with a focused, local-first utility.",
+        "surfaces": {
+          "Facebook_body": "Tired of waiting for your computer to open a simple photo? Many standard photo applications come loaded with cloud storage prompts, slow background services, and heavy interfaces that slow down your computer. If you just want to browse local folders and clean up your image collection quickly, you need a streamlined tool built for speed.\n\nThis application gives you a clean, responsive window to view pictures, rotate them, crop them, and move them between folders using simple keyboard shortcuts. It replaces heavy software with a local utility that opens instantly and stays out of your way. Built using native interface components, it uses minimal system resources while handling your image library locally.\n\nIt also includes optional video playback support for short clips, giving you a single place to check your media files. If you want a fast, offline photo viewer that respects your system resources and keeps your files on your hard drive, this open-source utility is a great replacement for default photo tools.",
+          "Facebook_headline": "A fast photo viewer for Windows without the bloat",
+          "Facebook_lead": "Open, sort, and edit your photos instantly without cloud accounts or slow menus.",
+          "bluesky_headline": "View and sort photos instantly on Windows",
+          "bluesky_lead": "A fast image viewer built for keyboard shortcuts and local folders without cloud bloat.",
+          "devto_body": "## What it is\n\nwindows-image-viewer is a C++ desktop application built with the Qt framework designed to replace heavy, proprietary photo applications on Windows. It offers a fast, local-first utility focused on responsive image navigation and keyboard-driven file management.\n\n## How it works\n\nThe application leverages native Qt bindings to render images quickly without web-based rendering overhead. It reads files directly from your local directories, integrating optional libmpv support for rendering video formats like WebM directly within the viewer interface.\n\n## Key features\n\n- Native Qt interface for responsive image loading\n- Built-in editing suite supporting crop, rotate, and resize actions\n- Quick-copy and move shortcuts for rapid directory sorting\n- Configurable keyboard shortcuts for all navigation tasks\n- Optional libmpv integration for video playback\n\n## Getting started\n\nClone the repository from GitHub: git clone https://github.com/Quill400/windows-image-viewer.git. Open the project in your C++ development environment supporting Qt, build the executable, and run it locally on Windows.\n\n## When not to use it\n\nThis project is strictly for Windows users who want a local image viewer. If you need advanced layer-based photo retouching, cloud synchronization, or non-Windows platform support, look elsewhere.",
+          "seo_description": "A fast, open-source C++ image viewer for Windows with keyboard shortcuts and local folder management. Perfect for users avoiding cloud photo bloat.",
+          "seo_query": "fast open source image viewer windows",
+          "seo_title": "Fast Windows Image Viewer - Open Source Photo Tool",
+          "telegraph_angle": "Explain the architectural shift back to local-first desktop utilities and why developers prefer native C++ tools over bloated OS defaults."
+        },
+        "tension": "You end up clicking through menus just to move a file, or waiting for a heavy UI to render, turning a five-minute organization task into a twenty-minute chore.",
+        "turn": "This viewer strips away the cloud overhead and menu bloat, letting you map specific folders to number keys for instant file sorting.",
+        "verdict": "A solid, no-nonsense utility for developers who want to manage local assets without the bloat of modern OS defaults.",
+        "who_for": "Windows users needing a fast, local image manager without cloud bloat.",
+        "why_now": "The shift away from bloated, cloud-dependent photo apps back to local, performant utilities is gaining traction."
+      },
+      "homepage": "",
+      "id": 1474608806,
+      "image_url": "https://i.ibb.co/BH3xZ7wn/quill400-windows-image-viewer-readme-preview-df9372b8f0da.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Quill400/windows-image-viewer/main/assets/banner.png",
+        "https://raw.githubusercontent.com/Quill400/windows-image-viewer/main/assets/features.png"
+      ],
+      "name": "windows-image-viewer",
+      "open_issues": 0,
+      "published_at": "2026-12-01T15:14:24.186147Z",
+      "pushed_at": "2026-11-27T15:37:50Z",
+      "readme_fp": "2aebdec0c45e565f",
+      "repo_id": 1474608806,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 53.89,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 2014,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3670",
+      "telegram_message_id": 3670,
+      "telegraph_url": "https://telegra.ph/Managing-Local-Images-with-the-Windows-Image-Viewer-12-01",
+      "topics": [
+        "c-plus-plus",
+        "cross-platform",
+        "desktop-application",
+        "image-browser",
+        "image-editor",
+        "image-processing",
+        "image-viewer",
+        "libmpv",
+        "linux",
+        "photo-viewer",
+        "qt",
+        "qt5",
+        "qt6",
+        "slideshow",
+        "video",
+        "webm",
+        "webm-support",
+        "windows"
+      ],
+      "updated_at": "2026-12-01T13:30:14Z",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "r0y00/xbox2windows": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -16286,103 +16404,6 @@
       ],
       "updated_at": "2026-12-01T00:22:43Z",
       "url": "https://github.com/Wangdev0/ebti"
-    },
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-11-27T15:36:56Z",
-      "default_branch": "main",
-      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1,
-      "forks_count": 1,
-      "full_name": "Quill400/windows-image-viewer",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1474608806,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Quill400/windows-image-viewer/main/assets/banner.png",
-        "https://raw.githubusercontent.com/Quill400/windows-image-viewer/main/assets/features.png"
-      ],
-      "name": "windows-image-viewer",
-      "non_software_reason": "",
-      "open_issues": 0,
-      "open_issues_count": 0,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-27T15:37:50Z",
-      "readme": "",
-      "readme_excerpt": "![Windows Image Viewer & Photo Manager](assets/banner.png)\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/license-MIT-green\" alt=\"MIT License\">\n  <img src=\"https://img.shields.io/badge/platform-Windows-blue\" alt=\"Windows\">\n  <img src=\"https://img.shields.io/badge/language-C%2B%2B-orange\" alt=\"C++\">\n  <img src=\"https://img.shields.io/badge/framework-Qt-41CD52\" alt=\"Qt\">\n  <img src=\"https://img.shields.io/badge/status-Open%20Source-brightgreen\" alt=\"Open Source\">\n  <img src=\"https://img.shields.io/badge/video-Optional-purple\" alt=\"Optional Video\">\n</p>\n\n**Windows Image Viewer & Photo Manager is a fast, lightweight, free, and open-source desktop image viewer for Windows.** Browse photos, navigate folders, edit images, organize files, and optionally play videos through a clean graphical interface without needing command-line knowledge.\n\n## ⬇️ Installation\n\n**Download the Windows application**\n\n1. Open the repository's [Releases](https://github.com/Quill400/windows-image-viewer/releases) page.\n2. Download the latest release archive **`Windows Image Viewer & Photo Manager 4.1.5.zip`**.\n3. Extract the archive into a folder of your choice.\n4. Keep **`Windows Image Viewer & Ph",
-      "readme_len": 9022,
-      "repo_id": 1474608806,
-      "score": 53.89,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.4,
-        "appeal": 0.926,
-        "burst": 0.648,
-        "community": 0.0,
-        "content": 0.574,
-        "corroboration": 0.963,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 0.3,
-        "forks_rate": 0.0,
-        "freshness": 0.148,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 599.99
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-01",
-          2021,
-          1
-        ]
-      ],
-      "stargazers_count": 2021,
-      "stars": 2021,
-      "topics": [
-        "c-plus-plus",
-        "cross-platform",
-        "desktop-application",
-        "image-browser",
-        "image-editor",
-        "image-processing",
-        "image-viewer",
-        "libmpv",
-        "linux",
-        "photo-viewer",
-        "qt",
-        "qt5",
-        "qt6",
-        "slideshow",
-        "video",
-        "webm",
-        "webm-support",
-        "windows"
-      ],
-      "updated_at": "2026-12-01T00:24:01Z",
-      "url": "https://github.com/Quill400/windows-image-viewer"
     },
     {
       "archived": false,
@@ -32935,8 +32956,8 @@
     "quill400/windows-image-viewer": {
       "first_seen_at": "2026-12-01T00:27:22.769863Z",
       "full_name": "Quill400/windows-image-viewer",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-01T00:27:22.769864Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-01T15:14:24.186681Z",
       "repo_id": 1474608806,
       "sources": [
         "github_search",
@@ -32945,8 +32966,8 @@
       "star_history": [
         [
           "2026-12-01",
-          2021,
-          1
+          2014,
+          2
         ]
       ]
     },
