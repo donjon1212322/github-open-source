@@ -309,29 +309,37 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-01",
+      "fingerprint": "2026-12-01|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://arxiv.org/abs/2611.34147": "2026-11-28",
       "https://arxiv.org/abs/2611.34923": "2026-11-29",
-      "https://github.com/1337isnot1337/solved-conjectures/tree/main": "2026-11-26",
+      "https://arxiv.org/pdf/2610.40584": "2026-12-01",
       "https://github.com/alefaraci/gosnare": "2026-11-29",
       "https://github.com/anomalyco/opencode/releases/tag/v2.4.0": "2026-11-27",
+      "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": "2026-12-01",
       "https://github.com/axiommath/erh-preprint/tree/main": "2026-11-30",
       "https://github.com/eelbaz/recursive-self-improving-loopers": "2026-11-27",
-      "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.18": "2026-11-26",
       "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20": "2026-11-29",
-      "https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/integer_factorization": "2026-11-26",
       "https://github.com/kandinskylab/kvae": "2026-11-30",
       "https://github.com/kim-ai-gpu/wtable-lm": "2026-11-30",
       "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb": "2026-11-29",
       "https://github.com/sandflow-ai/sand3d": "2026-11-27",
       "https://github.com/tencent/angelspec": "2026-11-28",
-      "https://github.com/vaibhaav-tiwari/deepseek-v3-jax": "2026-11-26",
-      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes": "2026-11-26",
+      "https://github.com/xiaomi-research/xiaomi-lens-0": "2026-12-01",
+      "https://huggingface.co/amazon-fmr/ergo": "2026-12-01",
+      "https://huggingface.co/blog/allenai/olmicro": "2026-12-01",
       "https://huggingface.co/collections/ai-sage/gigaam": "2026-11-27",
-      "https://huggingface.co/collections/ai-sage/gigachat-4-6b056cc6a74e5568cd3a44bf": "2026-11-26",
       "https://huggingface.co/dglhf/slonik": "2026-11-27",
       "https://huggingface.co/inclusionai/ling-3.2-air": "2026-11-30",
       "https://huggingface.co/models": "2026-11-28",
@@ -340,8 +348,10 @@
       "https://research.nvidia.com/labs/nemotron/gtp": "2026-11-27",
       "https://thinkingmachines.ai/news/inkling-2-mini": "2026-11-29",
       "post:machinelearning_interview:3200": "2026-11-29",
-      "story:metr-rnd": "2026-11-26",
+      "story:cursor-live-apps": "2026-12-01",
+      "text:anthropic-действительно-совершили-прорыв-в-криптографии-но": "2026-12-01",
       "text:anthropic-отложила-предобучение-следующей-модели-минимум-на": "2026-11-30",
+      "text:early-outputs-google-is-testing-gemini-4": "2026-12-01",
       "text:google-ai-subscription-support-is-coming-to": "2026-11-29",
       "text:google-develops-bundles-and-agent-creation-for": "2026-11-27",
       "text:google-is-planning-to-upgrade-flashcards-in": "2026-11-28",
@@ -349,11 +359,10 @@
       "text:google-превращает-gemini-в-универсального-иисотрудника-теперь": "2026-11-28",
       "text:gpt62-astra-доказала-математическую-гипотезу-открытую-23": "2026-11-28",
       "text:new-york-times-в-честь-дня-благодарения": "2026-11-27",
-      "text:nous-research-readies-hermes-desktop-redesign-for": "2026-11-26",
       "text:reuters-пишут-что-изза-новых-антидистилляционных-мер": "2026-11-27",
+      "text:tencent-запустила-локальный-иипереводчик-для-браузеров-на": "2026-12-01",
       "text:в-gpt-model-hub-от-mws-cloud": "2026-11-28",
       "text:дарио-выдал-we-must-pace-the-frontier": "2026-11-30",
-      "text:меньше-всех-выдумывают-ответы-модели-gemini-4": "2026-11-26",
       "text:на-hugging-face-нашли-пять-вредоносных-ggufмоделей": "2026-11-29",
       "text:получил-такое-письмо-счастья-от-openai-openai": "2026-11-27",
       "text:провожу-эксперимент-попросил-gpt-62-sol-сделать": "2026-11-29",
@@ -361,39 +370,38 @@
       "text:ровно-4-года-сегодня-исполняется-chatgpt-кстати": "2026-11-30",
       "text:суперинтеллект-в-2028-году-самые-безумные-прогнозы": "2026-11-28",
       "text:французский-студент-запустил-сайт-left-to-solve": "2026-11-28",
-      "text:ходит-слух-что-openai-иили-anthropic-взломали": "2026-11-26"
+      "text:ходит-слух-что-openai-иили-anthropic-взломали": "2026-12-01"
     },
     "stories": {
       "1017 cloud deepseek flash mws": "2026-11-28",
-      "190 deepseek jax lines": "2026-11-26",
       "acceleration dfly2 engine tencent": "2026-11-28",
+      "ai2 olmicro": "2026-12-01",
       "air face hugging joins ling trends": "2026-11-30",
+      "amazon ergo": "2026-12-01",
       "architecture molt": "2026-11-29",
       "clipstral embedding mistral releases": "2026-11-30",
-      "cogentic factorization google integer proof": "2026-11-26",
       "compiled experimental language table": "2026-11-30",
-      "conjecture disproves hirsch openai": "2026-11-26",
-      "conjecture math solves teenager": "2026-11-26",
       "context management nvidia study": "2026-11-28",
       "decisions embeddings frida": "2026-11-28",
       "gemini integration workspace": "2026-11-28",
       "gguf malicious": "2026-11-29",
       "gigaam": "2026-11-27",
-      "gigachat open weights": "2026-11-26",
       "gtp nvidia": "2026-11-27",
       "inkling mini": "2026-11-29",
       "kandinsky kvae releases team tokenizers": "2026-11-30",
       "left math platform solve": "2026-11-28",
+      "lens xiaomi": "2026-12-01",
       "opencode": "2026-11-27",
       "sand3d": "2026-11-27",
       "slonik": "2026-11-27",
-      "supernote workflow": "2026-11-29"
+      "supernote workflow": "2026-11-29",
+      "tencent translation": "2026-12-01"
     }
   },
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-01",
-    "units": 12
+    "units": 21
   },
   "gemini_window": [
     [
@@ -469,9 +477,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-11-30T21:49:17.906005Z",
+      "finished_at": "2026-12-01T21:49:16.959261Z",
       "reason": "published",
-      "telegram_message_id": 3668
+      "telegram_message_id": 3672
     },
     "news-article": {
       "devto_id": 5154797,
@@ -2979,6 +2987,110 @@
       "telegram_message_id": 3668,
       "topic_key": "multimodal-embeddings-and-tokenizers",
       "video_id": "tg-20261130-8ecdad562a",
+      "video_url": "https://t.me/GitHub_Open_Source"
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Amazon enters the open weights race with the massive 1.1T parameter MoE model Ergo, while Ai2 shifts edge paradigms by shipping Olmicro with hybrid recurrent layers. Meanwhile, Xiaomi and Tencent deliver practical tools ranging from pixel-level mask generation to localized neural translation extensions.\n\n## What actually moved today\n\nThe open weights landscape just shifted significantly with four distinct releases hitting public repositories and developer platforms simultaneously. Instead of another closed API endpoint or an unverified checkpoint leak, we are looking at fully accessible model weights, model cards, and running codebases ready for local deployment and evaluation. From massive mixture-of-experts architectures to tiny hybrid recurrent systems designed for extreme memory efficiency, these releases give engineers concrete artifacts to test today.\n\nThe industry has spent the last year balancing massive parameter counts against inference costs, but today's drops show a split path. On one side, we have infrastructure giants scaling up open access to heavyweight models like **Ergo**. On the other, research organizations like Ai2 are aggressively optimizing small-footprint models by rethinking core attention mechanics. When you factor in specialized multimodal extensions like **Lens-0** and localized translation tools running on neural processing units, the tooling available to everyday developers becomes remarkably diverse.\n\n## The model watch\n\n### Amazon Ergo\nAmazon has officially stepped into the high-end open weights arena with the release of **Ergo**, a colossal 1.1T parameter Mixture of Experts model. The architecture routes tokens through 55B active parameters per token, striking a balance between raw capacity and inference throughput. Out of the box, it supports a generous 1M context window and arrives under a commercial license with hosting pricing established at $1 per million input tokens and $3 per million output tokens on Bedrock. For developers tracking high-capacity open alternatives, **Ergo** provides a compelling baseline that rivals proprietary heavyweights like **Opus 5.5**, **GPT-6 Astra**, and **Kimi K3.1 Pro** in architectural scale. Re-running your standard coding and retrieval evaluations against this endpoint will give you a clear view of how well massive MoE routing handles long-context reasoning compared to dense architectures.\n\n### Ai2 Olmicro\nAi2 has released five base models under the **Olmicro** banner, spanning parameter counts from 275M to 2.7B while maintaining a respectable 64K context window. The standout mechanical change here is that four out of five layers utilize recurrent structures instead of traditional self-attention, maintaining a fixed-size state to drastically reduce KV-cache overhead during inference. Furthermore, applying reinforcement learning fine-tuning for just 400 steps resulted in a dramatic jump in MATH-500 accuracy, pushing performance from 37.4% up to 77.3%. If you are deploying models to memory-constrained edge hardware alongside **Llama 3.2 3B** or **SmolLM3 3B**, checking how these hybrid recurrent layers handle long-form generation without memory bloat is an essential weekend experiment.\n\n### Xiaomi Lens-0\nXiaomi has expanded multimodal capabilities with **Lens-0**, a 4B parameter Vision Language Model built directly on top of **Qwen3.5-4B**. The model introduces a specialized <|mask|> token alongside a lightweight mask decoder, enabling it to output pixel-level object masks natively without requiring a separate segmentation pipeline. This integration simplifies traditional computer vision and data annotation workflows where developers previously had to chain multiple models together to achieve precise spatial localization. Comparing its mask generation accuracy and latency against systems like **GPT-6-Astra** will show just how far compact local VLMs have come in handling dense visual tasks.\n\n### Tencent Hy Translation\nOn the hardware-accelerated application front, Tencent has launched a local browser extension powered by **Hy-MT2-1.8B** running in 4-bit quantization via the FastFlowLM engine. Designed specifically to run on AMD Ryzen AI chips equipped with XDNA 2 NPUs, the extension handles offline web page translation entirely on the local machine. This removes cloud round-trip latencies and guarantees data privacy for sensitive browsing sessions. It is a practical execution of small language models solving a single, highly specific user problem right on consumer silicon.\n\n| Item | Status | Basis |\n| :--- | :--- | :--- |\n| **Ergo** | Official Release | Model card published on Bedrock |\n| **Olmicro** | Official Release | Weights and code available on Hugging Face |\n| **Lens-0** | Official Release | GitHub repository and model card public |\n| **Hy-MT2-1.8B** | Official Release | Extension live in browser stores |\n| **Gemini 4 Helium** | Unconfirmed | Internal leak strings |\n\n## Rumours, clearly labelled\n\nWhile the confirmed releases give us plenty of code to run, the background chatter includes unverified claims that warrant caution. Notably, there are circulating reports suggesting Google is actively testing an unannounced model tentatively referenced as **Gemini 4 Helium** under the string `gemini-4-carbon-high`. As with all leak-based claims, no weights, official benchmarks, or architectural papers accompany this string. Treat this strictly as unconfirmed industry noise until an official release or formal technical report surfaces.\n\n## Odd finds and small tools\n\nBeyond the headline-grabbing models, smaller utilities continue to surface that solve annoying friction points in daily development. Localized execution engines optimized for specific hardware accelerators are quietly changing how we build offline developer utilities. The focus has clearly shifted from raw scale to immediate utility on local consumer hardware.\n\n## What I would try this weekend\n\nIf you want to spend a few hours getting your hands dirty with these new releases, start by downloading the smallest **Olmicro** variant and testing its memory consumption during a 64K context retrieval task. Compare its RAM footprint and generation speed against traditional architectures you currently deploy on edge devices. Next, pull the **Lens-0** repository and test its pixel-level mask generation on a batch of unlabelled UI screenshots to see if it can replace your existing segmentation pipeline. Finally, if you have compatible AMD Ryzen hardware, spin up the local translation extension to benchmark offline latency against cloud-based APIs.\n\n## Where this leaves us\n\nWe are witnessing a clear bifurcation in the open weights ecosystem: massive models like **Ergo** are pushing the boundaries of what open MoEs can achieve at scale, while architectures like **Olmicro** prove that fundamental changes to recurrent layers can solve long-standing memory bottlenecks on constrained hardware. At the same time, we still lack comprehensive independent benchmarks for many of these new structures under real-world production loads. The exact limits of these hybrid recurrent states over extended chat histories remain an open question that only rigorous community evaluation will answer.\n\nWhich of these architectures are you most likely to benchmark on your local hardware first?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Three New Open Weights Models Drop Featuring Amazon's Ergo and Hybrid Recurrent Architectures",
+      "brief": {
+        "discussion_question": "Are hybrid recurrent layers like the ones in Olmicro going to replace standard KV-caching in small edge models?",
+        "headline": "Three new open weights models dropped this week, led by an 1.1T parameter MoE from Amazon.",
+        "hook": "12 exact names, 4 official launches, 0 only announced, 0 unverified claims. Ergo leads the watch — what would you actually re-run first?",
+        "models": [
+          "Ergo",
+          "Olmicro",
+          "Lens-0",
+          "Hy-MT2-1.8B",
+          "Hy-MT3-1.8B",
+          "Opus 5.5",
+          "GPT-6 Astra",
+          "Kimi K3.1 Pro",
+          "Llama 3.2 3B",
+          "SmolLM3 3B",
+          "Qwen3.5-4B",
+          "GPT-6-Astra"
+        ],
+        "stories": [
+          {
+            "basis": "the model card is up",
+            "bullets": [
+              "Amazon released Ergo, a 1.1T parameter MoE model with 55B active parameters per token.",
+              "It supports a 1M context window and is available under a commercial license.",
+              "Pricing is set at $1 per million input tokens and $3 per million output tokens in Bedrock."
+            ],
+            "status": "official_release",
+            "title": "Amazon Ergo",
+            "why": "It marks a major tech giant's entry into high-end open weights coding models with competitive benchmark claims."
+          },
+          {
+            "basis": "the model weights and code are on Hugging Face",
+            "bullets": [
+              "Ai2 released five Olmicro base models ranging from 275M to 2.7B parameters with a 64K context.",
+              "Four out of five layers are recurrent to maintain a fixed-size state, reducing KV-cache overhead.",
+              "RL fine-tuning for 400 steps raised MATH-500 accuracy from 37.4% to 77.3%."
+            ],
+            "status": "official_release",
+            "title": "Ai2 Olmicro",
+            "why": "The hybrid recurrent architecture drastically reduces memory footprint for long contexts in small models."
+          },
+          {
+            "basis": "the GitHub repository and model card are public",
+            "bullets": [
+              "Xiaomi released Lens-0, a 4B parameter VLM based on Qwen3.5-4B.",
+              "It adds a <|mask|> token and a lightweight mask decoder to output pixel-level object masks directly."
+            ],
+            "status": "official_release",
+            "title": "Xiaomi Lens-0",
+            "why": "It simplifies data annotation pipelines by eliminating the need for a separate segmentator."
+          },
+          {
+            "basis": "the extension is live in browser stores",
+            "bullets": [
+              "Tencent launched a local browser extension running on AMD Ryzen AI chips with XDNA 2 NPUs.",
+              "It uses Hy-MT2-1.8B in 4-bit quantization via the FastFlowLM engine for offline translation."
+            ],
+            "status": "official_release",
+            "title": "Tencent Hy Translation",
+            "why": "It enables completely local, private web page translation on consumer hardware without cloud dependencies."
+          }
+        ],
+        "summary": "Amazon enters the open weights race with Ergo, while Ai2 releases Olmicro with hybrid recurrent layers and Xiaomi ships Lens-0 for pixel-level mask generation.",
+        "unconfirmed_claims": [
+          "Google is testing Gemini 4 Helium under gemini-4-carbon-high"
+        ],
+        "why_devs": "These releases give developers heavier open tools, from massive coding MoEs to memory-efficient recurrent architectures and local translation extensions."
+      },
+      "headline": "Three new open weights models dropped this week, led by an 1.1T parameter MoE from Amazon.",
+      "image_url": "https://i.ibb.co/twjC9qqH/ai-brief-174bfb778658.png",
+      "models": [
+        "Ergo",
+        "Olmicro",
+        "Lens-0",
+        "Hy-MT2-1.8B",
+        "Hy-MT3-1.8B",
+        "Opus 5.5",
+        "GPT-6 Astra",
+        "Kimi K3.1 Pro",
+        "Llama 3.2 3B",
+        "SmolLM3 3B",
+        "Qwen3.5-4B",
+        "GPT-6-Astra"
+      ],
+      "narrative_hook": "Three model launches showed up in four channels this week, but the thing I can't stop thinking about is an 1.1-trillion parameter beast from a surprising player.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Three model launches showed up in four channels this week, but the thing I can't stop thinking about is an 1.1-trillion parameter beast from a surprising player.</b>\n\n🧬 <b>In this brief:</b> Ergo · Olmicro · Lens-0 · Hy-MT2-1.8B · Hy-MT3-1.8B · Opus 5.5 · GPT-6 Astra · Kimi K3.1 Pro · Llama 3.2 3B · SmolLM3 3B · Qwen3.5-4B · GPT-6-Astra\n\n<b>1/ Amazon Ergo</b>\nAmazon released Ergo, a 1.1T parameter MoE model with 55B active parameters per token.\nIt supports a 1M context window and is available under a commercial license.\nPricing is set at $1 per million input tokens and $3 per million output tokens in Bedrock.\nIt marks a major tech giant's entry into high-end open weights coding models with competitive benchmark claims.\n<i>the model card is up</i>\n\n<b>2/ Ai2 Olmicro</b>\nAi2 released five Olmicro base models ranging from 275M to 2.7B parameters with a 64K context.\nFour out of five layers are recurrent to maintain a fixed-size state, reducing KV-cache overhead.\nRL fine-tuning for 400 steps raised MATH-500 accuracy from 37.4% to 77.3%.\nThe hybrid recurrent architecture drastically reduces memory footprint for long contexts in small models.\n<i>the model weights and code are on Hugging Face</i>\n\n<b>3/ Xiaomi Lens-0</b>\nXiaomi released Lens-0, a 4B parameter VLM based on Qwen3.5-4B.\nIt adds a &lt;|mask|&gt; token and a lightweight mask decoder to output pixel-level object masks directly.\nIt simplifies data annotation pipelines by eliminating the need for a separate segmentator.\n<i>the GitHub repository and model card are public</i>\n\n<b>4/ Tencent Hy Translation</b>\nTencent launched a local browser extension running on AMD Ryzen AI chips with XDNA 2 NPUs.\nIt uses Hy-MT2-1.8B in 4-bit quantization via the FastFlowLM engine for offline translation.\nIt enables completely local, private web page translation on consumer hardware without cloud dependencies.\n<i>the extension is live in browser stores</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Google is testing Gemini 4 Helium under gemini-4-carbon-high</i>\n\n<i>Are hybrid recurrent layers like the ones in Olmicro going to replace standard KV-caching in small edge models?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-01T21:49:16.959131Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3672,
+      "topic_key": "open-weights-and-hybrid-models",
+      "video_id": "tg-20261201-86d8889ced",
       "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
@@ -18045,9 +18157,8 @@
     }
   ],
   "rumour_memory": {
-    "2027 anti chinese delayed distillation due measures models until": "2026-11-27",
-    "agent antigravity bundles custom develops google plugin tools": "2026-11-27",
     "anthropic claude delayed january next november start training": "2026-11-30",
+    "carbon gemini google helium high testing under": "2026-12-01",
     "coming december google openclaw subscription support": "2026-11-29",
     "flashcards gemini google method notebook planning repetition spaced upgrade use": "2026-11-28",
     "generated gpt sol video": "2026-11-29"
