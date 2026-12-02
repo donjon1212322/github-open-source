@@ -538,20 +538,11 @@
     },
     "telegram_update_offset": 165231219,
     "watchdog_caps": {
-      "2026-12-01": {
+      "2026-12-02": {
         "notified": false
       }
     },
-    "watchdog_dispatches": {
-      "2026-12-01:facebook-handoff": {
-        "at": "2026-12-01T18:30:56.807598Z",
-        "attempts": 1,
-        "detail": "HTTP 204",
-        "dispatched": true,
-        "verified": true,
-        "verified_at": "2026-12-01T19:00:58.309332Z"
-      }
-    }
+    "watchdog_dispatches": {}
   },
   "news_topics": [
     {
