@@ -3734,7 +3734,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-02T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Chrome DevTools for coding agents",
@@ -10749,7 +10750,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-02T18:45:19.402581+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
@@ -12411,7 +12413,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-02T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-12-02T18:17:54.428565Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3peopkr232v"
         }
       },
       "description": "",
