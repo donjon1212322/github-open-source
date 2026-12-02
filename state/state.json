@@ -400,17 +400,17 @@
   },
   "dead_letters": [],
   "gemini_daily": {
-    "day": "2026-12-01",
-    "units": 27
+    "day": "2026-12-02",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796174031.9727345,
-      3840
+      1796224432.9381375,
+      3858
     ],
     [
-      1796174035.2857103,
-      1347
+      1796224436.9460344,
+      1408
     ]
   ],
   "last_runs": {
@@ -519,9 +519,9 @@
       "telegram_message_id": 3671
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-01T15:14:24.186740Z",
-      "repo": "quill400/windows-image-viewer",
-      "telegram_message_id": 3670
+      "finished_at": "2026-12-02T15:14:05.311769Z",
+      "repo": "quixiai/nvdriver",
+      "telegram_message_id": 3674
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -12289,6 +12289,105 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "quixiai/nvdriver": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 24,
+      "created_at": "2026-11-27T20:42:34Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-02T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 672,
+      "full_name": "QuixiAI/nvdriver",
+      "generated": {
+        "article_markdown": "## What it is\n\n`nvdriver` is a clean-room, open-source `#![no_std]` Rust Linux kernel driver built as a drop-in replacement for NVIDIA's proprietary driver. It interfaces with existing NVIDIA userspace components like CUDA, PyTorch, cuDNN, and `nvidia-smi`, while removing manufacturer-imposed product tiers and chipset gates.\n\n## Why it matters\n\nProprietary graphics drivers often enforce artificial software locks that limit hardware performance and peer-to-peer capabilities on specific GPU models. By providing an open-source implementation in Rust, this driver gives developers full control over their hardware, unlocks higher memory clocks on enterprise cards, and enables advanced features like GPUDirect RDMA without closed-source restrictions.\n\n## Key features\n\n- Unlocks PCIe and dynamic BAR1 peer-to-peer communication across consumer and datacenter hardware.\n- Raises HBM2 memory clocks on Tesla V100 cards to 1107 MHz for over 1 TB/s of bandwidth per card.\n- Exposes per-GPU Linux hwmon sensors for tools like lm-sensors, btop, and Prometheus.\n- Supports both x86_64 and ARM64 PCIe boards with explicit non-coherent DMA cache synchronization.\n- Enables unprivileged hardware profiling for non-root performance analysis tools.\n\n## Quick start\n\nTo build the driver and run validation checks, execute the following script:\n\n```sh\nsh tools/validate_all.sh\n```\n\n## Who should try it\n\nThis project is suited for machine learning engineers, systems administrators, and researchers managing local NVIDIA GPU clusters who need granular control over hardware telemetry, memory clocks, and peer-to-peer topologies.\n\n## Verdict\n\nIt is an ambitious step toward hardware freedom for Linux users running NVIDIA chips. While it delivers impressive performance gains and removes arbitrary software locks, teams running mission-critical production workloads should carefully evaluate alternative drivers before replacing vendor-supported software.",
+        "article_title": "nvdriver: A Open-Source Rust Kernel Driver for NVIDIA GPUs",
+        "card_hook": "Rust driver for NVIDIA GPUs",
+        "card_subline": "A drop-in open-source kernel driver that unlocks hardware restrictions and boosts Tesla V100 memory bandwidth",
+        "category": "DevTools",
+        "discussion_question": "Which proprietary NVIDIA restriction causes the biggest bottleneck in your current infrastructure?",
+        "hook": "Run stock CUDA, PyTorch, and llama.cpp on NVIDIA GPUs using a clean-room Rust kernel driver.",
+        "key_features": [
+          "Unlocks PCIe and dynamic BAR1 peer-to-peer communication across consumer and datacenter GPUs",
+          "Raises HBM2 memory clocks on Tesla V100 cards to 1107 MHz for over 1 TB/s of bandwidth per card",
+          "Exposes per-GPU Linux hwmon sensors for integration with lm-sensors, btop, and Prometheus",
+          "Supports both x86_64 and ARM64 PCIe boards with explicit non-coherent DMA cache synchronization",
+          "Enables unprivileged hardware profiling for non-root performance analysis tools like ncu and nsys",
+          "Provides a zero-reboot dynamic ECC toggle and lifts vGPU licensing restrictions"
+        ],
+        "llm_used": true,
+        "quick_start": "sh tools/validate_all.sh",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source graphics and compute driver implementation for NVIDIA hardware.",
+        "scene": "You are trying to set up multi-GPU peer-to-peer communication or maximize memory bandwidth on an older cluster, but proprietary driver restrictions block your workload.",
+        "social_text": "An open-source, no_std Rust kernel driver for NVIDIA GPUs that removes artificial restrictions and unlocks hardware telemetry.",
+        "summary": "This clean-room Rust kernel module replaces NVIDIA's proprietary driver while maintaining complete drop-in compatibility with existing userspace libraries, tools, and companion modules. Built entirely in no_std Rust, it interfaces directly with Linux kernel abstractions and leverages hardware research to lift manufacturer-imposed product tiers and chipset gates. It runs on architectures ranging from legacy Maxwell to modern Blackwell and Rubin chips.",
+        "surfaces": {
+          "Facebook_body": "If you build machine learning models or run artificial intelligence software on Linux, you rely heavily on your computer's graphics hardware. Usually, getting that hardware to work requires installing closed software provided directly by the manufacturer, which limits what you can do and hides how the system operates under the hood.\n\nAn open-source alternative built entirely in the Rust language offers a fresh approach. It replaces the proprietary software with a clean-room design that keeps your existing tools working while giving you direct control over the hardware. It removes artificial limits on older or consumer-grade parts, unlocks higher memory speeds, and allows standard system monitors to track temperatures and performance accurately.\n\nThis project is aimed at machine learning engineers, researchers, and systems administrators who want total transparency and control over their Linux machines. While it is an impressive engineering achievement, anyone running critical production clusters should carefully weigh the risks of using an alternative system driver before adopting it in daily operations.",
+          "Facebook_headline": "Run AI software on your graphics card without official drivers",
+          "Facebook_lead": "Get full performance out of your hardware for machine learning projects using an open-source alternative built for Linux.",
+          "bluesky_headline": "Run AI models on NVIDIA cards without official software",
+          "bluesky_lead": "An open-source Rust driver replaces proprietary code to let you run PyTorch and language models freely.",
+          "devto_body": "## What it is\n\nQuixiAI/nvdriver is an open-source, clean-room Rust kernel module designed to replace NVIDIA's proprietary graphics and compute drivers on Linux. It maintains drop-in compatibility with existing userspace libraries, tools, and companion modules while running entirely in a no_std environment. With 5,182 stars on GitHub, it targets machine learning engineers and systems administrators looking for hardware freedom.\n\n## How it works\n\nBuilt using modern no_std Rust kernel programming, the driver interfaces directly with Linux kernel abstractions. By leveraging extensive hardware research into NVIDIA microcode and chip architecture, it lifts manufacturer-imposed product tiers and chipset gates across architectures ranging from legacy Maxwell to modern Blackwell and Rubin chips.\n\n## Key features\n\n- Unlocks PCIe and dynamic BAR1 peer-to-peer communication across consumer and datacenter GPUs.\n- Raises HBM2 memory clocks on Tesla V100 cards to 1107 MHz for over 1 TB/s of bandwidth per card.\n- Exposes per-GPU Linux hwmon sensors for integration with lm-sensors, btop, and Prometheus.\n- Supports both x86_64 and ARM64 PCIe boards with explicit non-coherent DMA cache synchronization.\n- Enables unprivileged hardware profiling for non-root performance analysis tools like ncu and nsys.\n\n## Getting started\n\nClone the repository from GitHub and ensure you have a compatible Linux kernel environment configured for Rust module development. Build the driver using standard cargo workflows for no_std targets, load the module into your kernel, and verify compatibility with your existing CUDA and PyTorch userspace libraries.\n\n## When not to use it\n\nProduction clusters and mission-critical enterprise environments should weigh the risks of running an alternative, non-official kernel driver before deploying it to live infrastructure.",
+          "seo_description": "Run PyTorch and CUDA on NVIDIA GPUs using a clean-room Rust kernel driver that replaces proprietary software and unlocks hardware limits.",
+          "seo_query": "open source nvidia driver linux",
+          "seo_title": "Open-source NVIDIA driver for Linux - nvdriver",
+          "telegraph_angle": "Explain the technical architecture of the clean-room Rust driver, the implications of bypassing manufacturer chipset gates, and the operational trade-offs for production environments."
+        },
+        "tension": "NVIDIA's closed-source driver locks away hardware features, restricts peer-to-peer access on consumer cards, and caps memory clocks on enterprise hardware.",
+        "turn": "This project offers an open-source drop-in replacement that bypasses proprietary vendor restrictions and unlocks higher performance, though extensive production validation on every architecture is still ongoing.",
+        "verdict": "An impressive engineering feat for self-hosters and researchers who want full control over their hardware, though production clusters should weigh the risks of running alternative kernel drivers.",
+        "who_for": "Machine learning engineers and systems administrators running NVIDIA hardware on Linux.",
+        "why_now": "The maturity of no_std Rust kernel programming and recent hardware research into NVIDIA microcode have finally made a viable open-source graphics driver possible."
+      },
+      "hn_points": 923,
+      "homepage": "",
+      "id": 1474889702,
+      "image_url": "https://i.ibb.co/1YgW08p5/Quixi-AI-nvdriver-preview-3a1d30b9b572.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "nvdriver",
+      "open_issues": 200,
+      "published_at": "2026-12-02T15:14:05.311417Z",
+      "pushed_at": "2026-12-02T07:25:21Z",
+      "readme_fp": "be46c365fe395297",
+      "repo_id": 1474889702,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.22,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 5182,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3674",
+      "telegram_message_id": 3674,
+      "telegraph_url": "https://telegra.ph/nvdriver-A-Open-Source-Rust-Kernel-Driver-for-NVIDIA-GPUs-12-02",
+      "topics": [],
+      "updated_at": "2026-12-02T15:13:14Z",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "r0y00/xbox2windows": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -16025,83 +16124,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 21,
-      "created_at": "2026-11-27T20:42:34Z",
-      "default_branch": "master",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 496,
-      "forks_count": 496,
-      "full_name": "QuixiAI/nvdriver",
-      "has_readme": true,
-      "hn_points": 923,
-      "homepage": "",
-      "id": 1474889702,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "nvdriver",
-      "non_software_reason": "",
-      "open_issues": 48,
-      "open_issues_count": 48,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-01T23:52:49Z",
-      "readme": "",
-      "readme_excerpt": "# nvdriver\n\n<img width=\"2172\" height=\"724\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8c2c70c-a365-4ad2-a738-7e89e749555e\" />\n\nI am taking applications for co-maintainer, if you have been contributing and wish to help maintain this project, please reach out.  eric@quixi.ai\n\n**`nvdriver` (`nvidia_rs.ko`) is a clean-room, open-source `#![no_std]` Rust Linux kernel driver for NVIDIA GPUs** — built to be a drop-in replacement for NVIDIA's proprietary kernel driver while giving you back full control of the hardware you own. It works out of the box with unmodified NVIDIA userspace (`CUDA`, `PyTorch`, `cuDNN`, `NCCL`, `llama.cpp`, `nvidia-smi`, `NVENC`/`NVDEC`) and unmodified stock companion modules (`nvidia-uvm.ko`, `nvidia-modeset.ko`, `nvidia-drm.ko`), without reproducing the artificial software locks NVIDIA ships in its closed driver. That means PCIe & BAR1 P2P across consumer and datacenter GPUs, Resizable BAR1 enabled by default, GPUDirect RDMA, unlocked NVENC sessions, no vGPU/hypervisor/CSP allowlists, and native support for pre-GSP architectures (Maxwell, Pascal, Volta) alongside modern Turing–Blackwell–Rubin GSP-RM GPUs. On **Tesla V100 (GV100)** cards, `nvdriv",
-      "readme_len": 22065,
-      "repo_id": 1474889702,
-      "score": 60.22,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.2,
-        "appeal": 0.148,
-        "burst": 0.704,
-        "community": 0.667,
-        "content": 0.056,
-        "corroboration": 1.0,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 119.37,
-        "forks_rate": 0.833,
-        "freshness": 0.778,
-        "growth": 0.63,
-        "growth_measured": 0,
-        "popularity": 0.481,
-        "reliability": 0.556,
-        "stars_per_day": 987.69
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-02",
-          4104,
-          496
-        ]
-      ],
-      "stargazers_count": 4104,
-      "stars": 4104,
-      "topics": [],
-      "updated_at": "2026-12-02T00:23:46Z",
-      "url": "https://github.com/QuixiAI/nvdriver"
-    },
     {
       "archived": false,
       "contributors_count": 20,
@@ -34230,8 +34252,8 @@
     "quixiai/nvdriver": {
       "first_seen_at": "2026-12-02T00:25:58.333315Z",
       "full_name": "QuixiAI/nvdriver",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-02T00:25:58.333317Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-02T15:14:05.311736Z",
       "repo_id": 1474889702,
       "sources": [
         "github_search",
@@ -34241,8 +34263,8 @@
       "star_history": [
         [
           "2026-12-02",
-          4104,
-          496
+          5182,
+          672
         ]
       ]
     },
