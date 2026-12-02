@@ -401,16 +401,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-02",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1796224432.9381375,
-      3858
+      1796235242.9848492,
+      3755
     ],
     [
-      1796224436.9460344,
-      1408
+      1796235246.3241408,
+      1366
     ]
   ],
   "last_runs": {
@@ -514,9 +514,9 @@
       "telegram_message_id": 3673
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-01T18:14:05.033133Z",
-      "repo": "wangdev0/ebti",
-      "telegram_message_id": 3671
+      "finished_at": "2026-12-02T18:15:19.403023Z",
+      "repo": "nwflower/reims-go",
+      "telegram_message_id": 3675
     },
     "publish:us_morning": {
       "finished_at": "2026-12-02T15:14:05.311769Z",
@@ -10739,6 +10739,118 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "nwflower/reims-go": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 14,
+      "created_at": "2026-11-28T10:38:22Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-02T18:45:19.402581+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "description_fp": "f970d8c005005ffe",
+      "forks": 160,
+      "full_name": "Nwflower/Reims-Go",
+      "generated": {
+        "article_markdown": "## What it is\n\nReims-Go is an open-source desktop application for Windows that packages QEMU, WHPX, and the reims-vgpu project into a single interface. Built with Go and Wails, it simplifies the process of downloading Apple recovery installers, configuring QEMU parameters, and setting up hardware-accelerated virtual machines on x86 Windows hosts.\n\n## Why it matters\n\nTesting macOS applications or cross-platform code usually requires dedicated Apple hardware. Reims-Go bridges this gap on Windows systems by leveraging host discrete graphics cards through Vulkan translation, providing an alternative for developers who need local macOS access without maintaining separate physical machines.\n\n## Key features\n\n- Translates macOS Metal calls to host Vulkan for discrete GPU acceleration.\n- Includes a companion CLI supporting commands like doctor and runtime fetch.\n- Supports clipboard sharing, drag-and-drop file transfer, and Windows IMEs.\n- Offers snapshot restore points, VM cloning, and an integrated plugin system.\n\n## Quick start\n\nDownload the executable from the GitHub releases page, ensure virtualization is enabled in your BIOS, and run the following command to check your environment:\n\n```powershell\nreims-go doctor | Out-Host\n```\n\n## Who should try it\n\nWindows developers and system administrators who need a local macOS instance for testing, debugging, or personal research on NVIDIA RTX hardware.\n\n## Verdict\n\nReims-Go provides a straightforward path to running macOS on Windows PCs, though its early development status means non-NVIDIA or integrated GPUs may need to fall back to software rendering.",
+        "article_title": "Reims-Go: GPU-Accelerated macOS Virtual Machines on Windows",
+        "card_hook": "macOS VMs with GPU acceleration on Windows",
+        "card_subline": "A portable Wails desktop app for launching and managing macOS virtual machines on x86 Windows",
+        "category": "DevTools",
+        "discussion_question": "Which Windows GPU are you using to run Reims-Go?",
+        "hook": "Run macOS Tahoe on Windows with GPU-accelerated Metal graphics routed through Vulkan.",
+        "key_features": [
+          "Translates macOS Metal calls to host Vulkan for discrete GPU acceleration",
+          "Provides a CLI with subcommands like doctor, runtime fetch, and vm create",
+          "Supports clipboard sharing, drag-and-drop files, and Windows IMEs out of the box",
+          "Includes one-click restore points, instant VM cloning, and a tray mode",
+          "Loads themes, language packs, and VM templates from a plugin architecture"
+        ],
+        "llm_used": true,
+        "quick_start": "reims-go doctor",
+        "safety": "ok",
+        "safety_reason": "Legitimate virtual machine management and GPU virtualization tool for running macOS on Windows hardware.",
+        "scene": "You are sitting at your Windows workstation trying to test a cross-platform bug, but you lack an Apple machine to run the macOS build.",
+        "social_text": "Run macOS virtual machines on Windows with GPU acceleration using Reims-Go, a Wails app built on QEMU and Vulkan.",
+        "summary": "Reims-Go wraps QEMU, WHPX, and the reims-vgpu engine inside a Wails desktop application. It manages the runtime download, handles image acquisition directly from Apple servers, and sets up a guest environment with Vulkan-based graphics translation. The app provides a single window for managing VM lifecycles, configuration settings, and extensions.",
+        "surfaces": {
+          "Facebook_body": "Running Apple software on a Windows computer used to mean dealing with slow performance and missing graphics support, making local testing difficult for developers who rely on Windows machines. A new open-source desktop application solves this by routing graphics commands from the virtual system directly to your computer's graphics card.\n\nThis translation layer makes the virtual desktop responsive enough for daily development work, complete with file sharing, clipboard support, and easy backup tools. Everything is managed through a single window that handles setup and configuration automatically.\n\nThis tool is built specifically for Windows developers who need a reliable local testing environment for Apple systems without purchasing separate hardware. It requires an NVIDIA graphics card for the best performance, as other graphics cards may require slower software rendering modes during early development.",
+          "Facebook_headline": "Run Mac software on Windows with graphics acceleration",
+          "Facebook_lead": "Windows developers who need to test apps on Apple systems can now do it directly on their desktop using their existing graphics card, saving time and hardware costs.",
+          "bluesky_headline": "Run macOS virtual machines with graphics acceleration",
+          "bluesky_lead": "Windows developers can now test apps locally using their existing NVIDIA hardware without buying an Apple computer.",
+          "devto_body": "## What it is\n\nReims-Go is an open-source desktop application written in Go that wraps QEMU, WHPX, and the reims-vgpu engine into a single-window interface. It allows Windows developers to run macOS virtual machines with hardware-accelerated graphics by translating Metal calls to host Vulkan.\n\n## How it works\n\nThe application manages runtime downloads, fetches installation images directly from Apple servers, and configures the guest environment automatically. By leveraging Vulkan-based graphics translation, it routes macOS display commands through the Windows host's discrete GPU.\n\n## Key features\n\n- Translates macOS Metal calls to host Vulkan for discrete GPU acceleration\n- Provides a CLI with subcommands like doctor, runtime fetch, and vm create\n- Supports clipboard sharing, drag-and-drop files, and Windows IMEs out of the box\n- Includes one-click restore points, instant VM cloning, and a tray mode\n- Loads themes, language packs, and VM templates from a plugin architecture\n\n## Getting started\n\nClone the repository from GitHub and ensure you have Go and QEMU installed on your Windows system. Use the built-in command-line interface to fetch the required runtimes and initialize your first virtual machine.\n\n## When not to use it\n\nThis tool relies heavily on NVIDIA RTX hardware for optimal performance. If you are using non-NVIDIA GPUs, expect to fall back to software rendering, which significantly reduces graphical performance.",
+          "seo_description": "Run GPU-accelerated macOS virtual machines on Windows hardware with this open-source desktop application. Ideal for developers testing local apps.",
+          "seo_query": "run macos virtual machine on windows with gpu acceleration",
+          "seo_title": "Run macOS on Windows with GPU Acceleration - Open Source Tool",
+          "telegraph_angle": "Explain the technical architecture behind translating Metal to Vulkan and the trade-offs of running macOS virtualization on Windows hardware."
+        },
+        "tension": "Maintaining a separate physical Mac for occasional builds clutters your desk and breaks your deployment workflow.",
+        "turn": "Reims-Go lets you spin up a macOS virtual machine directly on your Windows desktop with working graphics acceleration.",
+        "verdict": "An impressive tool for local testing on NVIDIA RTX hardware, though early development means non-NVIDIA GPUs may require fallback software rendering.",
+        "who_for": "Windows developers who need a local macOS test environment without buying separate Apple hardware.",
+        "why_now": "Vulkan-backed virtualization translation layers have matured enough to make GPU-accelerated macOS virtual machines viable on Windows desktop hardware."
+      },
+      "homepage": "reims.dev",
+      "id": 1475466497,
+      "image_url": "https://i.ibb.co/gZRSR6zh/nwflower-reims-go-readme-preview-a9f4801bde8d.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Go",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/banner-light.svg",
+        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/hero.webp",
+        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-gpu-en-light.svg",
+        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-install-en-light.svg",
+        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-interop-en-light.svg"
+      ],
+      "name": "Reims-Go",
+      "open_issues": 37,
+      "published_at": "2026-12-02T18:15:19.402607Z",
+      "pushed_at": "2026-12-02T16:29:14Z",
+      "readme_fp": "382b8e7a8ef161e1",
+      "repo_id": 1475466497,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 51.26,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1744,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3675",
+      "telegram_message_id": 3675,
+      "telegraph_url": "https://telegra.ph/Reims-Go-GPU-Accelerated-macOS-Virtual-Machines-on-Windows-12-02",
+      "topics": [
+        "golang",
+        "gpu-acceleration",
+        "macos",
+        "qemu",
+        "reims-vgpu",
+        "virtual-machine",
+        "vulkan",
+        "wails",
+        "whpx",
+        "windows"
+      ],
+      "updated_at": "2026-12-02T17:59:18Z",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "nyblnet/bento": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -17214,174 +17326,6 @@
       "topics": [],
       "updated_at": "2026-12-02T00:20:52Z",
       "url": "https://github.com/Niko1221/Strata"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-11-25T17:29:48Z",
-      "default_branch": "main",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "disabled": false,
-      "fork": false,
-      "forks": 1240,
-      "forks_count": 1240,
-      "full_name": "Reukix/Reloc",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1472124387,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png"
-      ],
-      "name": "Reloc",
-      "non_software_reason": "",
-      "open_issues": 0,
-      "open_issues_count": 0,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-30T07:42:12Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <img src=\"docs/icon.png\" alt=\"Reloc Icon\" width=\"96\" height=\"96\" />\n  <h1>Reloc</h1>\n  <p><strong>面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具</strong></p>\n  <p>\n    基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入\n  </p>\n  <p>\n    <strong>中文</strong> · <a href=\"./README_en.md\">English</a> · <a href=\"./README_ja.md\">日本語</a> · <a href=\"./README_ar.md\">العربية</a>\n  </p>\n  <p>\n    <a href=\"#停更说明\"><img src=\"https://img.shields.io/badge/Status-Discontinued-6E7781?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#系统兼容性\"><img src=\"https://img.shields.io/badge/Platform-iOS%20%7C%20iPadOS%2016.0%2B-0A84FF?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#从源码构建\"><img src=\"https://img.shields.io/badge/Stack-Swift%20%7C%20ObjC-F05138?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#免责声明与许可证\"><img src=\"https://img.shields.io/badge/License-AGPL--3.0-red?style=flat-square\" height=\"20\" /></a>\n  </p>\n</div>\n\n---\n\n## 停更说明\n\n> [!NOTE]\n> **本项目现已停止更新与维护。**\n>\n> Reloc 始终免费开源且**仅限用于开发调试**，但因近期出现倒卖、灰黑产滥用及部分不可控原因，决定停止更新与维护，后续不再提供新版本发布、系统兼容适配及技术支持。也请大家注意甄别，切勿花钱购买，更请勿将本项目用于任何灰黑产或违法违规用途。\n\n---\n\n## 简介\n\n**Reloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories`",
-      "readme_len": 13943,
-      "repo_id": 1472124387,
-      "score": 51.39,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.3,
-        "appeal": 0.481,
-        "burst": 0.704,
-        "community": 0.037,
-        "content": 0.222,
-        "corroboration": 0.944,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 197.17,
-        "forks_rate": 0.833,
-        "freshness": 0.074,
-        "growth": 0.63,
-        "growth_measured": 0,
-        "popularity": 0.519,
-        "reliability": 0.556,
-        "stars_per_day": 711.24
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          1605,
-          330
-        ]
-      ],
-      "stargazers_count": 4473,
-      "stars": 4473,
-      "topics": [],
-      "updated_at": "2026-12-01T23:15:24Z",
-      "url": "https://github.com/Reukix/Reloc"
-    },
-    {
-      "archived": false,
-      "contributors_count": 10,
-      "created_at": "2026-11-28T10:38:22Z",
-      "default_branch": "main",
-      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "disabled": false,
-      "fork": false,
-      "forks": 135,
-      "forks_count": 135,
-      "full_name": "Nwflower/Reims-Go",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1475466497,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Go",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/banner-light.svg",
-        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/hero.webp",
-        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-gpu-en-light.svg",
-        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-install-en-light.svg",
-        "https://raw.githubusercontent.com/Nwflower/Reims-Go/main/.github/readme/feature-interop-en-light.svg"
-      ],
-      "name": "Reims-Go",
-      "non_software_reason": "",
-      "open_issues": 31,
-      "open_issues_count": 31,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-01T21:00:00Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <strong>English</strong> · <a href=\"./README.zh-CN.md\">简体中文</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Nwflower/Reims-Go\">\n    <picture>\n      <source media=\"(prefers-color-scheme: dark)\" srcset=\"./.github/readme/banner-dark.svg\" />\n      <img src=\"./.github/readme/banner-light.svg\" width=\"440\" alt=\"Reims-Go\" />\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <strong>A macOS virtual machine for Windows. GPU-accelerated, ready out of the box.</strong>\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/macOS-Tahoe%2026-3b8cff?style=flat-square&logo=apple&logoColor=white&labelColor=1f2433\" alt=\"macOS Tahoe 26\" />\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"Windows 10 | 11 x64\" />\n  <a href=\"https://github.com/Nwflower/Reims-Go/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Nwflower/Reims-Go?style=flat-square&label=release&color=3b8cff&labelColor=1f2433\" alt=\"Latest release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-3b8cff?style=flat-square&labelColor=1f2433\" alt=\"License Apache-2.0\" /></a>\n  <a ",
-      "readme_len": 8823,
-      "repo_id": 1475466497,
-      "score": 51.26,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.6,
-        "appeal": 0.481,
-        "burst": 0.704,
-        "community": 0.296,
-        "content": 0.5,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 37.77,
-        "forks_rate": 0.407,
-        "freshness": 0.519,
-        "growth": 0.63,
-        "growth_measured": 0,
-        "popularity": 0.259,
-        "reliability": 0.556,
-        "stars_per_day": 403.39
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-02",
-          1442,
-          135
-        ]
-      ],
-      "stargazers_count": 1442,
-      "stars": 1442,
-      "topics": [
-        "golang",
-        "gpu-acceleration",
-        "macos",
-        "qemu",
-        "reims-vgpu",
-        "virtual-machine",
-        "vulkan",
-        "wails",
-        "whpx",
-        "windows"
-      ],
-      "updated_at": "2026-12-02T00:22:56Z",
-      "url": "https://github.com/Nwflower/Reims-Go"
     },
     {
       "archived": false,
@@ -32640,8 +32584,8 @@
     "nwflower/reims-go": {
       "first_seen_at": "2026-12-02T00:25:58.336521Z",
       "full_name": "Nwflower/Reims-Go",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-02T00:25:58.336523Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-02T18:15:19.402993Z",
       "repo_id": 1475466497,
       "sources": [
         "github_search"
@@ -32649,8 +32593,8 @@
       "star_history": [
         [
           "2026-12-02",
-          1442,
-          135
+          1744,
+          160
         ]
       ]
     },
@@ -34765,8 +34709,8 @@
     "reukix/reloc": {
       "first_seen_at": "2026-11-28T00:25:51.956145Z",
       "full_name": "Reukix/Reloc",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-02T00:25:58.340064Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-02T18:14:01.520783Z",
       "repo_id": 1472124387,
       "sources": [
         "github_search",
@@ -34780,8 +34724,8 @@
         ],
         [
           "2026-12-02",
-          4473,
-          1240
+          4612,
+          1299
         ]
       ]
     },
