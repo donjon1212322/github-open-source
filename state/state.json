@@ -401,16 +401,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-01",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1796148836.768627,
-      2560
+      1796174031.9727345,
+      3840
     ],
     [
-      1796148840.3572142,
-      1385
+      1796174035.2857103,
+      1347
     ]
   ],
   "last_runs": {
@@ -509,9 +509,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-01T01:14:00.564338Z",
-      "repo": "gary23w/f-ck_data_brokers",
-      "telegram_message_id": 3669
+      "finished_at": "2026-12-02T01:14:08.052324Z",
+      "repo": "chromedevtools/chrome-devtools-mcp",
+      "telegram_message_id": 3673
     },
     "publish:us_midday": {
       "finished_at": "2026-12-01T18:14:05.033133Z",
@@ -3194,10 +3194,11 @@
     }
   ],
   "poll_obligation": {
+    "card_url": "https://i.ibb.co/YBHMVNcv/poll-winner-0a2165f6446c.png",
     "created_at": "2026-11-26T18:53:57.525976Z",
     "due_at": "2026-12-03T18:53:57.525976Z",
-    "fulfilled_at": "",
-    "fulfilled_repo": "",
+    "fulfilled_at": "2026-12-02T01:14:08.052282Z",
+    "fulfilled_repo": "ChromeDevTools/chrome-devtools-mcp",
     "keywords": [
       "show",
       "devtools"
@@ -3205,7 +3206,7 @@
     "kind": "cover_theme",
     "poll_type": "reality_check",
     "question": "Devtools posts got more attention last week. Coincidence?",
-    "status": "open",
+    "status": "fulfilled",
     "tied": false,
     "topics": [
       "devtools"
@@ -3716,6 +3717,110 @@
       "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "chromedevtools/chrome-devtools-mcp": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "AI",
+      "contributors_count": 182,
+      "created_at": "2025-09-11T10:39:55Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-02T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Chrome DevTools for coding agents",
+      "description_fp": "a25df7f9c0ac49fc",
+      "forks": 4848,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "generated": {
+        "article_markdown": "## What it is\n\nChrome DevTools for agents (`chrome-devtools-mcp`) is a Model Context Protocol server and CLI tool designed to give AI coding assistants direct control over a live Google Chrome instance. Rather than relying on guesswork or static file inspection, assistants can leverage Puppeteer and underlying DevTools protocols to interact with web pages, capture screenshots, check console logs, and record performance metrics.\n\n## Why it matters\n\nBuilding and debugging web applications with an AI assistant usually involves a frustrating context switch. You ask the model to write code, copy it into your environment, open a browser, inspect the network tab, and report back the errors. This package short-circuits that loop by exposing browser debugging natively to your assistant through standardized protocols.\n\n## Key features\n\n- **Performance tracing**: Record traces and extract actionable insights using underlying Chrome DevTools infrastructure.\n- **Deep inspection**: Analyze network traffic, capture screenshots, and read source-mapped console errors.\n- **Reliable automation**: Automate browser actions with automatic wait handling via Puppeteer.\n- **Specialized skills**: Includes pre-built guidance for tasks like memory leak debugging, accessibility auditing, and LCP optimization.\n\n## Quick start\n\nAdd the server configuration to your MCP client setup:\n\n```json\n{\n  \"mcpServers\": {\n    \"chrome-devtools\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n    }\n  }\n}\n```\n\n## Who should try it\n\nThis tool is well-suited for developers actively utilizing AI coding assistants like Claude Code, Cursor, or custom agents who want to automate UI verification and browser debugging workflows.\n\n## Verdict\n\nIt is a solid, practical bridge between modern LLM workflows and browser instrumentation. While you must remain mindful of exposing sensitive session data to your agent, the productivity gains for web debugging are hard to ignore.",
+        "article_title": "Chrome DevTools MCP: Browser Automation for AI Coding Assistants",
+        "card_hook": "Chrome DevTools for AI agents",
+        "card_subline": "Control and inspect live Chrome browsers via Model Context Protocol or CLI",
+        "category": "AI",
+        "discussion_question": "Which coding agent do you currently pair with Model Context Protocol servers?",
+        "hook": "Connect your coding agent directly to Chrome DevTools to automate browser tasks and inspect performance.",
+        "key_features": [
+          "Record performance traces and extract insights using Chrome DevTools",
+          "Analyze network requests, capture screenshots, and review console logs",
+          "Automate actions in Google Chrome with built-in waiting mechanics via Puppeteer",
+          "Utilize dedicated skills for accessibility audits, cookie debugging, and memory leak tracking",
+          "Control the browser directly from your terminal using the standalone CLI"
+        ],
+        "llm_used": true,
+        "quick_start": "npx -y chrome-devtools-mcp@latest",
+        "safety": "ok",
+        "safety_reason": "Legitimate developer tooling for browser automation and AI integration.",
+        "scene": "Your coding agent writes a web application fix, but it needs to verify whether the layout actually rendered correctly in a real browser.",
+        "social_text": "Give your coding agent direct access to Chrome DevTools for automated debugging and performance tracing.",
+        "summary": "The package acts as a Model Context Protocol server and CLI tool, leveraging Puppeteer to bridge coding assistants directly with Google Chrome. It exposes low-level debugging, performance tracing, and network inspection capabilities so assistants can execute and verify browser-based actions programmatically.",
+        "surfaces": {
+          "Facebook_body": "Building websites with the help of artificial intelligence usually means constantly switching between your code editor and your web browser to check your work. A new open source tool bridges that gap by letting your coding assistant interact directly with Google Chrome.\n\nInstead of you having to manually refresh pages, check console logs, or run performance traces, the assistant can do it all itself. It uses the browser to automate actions, capture screenshots, review errors, and inspect network activity while it writes code.\n\nThis utility is designed specifically for developers who are building or configuring AI coding assistants and want to give them the ability to test and verify web pages on their own. It turns the browser into a fully programmable workspace for your automated tools.",
+          "Facebook_headline": "Let your AI assistant use your web browser",
+          "Facebook_lead": "Give your coding assistant direct access to Google Chrome to test websites, capture screenshots, and debug issues automatically.",
+          "bluesky_headline": "Connect AI coding assistants directly to Chrome",
+          "bluesky_lead": "Automate browser tasks, trace performance, and inspect network requests straight from your coding agent.",
+          "devto_body": "## What it is\n\nChrome DevTools MCP is a TypeScript package that bridges coding assistants directly with Google Chrome. By acting as a Model Context Protocol server and CLI tool, it leverages Puppeteer to expose low-level debugging, performance tracing, and network inspection capabilities to LLMs.\n\n## How it works\n\nThe server implements the Model Context Protocol to translate standard requests from AI coding agents into concrete browser automation tasks. It runs locally and communicates with an instance of Google Chrome, allowing assistants to execute actions, wait for elements, and gather telemetry without human intervention.\n\n## Key features\n\n- Record performance traces and extract insights using Chrome DevTools\n- Analyze network requests, capture screenshots, and review console logs\n- Automate actions in Google Chrome with built-in waiting mechanics via Puppeteer\n- Utilize dedicated skills for accessibility audits, cookie debugging, and memory leak tracking\n- Control the browser directly from your terminal using the standalone CLI\n\n## Getting started\n\nClone the repository from GitHub and install the dependencies using npm or your preferred TypeScript package manager. Configure the server as an MCP provider in your coding assistant environment, such as Claude or Cursor, and start your local instance to enable browser control.\n\n## When not to use it\n\nIf you are not using AI coding assistants that support the Model Context Protocol, or if your workflow does not require programmatic browser inspection and automation, this package will not add value to your stack.",
+          "seo_description": "Connect your coding assistant directly to Chrome DevTools to automate browser tasks, inspect performance, and debug web apps automatically.",
+          "seo_query": "chrome devtools mcp server for ai coding assistants",
+          "seo_title": "Chrome DevTools for AI Agents - Model Context Protocol Server",
+          "telegraph_angle": "Explain how the rise of standardized context protocols enables coding agents to interact with native browser instrumentation."
+        },
+        "tension": "Switching manually to a browser window, opening developer tools, and inspecting logs breaks your development flow every single time.",
+        "turn": "This MCP server gives your assistant programmatic control over a live browser instance, though it currently requires careful scoping when handling sensitive session data.",
+        "verdict": "An essential utility for anyone experimenting with autonomous web development agents using Claude, Cursor, or similar tools.",
+        "who_for": "Developers building or configuring AI coding assistants that need browser interaction capabilities.",
+        "why_now": "The rise of Model Context Protocol standards makes it straightforward to expose native browser instrumentation directly to LLM agents."
+      },
+      "homepage": "https://developer.chrome.com/docs/devtools/agents",
+      "id": 1054793726,
+      "image_url": "https://i.ibb.co/39TQ5C44/Chrome-Dev-Tools-chrome-devtools-mcp-preview-1d5c33efd94c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "TypeScript",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [],
+      "name": "chrome-devtools-mcp",
+      "open_issues": 88,
+      "published_at": "2026-12-02T01:14:08.051975Z",
+      "pushed_at": "2026-12-01T22:57:17Z",
+      "readme_fp": "670e96e66950753b",
+      "repo_id": 1054793726,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 40.19,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 60093,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3673",
+      "telegram_message_id": 3673,
+      "telegraph_url": "https://telegra.ph/Chrome-DevTools-MCP-Browser-Automation-for-AI-Coding-Assistants-12-02",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "updated_at": "2026-12-02T01:12:22Z",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "chuanqisun/spaceship": {
       "articles": {},
@@ -18177,89 +18282,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 182,
-      "created_at": "2025-09-11T10:39:55Z",
-      "default_branch": "main",
-      "description": "Chrome DevTools for coding agents",
-      "disabled": false,
-      "fork": false,
-      "forks": 4847,
-      "forks_count": 4847,
-      "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "has_readme": true,
-      "homepage": "https://developer.chrome.com/docs/devtools/agents",
-      "id": 1054793726,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [],
-      "name": "chrome-devtools-mcp",
-      "non_software_reason": "",
-      "open_issues": 87,
-      "open_issues_count": 87,
-      "owner_repo_count": 3,
-      "pushed_at": "2026-12-01T22:57:17Z",
-      "readme": "",
-      "readme_excerpt": "# Chrome DevTools for agents\n\n[![npm chrome-devtools-mcp package](https://img.shields.io/npm/v/chrome-devtools-mcp.svg)](https://npmjs.org/package/chrome-devtools-mcp)\n\nChrome DevTools for agents (`chrome-devtools-mcp`) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)\ncontrol and inspect a live Chrome browser. It is available as a\nModel-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI\ncoding assistant access to the full power of Chrome DevTools for reliable\nautomation, in-depth debugging, and performance analysis.\n\n[Tool reference][tool-reference] | [CLI][cli] | [Skills][skills] | [Changelog][changelog] | [Contributing][contributing] | [Troubleshooting][troubleshooting] | [Design Principles][design-principles]\n\n## Key features\n\n- **Get performance insights**: Uses [Chrome\n  DevTools](https://github.com/ChromeDevTools/devtools-frontend) to record\n  traces and extract actionable performance insights.\n- **Advanced browser debugging**: Analyze network requests, take screenshots and\n  check browser console messages (with source-mapped stack traces).\n- **Reliable automation**. Uses\n  [puppeteer](https://github.com/puppeteer/puppeteer) to automat",
-      "readme_len": 9792,
-      "repo_id": 1054793726,
-      "score": 40.19,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 446.6,
-        "appeal": 0.481,
-        "burst": 0.167,
-        "community": 0.63,
-        "content": 0.611,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 10.85,
-        "forks_rate": 0.111,
-        "freshness": 0.63,
-        "growth": 0.111,
-        "growth_measured": 0,
-        "popularity": 0.963,
-        "reliability": 0.556,
-        "stars_per_day": 134.55
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          59628,
-          4881
-        ]
-      ],
-      "stargazers_count": 60087,
-      "stars": 60087,
-      "topics": [
-        "browser",
-        "chrome",
-        "chrome-devtools",
-        "debugging",
-        "devtools",
-        "mcp",
-        "mcp-server",
-        "puppeteer"
-      ],
-      "updated_at": "2026-12-01T23:38:00Z",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
-    },
-    {
-      "archived": false,
       "contributors_count": 2,
       "created_at": "2026-11-13T15:44:29Z",
       "default_branch": "main",
@@ -21831,8 +21853,8 @@
     "chromedevtools/chrome-devtools-mcp": {
       "first_seen_at": "2026-11-28T00:25:51.960103Z",
       "full_name": "ChromeDevTools/chrome-devtools-mcp",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-02T00:25:58.341383Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-02T01:14:08.052248Z",
       "repo_id": 1054793726,
       "sources": [
         "github_search"
@@ -21845,8 +21867,8 @@
         ],
         [
           "2026-12-02",
-          60087,
-          4847
+          60093,
+          4848
         ]
       ]
     },
