@@ -409,16 +409,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-02",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1796235242.9848492,
-      3755
+      1796260434.212831,
+      3944
     ],
     [
-      1796235246.3241408,
-      1366
+      1796260437.9160645,
+      1377
     ]
   ],
   "last_runs": {
@@ -523,9 +523,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-02T01:14:08.052324Z",
-      "repo": "chromedevtools/chrome-devtools-mcp",
-      "telegram_message_id": 3673
+      "finished_at": "2026-12-03T01:14:05.406850Z",
+      "repo": "rmvdesi/obsidian-prism",
+      "telegram_message_id": 3677
     },
     "publish:us_midday": {
       "finished_at": "2026-12-02T18:15:19.403023Z",
@@ -13004,6 +13004,118 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "rmvdesi/obsidian-prism": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-11-17T02:50:21Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-03T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "description_fp": "a9621cc3247c141f",
+      "forks": 188,
+      "full_name": "RMvdesi/obsidian-prism",
+      "generated": {
+        "article_markdown": "## What it is\n\nObsidian Prism is a native optical UI suite designed for Google Antigravity. It provides developers with an extensive suite of visual customization options, ranging from light and dark themes to animated pixel companions and modular project partitions. Rather than forcing a one-size-fits-all experience, it lets you toggle heavy visual elements on demand so you only pay the performance cost for what you use.\n\n## Why it matters\n\nHeavy desktop customization tools often suffer from idle GPU drain, layout thrashing, and bloated bundle sizes. Obsidian Prism addresses this by restructuring its core components—such as the default 2D Flat Periodic Model Picker—to run without resident WebGL contexts or continuous requestAnimationFrame loops, keeping interactions fast and memory consumption low.\n\n## Key features\n\n- Four built-in themes spanning cool dark slates and warm daylight alabasters.\n- A living 512K context vial with usage breakdowns and quota forecasts.\n- Real-time thought and title translation with OS proxy support.\n- Opt-in sidebar project partitions with atomic JSON persistence.\n- Local static image and video wallpaper support with automatic idle pausing.\n\n## Quick start\n\nTo clone the repository and get started with the source code, run:\n\n```bash\ngit clone https://github.com/RMvdesi/obsidian-prism.git\n```\n\n## Who should try it\n\nThis project fits developers who spend hours inside Antigravity workspaces and want granular control over their UI aesthetics, token tracking, and model selection workflows without sacrificing system performance.\n\n## Verdict\n\nObsidian Prism delivers thoughtful engineering and polished design without unnecessary bloat. If you appreciate clean visual feedback and low-overhead customization, it is well worth adding to your setup.",
+        "article_title": "Obsidian Prism: An Optical UI and Theme Suite for Google Antigravity",
+        "card_hook": "Optical UI suite for Antigravity",
+        "card_subline": "Four themes, live context vials, and pixel companions for developers",
+        "category": "DevTools",
+        "discussion_question": "Which theme do you default to in your dev environment: dark slate or warm paper?",
+        "hook": "Obsidian Prism replaces bloated model pickers with a pure-DOM 2D periodic table that cuts payload size by over 80%.",
+        "key_features": [
+          "Switch between Obsidian Dark, Warm Charcoal, Daylight Crystal, and Warm Alabaster themes",
+          "Monitor 5-hour and weekly token quotas through a living 512K context vial",
+          "Inspect chain-of-thought in real time with immersive or stacked bilingual translation",
+          "Organize workspaces using opt-in sidebar project partitions with atomic persistence",
+          "Load local static images or MP4/WebM videos as custom wallpapers with zero idle overhead"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/RMvdesi/obsidian-prism.git",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source desktop customization and UI theme suite for developer tooling under the GPL-3.0 license.",
+        "scene": "You open your development environment to check token limits, but the interface forces you to parse dense, unstyled model lists while your GPU idles on heavy desktop animations.",
+        "social_text": "Obsidian Prism brings optical UI design, live 512K context vials, and a lightweight 2D model picker to Google Antigravity.",
+        "summary": "Obsidian Prism is an independent optical UI suite that layers on top of Google Antigravity. It replaces heavy 3D rendering with a lightweight pure-DOM periodic model picker, while integrating live context tracking, dual-mode thought translation, and modular project partitions.",
+        "surfaces": {
+          "Facebook_body": "Stop letting heavy menu graphics slow down your daily work in your favorite AI workspace. If you rely on Google Antigravity for managing projects, you might have noticed how sluggish the interface can feel when juggling multiple models and themes.\n\nThis open-source project offers a clean, lightweight replacement for the default model picker. By swapping resource-heavy graphics for a streamlined visual layout, it cuts interface payload size by over 80 percent. You get smooth navigation, custom color themes, live quota tracking, and real-time thought inspection without the heavy performance drag.\n\nIt is built specifically for developers and power users who spend hours inside Google Antigravity and want a responsive, customizable optical interface that stays out of their way. If you prefer completely untouched vanilla software, you can skip it, but anyone looking for a snappier daily workflow will find it worth a try.",
+          "Facebook_headline": "Speed up your AI workspace interface",
+          "Facebook_lead": "Make your AI design tools run smoother by swapping heavy visual menus for a lightweight, responsive interface extension built for Google Antigravity.",
+          "bluesky_headline": "Cut your AI workspace data load by 80 percent",
+          "bluesky_lead": "Replace heavy 3D menus with a lightning-fast periodic model picker built for Google Antigravity.",
+          "devto_body": "## What it is\n\nObsidian Prism is an independent optical UI suite designed for Google Antigravity. Written in JavaScript and licensed under GPL-3.0, it replaces default interface elements with a lightweight, pure-DOM 2D periodic model picker.\n\n## How it works\n\nBy avoiding heavy 3D rendering and resident WebGL overhead, the extension achieves an 80 percent reduction in payload size. It leverages damped-spring choreography and lightweight DOM structures to deliver smooth animations and responsive workspace partitions.\n\n## Key features\n\n- Pure-DOM 2D periodic model picker cutting payload size by 80 percent\n- Four built-in themes: Obsidian Dark, Warm Charcoal, Daylight Crystal, and Warm Alabaster\n- Living 512K context vial for monitoring 5-hour and weekly token quotas\n- Real-time chain-of-thought inspection with immersive or stacked bilingual translation\n- Opt-in sidebar project partitions with atomic persistence\n- Custom local image and video background support with zero idle overhead\n\n## Getting started\n\nClone the repository from GitHub and integrate the suite into your local Google Antigravity environment following the standard JavaScript extension workflow.\n\n## When not to use it\n\nSkip this tool if you prefer vanilla tooling or do not use Google Antigravity as your primary workspace.",
+          "seo_description": "Discover Obsidian Prism, an open-source optical UI suite for Google Antigravity that replaces heavy 3D menus with a fast, lightweight 2D model picker.",
+          "seo_query": "google antigravity lightweight ui extension",
+          "seo_title": "Lightweight Google Antigravity UI Extension - Obsidian Prism",
+          "telegraph_angle": "Explain how replacing heavy 3D rendering with a pure-DOM periodic model picker improves performance for Google Antigravity users, alongside trade-offs."
+        },
+        "tension": "Every context switch burns cognitive load, and bloated theme extensions introduce layout thrashing and unnecessary resident WebGL contexts.",
+        "turn": "Obsidian Prism strips out the heavy runtime overhead, replacing it with a modular interface that gives you precise quota visibility and zero-cost theme switching.",
+        "verdict": "An exceptionally polished UI extension for Antigravity users who value visual feedback and performance, though easily skipped if you prefer vanilla tooling.",
+        "who_for": "Developers using Google Antigravity who want a responsive, customizable optical UI.",
+        "why_now": "The introduction of the lightweight 2D Flat Periodic Model Picker makes full UI customization practical without resident WebGL overhead."
+      },
+      "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
+      "id": 1460834967,
+      "image_url": "https://i.ibb.co/9mzKgzs3/rmvdesi-obsidian-prism-readme-preview-ecf56f888b6c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/hero-dark.webp",
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/palettes.webp",
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/optics.webp",
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/companions.webp",
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/chat-mode.webp",
+        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/logo.svg"
+      ],
+      "name": "obsidian-prism",
+      "open_issues": 61,
+      "published_at": "2026-12-03T01:14:05.406535Z",
+      "pushed_at": "2026-11-30T20:47:32Z",
+      "readme_fp": "3d5cbebec54991ea",
+      "repo_id": 1460834967,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 52.39,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 4050,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3677",
+      "telegram_message_id": 3677,
+      "telegraph_url": "https://telegra.ph/Obsidian-Prism-An-Optical-UI-and-Theme-Suite-for-Google-Antigravity-12-03",
+      "topics": [
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme",
+        "webgl2"
+      ],
+      "updated_at": "2026-12-03T01:12:59Z",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "s1dashu/quiet-md": {
       "articles": {},
       "card_style": "",
@@ -16442,113 +16554,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 40,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 183,
-      "forks_count": 183,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 206,
-      "open_issues_count": 206,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-02T22:13:43Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 281 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/gelenmedya/rustyfiles/releases/latest\"><img alt=\"Latest version\" src=\"https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=download&labelColor=232326&color=ff6a1a\"></a>\n  <a href=\"https://github.com/gelenmedya/rustyfiles/releases\"><img alt=\"Downloads\" src=\"https://img.shields.io/endp",
-      "readme_len": 31206,
-      "repo_id": 1449695486,
-      "score": 67.24,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 25.2,
-        "appeal": 0.926,
-        "burst": 0.611,
-        "community": 0.704,
-        "content": 0.889,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 68.5,
-        "forks_rate": 0.907,
-        "freshness": 0.778,
-        "growth": 0.704,
-        "growth_measured": 1,
-        "popularity": 0.444,
-        "reliability": 0.5,
-        "stars_per_day": 1092.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          871,
-          46
-        ],
-        [
-          "2026-12-01",
-          2024,
-          98
-        ]
-      ],
-      "stargazers_count": 3055,
-      "stars": 3055,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-03T00:16:40Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
       "contributors_count": 34,
       "created_at": "2026-11-26T21:26:45Z",
       "default_branch": "main",
@@ -17372,178 +17377,6 @@
       "topics": [],
       "updated_at": "2026-12-02T23:46:30Z",
       "url": "https://github.com/robbietilton/Compositor"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-11-17T02:50:21Z",
-      "default_branch": "main",
-      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
-      "disabled": false,
-      "fork": false,
-      "forks": 186,
-      "forks_count": 186,
-      "full_name": "RMvdesi/obsidian-prism",
-      "has_readme": true,
-      "homepage": "https://github.com/RMvdesi/obsidian-prism#readme",
-      "id": 1460834967,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/hero-dark.webp",
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/palettes.webp",
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/optics.webp",
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/companions.webp",
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/screenshots/chat-mode.webp",
-        "https://raw.githubusercontent.com/RMvdesi/obsidian-prism/main/assets/logo.svg"
-      ],
-      "name": "obsidian-prism",
-      "non_software_reason": "",
-      "open_issues": 61,
-      "open_issues_count": 61,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-30T20:47:32Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/logo.svg\" width=\"96\" height=\"96\" alt=\"Obsidian Prism Logo\" />\n\n# Obsidian Prism\n\n**A native optical UI suite for Google Antigravity**\n\n**English (Current)** | [简体中文](./docs/README.zh-CN.md)\n\nFour dark & daylight themes · 2D Flat Periodic Model Picker (default) & 3D Mode · 512K context vial · Reasoning effort slider · Pixel companions · Custom Static / Video Wallpaper (Beta) · Chat Mode (Beta)\n\n[**Roadmap & Channel Registry**](./docs/ROADMAP.md) · [**Host Compatibility Matrix**](./docs/host-compat/matrix.md) · [**Changelog**](./CHANGELOG.md) · [**Releases**](https://github.com/RMvdesi/obsidian-prism/releases) · [**Discussions**](https://github.com/RMvdesi/obsidian-prism/discussions) · [**Issues**](https://github.com/RMvdesi/obsidian-prism/issues)\n\n<p>\n  <a href=\"https://github.com/RMvdesi/obsidian-prism/releases\"><img src=\"https://img.shields.io/github/v/release/RMvdesi/obsidian-prism?style=flat-square&color=3186ff&label=Release\" alt=\"Latest Release\" /></a>\n  <img src=\"https://img.shields.io/badge/Version-1.0.9--beta.2-0f172a?style=flat-square\" alt=\"Version 1.0.9-beta.2\" />\n  <img src=\"https://img.shields.io/badge/Platform-Windows%20%7C%20macOS",
-      "readme_len": 37605,
-      "repo_id": 1460834967,
-      "score": 52.39,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 15.9,
-        "appeal": 0.444,
-        "burst": 0.611,
-        "community": 0.074,
-        "content": 0.889,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 11.7,
-        "forks_rate": 0.259,
-        "freshness": 0.222,
-        "growth": 0.704,
-        "growth_measured": 0,
-        "popularity": 0.704,
-        "reliability": 0.5,
-        "stars_per_day": 253.91
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          3188,
-          146
-        ]
-      ],
-      "stargazers_count": 4037,
-      "stars": 4037,
-      "topics": [
-        "antigravity",
-        "desktop-customization",
-        "developer-tools",
-        "gplv3",
-        "optical-ui",
-        "spring-animation",
-        "theme",
-        "ui-theme",
-        "webgl2"
-      ],
-      "updated_at": "2026-12-03T00:06:34Z",
-      "url": "https://github.com/RMvdesi/obsidian-prism"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-11-25T17:29:48Z",
-      "default_branch": "main",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "disabled": false,
-      "fork": false,
-      "forks": 1301,
-      "forks_count": 1301,
-      "full_name": "Reukix/Reloc",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1472124387,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Reukix/Reloc/main/docs/icon.png"
-      ],
-      "name": "Reloc",
-      "non_software_reason": "",
-      "open_issues": 0,
-      "open_issues_count": 0,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-30T07:42:12Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <img src=\"docs/icon.png\" alt=\"Reloc Icon\" width=\"96\" height=\"96\" />\n  <h1>Reloc</h1>\n  <p><strong>面向 iPhone 与 iPad 的本机虚拟外设定位模拟工具</strong></p>\n  <p>\n    基于 Swift 与 Objective-C 构建 · 支持简体中文、繁體中文、英文、日文、韩文与阿拉伯文 · 通过本机虚拟外设实现外设级定位注入\n  </p>\n  <p>\n    <strong>中文</strong> · <a href=\"./README_en.md\">English</a> · <a href=\"./README_ja.md\">日本語</a> · <a href=\"./README_ar.md\">العربية</a>\n  </p>\n  <p>\n    <a href=\"#停更说明\"><img src=\"https://img.shields.io/badge/Status-Discontinued-6E7781?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#系统兼容性\"><img src=\"https://img.shields.io/badge/Platform-iOS%20%7C%20iPadOS%2016.0%2B-0A84FF?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#从源码构建\"><img src=\"https://img.shields.io/badge/Stack-Swift%20%7C%20ObjC-F05138?style=flat-square\" height=\"20\" /></a>\n    <a href=\"#免责声明与许可证\"><img src=\"https://img.shields.io/badge/License-AGPL--3.0-red?style=flat-square\" height=\"20\" /></a>\n  </p>\n</div>\n\n---\n\n## 停更说明\n\n> [!NOTE]\n> **本项目现已停止更新与维护。**\n>\n> Reloc 始终免费开源且**仅限用于开发调试**，但因近期出现倒卖、灰黑产滥用及部分不可控原因，决定停止更新与维护，后续不再提供新版本发布、系统兼容适配及技术支持。也请大家注意甄别，切勿花钱购买，更请勿将本项目用于任何灰黑产或违法违规用途。\n\n---\n\n## 简介\n\n**Reloc** 是一款运行在 iPhone 与 iPad 本机的外设级定位模拟应用。应用直接通过系统 `CoreAccessories`",
-      "readme_len": 13943,
-      "repo_id": 1472124387,
-      "score": 51.81,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 7.3,
-        "appeal": 0.444,
-        "burst": 0.611,
-        "community": 0.13,
-        "content": 0.222,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 242.75,
-        "forks_rate": 0.907,
-        "freshness": 0.111,
-        "growth": 0.704,
-        "growth_measured": 1,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 756.25
-      },
-      "source_name": "telegram:github_repos",
-      "sources": [
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          1605,
-          330
-        ],
-        [
-          "2026-12-02",
-          4612,
-          1299
-        ]
-      ],
-      "stargazers_count": 4630,
-      "stars": 4630,
-      "topics": [],
-      "updated_at": "2026-12-03T00:24:15Z",
-      "url": "https://github.com/Reukix/Reloc"
     },
     {
       "archived": false,
@@ -26161,8 +25994,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-03T00:25:41.434857Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-03T01:13:52.510882Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -26180,8 +26013,8 @@
         ],
         [
           "2026-12-03",
-          3055,
-          183
+          3063,
+          182
         ]
       ]
     },
@@ -35896,8 +35729,8 @@
     "reukix/reloc": {
       "first_seen_at": "2026-11-28T00:25:51.956145Z",
       "full_name": "Reukix/Reloc",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-03T00:25:41.479395Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-03T01:13:53.312984Z",
       "repo_id": 1472124387,
       "sources": [
         "github_search",
@@ -35916,8 +35749,8 @@
         ],
         [
           "2026-12-03",
-          4630,
-          1301
+          4634,
+          1304
         ]
       ]
     },
@@ -36095,8 +35928,8 @@
     "rmvdesi/obsidian-prism": {
       "first_seen_at": "2026-11-29T00:25:34.781699Z",
       "full_name": "RMvdesi/obsidian-prism",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-03T00:25:41.438698Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-03T01:14:05.406826Z",
       "repo_id": 1460834967,
       "sources": [
         "github_search"
@@ -36109,8 +35942,8 @@
         ],
         [
           "2026-12-03",
-          4037,
-          186
+          4050,
+          188
         ]
       ]
     },
