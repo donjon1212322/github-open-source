@@ -11372,7 +11372,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-03T18:48:05.835440+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "",
@@ -12983,7 +12984,10 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-03T18:00:00+00:00",
-          "status": "pending"
+          "error": "",
+          "published_at": "2026-12-03T18:18:39.787704Z",
+          "status": "published",
+          "url": "https://bsky.app/profile/githubopensource.bsky.social/post/3n3rv6yddxe2o"
         }
       },
       "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
@@ -13239,7 +13243,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-03T18:00:00+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         }
       },
       "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
