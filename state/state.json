@@ -408,17 +408,13 @@
   },
   "dead_letters": [],
   "gemini_daily": {
-    "day": "2026-12-02",
-    "units": 24
+    "day": "2026-12-03",
+    "units": 9
   },
   "gemini_window": [
     [
-      1796260434.212831,
-      3944
-    ],
-    [
-      1796260437.9160645,
-      1377
+      1796310911.9551277,
+      1435
     ]
   ],
   "last_runs": {
@@ -533,9 +529,9 @@
       "telegram_message_id": 3675
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-02T15:14:05.311769Z",
-      "repo": "quixiai/nvdriver",
-      "telegram_message_id": 3674
+      "finished_at": "2026-12-03T15:15:44.635541Z",
+      "repo": "readmet3xt-lab/foxhound",
+      "telegram_message_id": 3678
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -12876,6 +12872,91 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "readmet3xt-lab/foxhound": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 34,
+      "created_at": "2026-11-26T21:26:45Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-03T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
+      "description_fp": "4863798f3a5ee510",
+      "forks": 514,
+      "full_name": "readmet3xt-lab/foxhound",
+      "generated": {
+        "article_markdown": "## What it is\n\nFoxhound is a compatibility layer designed to execute Xbox Series GDK binaries on Windows PCs. Rather than emulating the console's processor, it allows x64 instructions to run natively on the host CPU while intercepting and translating the surrounding platform APIs. The layer handles graphics by converting console-specific Direct3D 12 variants and RDNA 2 shader code into PC-compatible equivalents.\n\n## Why it matters\n\nRunning console-targeted binaries on desktop operating systems traditionally requires complex reverse-engineering of platform-specific subsystems. By providing a structured translation layer for memory mapping, file I/O, audio decoding, and input handling, Foxhound reduces the friction of bridging console environments with standard PC graphics and input stacks.\n\n## Key features\n\n- Maps console memory, storage, threads, and user management APIs directly to Windows equivalents.\n- Translates console GPU shader code into DXIL for execution on PC graphics hardware.\n- Integrates NVIDIA Streamline and AMD FidelityFX for DLSS and FSR upscaling and frame generation.\n- Binds console gamepad APIs to XInput, HID controllers, or keyboard and mouse inputs.\n- Loads external title profiles to configure game-specific texture tables and patches.\n\n## Quick start\n\nUnpack the release archive and start the launcher executable:\n\n```bash\nFoxhound.exe\n```\n\n## Who should try it\n\nDevelopers and systems engineers interested in low-level graphics APIs, shader translation, and compatibility layers will find the architecture worth studying.\n\n## Verdict\n\nA capable compatibility layer for technical exploration, though it requires adequate hardware resources and manual profile configuration to function properly.",
+        "article_title": "Foxhound: Xbox Series GDK Compatibility Layer for Windows",
+        "card_hook": "Run Xbox Series games on Windows",
+        "card_subline": "A compatibility layer translating console APIs and shaders to PC hardware",
+        "category": "DevTools",
+        "discussion_question": "Which graphics API translation challenge do you find hardest when porting console software to PC?",
+        "hook": "Translate Xbox Series GDK executables to run on Windows PCs with direct Direct3D 12 mapping.",
+        "key_features": [
+          "Maps console memory, storage, threads, and user management APIs directly to Windows equivalents.",
+          "Translates console GPU shader code into DXIL for execution on PC graphics hardware.",
+          "Integrates NVIDIA Streamline and AMD FidelityFX for DLSS and FSR upscaling and frame generation.",
+          "Binds console gamepad APIs to XInput, HID controllers, or keyboard and mouse inputs.",
+          "Loads external title profiles to configure game-specific texture tables and patches."
+        ],
+        "llm_used": true,
+        "quick_start": "Foxhound.exe",
+        "safety": "ok",
+        "safety_reason": "Legitimate compatibility layer for running GDK executables without containing or distributing game files.",
+        "scene": "You try to run an Xbox Series GDK executable on a Windows PC, only to hit missing console platform services and unhandled hardware calls.",
+        "social_text": "Run Xbox Series GDK executables on Windows with a compatibility layer translating Direct3D 12 shaders and console APIs.",
+        "summary": "Foxhound stands in for the Xbox Series console platform around x64 game executables on Windows. It maps storage, memory, and threading APIs while translating RDNA 2 GPU shaders and Direct3D 12 variants into PC-compatible formats. The layer handles audio decoding, input routing, and optional upscaling via NVIDIA DLSS and AMD FidelityFX.",
+        "surfaces": {},
+        "tension": "Targeting console binaries on desktop hardware forces you to manually bridge missing memory, storage, and audio APIs without an intermediate translation layer.",
+        "turn": "This compatibility layer routes console executable imports and translates GPU shaders to run directly on Windows hardware, though it currently requires manual title profiles and configuration.",
+        "verdict": "An ambitious compatibility layer for technical experimentation, though heavily dependent on manual title profiles and robust PC hardware.",
+        "who_for": "Developers and enthusiasts exploring low-level graphics translation and console platform compatibility on Windows.",
+        "why_now": "The availability of advanced upscaling SDKs and mature Direct3D 12 tooling makes translating console-specific graphics pipelines to PC hardware increasingly practical."
+      },
+      "homepage": "",
+      "id": 1473688332,
+      "image_url": "https://i.ibb.co/rRb59Czc/readmet3xt-lab-foxhound-preview-9ddb3c913a2e.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "foxhound",
+      "open_issues": 365,
+      "published_at": "2026-12-03T15:15:44.635305Z",
+      "pushed_at": "2026-12-03T14:23:00Z",
+      "readme_fp": "cd2e7d5b294c9686",
+      "repo_id": 1473688332,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 63.44,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 3358,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3678",
+      "telegram_message_id": 3678,
+      "telegraph_url": "https://telegra.ph/Foxhound-Xbox-Series-GDK-Compatibility-Layer-for-Windows-12-03",
+      "topics": [],
+      "updated_at": "2026-12-03T15:10:20Z",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "rehan-remade/universal-modder": {
       "articles": {
         "devto_duplicate": {
@@ -16622,86 +16703,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 34,
-      "created_at": "2026-11-26T21:26:45Z",
-      "default_branch": "main",
-      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
-      "disabled": false,
-      "fork": false,
-      "forks": 495,
-      "forks_count": 495,
-      "full_name": "readmet3xt-lab/foxhound",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1473688332,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "foxhound",
-      "non_software_reason": "",
-      "open_issues": 325,
-      "open_issues_count": 325,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-02T10:25:43Z",
-      "readme": "",
-      "readme_excerpt": "# foxhound\n\nfoxhound is a compatibility layer that runs Xbox Series (GDK) executables on Windows PCs. It is a fork of an\nopen-source layer (see *Credits*). It does not emulate the console's processor: an x64 executable runs on the PC's\nprocessor, and the layer stands in for the console platform around it:\n\n- **Loader**: maps the executable and its DLLs, binds their imports to the layer's own implementations, and runs the\n  few instructions of the console's processor (Zen 2) that a PC's processor may lack.\n- **Graphics**: implements the console's Direct3D 12 variant on the PC's Direct3D 12, and translates the console GPU's\n  native shader code (RDNA 2 instructions) into DXIL. Console memory the GPU reads is mirrored into host resources.\n  Optional: NVIDIA DLSS and frame generation through Streamline, AMD FSR through FidelityFX.\n- **Memory and system**: the console's memory APIs (physical pages, mappings, placeholders), files and storage\n  (including DirectStorage requests), threads and timing, users, saves, packages.\n- **Audio and input**: the console's audio decoding and output, and its gamepad API on XInput, HID pads or keyboard\n  and mouse.\n\nStatus: the layer has been developed a",
-      "readme_len": 44246,
-      "repo_id": 1473688332,
-      "score": 63.44,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.1,
-        "appeal": 0.926,
-        "burst": 0.611,
-        "community": 0.944,
-        "content": 0.13,
-        "corroboration": 0.944,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 244.0,
-        "forks_rate": 0.907,
-        "freshness": 0.519,
-        "growth": 0.704,
-        "growth_measured": 1,
-        "popularity": 0.556,
-        "reliability": 0.5,
-        "stars_per_day": 1541.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-01",
-          1713,
-          251
-        ],
-        [
-          "2026-12-02",
-          2791,
-          414
-        ]
-      ],
-      "stargazers_count": 3254,
-      "stars": 3254,
-      "topics": [],
-      "updated_at": "2026-12-03T00:10:22Z",
-      "url": "https://github.com/readmet3xt-lab/foxhound"
-    },
     {
       "archived": false,
       "contributors_count": 4,
@@ -35557,8 +35558,8 @@
     "readmet3xt-lab/foxhound": {
       "first_seen_at": "2026-12-01T00:27:22.773989Z",
       "full_name": "readmet3xt-lab/foxhound",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-03T00:25:41.436135Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-03T15:15:44.635517Z",
       "repo_id": 1473688332,
       "sources": [
         "github_search",
@@ -35577,8 +35578,8 @@
         ],
         [
           "2026-12-03",
-          3254,
-          495
+          3358,
+          514
         ]
       ]
     },
