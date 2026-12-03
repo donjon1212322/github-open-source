@@ -19003,12 +19003,6 @@
     "generated gpt sol video": "2026-11-29"
   },
   "schedule_health": {
-    "2026-11-18": {
-      "last_schedule": "23 16 * * *",
-      "late_ignored": 13,
-      "notified": true,
-      "skipped_brief": ""
-    },
     "2026-11-19": {
       "last_schedule": "23 16 * * *",
       "late_ignored": 12,
@@ -19090,6 +19084,12 @@
     "2026-12-02": {
       "last_schedule": "13 1 * * *",
       "late_ignored": 11,
+      "notified": true,
+      "skipped_brief": ""
+    },
+    "2026-12-03": {
+      "last_schedule": "23 2 * * *",
+      "late_ignored": 1,
       "notified": true,
       "skipped_brief": ""
     }
