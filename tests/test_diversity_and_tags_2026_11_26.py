@@ -194,3 +194,29 @@ def test_a_lean_formalization_is_math_not_a_developer_tool():
 def test_the_generic_devtools_label_does_not_make_a_family():
     assert _fam("CAD drafting in pure Rust") == ""
     assert _fam("An IDE and debugger for embedded C") == "devtools"
+
+
+# --- 03.12: four tags, but two of them said the same thing ------------------
+
+def test_a_tag_line_never_repeats_itself():
+    """Live channel 01–03.12: "#opensource #cpp #desktop #c_plus_plus",
+    "#opensource #go #devtools #golang", "#opensource #javascript #devtools
+    #developer_tools". A topic and a language are spelled differently on
+    GitHub; the post should not say it twice."""
+    cpp = _hashtags({"name": "windows-image-viewer", "language": "C++",
+                     "description": "A fast Windows image viewer",
+                     "category": "Desktop",
+                     "topics": ["cpp", "c-plus-plus", "image", "viewer"]})
+    assert cpp.count("#cpp") == 1 and "#c_plus_plus" not in cpp, cpp
+    assert len(cpp.split()) == 4
+
+    go = _hashtags({"name": "Reims-Go", "language": "Go",
+                    "description": "A small Go service for reims",
+                    "category": "DevTools", "topics": ["golang", "go"]})
+    assert "#golang" not in go, go
+
+    devtools = _hashtags({"name": "obsidian-prism", "language": "JavaScript",
+                          "description": "A theme for Obsidian",
+                          "category": "DevTools",
+                          "topics": ["developer-tools", "theme"]})
+    assert "#developer_tools" not in devtools and devtools.count("#devtools") == 1, devtools

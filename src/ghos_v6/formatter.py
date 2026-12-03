@@ -123,6 +123,32 @@ _CATEGORY_TAG_ALIASES = {
 }
 _BLOCKED_HASHTAG_TERMS = ("antidetect", "anti_detect", "undetected", "stealth", "bypass")
 
+#: Owner 03.12: the live channel showed "#opensource #cpp #desktop #c_plus_plus",
+#: "#opensource #go #devtools #golang", "#opensource #javascript #devtools
+#: #developer_tools" - four tags of which two said the same thing, so the line
+#: looked machine-made. A topic and a language are spelled differently on
+#: GitHub; the post should not repeat itself.
+_TAG_SYNONYMS = {
+    "c_plus_plus": "cpp",
+    "cplusplus": "cpp",
+    "c_pp": "cpp",
+    "c_sharp": "csharp",
+    "golang": "go",
+    "go_lang": "go",
+    "developer_tools": "devtools",
+    "developer_tool": "devtools",
+    "dev_tools": "devtools",
+    "javascript_": "javascript",
+    "js": "javascript",
+    "ts": "typescript",
+    "nodejs_": "nodejs",
+    "node_js": "nodejs",
+    "postgres": "postgresql",
+    "k8s": "kubernetes",
+    "llms": "llm",
+    "agents": "agent",
+}
+
 
 def _esc(value: Any) -> str:
     return html.escape(str(value or "").strip(), quote=False)
@@ -248,6 +274,7 @@ def _hashtags(project: dict[str, Any], limit: int = 4) -> str:
 
     def add(raw: Any) -> None:
         tag = re.sub(r"[^a-zA-Z0-9_]+", "_", str(raw).strip().lower()).strip("_")
+        tag = _TAG_SYNONYMS.get(tag, tag)
         if any(term in tag for term in _BLOCKED_HASHTAG_TERMS):
             return  # never use evasion terms as discovery hashtags
         # Telegram only links a hashtag that starts with a letter or "_".

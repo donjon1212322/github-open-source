@@ -45,6 +45,9 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      "    if category and category not in _GENERIC_CATEGORIES:",
      "    if category:",
      "the generic DevTools label turns every tool into one family again (28.11)"),
+    ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
+     "        tag = tag",
+     "a post says cpp and c_plus_plus in one tag line again (03.12)"),
     # Owner 28.11: the dev.to card came out cropped.
     ("src/ghos_v6/devto_cover.py", "    ImageFile.LOAD_TRUNCATED_IMAGES = True",
      "    ImageFile.LOAD_TRUNCATED_IMAGES = False",
