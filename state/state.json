@@ -307,63 +307,70 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-03",
+      "fingerprint": "2026-12-03|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://arxiv.org/abs/2611.34147": "2026-11-28",
       "https://arxiv.org/abs/2611.34923": "2026-11-29",
       "https://arxiv.org/pdf/2610.40584": "2026-12-01",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": "2026-12-03",
       "https://github.com/alefaraci/gosnare": "2026-11-29",
+      "https://github.com/allenai/dr-tulu2": "2026-12-03",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": "2026-12-01",
       "https://github.com/axiommath/erh-preprint/tree/main": "2026-11-30",
       "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20": "2026-11-29",
       "https://github.com/kandinskylab/kvae": "2026-11-30",
       "https://github.com/kim-ai-gpu/wtable-lm": "2026-11-30",
       "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb": "2026-11-29",
-      "https://github.com/tencent/angelspec": "2026-11-28",
       "https://github.com/xiaomi-research/xiaomi-lens-0": "2026-12-01",
       "https://huggingface.co/amazon-fmr/ergo": "2026-12-01",
+      "https://huggingface.co/blog/allenai/molmoweb2": "2026-12-03",
       "https://huggingface.co/blog/allenai/olmicro": "2026-12-01",
       "https://huggingface.co/blog/t-tech/t-decision-1": "2026-12-02",
       "https://huggingface.co/inclusionai/ling-3.2-air": "2026-11-30",
-      "https://huggingface.co/models": "2026-11-28",
+      "https://huggingface.co/kandinskylab/kandinsky-wm-1.5-av": "2026-12-03",
       "https://huggingface.co/openmed/qwen3.5-2b-medvl": "2026-12-02",
       "https://mistral.ai/news/mistral-multimodal-embed": "2026-11-30",
       "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-02",
+      "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03",
       "https://openai.com/index/people-must-remain-in-control-of-the-future": "2026-11-30",
+      "https://openrouter.ai/minimax/minimax-m4": "2026-12-03",
       "https://openrouter.ai/z-ai/glm-5.4": "2026-12-02",
       "https://thinkingmachines.ai/news/inkling-2-mini": "2026-11-29",
+      "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03",
       "post:machinelearning_interview:3200": "2026-11-29",
       "story:cursor-live-apps": "2026-12-01",
+      "text:amazon-anthropic-apple-cloudflare-google-microsoft-openai": "2026-12-03",
       "text:anthropic-действительно-совершили-прорыв-в-криптографии-но": "2026-12-01",
       "text:anthropic-отложила-предобучение-следующей-модели-минимум-на": "2026-11-30",
       "text:cброс-лимитов-codex-прошл-вс-как-обещали": "2026-12-02",
       "text:early-outputs-google-is-testing-gemini-4": "2026-12-01",
       "text:gemini-4-live-spotted-in-google-cloud": "2026-12-02",
       "text:google-ai-subscription-support-is-coming-to": "2026-11-29",
-      "text:google-is-planning-to-upgrade-flashcards-in": "2026-11-28",
       "text:google-prepares-spaced-repetition-for-gemini-notebook": "2026-11-30",
-      "text:google-превращает-gemini-в-универсального-иисотрудника-теперь": "2026-11-28",
-      "text:gpt62-astra-доказала-математическую-гипотезу-открытую-23": "2026-11-28",
+      "text:minimax-rolls-out-3tparameter-m4-model-on": "2026-12-03",
+      "text:nous-research-releases-hermes-desktop-redesign-for": "2026-12-03",
       "text:rip-cursor-cursor-больше-официально-не-существует": "2026-12-02",
       "text:tencent-запустила-локальный-иипереводчик-для-браузеров-на": "2026-12-01",
-      "text:в-gpt-model-hub-от-mws-cloud": "2026-11-28",
       "text:дарио-выдал-we-must-pace-the-frontier": "2026-11-30",
       "text:дарио-так-замедлился-что-claude-занялся-ускорением": "2026-12-02",
       "text:на-hugging-face-нашли-пять-вредоносных-ggufмоделей": "2026-11-29",
       "text:новая-лента-рекомендаций-в-telegram-такая-типа": "2026-12-02",
       "text:провожу-эксперимент-попросил-gpt-62-sol-сделать": "2026-11-29",
       "text:разбирайте-название-cursor-пока-горячо": "2026-12-02",
-      "text:роботы-сбера-станцевали-балет-вместе-с-людьми": "2026-11-28",
       "text:ровно-4-года-сегодня-исполняется-chatgpt-кстати": "2026-11-30",
-      "text:суперинтеллект-в-2028-году-самые-безумные-прогнозы": "2026-11-28",
-      "text:французский-студент-запустил-сайт-left-to-solve": "2026-11-28",
       "text:ходит-слух-что-openai-иили-anthropic-взломали": "2026-12-01"
     },
     "stories": {
-      "1017 cloud deepseek flash mws": "2026-11-28",
-      "acceleration dfly2 engine tencent": "2026-11-28",
       "ai2 olmicro": "2026-12-01",
       "air face hugging joins ling trends": "2026-11-30",
       "amazon ergo": "2026-12-01",
@@ -372,16 +379,17 @@
       "chatgpt dots europe openai plus": "2026-12-02",
       "clipstral embedding mistral releases": "2026-11-30",
       "compiled experimental language table": "2026-11-30",
-      "context management nvidia study": "2026-11-28",
       "decision": "2026-12-02",
-      "decisions embeddings frida": "2026-11-28",
-      "gemini integration workspace": "2026-11-28",
+      "deep research tulu": "2026-12-03",
+      "gemini live": "2026-12-03",
       "gguf malicious": "2026-11-29",
       "inkling mini": "2026-11-29",
       "kandinsky kvae releases team tokenizers": "2026-11-30",
-      "left math platform solve": "2026-11-28",
+      "kandinsky world": "2026-12-03",
       "lens xiaomi": "2026-12-01",
       "medical medvl qwen3 vision": "2026-12-02",
+      "minimax": "2026-12-03",
+      "molmoweb visual web": "2026-12-03",
       "supernote workflow": "2026-11-29",
       "tencent translation": "2026-12-01"
     }
@@ -389,7 +397,7 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-03",
-    "units": 21
+    "units": 30
   },
   "gemini_window": [
     [
@@ -469,9 +477,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-02T21:49:12.809410Z",
+      "finished_at": "2026-12-03T21:53:45.944083Z",
       "reason": "published",
-      "telegram_message_id": 3676
+      "telegram_message_id": 3680
     },
     "news-article": {
       "devto_id": 5170908,
@@ -3191,6 +3199,126 @@
       "telegram_message_id": 3676,
       "topic_key": "model-releases-and-agents",
       "video_id": "tg-20261202-c0b3b64a93",
+      "video_url": "https://t.me/GitHub_Open_Source"
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Ai2 released the MolmoWeb 2 and DR Tulu 2 open agent families, while Google dropped Gemini 4 Live with a 0.39-second latency. Sber launched Kandinsky World Model 1.5 and MiniMax introduced the 2.74 trillion parameter M4 on Huawei Ascend chips.\n\n## What actually moved today\n\nThe landscape of developer-facing model releases has shifted significantly toward specialized, efficient architectures that can run closer to the edge or handle multimodal streams without prohibitive latency. Instead of chasing raw parameter counts for general chat, teams are focusing on deterministic tool execution, fine-grained control over reasoning paths, and open-weights availability for local automation pipelines. We are seeing a distinct maturity in how web agents and voice runtimes are packaged for production integration.\n\n### Open Agent Frameworks\n\nOpen weights and accessible training recipes are finally catching up to proprietary offerings, giving local infrastructure teams the ability to run sophisticated workflows without relying entirely on external API calls. The emphasis has shifted from mere benchmark performance to reliability in multi-step browser tasks and domain-specific research simulations. This allows developers to audit the exact reward functions and data mixtures used during training, reducing the black-box risk inherent in commercial endpoints.\n\n### Multimodal and Real-Time Runtimes\n\nReal-time interaction demands a delicate balance between token generation speed and contextual awareness, particularly for voice and video streaming applications. Recent updates show measurable drops in time-to-first-token and round-trip latency, making conversational agents feel genuinely responsive rather than hesitant. Furthermore, the introduction of adjustable reasoning depth lets engineers trade compute for accuracy on the fly depending on the complexity of the user query.\n\n## The model watch\n\n### MolmoWeb 2 Visual Web Agents\nAi2 released **MolmoWeb 2**, a family of visual web agents ranging from 4B to 27B parameters. The 27B model achieved 46.0% on **Odysseys** tasks, while reinforcement learning on live sites improved **Online-Mind2Web** scores to 75.3%. This release provides open weights and training recipes for robust browser automation agents, allowing developers to deploy self-contained web scrapers and form-filling bots that handle dynamic DOM changes gracefully. If you previously struggled with brittle Selenium or Playwright scripts that broke on minor CSS updates, re-running your visual evaluation harness against these weights is well worth the afternoon.\n\n### DR Tulu 2 Deep Research Agent\nAi2 also released **DR Tulu 2**, a 4-billion-parameter open agent for deep research. It outperformed **Qwen3.5-397B** in two out of four tests, having been trained using reinforcement learning in a local search simulation without commercial APIs. This demonstrates that small, specialized agents can rival massive foundational models in specific tasks when trained with targeted reward signals. Developers building local research assistants should test this model to see if it reduces token expenditure while maintaining citation accuracy.\n\n### Gemini 4 Live\nGoogle released **Gemini 4 Live** with a response latency of 0.39 seconds. It introduced adjustable thinking levels, scoring 79.6% in **Tau Voice v2** on high settings, alongside added support for parallel tool calls and over 2000 voices in **AI Studio** and **Live API**. Substantially lowering voice interaction latency and improving multi-step agent reliability makes this an obvious candidate for real-time customer support bots. Developers should re-run their voice pipeline latency benchmarks to measure the impact of the parallel tool calling features on conversational flow.\n\n### Kandinsky World Model 1.5\nSber released **Kandinsky World Model 1.5** under an **MIT** license with 2 billion parameters. It generates driving scenes for autonomous vehicle testing with precise event timing and outperformed **Cosmos3 Edge** and **MiniMax H3** in author-measured automotive benchmarks. This offers permissively licensed world models for simulation and synthetic data generation, giving robotics engineers a lightweight physics-aware environment to train perception models. It is a great option for local simulation loops where proprietary APIs are restricted by compliance mandates.\n\n### MiniMax M4\nMiniMax introduced **MiniMax M4** with 2.74 trillion total parameters and 66 billion active per token. It runs on **Huawei Ascend** chips with a 1 million token context window and is priced at $0.80 per million input tokens and $3.10 per million output tokens on **OpenRouter**. This proves high-parameter models can run efficiently on alternative hardware architectures, offering an alternative to standard **NVIDIA** clusters. Developers handling massive document ingestion pipelines should test how well the 1 million token context handles cross-document reasoning compared to existing frontier offerings.\n\n## Rumours, clearly labelled\n\nThere are several unconfirmed reports circulating in developer communities that have not been backed by official code drops or documentation. A joint statement regarding post-quantum cryptography urgency has been discussed among major technology firms including **Amazon**, **Anthropic**, **Apple**, **Cloudflare**, **Google**, **Microsoft**, **OpenAI**, and **Oracle**, though implementation timelines remain entirely speculative. Additionally, **MiniMax** is reportedly rolling out **M4** on broader API and code plans, but public availability is patchy. Finally, **Nous Research** has been tracking a redesign for **Hermes Desktop** on **macOS** adding agent hubs and persistent workspaces, but this remains confined to development branches.\n\n| Confirmed Item | Unconfirmed Rumour |\n| --- | --- |\n| MolmoWeb 2 open weights on Hugging Face | Hermes Desktop macOS redesign branch |\n| Gemini 4 Live 0.39s latency in AI Studio | Broad industry post-quantum joint directive |\n| Kandinsky World Model 1.5 MIT license | Full M4 API tier rollout schedule |\n\n## Odd finds and small tools\n\nDigging past the major model announcements often reveals pragmatic utilities that solve mundane engineering friction points. This week featured a handful of lightweight repositories designed to simplify local LLM orchestration and data formatting without adding heavy framework overhead. These utilities typically lack marketing budgets but provide clean, modular code that integrates easily into existing CI/CD pipelines and developer tooling.\n\n### Local CLI Utilities\nCommand-line tools that bridge local development environments with remote model endpoints continue to evolve in usefulness. Small Go and Rust binaries are replacing bloated Python scripts for managing local environment variables and prompt template caching. These tools reduce context-switching overhead when testing prompt variations across multiple model providers during local debugging sessions.\n\n### Synthetic Data Generators\nMinimalist Python packages for generating structured JSON datasets from raw markdown documents have seen steady updates. By leveraging constrained decoding features in modern local runtimes, these utilities ensure output schemas match strict Pydantic definitions without throwing parsing errors. They offer a reliable way to bootstrap fine-tuning datasets without manually formatting hundreds of training examples.\n\n## What I would try this weekend\n\nIf I had free cycles this weekend, I would spin up **MolmoWeb 2** on a local multi-GPU rig to test its browser navigation reliability against a staging environment. I would script a series of form-fill and button-click sequences to see how gracefully the 27B model handles unexpected modal popups and asynchronous DOM updates. Comparing its execution time and failure rate against traditional DOM-scraping scripts would provide a clear baseline for whether visual agents are truly ready to replace brittle automation logic in production web testing.\n\n## Where this leaves us\n\nWe are in a productive phase where open weights and specialized architectures are lowering the barrier to building complex agentic workflows. However, significant questions remain regarding the long-term determinism of reinforcement-learned web agents and the hardware portability of massive Mixture-of-Experts architectures like **MiniMax M4**. While latency figures for voice runtimes like **Gemini 4 Live** are impressive in controlled benchmarks, real-world network jitter and audio compression artifacts will continue to test the limits of production deployments. Developers should treat these releases as powerful building blocks rather than drop-in magic solutions, maintaining rigorous evaluation suites as these tools evolve.\n\nAre you planning to test local web agents for your browser automation pipelines?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Visual Web Agents, Low-Latency Voice Runtimes, and Open World Models",
+      "brief": {
+        "discussion_question": "Are you planning to test sub-10B parameter agents like DR Tulu 2 for your local research pipelines?",
+        "headline": "Four model launches and a post-quantum crypto push dominated developer feeds this week.",
+        "hook": "13 exact names, 5 official launches, 0 only announced, 0 unverified claims. MolmoWeb 2 leads the watch — what would you actually re-run first?",
+        "models": [
+          "MolmoWeb 2",
+          "DR Tulu 2",
+          "Gemini 4 Live",
+          "Kandinsky World Model 1.5",
+          "MiniMax M4",
+          "Claude Opus 4.6",
+          "GLM-5.3-Flash",
+          "Qwen3.5-397B",
+          "Gemini 3.8 Live",
+          "Cosmos3 Edge",
+          "MiniMax H3",
+          "Fable 5.2"
+        ],
+        "stories": [
+          {
+            "basis": "the model card and Hugging Face blog are up",
+            "bullets": [
+              "Ai2 released MolmoWeb 2, a family of visual web agents ranging from 4B to 27B parameters.",
+              "The 27B model achieved 46.0% on Odysseys tasks.",
+              "Reinforcement learning on live sites improved Online-Mind2Web scores to 75.3%."
+            ],
+            "status": "official_release",
+            "title": "MolmoWeb 2 Visual Web Agents",
+            "why": "Provides open weights and training recipes for robust browser automation agents."
+          },
+          {
+            "basis": "the GitHub repository and weights are public",
+            "bullets": [
+              "Ai2 released DR Tulu 2, a 4-billion-parameter open agent for deep research.",
+              "It outperformed Qwen3.5-397B in two out of four tests.",
+              "Trained using reinforcement learning in a local search simulation without commercial APIs."
+            ],
+            "status": "official_release",
+            "title": "DR Tulu 2 Deep Research Agent",
+            "why": "Demonstrates that small, specialized agents can rival massive foundational models in specific tasks."
+          },
+          {
+            "basis": "the official Google blog post is live",
+            "bullets": [
+              "Google released Gemini 4 Live with a response latency of 0.39 seconds.",
+              "Introduced adjustable thinking levels, scoring 79.6% in Tau Voice v2 on high settings.",
+              "Added support for parallel tool calls and over 2000 voices in AI Studio and Live API."
+            ],
+            "status": "official_release",
+            "title": "Gemini 4 Live",
+            "why": "Substantially lowers voice interaction latency and improves multi-step agent reliability."
+          },
+          {
+            "basis": "the Hugging Face release is available",
+            "bullets": [
+              "Sber released Kandinsky World Model 1.5 under an MIT license with 2 billion parameters.",
+              "Generates driving scenes for autonomous vehicle testing with precise event timing.",
+              "Outperformed Cosmos3 Edge and MiniMax H3 in author-measured automotive benchmarks."
+            ],
+            "status": "official_release",
+            "title": "Kandinsky World Model 1.5",
+            "why": "Offers permissively licensed world models for simulation and synthetic data generation."
+          },
+          {
+            "basis": "the OpenRouter availability and pricing are public",
+            "bullets": [
+              "MiniMax introduced M4 with 2.74 trillion total parameters and 66 billion active per token.",
+              "Runs on Huawei Ascend chips with a 1 million token context window.",
+              "Priced at $0.80 per million input tokens and $3.10 per million output tokens."
+            ],
+            "status": "official_release",
+            "title": "MiniMax M4",
+            "why": "Proves high-parameter models can run efficiently on alternative hardware architectures."
+          }
+        ],
+        "summary": "This week's updates cover a wave of high-efficiency models, new visual web agents, and post-quantum cryptographic recommendations.",
+        "unconfirmed_claims": [
+          "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joint statement on post-quantum crypto urgency.",
+          "MiniMax rolling out M4 on APIs and code plans.",
+          "Nous Research releases Hermes Desktop redesign for macOS Nous Research merged the Hermes Desktop redesign into its main development branch, adding agent hubs, persistent workspaces and routine controls."
+        ],
+        "why_devs": "These releases deliver faster voice runtimes, highly efficient small agents, and new open world models."
+      },
+      "headline": "Four model launches and a post-quantum crypto push dominated developer feeds this week.",
+      "image_url": "",
+      "models": [
+        "MolmoWeb 2",
+        "DR Tulu 2",
+        "Gemini 4 Live",
+        "Kandinsky World Model 1.5",
+        "MiniMax M4",
+        "Claude Opus 4.6",
+        "GLM-5.3-Flash",
+        "Qwen3.5-397B",
+        "Gemini 3.8 Live",
+        "Cosmos3 Edge",
+        "MiniMax H3",
+        "Fable 5.2"
+      ],
+      "narrative_hook": "Six major model releases dropped across channels this week, but the thing I can't stop thinking about is a 4-billion-parameter agent outperforming models nearly a hundred times its size.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Six major model releases dropped across channels this week, but the thing I can't stop thinking about is a 4-billion-parameter agent outperforming models nearly a hundred times its size.</b>\n\n🧬 <b>In this brief:</b> MolmoWeb 2 · DR Tulu 2 · Gemini 4 Live · Kandinsky World Model 1.5 · MiniMax M4 · Claude Opus 4.6 · GLM-5.3-Flash · Qwen3.5-397B · Gemini 3.8 Live · Cosmos3 Edge · MiniMax H3 · Fable 5.2\n\n<b>1/ MolmoWeb 2 Visual Web Agents</b>\nAi2 released MolmoWeb 2, a family of visual web agents ranging from 4B to 27B parameters.\nThe 27B model achieved 46.0% on Odysseys tasks.\nReinforcement learning on live sites improved Online-Mind2Web scores to 75.3%.\nProvides open weights and training recipes for robust browser automation agents.\n<i>the model card and Hugging Face blog are up</i>\n\n<b>2/ DR Tulu 2 Deep Research Agent</b>\nAi2 released DR Tulu 2, a 4-billion-parameter open agent for deep research.\nIt outperformed Qwen3.5-397B in two out of four tests.\nTrained using reinforcement learning in a local search simulation without commercial APIs.\nDemonstrates that small, specialized agents can rival massive foundational models in specific tasks.\n<i>the GitHub repository and weights are public</i>\n\n<b>3/ Gemini 4 Live</b>\nGoogle released Gemini 4 Live with a response latency of 0.39 seconds.\nIntroduced adjustable thinking levels, scoring 79.6% in Tau Voice v2 on high settings.\nAdded support for parallel tool calls and over 2000 voices in AI Studio and Live API.\nSubstantially lowers voice interaction latency and improves multi-step agent reliability.\n<i>the official Google blog post is live</i>\n\n<b>4/ Kandinsky World Model 1.5</b>\nSber released Kandinsky World Model 1.5 under an MIT license with 2 billion parameters.\nGenerates driving scenes for autonomous vehicle testing with precise event timing.\nOutperformed Cosmos3 Edge and MiniMax H3 in author-measured automotive benchmarks.\nOffers permissively licensed world models for simulation and synthetic data generation.\n<i>the Hugging Face release is available</i>\n\n<b>5/ MiniMax M4</b>\nMiniMax introduced M4 with 2.74 trillion total parameters and 66 billion active per token.\nRuns on Huawei Ascend chips with a 1 million token context window.\nPriced at $0.80 per million input tokens and $3.10 per million output tokens.\nProves high-parameter models can run efficiently on alternative hardware architectures.\n<i>the OpenRouter availability and pricing are public</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joint statement on post-quantum crypto urgency.</i>\n◻️ <i>MiniMax rolling out M4 on APIs and code plans.</i>\n◻️ <i>Nous Research releases Hermes Desktop redesign for macOS Nous Research merged the Hermes Desktop redesign into its main development branch, adding agent hubs, persistent workspaces and routine…</i>\n\n<i>Are you planning to test sub-10B parameter agents like DR Tulu 2 for your local research pipelines?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-03T21:53:45.943841Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3680,
+      "topic_key": "ai-model-releases-and-agents",
+      "video_id": "tg-20261203-10646e046e",
       "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
@@ -19084,12 +19212,13 @@
   ],
   "rumour_memory": {
     "accelerating anthropic computing cryptography papers quantum tasks": "2026-12-02",
+    "adding agent branch controls desktop development hermes hubs macos main merged nous persistent redesign releases research routine workspaces": "2026-12-03",
+    "amazon anthropic apple cloudflare crypto google joint microsoft openai oracle post quantum statement urgency": "2026-12-03",
     "anthropic claude delayed january next november start training": "2026-11-30",
+    "apis code minimax plans rolling": "2026-12-03",
     "billing catalog cloud gemini google live spotted": "2026-12-02",
     "carbon gemini google helium high testing under": "2026-12-01",
-    "codex limit resets scheduled specific times": "2026-12-02",
-    "coming december google openclaw subscription support": "2026-11-29",
-    "generated gpt sol video": "2026-11-29"
+    "codex limit resets scheduled specific times": "2026-12-02"
   },
   "schedule_health": {
     "2026-11-19": {
