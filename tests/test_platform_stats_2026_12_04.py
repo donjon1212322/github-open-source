@@ -6,7 +6,7 @@ Both are *measurements*: publishing behaviour must not change.
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 
 import pytest
 
@@ -78,17 +78,44 @@ def published_record(url: str, status: str = "published") -> dict:
     return {"crossposts": {"bluesky": {"status": status, "url": url}}}
 
 
-def test_devto_counts_views_reactions_and_comments():
+NOW = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
+
+
+def article(days_ago: int = 1, views=120, reactions=7, comments=2) -> dict:
+    stamp = (NOW - timedelta(days=days_ago)).date().isoformat()
+    return {"published_at": f"{stamp}T10:00:00Z", "page_views_count": views,
+            "public_reactions_count": reactions, "comments_count": comments}
+
+
+def test_devto_counts_views_reactions_and_comments_in_the_window():
     stats = platform_stats.devto_stats(FakeDevTo([
-        {"page_views_count": 120, "public_reactions_count": 7, "comments_count": 2},
-        {"page_views_count": 30, "public_reactions_count": 1, "comments_count": 0},
-    ]))
+        article(1, 120, 7, 2),
+        article(3, 30, 1, 0),
+    ]), now=NOW)
     assert stats["ok"] is True
     assert stats["articles"] == 2
     assert stats["views"] == 150
+    assert stats["views_per_article"] == 75.0
     assert stats["views_available"] is True
     assert stats["reactions"] == 8
     assert stats["comments"] == 2
+
+
+def test_devto_describes_a_month_not_a_two_year_archive():
+    """Owner 04.12: whether the surface brings traffic *now* is the question.
+
+    The account holds hundreds of articles. A lifetime total says nothing
+    about this month, so the stats describe a 30-day window.
+    """
+    stats = platform_stats.devto_stats(FakeDevTo([
+        article(2, 100, 5, 1),
+        article(40, 900, 40, 9),   # outside the window: ignored on purpose
+        article(400, 5000, 90, 30),
+    ]), now=NOW)
+    assert stats["articles"] == 1
+    assert stats["views"] == 100
+    assert stats["reactions"] == 5
+    assert stats["window_days"] == 30
 
 
 def test_devto_reads_every_page_not_just_the_first_hundred():
@@ -97,26 +124,40 @@ def test_devto_reads_every_page_not_just_the_first_hundred():
     The counts must cover the whole archive, otherwise every total silently
     undercounts as the channel grows.
     """
-    client = FakeDevTo([{"page_views_count": 1, "public_reactions_count": 0,
-                         "comments_count": 0} for _ in range(250)])
-    stats = platform_stats.devto_stats(client, per_page=100)
+    client = FakeDevTo([article(1) for _ in range(250)])
+    stats = platform_stats.devto_stats(client, per_page=100, now=NOW)
     assert stats["articles"] == 250
-    assert stats["views"] == 250
+    assert stats["views"] == 250 * 120
+    # 250 rows = two full pages and a partial one, so the archive is read out
     assert client.pages == [1, 2, 3]
+    assert stats["complete"] is True
 
 
 def test_devto_stops_paging_at_the_cap():
-    client = FakeDevTo([{"page_views_count": 1} for _ in range(1000)])
-    stats = platform_stats.devto_stats(client, per_page=100, pages=2)
+    client = FakeDevTo([article(1) for _ in range(1000)])
+    stats = platform_stats.devto_stats(client, per_page=100, pages=2, now=NOW)
     assert stats["articles"] == 200
     assert client.pages == [1, 2]
+    # The cap ran out first: the report must call these numbers a floor.
+    assert stats["complete"] is False
+
+
+def test_devto_stops_paging_once_a_page_reaches_past_the_window():
+    """Newest first: no need to walk 500 articles to describe a month."""
+    client = FakeDevTo([article(1) for _ in range(100)]
+                       + [article(45) for _ in range(100)])
+    stats = platform_stats.devto_stats(client, per_page=100, now=NOW)
+    assert client.pages == [1, 2]
+    assert stats["articles"] == 100
+    assert stats["complete"] is True
 
 
 def test_devto_without_page_views_says_so_instead_of_zero():
     """Owner 04.12: an unexposed counter is not zero views."""
     stats = platform_stats.devto_stats(FakeDevTo([
-        {"public_reactions_count": 3, "comments_count": 1},
-    ]))
+        {"published_at": NOW.date().isoformat() + "T09:00:00Z",
+         "public_reactions_count": 3, "comments_count": 1},
+    ]), now=NOW)
     assert stats["ok"] is True
     assert stats["views"] == 0
     assert stats["views_available"] is False
@@ -190,7 +231,7 @@ def test_report_shows_week_over_week_delta():
                      "replies": 1, "followers": 44}},
     ]})
     text = "\n".join(platform_stats.report_lines(store, now=now))
-    assert "dev.to" in text and "32" in text
+    assert "dev.to (30d)" in text and "32" in text
     assert "views not exposed" in text
     assert "reactions +6" in text
     assert "followers +4" in text
@@ -226,6 +267,23 @@ def test_the_week_delta_uses_the_older_sample_not_yesterdays():
     text = "\n".join(platform_stats.report_lines(store, now=now))
     assert "reactions -33" in text  # 17 now vs 50 a week ago
     assert "followers +34" in text
+
+
+def test_a_half_read_month_is_labelled_as_a_floor():
+    """Owner 04.12: the page cap stopped the read, so the totals are a floor."""
+    now = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
+    base = {"ok": True, "window_days": 30, "articles": 55, "views": 2400,
+            "views_per_article": 43.6, "views_available": True,
+            "reactions": 12, "comments": 1}
+
+    def line(complete: bool) -> str:
+        store = FakeStore({"external_stats": [
+            {"date": "2026-12-04", "devto": {**base, "complete": complete},
+             "bluesky": {"ok": False, "reason": "not_configured"}}]})
+        return "\n".join(platform_stats.report_lines(store, now=now))
+
+    assert "lower bound: page cap reached" in line(False)
+    assert "lower bound" not in line(True)
 
 
 def test_a_single_recent_sample_gives_no_week_delta():

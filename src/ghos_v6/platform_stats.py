@@ -18,7 +18,7 @@ into the caller - a platform that is down or not configured simply reports
 """
 from __future__ import annotations
 
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
 from .http import sanitize
@@ -37,41 +37,74 @@ def _unavailable(reason: str) -> dict[str, Any]:
             "reactions": 0, "comments": 0}
 
 
-#: dev.to serves at most 100 articles per page; the first live run came back
-#: with exactly 100 rows, which is a page limit, not a total. Five pages is
-#: far more than the channel has ever published and still bounded.
-MAX_PAGES = 5
+#: dev.to serves at most 100 articles per page and the account is now past
+#: 500 articles, so "read everything" is both slow and useless: the owner's
+#: question is whether the surface *brings traffic today*, and a two-year-old
+#: article answers a question nobody asked. The stats therefore describe a
+#: window, and the page cap only bounds how much we read to find it.
+MAX_PAGES = 10
+#: Long enough to smooth a quiet week, short enough to react to a change.
+WINDOW_DAYS = 30
 
 
-def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES) -> dict[str, Any]:
-    """Read dev.to article counters. Never raises."""
+def _article_date(article: dict[str, Any]) -> date | None:
+    raw = str(article.get("published_at") or article.get("created_at") or "")
+    try:
+        return date.fromisoformat(raw[:10])
+    except ValueError:
+        return None
+
+
+def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES,
+                window_days: int = WINDOW_DAYS,
+                now: datetime | None = None) -> dict[str, Any]:
+    """Read dev.to counters for the last ``window_days``. Never raises.
+
+    The API returns newest first, so paging stops as soon as a page reaches
+    older articles - no need to walk the whole archive to describe a month.
+    """
     if not getattr(client, "configured", False):
         return _unavailable("not_configured")
-    articles: list[dict[str, Any]] = []
+    cutoff = (now or datetime.now(timezone.utc)).date() - timedelta(days=window_days)
+    rows: list[dict[str, Any]] = []
+    complete = False
     try:
         for page in range(1, max(1, pages) + 1):
             chunk = client.published_articles(per_page=per_page, page=page)
-            articles.extend(chunk)
+            rows.extend(chunk)
             if len(chunk) < per_page:
+                complete = True
+                break
+            dates = [d for d in (_article_date(item) for item in chunk) if d]
+            if len(dates) == len(chunk) and min(dates) < cutoff:
+                complete = True
                 break
     except Exception as exc:  # noqa: BLE001 - a report must survive a platform
         return _unavailable(f"error: {sanitize(str(exc))[:120]}")
+    window = [item for item in rows
+              if (d := _article_date(item)) is not None and d >= cutoff]
     views = reactions = comments = 0
     with_views = 0
-    for article in articles:
+    for article in window:
         reactions += int(article.get("public_reactions_count") or 0)
         comments += int(article.get("comments_count") or 0)
         page_views = article.get("page_views_count")
         if isinstance(page_views, int):
             views += page_views
             with_views += 1
+    per_article = round(views / len(window), 1) if with_views and window else 0.0
     return {
         "ok": True,
-        "articles": len(articles),
+        "window_days": window_days,
+        "articles": len(window),
         "views": views,
+        "views_per_article": per_article,
         "views_available": bool(with_views),
         "reactions": reactions,
         "comments": comments,
+        # False means the page cap ran out before the archive did: the window
+        # numbers are then a floor, not the whole month.
+        "complete": complete,
     }
 
 
@@ -172,8 +205,13 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
     bluesky = sample.get("bluesky") or {}
     lines = ["", "<b>Outside Telegram (7d)</b>"]
     if devto.get("ok"):
-        views = (f"{devto.get('views')} views"
-                 if devto.get("views_available") else "views not exposed by the API")
+        days = int(devto.get("window_days") or WINDOW_DAYS)
+        if devto.get("views_available"):
+            views = (f"{devto.get('views')} views "
+                     f"({devto.get('views_per_article')} per article)")
+        else:
+            views = "views not exposed by the API"
+        floor = "" if devto.get("complete") else " (lower bound: page cap reached)"
         delta = ""
         if previous and (previous.get("devto") or {}).get("ok"):
             old = previous["devto"]
@@ -182,9 +220,9 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
                 if change:
                     delta += f", {label} {change:+d}"
         lines.append(
-            f"dev.to: <b>{devto.get('articles')}</b> articles, "
+            f"dev.to ({days}d): <b>{devto.get('articles')}</b> articles, "
             f"{views}, {devto.get('reactions')} reactions, "
-            f"{devto.get('comments')} comments{delta}"
+            f"{devto.get('comments')} comments{floor}{delta}"
         )
     else:
         lines.append(f"dev.to: unavailable ({devto.get('reason', 'unknown')})")
