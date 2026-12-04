@@ -48,6 +48,12 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
      "        tag = tag",
      "a post says cpp and c_plus_plus in one tag line again (03.12)"),
+    # Owner 04.12: searchable first line.
+    ("src/ghos_v6/Gemini.py", "    tail = _strip_lead_in(text)", "    tail = text",
+     "a launch announcement is left to open the first line (04.12)"),
+    ("src/ghos_v6/Gemini.py", '    if any(low.startswith(opener) for opener in _BANNED_OPENINGS):\n        return False',
+     '    if False:\n        return False',
+     "\"Meet X\" counts as searchable again (04.12)"),
     # Owner 04.12: the repository name on the first line, a brief without a picture.
     ("src/ghos_v6/formatter.py",
      '        lines: list[str] = [f"{_emoji(project)} <b>{name}</b>"]',

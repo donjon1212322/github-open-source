@@ -441,9 +441,16 @@ Safety:
 - Otherwise safety="ok".
 
 Output constraints:
-- hook: one benefit-led sentence, <=120 chars. Rewrite; do not copy the
-  repository description verbatim. Name something concrete (a number, a
-  platform, a file, a cost) so it could only be about this project.
+- hook: one benefit-led sentence, <=120 chars, and its FIRST words must be
+  the phrase a developer would type into search - this line is the only text
+  the Telegram search index sees before the reader decides. Approved openings:
+  "Open-source alternative to <product>", "Self-hosted <what> for <who>",
+  "<Language> <CLI|library|server|app|extension> that <verb>",
+  "Open-source <what> for <task>". Banned openings: "Meet", "Introducing",
+  "This is", "A tool that", the project name, or a scene ("You are
+  debugging..."). Rewrite; do not copy the repository description verbatim.
+  Name something concrete (a number, a platform, a file, a cost) so it could
+  only be about this project.
   No hype words such as "insane", "revolutionary" or "game-changing"
   unless quantified by the source.
 - card_hook: the headline printed on the 1200x630 cover card. Maximum
@@ -790,6 +797,517 @@ Worth a serious look if the problem matches your stack. Read the repository docu
     return normalize_project_content(result, candidate, llm_used=False)
 
 
+# --- searchable first line (owner 04.12) -----------------------------------
+#
+# The report on channel statistics found the one untapped source that is not
+# an exchange: Telegram search. 42 % of subscribers come from search, and the
+# first bold line of the post is the only text the search index sees before a
+# reader decides. A line that opens with "Meet X" or with a scene ("You are
+# debugging an API at 2 a.m.") is invisible to a query like "self-hosted Notion
+# alternative" - the words people actually type are missing from it.
+#
+# So the first line must open with the phrase a developer would search for.
+# The model is asked to do this directly; this guard is the deterministic
+# backstop, because a prompt instruction is not a contract.
+
+_SEARCH_OPENERS = (
+    "open-source",
+    "open source",
+    "self-hosted",
+    "self hosted",
+    "selfhosted",
+    "alternative to",
+    "drop-in",
+    "local-first",
+    "offline-first",
+    "free ",
+)
+
+# Words that already read like a search query when they open the line.
+_KIND_WORDS = {
+    "cli",
+    "command-line",
+    "library",
+    "sdk",
+    "framework",
+    "server",
+    "editor",
+    "browser",
+    "app",
+    "plugin",
+    "extension",
+    "compiler",
+    "terminal",
+    "database",
+    "api",
+    "agent",
+    "recorder",
+    "engine",
+    "toolkit",
+    "runtime",
+    "proxy",
+    "client",
+    "generator",
+    "parser",
+    "linter",
+    "formatter",
+    "debugger",
+    "monitor",
+    "scraper",
+    "bot",
+    "alternative",
+}
+
+_LANGUAGE_HINTS = {
+    "python",
+    "rust",
+    "go",
+    "golang",
+    "javascript",
+    "typescript",
+    "java",
+    "kotlin",
+    "swift",
+    "c++",
+    "c#",
+    "ruby",
+    "php",
+    "elixir",
+    "zig",
+    "haskell",
+    "lua",
+    "dart",
+    "scala",
+    "perl",
+    "clojure",
+    "ocaml",
+    "julia",
+    "r",
+}
+
+_CATEGORY_NOUNS = {
+    "cli": "CLI",
+    "desktop": "desktop app",
+    "data": "data tool",
+    "database": "database tool",
+    "security": "security tool",
+    "productivity": "productivity tool",
+    "web": "web app",
+    "developer-tools": "dev tool",
+    "developer_tools": "dev tool",
+    "devtools": "dev tool",
+    "dev tool": "dev tool",
+    "games": "game",
+    "game": "game",
+    "ai": "AI tool",
+    "ai-ml": "AI tool",
+    "machine-learning": "AI tool",
+    "devops": "DevOps tool",
+}
+
+_ALTERNATIVE_RE = re.compile(
+    r"(?:(open[- ]source|self[- ]hosted|drop[- ]in)\s+)?alternative(?:s)?\s+to\s+"
+    r"([A-Za-z0-9][\w .+#'-]{0,38})",
+    re.I,
+)
+_REPLACEMENT_RE = re.compile(
+    r"(?:(open[- ]source|self[- ]hosted|drop[- ]in)\s+)?replacements?\s+for\s+"
+    r"([A-Za-z0-9][\w .+#'-]{0,38})",
+    re.I,
+)
+
+
+def _first_words(text: str, count: int = 4) -> list[str]:
+    words = re.split(r"[\s,;:]+", str(text or "").strip().lower())
+    return [word.strip("\"'()[]<>.!?") for word in words[:count] if word.strip("\"'()[]<>.!?")]
+
+
+_BANNED_OPENINGS = (
+    "meet ",
+    "meet,",
+    "introducing ",
+    "presenting ",
+    "this is ",
+    "say hello to",
+    "you are ",
+    "you're ",
+    "we built ",
+    "i built ",
+    "a tool that",
+    "an app that",
+    "imagine ",
+)
+
+
+def hook_opens_searchable(hook: str) -> bool:
+    """Does the line already begin with words a developer would type?
+
+    "Meet clipy, a recorder" contains a category noun, but it is buried in a
+    launch announcement, so it does not count: a lead-in is checked first.
+    """
+    low = str(hook or "").strip().lower()
+    if not low:
+        return False
+    if any(low.startswith(opener) for opener in _BANNED_OPENINGS):
+        return False
+    if any(low.startswith(opener) for opener in _SEARCH_OPENERS):
+        return True
+    words = _first_words(low, 3)
+    return any(word in _KIND_WORDS or word in _LANGUAGE_HINTS for word in words)
+
+
+def _comparable_product(candidate: dict[str, Any]) -> tuple[str, bool]:
+    """(name of the product this one replaces, is it self-hosted?)."""
+    haystacks = [
+        str(candidate.get("description") or ""),
+        str(candidate.get("readme_summary") or ""),
+        str(candidate.get("readme") or candidate.get("readme_excerpt") or "")[:800],
+    ]
+    for text in haystacks:
+        for pattern in (_ALTERNATIVE_RE, _REPLACEMENT_RE):
+            match = pattern.search(text)
+            if not match:
+                continue
+            name = " ".join(str(match.group(2) or "").split()).strip(" .,;:")
+            # Trim a trailing clause the regex may have swallowed.
+            name = re.split(r"\s+(?:that|which|for|with|but|and|because)\s+", name, maxsplit=1)[0]
+            name = name.strip(" .,;:")
+            if 1 <= len(name) <= 40:
+                marker = str(match.group(1) or "").lower()
+                self_hosted = "self" in marker or "self-hosted" in str(text).lower()[:400]
+                return name, self_hosted
+    return "", False
+
+
+# The last word of a GitHub topic is usually the product category, and that
+# word is what a developer types into search: "download-manager" -> "download
+# manager", "virtual-machine" -> "virtual machine".
+_KIND_TOPIC_WORDS = {
+    "downloader",
+    "manager",
+    "viewer",
+    "editor",
+    "browser",
+    "server",
+    "client",
+    "framework",
+    "library",
+    "cli",
+    "sdk",
+    "engine",
+    "generator",
+    "monitor",
+    "proxy",
+    "scraper",
+    "parser",
+    "linter",
+    "formatter",
+    "compiler",
+    "runtime",
+    "emulator",
+    "machine",
+    "database",
+    "api",
+    "gateway",
+    "agent",
+    "skill",
+    "skills",
+    "bot",
+    "plugin",
+    "extension",
+    "theme",
+    "debugger",
+    "profiler",
+    "converter",
+    "convertor",
+    "terminal",
+    "shell",
+    "installer",
+    "backup",
+    "scheduler",
+    "orchestrator",
+    "visualizer",
+    "tracker",
+    "wiki",
+    "cms",
+    "blog",
+    "generator",
+    "recorder",
+    "player",
+    "scanner",
+    "checker",
+    "cleaner",
+    "builder",
+    "wrapper",
+    "bridge",
+    "layer",
+    "toolkit",
+    "dashboard",
+    "notes",
+    "notebook",
+    "keyboard",
+    "sync",
+    "search",
+    "automation",
+}
+
+
+def _kind_from_topics(candidate: dict[str, Any], hook: str = "") -> str:
+    hook_words = set(re.findall(r"[a-z0-9+#]+", str(hook or "").lower()))
+    phrase_best = ""
+    for topic in candidate.get("topics") or []:
+        phrase = " ".join(str(topic).replace("_", "-").split("-")).strip().lower()
+        if not phrase:
+            continue
+        words = phrase.split()
+        if words[-1] not in _KIND_TOPIC_WORDS:
+            continue
+        if len(words) > 3:
+            words = words[-2:]
+        candidate_phrase = " ".join(words)
+        if len(candidate_phrase) > 30:
+            continue
+        # A kind the line already says in full would only repeat itself.
+        if hook_words and all(word in hook_words for word in candidate_phrase.split()):
+            continue
+        if not phrase_best or len(candidate_phrase.split()) < len(phrase_best.split()):
+            phrase_best = candidate_phrase
+    return _fix_acronyms(phrase_best)
+
+
+_KIND_ACRONYMS = {
+    "mcp": "MCP",
+    "cli": "CLI",
+    "sdk": "SDK",
+    "api": "API",
+    "ai": "AI",
+    "llm": "LLM",
+    "sql": "SQL",
+    "ui": "UI",
+    "gpu": "GPU",
+    "cpu": "CPU",
+    "db": "DB",
+    "pdf": "PDF",
+    "http": "HTTP",
+    "tui": "TUI",
+}
+
+
+def _fix_acronyms(phrase: str) -> str:
+    """"mcp server" reads as a typo; "MCP server" reads as a search query."""
+    return " ".join(_KIND_ACRONYMS.get(word, word) for word in str(phrase or "").split())
+
+
+def _kind_noun(candidate: dict[str, Any], category: str = "", hook: str = "") -> str:
+    """The most specific category noun we can honestly support.
+
+    GitHub topics are the most specific signal ("download-manager" beats the
+    generic "dev tool"), the model's category is the fallback, and "tool" is
+    the last resort rather than a comfortable default.
+    """
+    from_topics = _kind_from_topics(candidate, hook)
+    if from_topics:
+        return from_topics
+    for value in (category, candidate.get("category")):
+        key = str(value or "").strip().lower()
+        if key in _CATEGORY_NOUNS:
+            return _CATEGORY_NOUNS[key]
+    return "tool"
+
+
+_ARTICLE_RE = re.compile(r"^(?:a|an|the)\s+(.{3,70})$", re.I)
+_STOP_KIND_FIRST = {
+    "way",
+    "lot",
+    "set",
+    "bunch",
+    "new",
+    "simple",
+    "small",
+    "tiny",
+    "fast",
+    "single",
+    "modern",
+    "little",
+    "minimal",
+    "complete",
+    "full",
+    "better",
+    "different",
+    "free",
+}
+
+
+def _specific_kind(tail: str) -> tuple[str, str]:
+    """"a screen recorder for AI agents" -> ("screen recorder", "for AI agents").
+
+    When the model writes the product's own name for its category, that noun is
+    exactly the search query, so it is promoted into the search head instead of
+    leaving a generic "tool" there.
+    """
+    match = _ARTICLE_RE.match(str(tail or "").strip())
+    if not match:
+        return "", tail
+    words = match.group(1).split()
+    cut = -1
+    for index, word in enumerate(words[:4]):
+        if word.lower().strip(",.") in _RELATIVE_OPENERS:
+            cut = index
+            break
+    if cut < 1:
+        return "", tail
+    noun = words[:cut]
+    # "a tiny game engine that ..." - the adjective is noise, the noun is the
+    # search query.
+    while noun and noun[0].lower().strip(",.") in _STOP_KIND_FIRST:
+        noun = noun[1:]
+    if not noun or len(noun) > 3:
+        return "", tail
+    return " ".join(noun), " ".join(words[cut:])
+
+
+def _search_head(
+    candidate: dict[str, Any], category: str = "", kind_override: str = ""
+) -> str:
+    product, self_hosted = _comparable_product(candidate)
+    if product:
+        prefix = "Self-hosted alternative to" if self_hosted else "Open-source alternative to"
+        return f"{prefix} {product}"
+    language = str(candidate.get("language") or "").strip()
+    kind = kind_override or _kind_noun(candidate, category)
+    return f"Open-source {language} {kind}" if language else f"Open-source {kind}"
+
+
+_CONTINUATION_WORDS = {"a", "an", "the", "that", "which", "who", "for", "with", "without", "it"}
+
+
+def _lower_first(text: str) -> str:
+    """Lower the first word only when it continues the head sentence.
+
+    "a screen recorder for AI agents" must lose its capital to read as one
+    sentence, but "Obsidian Prism replaces ..." must keep it: the first word is
+    a product name, and lowercasing it produces "obsidian Prism".
+    """
+    if not text:
+        return text
+    first = text.split(" ", 1)[0]
+    if first.lower().strip(",.") in _CONTINUATION_WORDS:
+        return text[0].lower() + text[1:]
+    return text
+
+
+_RELATIVE_OPENERS = {
+    "that",
+    "which",
+    "who",
+    "with",
+    "for",
+    "without",
+    "built",
+    "written",
+    "running",
+    "powered",
+    "using",
+}
+
+_LEAD_IN_RE = re.compile(
+    r"^(?:meet|introducing|presenting|this is|say hello to)\s+[^,:]{1,60}[:,]\s*", re.I
+)
+# "Introducing proxy that hides your IP" - no comma, the clause starts right
+# after the name.
+_LEAD_IN_CLAUSE_RE = re.compile(
+    r"^(?:meet|introducing|presenting|this is|say hello to)\s+[^,:]{1,40}?\s+"
+    r"(?=(?:that|which|who|with|for|to|without)\b)",
+    re.I,
+)
+
+
+def _strip_lead_in(text: str) -> str:
+    """"Meet clipy, a screen recorder" -> "a screen recorder".
+
+    A launch-announcement opening is the least searchable form there is, and it
+    is the model's favourite first move, so it is removed before the search
+    head goes in front.
+    """
+    original = str(text or "")
+    stripped = _LEAD_IN_RE.sub("", original, count=1).strip()
+    if stripped == original.strip():
+        stripped = _LEAD_IN_CLAUSE_RE.sub("", original, count=1).strip()
+    return stripped or original
+
+
+def _strip_repeated_noun(tail: str, head: str) -> str:
+    """Drop the noun the head already carries, keep the qualifier.
+
+    "Open-source Zig game engine" + "a tiny game engine that fits in your
+    pocket" must not become "... game engine — a tiny game engine that fits in
+    your pocket"; what is left is the part that says something new.
+    """
+    words = str(tail or "").split()
+    if not words:
+        return ""
+    head_words = {word.lower().strip(",.") for word in str(head or "").split()}
+    head_words -= {"open-source", "self-hosted", "alternative", "to", "a", "an", "the"}
+    first = [word.lower().strip(",.") for word in words[:7]]
+    overlap = [index for index, word in enumerate(first) if word in head_words]
+    if not overlap:
+        return tail
+    start = overlap[-1]
+    for index in range(start + 1, min(start + 5, len(words))):
+        if words[index].lower().strip(",.") in _RELATIVE_OPENERS:
+            return " ".join(words[index:])
+    # No clause continues the head, so the repetition is worth keeping: the
+    # tail still carries the benefit, which is the reason to read the line.
+    return tail
+
+def ensure_searchable_hook(
+    hook: str, candidate: dict[str, Any], *, category: str = "", limit: int = 150
+) -> str:
+    """Rewrite the first line so it opens with the words people search for.
+
+    Nothing else about the line changes: the voice, the concrete detail and the
+    benefit stay where they were. Only the opening is replaced, and only when
+    the opening does not already carry a searchable phrase.
+    """
+    text = " ".join(str(hook or "").split()).strip()
+    if not text:
+        return text
+
+    product, self_hosted = _comparable_product(candidate)
+    already_names_product = bool(product) and product.lower() in text.lower()
+    if hook_opens_searchable(text) and (not product or already_names_product):
+        return text
+
+    tail = _strip_lead_in(text)
+    if product and not already_names_product:
+        prefix = "Self-hosted alternative to" if self_hosted else "Open-source alternative to"
+        head = f"{prefix} {product}"
+    else:
+        kind = _kind_noun(candidate, category, text)
+        if kind in {"tool", "dev tool"}:
+            specific, rest = _specific_kind(tail)
+            if specific:
+                kind = specific
+                tail = rest
+        head = _search_head(candidate, category, kind_override=kind)
+
+    tail = _strip_repeated_noun(tail, head)
+    available = limit - len(head) - 3
+    if not tail or available <= 20:
+        body = _short_phrase(head, limit)
+    elif tail.lower().startswith(head.lower()):
+        body = _short_phrase(tail, limit)
+    elif tail.split(" ", 1)[0].lower() in _RELATIVE_OPENERS:
+        # The tail is a clause that continues the head ("... game engine
+        # that fits in your pocket"), so it joins without a dash.
+        body = _short_phrase(f"{head} {_lower_first(tail)}", limit)
+    else:
+        body = _short_phrase(f"{head} — {_lower_first(tail)}", limit)
+    if body and not body.endswith((".", "!", "?")) and text.endswith((".", "!", "?")):
+        body += text[-1]
+    return body
+
+
 def normalize_project_content(
     raw: dict[str, Any],
     candidate: dict[str, Any],
@@ -807,7 +1325,11 @@ def normalize_project_content(
     if safety not in {"ok", "dual_use", "reject"}:
         safety = "reject"
     result = {
-        "hook": _clip_sentence(raw.get("hook") or candidate.get("description"), 140),
+        "hook": ensure_searchable_hook(
+            _clip_sentence(raw.get("hook") or candidate.get("description"), 140),
+            candidate,
+            category=str(raw.get("category") or ""),
+        ),
         "card_hook": _short_phrase(raw.get("card_hook") or raw.get("hook"), 70)
         or _short_phrase(candidate.get("description"), 70),
         "card_subline": _short_phrase(raw.get("card_subline") or raw.get("summary"), 140)
