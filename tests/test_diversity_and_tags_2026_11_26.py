@@ -53,8 +53,13 @@ def test_three_posts_of_one_family_are_the_weekly_limit():
     assert rank.WEEK_FAMILY_LIMIT == 3
 
 
-def test_a_project_without_topics_still_gets_four_tags():
-    """seedds/nxnative and friends: no GitHub topics, three tags in the post."""
+def test_a_project_without_topics_still_gets_a_full_tag_line():
+    """seedds/nxnative and friends: no GitHub topics, three tags in the post.
+
+    Owner 04.12: the line is filled from the measured vocabulary first, and a
+    word the project uses in prose is the last resort - never an invented
+    compound like "#emulation_layer".
+    """
     tags = _hashtags({
         "name": "nxnative",
         "description": "Switch games running natively on iPhone, no emulation layer",
@@ -62,8 +67,9 @@ def test_a_project_without_topics_still_gets_four_tags():
         "category": "DevTools",
         "topics": [],
     })
-    assert len(tags.split()) == 4, tags
-    assert "#emulator" in tags
+    assert len(tags.split()) >= 3, tags
+    assert "#gamedev" in tags, tags
+    assert "_" not in tags
 
 
 def test_topics_stay_the_first_source_of_tags():
@@ -121,8 +127,8 @@ def test_a_console_game_port_is_not_tagged_as_another_developer_tool():
         "description": "Run an Xbox Series title natively on Windows with 11 fps "
                        "using an experimental Rust compatibility layer.",
         "language": "Rust", "category": "DevTools", "topics": []})
-    assert "#games" in tags and "#devtools" not in tags, tags
-    assert len(tags.split()) == 4
+    assert "#gamedev" in tags and "#devtools" not in tags, tags
+    assert 3 <= len(tags.split()) <= 5, tags
 
 
 def test_a_video_client_keeps_its_own_field_instead_of_devtools():
@@ -208,12 +214,15 @@ def test_a_tag_line_never_repeats_itself():
                      "category": "Desktop",
                      "topics": ["cpp", "c-plus-plus", "image", "viewer"]})
     assert cpp.count("#cpp") == 1 and "#c_plus_plus" not in cpp, cpp
-    assert len(cpp.split()) == 4
+    assert "#c" not in cpp.split(), cpp
+    assert len(cpp.split()) == 5, cpp
 
     go = _hashtags({"name": "Reims-Go", "language": "Go",
                     "description": "A small Go service for reims",
                     "category": "DevTools", "topics": ["golang", "go"]})
-    assert "#golang" not in go, go
+    # 04.12: #golang is the spelling people search (156k repos vs 106k for
+    # #go), so it is the canonical tag - printed exactly once.
+    assert go.count("#golang") == 1 and "#go" not in go.split(), go
 
     devtools = _hashtags({"name": "obsidian-prism", "language": "JavaScript",
                           "description": "A theme for Obsidian",

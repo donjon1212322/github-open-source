@@ -48,6 +48,11 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
      "        tag = tag",
      "a post says cpp and c_plus_plus in one tag line again (03.12)"),
+    # Owner 04.12: hashtags people actually write.
+    ("src/ghos_v6/formatter.py", '    if "_" in tag:\n        return ""',
+     '    if False:\n        return ""', "machine compounds are printed as tags again (04.12)"),
+    ("src/ghos_v6/formatter.py", "        elif tag in haystack:",
+     "        elif True:", "a bare repo label fills a tag slot again (04.12)"),
     # Owner 04.12: two posts a day, cap on crossposts, channel bio.
     ("src/ghos_v6/watchdog.py", 'if entry[0] != "publish:us_midday" or _midday_post_enabled()',
      'if True', "the watchdog hunts a chair that was switched off (04.12)"),

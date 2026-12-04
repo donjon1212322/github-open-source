@@ -125,16 +125,15 @@ _BLOCKED_HASHTAG_TERMS = ("antidetect", "anti_detect", "undetected", "stealth", 
 
 #: Owner 03.12: the live channel showed "#opensource #cpp #desktop #c_plus_plus",
 #: "#opensource #go #devtools #golang", "#opensource #javascript #devtools
-#: #developer_tools" - four tags of which two said the same thing, so the line
-#: looked machine-made. A topic and a language are spelled differently on
-#: GitHub; the post should not repeat itself.
+#: #developer_tools" - four tags of which two said the same thing.
 _TAG_SYNONYMS = {
     "c_plus_plus": "cpp",
     "cplusplus": "cpp",
     "c_pp": "cpp",
     "c_sharp": "csharp",
-    "golang": "go",
-    "go_lang": "go",
+    "golang": "golang",
+    "go_lang": "golang",
+    "go": "golang",
     "developer_tools": "devtools",
     "developer_tool": "devtools",
     "dev_tools": "devtools",
@@ -143,11 +142,126 @@ _TAG_SYNONYMS = {
     "ts": "typescript",
     "nodejs_": "nodejs",
     "node_js": "nodejs",
-    "postgres": "postgresql",
     "k8s": "kubernetes",
     "llms": "llm",
-    "agents": "agent",
+    "open_source": "opensource",
+    "self_hosted": "selfhosted",
+    "machine_learning": "ai",
+    "machinelearning": "ai",
+    "deep_learning": "ai",
+    "artificial_intelligence": "ai",
+    "ai_agents": "aiagents",
+    "agent_skills": "aiagents",
+    "agents": "aiagents",
+    "agent": "aiagents",
+    "large_language_model": "llm",
+    "language_model": "llm",
+    "games": "gamedev",
+    "game": "gamedev",
+    "game_engine": "gamedev",
+    "browsers": "browser",
+    "command_line": "cli",
+    "image_processing": "image",
+    "video_processing": "video",
 }
+
+#: Owner 04.12: "многие хештеги не популярные, реально никто так не пишет".
+#: Telegram does not publish hashtag volumes, so the closest thing that can be
+#: measured is how many repositories tag themselves with that topic (GitHub
+#: search ``topic:<tag>``, read 04.12). Measured once, used as an order: the
+#: most-searched tags take the slots first, and pure machine compounds such as
+#: ``#compatibility_layer`` or ``#directx_12`` are no longer printed at all.
+_TAG_POPULARITY = {
+    "python": 1_097_440,
+    "javascript": 737_683,
+    "react": 608_914,
+    "typescript": 557_852,
+    "nodejs": 374_699,
+    "java": 344_873,
+    "docker": 254_337,
+    "nextjs": 227_448,
+    "llm": 202_570,
+    "ai": 201_173,
+    "android": 190_778,
+    "cli": 173_165,
+    "rust": 172_706,
+    "php": 166_697,
+    "golang": 156_044,
+    "mcp": 139_323,
+    "windows": 123_227,
+    "csharp": 122_313,
+    "automation": 121_620,
+    "cpp": 119_337,
+    "linux": 113_229,
+    "sql": 99_251,
+    "macos": 96_739,
+    "kotlin": 86_979,
+    "django": 85_890,
+    "swift": 84_345,
+    "security": 78_117,
+    "pytorch": 77_892,
+    "frontend": 77_354,
+    "ios": 72_744,
+    "github": 61_369,
+    "kubernetes": 61_311,
+    "database": 55_556,
+    "devops": 54_994,
+    "openai": 54_409,
+    "cybersecurity": 53_869,
+    "backend": 51_428,
+    "productivity": 49_199,
+    "tensorflow": 47_985,
+    "blockchain": 45_293,
+    "privacy": 44_956,
+    "electron": 39_498,
+    "ruby": 38_889,
+    "terminal": 38_509,
+    "chatgpt": 26_220,
+    "tauri": 24_959,
+    "vscode": 23_566,
+    "aiagents": 22_725,
+    "svelte": 19_953,
+    "gamedev": 16_749,
+    "neovim": 14_452,
+    "obsidian": 14_252,
+    "homelab": 13_820,
+    "opensource": 11_071,
+    "devtools": 10_531,
+    "zig": 6_506,
+    "selfhosted": 3_164,
+    "webdev": 2_600,
+}
+
+#: Tags that never earn a slot, whatever the topics say.
+_DEAD_TAGS = frozenset({"desktop", "desktop_app", "cross_platform", "customization",
+                        "misc", "awesome", "library", "tool", "software", "app"})
+
+_BLOCKED_HASHTAG_TERMS = ("antidetect", "anti_detect", "undetected", "stealth", "bypass")
+
+
+def _canonical_tag(raw: Any) -> str:
+    """One GitHub topic -> one tag people actually write, or "" to drop it.
+
+    A compound like ``compatibility_layer`` or ``directx_12`` is a repository
+    label, not a search term: nobody types it into Telegram, and it makes the
+    line look machine-made. Such topics are dropped instead of published.
+    """
+    tag = re.sub(r"[^a-zA-Z0-9_]+", "_", str(raw).strip().lower()).strip("_")
+    if not tag or not tag[0].isalpha():
+        return ""
+    if any(term in tag for term in _BLOCKED_HASHTAG_TERMS):
+        return ""
+    tag = _TAG_SYNONYMS.get(tag, tag)
+    tag = _CATEGORY_TAG_ALIASES.get(tag, tag)
+    if tag in _DEAD_TAGS:
+        return ""
+    if "_" in tag:
+        return ""
+    return tag
+
+
+def _tag_rank(tag: str) -> int:
+    return _TAG_POPULARITY.get(tag, 0)
 
 
 def _esc(value: Any) -> str:
@@ -264,62 +378,97 @@ def _family_tags(project: dict[str, Any]) -> list[str]:
     haystack = " " + " ".join(
         [str(project.get("name") or ""), str(project.get("description") or "")]
     ).lower() + " "
-    return [word for word, needles in _FALLBACK_TAG_WORDS
-            if any(needle in haystack for needle in needles)]
-
-
-def _hashtags(project: dict[str, Any], limit: int = 4) -> str:
-    """Telegram tags: four maximum, searchable topics before niche ones."""
-    tags: list[str] = ["opensource"]
-
-    def add(raw: Any) -> None:
-        tag = re.sub(r"[^a-zA-Z0-9_]+", "_", str(raw).strip().lower()).strip("_")
-        tag = _TAG_SYNONYMS.get(tag, tag)
-        if any(term in tag for term in _BLOCKED_HASHTAG_TERMS):
-            return  # never use evasion terms as discovery hashtags
-        # Telegram only links a hashtag that starts with a letter or "_".
-        # A topic like "3d-modeling" or "7z" would render as dead text
-        # "#3d_modeling", so it is dropped instead of published.
-        if tag and not tag[0].isalpha():
-            return
-        if tag and tag not in tags and tag != "open_source" and len(tags) < limit:
-            tags.append(tag)
-
-    lang = str(project.get("language") or "").strip().lower()
-    if lang:
-        add(_LANG_HASHTAG.get(lang, re.sub(r"[^a-z0-9]+", "", lang)))
-    category = str(project.get("category") or "").strip()
-    families = _family_tags(project)
-    skipped_generic = ""
-    if category:
-        category_key = re.sub(r"[^a-zA-Z0-9_]+", "_", category.lower()).strip("_")
-        # A generic "DevTools" yields to the concrete field the project names.
-        if category_key in _GENERIC_CATEGORY_TAGS and (
-                set(families) & _NON_TOOL_FAMILIES):
-            # Kept aside: if the concrete words run out before the tag slot is
-            # filled, the generic tag is better than a three-tag post.
-            skipped_generic = _CATEGORY_TAG_ALIASES.get(category_key, category_key)
-        else:
-            add(_CATEGORY_TAG_ALIASES.get(category_key, category_key))
-    topics = [str(topic).strip().lower() for topic in project.get("topics") or []]
-    for priority in _PRIORITY_TOPICS:
-        if priority in topics:
-            add(priority)
-    for topic in topics:
-        add(topic)
-    if len(tags) < limit:
-        # No topics on GitHub: describe the project with its own words.
-        for word in families:
-            add(word)
-            if len(tags) >= limit:
+    found: list[str] = []
+    for word, needles in _FALLBACK_TAG_WORDS:
+        for needle in needles:
+            # Word boundary, not substring: "cli" must not fire on "client"
+            # (a video client went out tagged #cli on 04.12).
+            if re.search(rf"(?<![a-z]){re.escape(needle)}(?:s|es)?(?![a-z])", haystack):
+                found.append(word)
                 break
-    if len(tags) < limit and skipped_generic:
-        add(skipped_generic)
+    return found
+
+
+def _hashtags(project: dict[str, Any], limit: int = 5) -> str:
+    """Telegram tags: the most-searched ones first, machine labels never.
+
+    Owner 04.12: "многие хештеги не популярные, реально никто так не пишет".
+    The old code printed raw GitHub topics, so posts carried
+    ``#compatibility_layer``, ``#directx_12``, ``#agent_readable`` - words no
+    reader ever searches. Now every candidate is normalised to a tag people
+    write, ordered by measured popularity, and five slots are used instead of
+    four: the tag line is free search surface.
+    """
+    tags: list[str] = ["opensource"]
+    candidates: list[str] = []
+
+    lang = str(project.get("language") or "").strip()
+    if lang:
+        # The language is the most specific thing a reader searches for, and
+        # the language map already knows the spelling ("C++" must never become
+        # "#c"), so it takes the second slot without competing on popularity.
+        language_tag = _canonical_tag(_LANG_HASHTAG.get(lang.lower(), lang))
+        if language_tag and language_tag not in tags:
+            tags.append(language_tag)
+    category = str(project.get("category") or "").strip()
+    if category:
+        candidates.append(re.sub(r"[^a-zA-Z0-9_]+", "_", category.lower()).strip("_"))
+    for topic in project.get("topics") or []:
+        candidates.append(str(topic))
+    # No topics at all: describe the project with the words it uses itself.
+    candidates.extend(_family_tags(project))
+    # A platform named in the post is a searched word too ("#windows" and
+    # "#linux" are two of the biggest tags we can honestly claim).
+    haystack_all = " " + " ".join(
+        [str(project.get("name") or ""), str(project.get("description") or "")]
+        + [str(topic) for topic in project.get("topics") or []]
+    ).lower() + " "
+    for platform_tag, needles in (
+        ("windows", ("windows", "win32")),
+        ("linux", ("linux", "ubuntu", "debian")),
+        ("macos", ("macos", "os x", "mac os")),
+        ("android", ("android",)),
+        ("ios", ("ios", "iphone", "ipad")),
+    ):
+        if any(re.search(rf"(?<![a-z]){re.escape(n)}(?![a-z])", haystack_all) for n in needles):
+            candidates.append(platform_tag)
+
+    # Owner 28.11: the generic "DevTools" must not eat a slot when the project
+    # names its own field (a console port, a video client, a theorem prover).
+    families = set(_family_tags(project))
+    suppress_generic = bool(families & _NON_TOOL_FAMILIES)
+    haystack = " " + " ".join(
+        [str(project.get("name") or ""), str(project.get("description") or "")]
+    ).lower() + " "
+    measured: list[tuple[int, str]] = []
+    unmeasured: list[str] = []
+    for raw in candidates:
+        tag = _canonical_tag(raw)
+        if not tag or tag in tags:
+            continue
+        if tag in _GENERIC_CATEGORY_TAGS and suppress_generic:
+            continue
+        rank = _tag_rank(tag)
+        if rank:
+            measured.append((rank, tag))
+        elif tag in haystack:
+            # An unmeasured word still earns a slot when the project itself
+            # uses it in prose ("an ad-free YouTube client"); a bare repo
+            # label nobody writes ("arec") does not.
+            unmeasured.append(tag)
+    # Popularity decides the order; ties keep the order GitHub gave us.
+    measured.sort(key=lambda item: -item[0])
+    for _rank, tag in measured:
+        if tag not in tags and len(tags) < limit:
+            tags.append(tag)
+    for tag in unmeasured:
+        if tag not in tags and len(tags) < limit:
+            tags.append(tag)
     if len(tags) < limit:
-        # A project with no topics and no field of its own: the channel is
-        # about GitHub, and that is the one true fourth tag left.
-        add("github")
-    return " ".join(f"#{t}" for t in tags[:limit])
+        # The channel is about GitHub: the one true tag that is never wrong.
+        tags.append("github")
+    return " ".join(f"#{tag}" for tag in tags[:limit])
+
 
 def visible_text(rendered_html: str) -> str:
     text = re.sub(r"<br\s*/?>", "\n", rendered_html)

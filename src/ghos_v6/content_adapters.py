@@ -17,7 +17,7 @@ from __future__ import annotations
 import re
 from typing import Any
 
-from .formatter import _language_icon as _shared_language_icon
+from .formatter import _canonical_tag, _language_icon as _shared_language_icon
 
 BLUESKY_LIMIT = 300
 FACEBOOK_TARGET = 1800
@@ -343,7 +343,13 @@ def hashtags(
     tags: list[str] = []
     seen: set[str] = set()
     for value in ["open source", *_raw_tag_values(record, generated)]:
-        tag = formatter(value)
+        # Owner 04.12: the same vocabulary rule as on Telegram - a raw GitHub
+        # label ("compatibility-layer", "directx-12") is not a tag anyone
+        # searches for, on Bluesky neither.
+        canonical = _canonical_tag(value)
+        if not canonical:
+            continue
+        tag = formatter(canonical)
         key = tag.lower()
         if _valid_tag(tag) and key not in seen:
             tags.append(tag)
