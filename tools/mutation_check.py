@@ -48,6 +48,14 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
      "        tag = tag",
      "a post says cpp and c_plus_plus in one tag line again (03.12)"),
+    # Owner 04.12: two posts a day, cap on crossposts, channel bio.
+    ("src/ghos_v6/watchdog.py", 'if entry[0] != "publish:us_midday" or _midday_post_enabled()',
+     'if True', "the watchdog hunts a chair that was switched off (04.12)"),
+    ("src/ghos_v6/pipeline.py", "        left = max(0, per_day_cap - published_today(platform))",
+     "        left = per_day_cap",
+     "the crosspost cap ignores what already went out today (04.12)"),
+    ("src/ghos_v6/pipeline.py", "    if len(description) > 255:",
+     "    if False:", "a bio over the Telegram limit is sent anyway (04.12)"),
     # Owner 04.12: searchable first line.
     ("src/ghos_v6/Gemini.py", "    tail = _strip_lead_in(text)", "    tail = text",
      "a launch announcement is left to open the first line (04.12)"),

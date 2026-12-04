@@ -51,10 +51,14 @@ def _config():
     )
 
 
-def test_only_the_best_post_of_the_day_is_crossposted(monkeypatch, tmp_path):
-    """The winner must be chosen from all of today's posts, not only from
-    the ones that still have a pending cross-post. Otherwise the first run
-    crowns the first post, the next run crowns the second, and so on."""
+def test_crossposts_follow_the_daily_cap_not_the_first_pending_post(monkeypatch, tmp_path):
+    """The ranking must be built from all of today's posts, not only from the
+    ones that still have a pending cross-post. Otherwise the first run
+    publishes the first post, the next run the second, and so on.
+
+    Owner 04.12: the cap is 3 by default (all three posts), so the cap is
+    checked with CROSSPOST_PER_DAY=1, where the guarantee still bites."""
+    monkeypatch.setenv("CROSSPOST_PER_DAY", "1")
     monkeypatch.setattr(pipeline, "BlueskyClient", _FakeSocial)
     store = StateStore(tmp_path)
     store.data = {"published": {}}
@@ -80,6 +84,18 @@ def test_only_the_best_post_of_the_day_is_crossposted(monkeypatch, tmp_path):
     pipeline.process_crossposts(config, store)
     assert store.data["published"]["owner/midday"]["crossposts"]["bluesky"]["status"] == "held"
     assert store.data["published"]["owner/evening"]["crossposts"]["bluesky"]["status"] == "held"
+
+    # With the default cap the whole day may leave Telegram, best first.
+    monkeypatch.delenv("CROSSPOST_PER_DAY", raising=False)
+    store2 = StateStore(tmp_path / "cap3")
+    store2.data = {"published": {}}
+    for name, score, hours in (("midday", 71, 2), ("morning", 88, 3), ("evening", 60, 4)):
+        store2.data["published"][f"owner/{name}"] = _record(name, score, hours)
+    pipeline.process_crossposts(config, store2)
+    assert all(
+        record["crossposts"]["bluesky"]["status"] == "published"
+        for record in store2.data["published"].values()
+    )
 
 
 def test_deterministic_fallback_fails_closed():

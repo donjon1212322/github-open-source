@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import logging
+import os
 import re
 
 import requests
@@ -1202,6 +1203,21 @@ def _ensure_devto_cover(config: Config, record: dict[str, Any]) -> str:
     return url
 
 
+def _crosspost_daily_cap() -> int:
+    """How many posts a day may leave Telegram for one social platform.
+
+    Owner 04.12: the one-a-day rule was meant to avoid blanket publishing, but
+    it held back two thirds of the archive in Bluesky (58 held vs 31
+    published). Three a day matches the number of project posts, and the value
+    is an env switch so it can be dialled down without a code change.
+    """
+    raw = (os.getenv("CROSSPOST_PER_DAY") or "3").strip()
+    try:
+        return max(0, min(10, int(raw)))
+    except ValueError:
+        return 3
+
+
 def process_crossposts(config: Config, store: StateStore) -> dict[str, Any]:
     now = datetime.now(timezone.utc)
     summary = {"ok": True, "processed": 0, "published": 0, "failed": 0, "dead": 0}
@@ -1217,46 +1233,50 @@ def process_crossposts(config: Config, store: StateStore) -> dict[str, Any]:
         "bluesky": config.feature_bluesky,
     }
 
-    def best_of_day() -> str:
-        """The day's single winner, fixed as soon as one post has gone out.
+    per_day_cap = _crosspost_daily_cap()
 
-        Owner decision: three project posts a day all going to Bluesky,
-        Bluesky and Facebook meant 63 cross-posts a week for 21 projects.
-        That is blanket publishing, which the multi-platform agent warns
-        against. Only one post per day leaves Telegram; the rest stay in the
-        channel. dev.to already worked this way.
-
-        The winner is chosen from *all* of today's posts, not only from the
-        ones that still have a pending cross-post. And once any post has
-        already been published to a platform today, the day's winner is
-        fixed: a later, higher-scoring post must not take a second slot.
-        """
+    def todays_ranking() -> list[str]:
+        """Today's posts, best score first."""
         today = datetime.now(timezone.utc).date().isoformat()
-        best_key = ""
-        best_score = float("-inf")
+        ranked: list[tuple[float, str]] = []
         for record_key, record in (store.data.get("published") or {}).items():
             published_at = _parse_iso(record.get("published_at"))
             if not published_at or published_at.date().isoformat() != today:
                 continue
-            for info in (record.get("crossposts") or {}).values():
-                if info.get("status") != "published":
-                    continue
-                crosspost_at = _parse_iso(info.get("published_at"))
-                if crosspost_at and crosspost_at.date().isoformat() == today:
-                    # The day's slot is used. Keep the same winner for every
-                    # platform so a second post cannot sneak in later.
-                    return record_key
-            score = float(record.get("score") or 0)
-            if score > best_score:
-                best_score, best_key = score, record_key
-        return best_key
+            ranked.append((float(record.get("score") or 0), str(record_key)))
+        ranked.sort(reverse=True)
+        return [key for _score, key in ranked]
 
-    winner = best_of_day()
-    winners = {platform: winner for platform, is_on in enabled.items() if is_on}
+    def published_today(platform: str) -> int:
+        today = datetime.now(timezone.utc).date().isoformat()
+        count = 0
+        for record in (store.data.get("published") or {}).values():
+            info = (record.get("crossposts") or {}).get(platform) or {}
+            if info.get("status") != "published":
+                continue
+            at = _parse_iso(info.get("published_at"))
+            if at and at.date().isoformat() == today:
+                count += 1
+        return count
+
+    # Owner 04.12: one cross-post a day left 58 of 90 posts in ``held`` - the
+    # rule protected Bluesky from blanket publishing, but in practice it muted
+    # two thirds of the archive. The cap still exists, it is just honest about
+    # the volume: three a day (the number of project posts), configurable
+    # through CROSSPOST_PER_DAY, and each published post is never sent twice.
+    ranked_today = todays_ranking()
+    winners: dict[str, set[str]] = {}
+    for platform, is_on in enabled.items():
+        if not is_on:
+            continue
+        left = max(0, per_day_cap - published_today(platform))
+        winners[platform] = set(ranked_today[:left]) if left else set()
 
     for key, record in list(store.data.get("published", {}).items()):
         generated = record.get("generated") or {}
-        is_winner = any(winners.get(platform) == key for platform in enabled if enabled[platform])
+        is_winner = any(
+            key in winners.get(platform, set()) for platform in enabled if enabled[platform]
+        )
         if not is_winner:
             # Mark the losers without downloading their image: the archive
             # grows forever and the crosspost runs every 30 minutes.
@@ -2784,6 +2804,51 @@ def report_command(config: Config, store: StateStore, *,
     mark_weekly(store, "report", sent=bool(sent), projects_7d=len(records))
     store.save()
     return {"ok": True, "sent": bool(sent), "projects_7d": len(records), "text": text}
+
+
+CHANNEL_DESCRIPTION = (
+    "Open-source projects from GitHub, picked by hand daily: new repositories, "
+    "self-hosted tools, AI agents, CLI utilities and developer libraries — with "
+    "an honest verdict on each. Programming news, trending repos and dev tools "
+    "for developers, in English. \N{ROCKET}"
+)
+
+
+def channel_description_command(config: Config, store: StateStore, text: str = "") -> dict[str, Any]:
+    """Owner 04.12: put the words people search for into the channel bio.
+
+    Telegram indexes the channel title and description for channel search,
+    and 42 % of our subscribers arrive from search. The title stays as it is -
+    it is the exact phrase and it is already quoted across the internet - but
+    the bio mentioned neither "open-source" as a phrase, nor "self-hosted",
+    "AI" or "CLI". Telegram allows 255 characters here, so the text is packed
+    on purpose; it is stored in the repository, not edited by hand, so the
+    live bio always has a reviewable source.
+    """
+    config.require("TELEGRAM_BOT_TOKEN")
+    description = " ".join(str(text or CHANNEL_DESCRIPTION).split())
+    if len(description) > 255:
+        return {"ok": False, "reason": "too_long", "length": len(description)}
+    telegram = TelegramClient(config.telegram_bot_token)
+    chat_id = config.telegram_chat_id
+    before = ""
+    try:
+        chat = telegram.api("getChat", {"chat_id": chat_id})
+        if isinstance(chat, dict):
+            before = str(chat.get("description") or "")
+    except Exception as exc:  # noqa: BLE001 - the write is what matters
+        logger.warning("getChat failed before the description update: %s", sanitize(str(exc))[:160])
+    if before.strip() == description:
+        return {"ok": True, "changed": False, "reason": "already_current", "length": len(description)}
+    telegram.api("setChatDescription", {"chat_id": chat_id, "description": description})
+    store.event("channel_description_updated", length=len(description))
+    return {
+        "ok": True,
+        "changed": True,
+        "length": len(description),
+        "description": description,
+        "previous": before,
+    }
 
 
 def brief_preview_fix_command(config: Config, store: StateStore) -> dict[str, Any]:

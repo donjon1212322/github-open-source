@@ -146,6 +146,9 @@ def test_watchdog_does_not_retry_a_quota_closed_slot(monkeypatch, tmp_path):
 
 def test_watchdog_still_detects_a_genuinely_missed_last_slot(monkeypatch, tmp_path):
     calls, _ = _wire(monkeypatch)
+    # The midday chair is the last project slot only when the experiment
+    # switch is on (owner 04.12); with it off the morning chair is the last.
+    monkeypatch.setenv("MIDDAY_POST_ENABLED", "true")
     store = _store(tmp_path, count=3)
     store.data["news_topics"] = [{"published_at": f"{DAY}T00:19:57Z"}]
     store.data["last_runs"].update({

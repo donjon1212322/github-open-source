@@ -48,7 +48,7 @@ from .telegram import TelegramClient
 logger = logging.getLogger(__name__)
 
 # key -> (UTC deadline hour, minute) -> workflow_dispatch inputs
-SLOTS: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = (
+_SLOT_ENTRIES: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = (
     # Owner 12.11: US-audience timing. Deadlines follow the new due minutes:
     # collect 00:23Z, evening 01:13Z, article 13:33Z, morning 15:13Z,
     # midday 18:13Z, brief 21:48Z, second article 22:23Z (owner 24.11). The Worker was redeployed 12.11 with the same minutes;
@@ -76,6 +76,30 @@ SLOTS: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = (
     # without it this slot recovers the lost views snapshot on the next tick.
     ("metrics", (20, 30), {"command": "metrics"}),
 )
+
+
+def _midday_post_enabled() -> bool:
+    """Owner 04.12 experiment: two posts a day, midday chair off by default."""
+    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+# Owner 04.12: during the two-post experiment there is no midday post, so the
+# watchdog must not hunt for one that is not coming. Sunday's digest keeps its
+# own weekly chair (WEEKLY_SLOTS) and is untouched.
+def _active_slots() -> tuple[tuple[str, tuple[int, int], dict[str, str]], ...]:
+    """The chairs that exist right now.
+
+    Evaluated per run, not at import: the experiment switch must work by
+    changing a repository variable, without waiting for an image rebuild.
+    """
+    return tuple(
+        entry
+        for entry in _SLOT_ENTRIES
+        if entry[0] != "publish:us_midday" or _midday_post_enabled()
+    )
+
+
+SLOTS: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = _active_slots()
 
 # Owner 08.11: weekly slots used to be the ONLY ones with no safety net,
 # because a second trigger would create a duplicate digest/poll. The weekly
@@ -325,7 +349,7 @@ def watchdog_command(config: Config, store: StateStore, *, now: datetime | None 
     failed: list[str] = []
     alerts: list[str] = []
 
-    for key, (hour, minute), inputs in SLOTS:
+    for key, (hour, minute), inputs in _active_slots():
         deadline = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
         mark = f"{today}:{key}"
 
@@ -465,6 +489,6 @@ def watchdog_command(config: Config, store: StateStore, *, now: datetime | None 
 
     if missed or changed:
         store.save()
-    return {"ok": True, "checked": len(SLOTS) + len(weekly_active), "missed": missed,
+    return {"ok": True, "checked": len(_active_slots()) + len(weekly_active), "missed": missed,
             "dispatched": dispatched, "verified": verified, "failed": failed,
             "alerts": alerts}

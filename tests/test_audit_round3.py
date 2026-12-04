@@ -108,9 +108,12 @@ def test_download_bytes_refuses_private_redirect(monkeypatch):
         http.download_bytes("https://example.com/start.png")
 
 
-def test_later_higher_post_cannot_take_a_second_slot(monkeypatch, tmp_path):
-    """Once a post has gone out today, the day's winner is fixed. A later,
-    higher-scoring post must not take a second social slot."""
+def test_a_later_post_cannot_exceed_the_daily_cap(monkeypatch, tmp_path):
+    """Owner 04.12: the cap replaced the one-a-day rule (it held back two
+    thirds of the archive), but the cap is still a cap: with
+    CROSSPOST_PER_DAY=1 a later, higher-scoring post cannot take the slot
+    that the day already used."""
+    monkeypatch.setenv("CROSSPOST_PER_DAY", "1")
     monkeypatch.setattr(pipeline, "BlueskyClient", _FakeSocial)
     store = StateStore(tmp_path)
     store.data = {"published": {}}

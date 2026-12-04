@@ -57,14 +57,17 @@ def test_stale_undeployed_worker_dispatches_never_publish(monkeypatch):
 
 
 def test_watchdog_deadlines_follow_the_us_schedule():
-    slots = {key: (deadline, inputs) for key, deadline, inputs in watchdog.SLOTS}
+    slots = {key: (deadline, inputs) for key, deadline, inputs in watchdog._active_slots()}
     assert slots["collect"] == ((0, 30), {"command": "collect"})
     assert slots["publish:us_evening"] == (
         (1, 30), {"command": "publish", "slot": "us_evening"})
     assert slots["publish:us_morning"] == (
         (15, 20), {"command": "publish", "slot": "us_morning"})
-    assert slots["publish:us_midday"] == (
-        (18, 30), {"command": "publish", "slot": "us_midday"})
+    # Owner 04.12: the midday chair is off during the two-post experiment, but
+    # its definition stays in _SLOT_ENTRIES so MIDDAY_POST_ENABLED=true brings
+    # it back without touching code.
+    assert "publish:us_midday" not in slots
+    assert "publish:us_midday" in {entry[0] for entry in watchdog._SLOT_ENTRIES}
     # The 11.11 recovery slots stay where they were.
     assert slots["facebook-handoff"][0] == (18, 30)
     assert slots["metrics"][0] == (20, 30)

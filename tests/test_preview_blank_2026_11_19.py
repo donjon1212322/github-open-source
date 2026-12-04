@@ -298,4 +298,4 @@ def test_workflow_can_dispatch_preview_fix():
     assert "preview-fix" in text
     assert "PREVIEW_FIX_REPO: ${{ inputs.preview_fix_repo }}" in text
     assert 'ghos-v6 preview-fix --repo "$PREVIEW_FIX_REPO"' in text
-    assert "preview-fix|poll-preview" in text
+    assert "preview-fix|brief-preview-fix|channel-description|poll-preview" in text

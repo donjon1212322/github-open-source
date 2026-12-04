@@ -686,11 +686,12 @@ def test_briefs_never_enter_the_ranking_or_poll_system():
     assert "news_topics" not in metrics_body.split("return")[0] or "AI Briefs live in news_topics" in metrics_body
 
 
-def test_only_the_best_post_of_the_day_is_crossposted():
-    """Owner decision after the agents' warning about blanket publishing:
-    three posts a day must not all go to Bluesky and Facebook.
-    Only the top-scored post of each day leaves Telegram; the rest are
-    marked 'held' so state does not accumulate a backlog."""
+def test_crossposts_stop_at_the_daily_cap(monkeypatch):
+    """Owner 04.12: at most CROSSPOST_PER_DAY posts leave Telegram per day,
+    best score first; the rest are marked 'held' so state does not
+    accumulate a backlog. (The old rule was a hard one-a-day, which kept 58 of
+    90 posts away from Bluesky.)"""
+    monkeypatch.setenv("CROSSPOST_PER_DAY", "1")
     from datetime import datetime, timedelta, timezone
 
     from ghos_v6.config import Config

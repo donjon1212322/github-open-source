@@ -24,6 +24,7 @@ from .pipeline import (
     digest_command,
     digest_card_fix_command,
     brief_preview_fix_command,
+    channel_description_command,
     preview_fix_command,
     poll_preview_command,
     poll_replace_command,
@@ -102,6 +103,10 @@ def _parser() -> argparse.ArgumentParser:
         "preview-fix", help="Re-pick a blank/broken preview of a live post and edit it in place"
     )
     preview_fix.add_argument("--repo", default="", help="owner/name of the published project")
+    sub.add_parser(
+        "channel-description",
+        help="Apply the reviewed channel bio (search keywords, <=255 chars)",
+    )
     sub.add_parser(
         "brief-preview-fix",
         help="Give a published AI Brief its picture back, edited in place",
@@ -323,6 +328,14 @@ def _record_news_outcome(config: Config, store: StateStore, result: dict[str, An
     return result
 
 
+def _midday_post_enabled() -> bool:
+    """Owner 04.12 experiment: two posts a day, the 18:13Z chair is off.
+
+    Rollback is an env change, not a deploy: MIDDAY_POST_ENABLED=true.
+    """
+    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
+
+
 def _run_scheduled(config: Config, store: StateStore, schedule: str, *,
                   now: datetime | None = None,
                   enforce_window: bool | None = None) -> dict[str, Any]:
@@ -343,10 +356,19 @@ def _run_scheduled(config: Config, store: StateStore, schedule: str, *,
         "13 15 * * *": lambda: publish_slot(config, store, "us_morning"),
         # Owner 24.11: on Sunday this chair belongs to the weekly digest and
         # its poll. One cron, decided by the weekday, so the two never race.
+        # Owner 04.12 (approved experiment): two project posts a day for two
+        # weeks. Sunday's chair still belongs to the digest and its poll; on
+        # weekdays nothing is published here, so the day has two posts instead
+        # of three. MIDDAY_POST_ENABLED=true brings the third chair back
+        # without touching code - that is the rollback switch.
         "13 18 * * *": lambda: (
             digest_command(config, store)
             if moment.weekday() == 6
-            else publish_slot(config, store, "us_midday")
+            else (
+                publish_slot(config, store, "us_midday")
+                if _midday_post_enabled()
+                else {"ok": True, "published": False, "reason": "two_post_experiment"}
+            )
         ),
         "17 0,18,19,20,21,22,23 * * *": lambda: process_crossposts(config, store),
         "33 13 * * *": lambda: article_of_day(config, store),
@@ -457,6 +479,8 @@ def main(argv: list[str] | None = None) -> int:
             result = digest_card_fix_command(config, store)
         elif args.command == "preview-fix":
             result = preview_fix_command(config, store, repo=args.repo)
+        elif args.command == "channel-description":
+            result = channel_description_command(config, store)
         elif args.command == "brief-preview-fix":
             result = brief_preview_fix_command(config, store)
         elif args.command == "poll-preview":

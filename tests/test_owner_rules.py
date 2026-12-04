@@ -236,12 +236,15 @@ def test_telegraph_page_is_created_for_every_post():
     assert "telegraph.create_page" in src
 
 
-def test_crossposts_use_one_winner_per_day_and_flags_fail_closed(tmp_path):
-    assert "Только лучший пост суток" in OWNER_RULES
+def test_crossposts_respect_the_daily_cap_and_flags_fail_closed(tmp_path):
+    """Owner 04.12: the cap replaced the one-a-day rule, which held back two
+    thirds of the archive. The guarantee that matters is unchanged: a post is
+    never published twice, and overflow is marked, not queued forever."""
+    assert "не больше потолка" in OWNER_RULES
     src = inspect.getsource(pipeline.process_crossposts)
-    assert "best_of_day" in src
-    assert "return record_key" in src, "the day's slot is fixed after one post"
-    assert "winners = {platform: winner" in src
+    assert "todays_ranking" in src
+    assert "published_today" in src, "the cap is counted against what already went out"
+    assert "winners[platform] = set(ranked_today[:left])" in src
     result = pipeline.process_crossposts(Config(), StateStore(tmp_path))
     assert result["ok"] is True
     assert result["published"] == 0, "all flags off must not touch a network client"
