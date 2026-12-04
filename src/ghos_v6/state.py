@@ -50,6 +50,8 @@ DEFAULT_STATE: dict[str, Any] = {
     "seen_repos": {},
     "dead_letters": [],
     "news_topics": [],
+    # Owner 04.12: one daily sample of the dev.to and Bluesky counters.
+    "external_stats": [],
     "last_runs": {},
     "publish_failures": {},
     "suppressed": {},
@@ -82,7 +84,7 @@ class StateStore:
         for key in ("published", "seen_repos", "last_runs", "publish_failures", "suppressed"):
             if key in data and not isinstance(data.get(key), dict):
                 raise StateCorruptError(f"state.{key} must be an object")
-        for key in ("queue", "dead_letters", "news_topics"):
+        for key in ("queue", "dead_letters", "news_topics", "external_stats"):
             if key in data and not isinstance(data.get(key), list):
                 raise StateCorruptError(f"state.{key} must be a list")
 

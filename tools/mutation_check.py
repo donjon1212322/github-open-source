@@ -45,8 +45,8 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      "    if category and category not in _GENERIC_CATEGORIES:",
      "    if category:",
      "the generic DevTools label turns every tool into one family again (28.11)"),
-    ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
-     "        tag = tag",
+    ("src/ghos_v6/formatter.py", "    tag = _TAG_SYNONYMS.get(tag, tag)",
+     "    tag = tag",
      "a post says cpp and c_plus_plus in one tag line again (03.12)"),
     # Owner 04.12: hashtags people actually write.
     ("src/ghos_v6/formatter.py", '    if "_" in tag:\n        return ""',
@@ -84,10 +84,8 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      "a half-stored upload is believed again (28.11)"),
     # Owner 28.11: the generic #devtools on every post, a duplicated repo.
     ("src/ghos_v6/formatter.py",
-     "        if category_key in _GENERIC_CATEGORY_TAGS and (\n"
-     "                set(families) & _NON_TOOL_FAMILIES):",
-     "        if category_key in _GENERIC_CATEGORY_TAGS and (\n"
-     "                False and set(families) & _NON_TOOL_FAMILIES):",
+     "    suppress_generic = bool(families & _NON_TOOL_FAMILIES)",
+     "    suppress_generic = False",
      "a console game port is published as another developer tool (28.11)"),
     ("src/ghos_v6/state.py", "            if key in deduped:",
      "            if False and key in deduped:",
@@ -111,8 +109,8 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      '["18:57", { command: "learn" }, 4],',
      '["18:57", { command: "collect" }, 4],',
      "the external clock never learns: the slot fires a collect instead (26.11)"),
-    ("src/ghos_v6/formatter.py", "        if tag and not tag[0].isalpha():",
-     "        if tag and not tag[0].isalpha() and False:",
+    ("src/ghos_v6/formatter.py", "    if not tag or not tag[0].isalpha():",
+     "    if not tag:",
      "a topic starting with a digit becomes a dead hashtag again (24.11)"),
     ("src/ghos_v6/pipeline.py", "        CHANNEL_TAG_DIVIDER,\n        digest_hashtags(records),",
      "        CHANNEL_TAG_DIVIDER,",
@@ -676,6 +674,25 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      "the second wave of fake installers passes the gate again (23.11)"),
     ("src/ghos_v6/pipeline.py", "    _purge_lookalikes(store)",
      "    pass", "a tightened rule never cleans the queue it already filled"),
+    # Owner 04.12 (B): the platforms outside Telegram get measured.
+    ("src/ghos_v6/platform_stats.py", '        "views_available": bool(with_views),',
+     '        "views_available": True,',
+     "dev.to views are reported as measured when the API never exposed them (04.12)"),
+    ("src/ghos_v6/platform_stats.py", 'if info.get("status") != "published":',
+     'if False:',
+     "held Bluesky posts are counted as published work (04.12)"),
+    ("src/ghos_v6/platform_stats.py", 'if best_gap <= 3 else {}', 'if True else {}',
+     "the week-over-week delta compares against the wrong day (04.12)"),
+    # Owner 04.12 (C): the AI Brief is measured like a project post.
+    ("src/ghos_v6/pipeline.py", 'if 24.0 <= age <= 36.0 and not record.get("views_measured_24h"):',
+     'if False:',
+     "a brief never gets a real measurement inside the window (04.12)"),
+    ("src/ghos_v6/pipeline.py", "    briefs_updated = _measure_brief_views(store, channel, now=moment)",
+     "    briefs_updated = 0",
+     "the fourth post of the day stays unmeasured (04.12)"),
+    ("src/ghos_v6/pipeline.py", 'verdict = "above" if brief_views >= post_views else "below"',
+     'verdict = "above"',
+     "the report calls a weaker brief stronger than the feed (04.12)"),
 ]
 
 COPY_ITEMS = (

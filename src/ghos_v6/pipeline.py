@@ -5,6 +5,7 @@ import html
 import logging
 import os
 import re
+import statistics
 
 import requests
 import tempfile
@@ -13,7 +14,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from . import dedup, insights, polls
+from . import dedup, insights, platform_stats, polls
 from .cards import render_ai_brief_card, render_ai_brief_card_v4, render_digest_card
 from .config import Config, telegram_message_link
 from .devto_cover import build_devto_cover
@@ -2386,6 +2387,40 @@ def _channel_handle(config: Config) -> str:
     return raw
 
 
+def _measure_brief_views(store: StateStore, channel: str, *, now: datetime | None = None,
+                         limit: int = 4) -> int:
+    """Owner 04.12 (item C): the AI Brief was the one post with no measurement.
+
+    A brief is a fourth post a day, and nothing said whether it earns its place:
+    ``metrics_command`` deliberately skips briefs because they carry no
+    repository to rank. The numbers still matter for the schedule question, so
+    they are written into ``news_topics`` - away from the value model, which
+    keeps reading ``published`` only.
+    """
+    topics = [t for t in (store.data.get("news_topics") or []) if isinstance(t, dict)]
+    recent = [t for t in topics if int(t.get("telegram_message_id") or 0)]
+    recent.sort(key=lambda t: str(t.get("published_at") or ""), reverse=True)
+    updated = 0
+    for record in recent[:limit]:
+        stats = insights.fetch_post_stats(channel, int(record["telegram_message_id"]))
+        if not stats.get("ok"):
+            continue
+        age = round(insights.age_hours(record.get("published_at"), now), 1)
+        history = record.setdefault("views_history", [])
+        history.append({"at": stats["fetched_at"], "views": stats["views"],
+                        "reactions": stats.get("reactions", 0)})
+        del history[:-8]
+        record["views"] = stats["views"]
+        record["reactions"] = stats.get("reactions", 0)
+        record["views_age_hours"] = age
+        record["views_at_24h"] = round(insights.views_at_reference(stats["views"], age))
+        if 24.0 <= age <= 36.0 and not record.get("views_measured_24h"):
+            record["views_measured_24h"] = stats["views"]
+            record["views_measured_24h_age"] = age
+        updated += 1
+    return updated
+
+
 def metrics_command(config: Config, store: StateStore, *, limit: int = 12,
                      now: datetime | None = None,
                      marker: str = "metrics") -> dict[str, Any]:
@@ -2451,7 +2486,23 @@ def metrics_command(config: Config, store: StateStore, *, limit: int = 12,
             record["views_measured_24h_age"] = round(age, 1)
         record["value_score"] = insights.value_score(record, median_views=insights.median_views(store.published_records()))
         updated += 1
-    store.event("metrics_collected", posts=len(records), updated=updated, channel=channel)
+    briefs_updated = _measure_brief_views(store, channel, now=moment)
+    store.event(
+        "metrics_collected",
+        posts=len(records),
+        updated=updated,
+        briefs=briefs_updated,
+        channel=channel,
+    )
+    # Owner 04.12 (item B): while the views snapshot runs, read the surfaces
+    # outside Telegram too. One sample a day is enough for a weekly delta, and
+    # the evening pass owns it so the night pass stays a pure Telegram read.
+    if marker == "metrics":
+        try:
+            platform_stats.collect(config, store, now=moment)
+        except Exception as exc:  # noqa: BLE001 - a report must not fail on this
+            logger.warning("external stats failed: %s", sanitize(str(exc))[:160])
+            store.event("external_stats_failed", error=sanitize(str(exc))[:160])
     # Proof only when a measurement actually landed. A run that saw posts but
     # updated none is a transient fetch failure: leave the slot recoverable
     # instead of writing a false "done" marker.
@@ -2690,6 +2741,27 @@ def facebook_handoff_command(config: Config, store: StateStore, *, limit: int = 
     return {"ok": True, "queued": len(rows), "range": result.get("range", ""), "projects": [r.get("full_name") for r in selected]}
 
 
+def _brief_metric_line(store: StateStore) -> str:
+    """One line comparing the AI Brief with the project posts, age-normalised.
+
+    A brief has no repository, so it never enters the value model, but the
+    weekly report must still answer "does the fourth post of the day work?".
+    """
+    topics = [t for t in (store.data.get("news_topics") or [])
+              if isinstance(t, dict) and t.get("views_at_24h")]
+    if not topics:
+        return ""
+    brief_views = statistics.median(float(t["views_at_24h"]) for t in topics)
+    posts = [float(r["views_at_24h"]) for r in store.published_records() if r.get("views_at_24h")]
+    if not posts:
+        return f"AI Brief: median views@24h <b>{brief_views:.0f}</b> ({len(topics)} briefs)"
+    post_views = statistics.median(posts)
+    verdict = "above" if brief_views >= post_views else "below"
+    return (f"AI Brief: median views@24h <b>{brief_views:.0f}</b> vs projects "
+            f"<b>{post_views:.0f}</b> — {verdict} the feed "
+            f"({len(topics)} briefs / {len(posts)} posts)")
+
+
 def report_command(config: Config, store: StateStore, *,
                    now: datetime | None = None) -> dict[str, Any]:
     guard = weekly_guard(store, "report")
@@ -2788,6 +2860,16 @@ def report_command(config: Config, store: StateStore, *,
             lines.append("Previous 7 days: not enough history to compare")
     else:
         lines += ["", "Audience metric: no measured posts yet"]
+    # Owner 04.12 (items B and C): what the AI Brief actually does, and what
+    # the surfaces outside Telegram actually bring. Both are measurements, not
+    # opinions - the report says "no data" when there is none.
+    try:
+        brief_line = _brief_metric_line(store)
+        if brief_line:
+            lines += ["", brief_line]
+        lines += platform_stats.report_lines(store, now=now)
+    except Exception as exc:  # noqa: BLE001 - a report must still go out
+        logger.warning("measurement block failed: %s", sanitize(str(exc))[:160])
     history = store.data.get("poll_history") or []
     last_poll = history[-1] if history and isinstance(history[-1], dict) else {}
     votes = sum(int(o.get("votes") or 0) for o in (last_poll.get("options") or [])

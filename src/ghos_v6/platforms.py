@@ -106,6 +106,25 @@ class DevToClient:
             raise _error("dev.to", response)
         return dict(response.json() or {})
 
+    def published_articles(self, *, limit: int = 100) -> list[dict[str, Any]]:
+        """Owner 04.12: read-only counters for the weekly report.
+
+        dev.to exposes reactions and comments for every article; page views
+        depend on the plan and come back as ``None`` when it does not, which
+        is reported honestly instead of as a zero.
+        """
+        response = self._request(
+            "GET",
+            "https://dev.to/api/articles/me/published",
+            params={"per_page": max(1, min(int(limit), 1000))},
+        )
+        if response.status_code != 200:
+            raise _error("dev.to", response)
+        payload = response.json()
+        if not isinstance(payload, list):
+            raise PlatformError("dev.to returned an unexpected payload for article stats")
+        return [dict(item) for item in payload if isinstance(item, dict)]
+
     def publish_markdown(
         self,
         title: str,
@@ -419,6 +438,49 @@ class BlueskyClient:
             result["url"] = f"https://bsky.app/profile/{session.get('handle')}/post/{rkey}"
         return result
 
+
+
+    def profile(self) -> dict[str, Any]:
+        """Follower count for the weekly report (owner 04.12)."""
+        session = self.create_session()
+        response = requests.get(
+            "https://bsky.social/xrpc/app.bsky.actor.getProfile",
+            params={"actor": session.get("did") or self.handle},
+            headers={"Authorization": f"Bearer {session.get('accessJwt')}",
+                     "User-Agent": USER_AGENT},
+            timeout=30,
+        )
+        if response.status_code != 200:
+            raise _error("Bluesky profile", response)
+        return dict(response.json() or {})
+
+    def metrics(self, urls: list[str]) -> list[dict[str, Any]]:
+        """Likes, reposts and replies for post permalinks we published.
+
+        ``app.bsky.feed.getPosts`` wants ``at://`` URIs; we only store the
+        public permalink, so the rkey is taken from the link and the DID from
+        the session.
+        """
+        session = self.create_session()
+        did = str(session.get("did") or "")
+        uris: list[str] = []
+        for url in urls:
+            rkey = str(url).rstrip("/").rsplit("/", 1)[-1]
+            if rkey and did:
+                uris.append(f"at://{did}/app.bsky.feed.post/{rkey}")
+        if not uris:
+            return []
+        response = requests.get(
+            "https://bsky.social/xrpc/app.bsky.feed.getPosts",
+            params={"uris": uris[:25]},
+            headers={"Authorization": f"Bearer {session.get('accessJwt')}",
+                     "User-Agent": USER_AGENT},
+            timeout=30,
+        )
+        if response.status_code != 200:
+            raise _error("Bluesky metrics", response)
+        payload = response.json() or {}
+        return [dict(item) for item in payload.get("posts") or [] if isinstance(item, dict)]
 
 
 class FacebookClient:
