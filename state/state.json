@@ -422,17 +422,13 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-03",
-    "units": 36
+    "day": "2026-12-04",
+    "units": 9
   },
   "gemini_window": [
     [
-      1796346835.9266038,
-      3958
-    ],
-    [
-      1796346841.4182556,
-      1427
+      1796397306.5985963,
+      1390
     ]
   ],
   "last_runs": {
@@ -544,9 +540,9 @@
       "telegram_message_id": 3679
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-03T15:15:44.635541Z",
-      "repo": "readmet3xt-lab/foxhound",
-      "telegram_message_id": 3678
+      "finished_at": "2026-12-04T15:15:13.436445Z",
+      "repo": "havenicec/google-qr-sms-helper",
+      "telegram_message_id": 3682
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -6242,6 +6238,108 @@
       "views_measured_24h_age": 25.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
+    },
+    "havenicec/google-qr-sms-helper": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-10-26T10:44:47Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-04T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
+      "description_fp": "970933d09b3a5d93",
+      "forks": 1447,
+      "full_name": "havenicec/google-qr-sms-helper",
+      "generated": {
+        "article_markdown": "## What it is\n\nGoogle-qr-sms-helper is a Chrome extension built for Manifest V3 designed to revert Google's mandatory cross-device QR code verification back to standard 6-digit SMS or voice verification on desktop browsers.\n\n## Why it matters\n\nFor many developers and automation setups, Google's push toward mandatory device-scanning authentication creates major friction. When secondary mobile devices are unavailable or workflows run headlessly, getting stuck at a QR verification challenge stops work completely. This extension provides a clean way to force the legacy fallback mechanism.\n\n## Key features\n\n- Injects [3,null,4] RPC fallback data to force non-Android SMS verification states.\n- Overrides request headers with iPad Mini user agent via declarativeNetRequest.\n- Decodes challenge QR codes automatically using native BarcodeDetector API.\n- Provides floating injection controls directly on Google sign-in challenge pages.\n\n## Quick start\n\n```bash\ngit clone https://github.com/havenicec/google-qr-sms-helper.git\n```\n\nLoad the unpacked extension directory via your browser's extension management page.\n\n## Who should try it\n\nDevelopers, power users, and system administrators who regularly encounter forced QR verification loops on desktop environments and prefer standard SMS token inputs.\n\n## Verdict\n\nA targeted utility that successfully restores traditional verification choices when proper entry steps are followed.",
+        "article_title": "google-qr-sms-helper: Switch Google QR Verification Back to SMS",
+        "card_hook": "Bypass Google QR code login",
+        "card_subline": "Switch Google's mandatory cross-device QR verification back to standard SMS on desktop browsers",
+        "category": "DevTools",
+        "discussion_question": "Have you run into Google forcing QR scans on environments where you cannot use a phone?",
+        "hook": "google-qr-sms-helper Chrome extension that switches Google's mandatory QR code verification back to standard 6-digit SMS",
+        "key_features": [
+          "Injects [3,null,4] RPC fallback data to force non-Android SMS verification states",
+          "Overrides request headers with iPad Mini user agent via declarativeNetRequest",
+          "Decodes challenge QR codes automatically using native BarcodeDetector API",
+          "Provides floating injection controls directly on Google sign-in challenge pages"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/havenicec/google-qr-sms-helper.git",
+        "safety": "ok",
+        "safety_reason": "The project is a browser extension automating accessibility/fallback behavior for developer authentication flows.",
+        "scene": "You are logging into a Google service on your desktop browser, and instead of a standard password or SMS prompt, a mandatory cross-device QR code appears with no alternative option.",
+        "social_text": "Bypass Google's forced desktop QR verification and bring back standard 6-digit SMS codes with this Chrome extension.",
+        "summary": "This extension uses a Manifest V3 background service worker and declarativeNetRequest rules to intercept Google authentication challenges. It reads the on-page challenge QR code using the browser's native BarcodeDetector, dispatches the required RPC fallback data to bypass device checks, and spoofs an iPad Mini user agent to force standard SMS verification options.",
+        "surfaces": {
+          "Facebook_body": "Logging into Google on a desktop computer often requires scanning a QR code with a phone, which can disrupt workflows if your phone is not nearby or if you manage automated systems. This browser extension restores traditional six-digit text message verification for your sign-in process.\n\nIt works by automatically detecting the sign-in challenge on the page, applying the necessary fallback data behind the scenes, and adjusting browser details to prompt standard text message options instead of forcing a device scan.\n\nThis utility is built for developers and power users who are stuck behind forced desktop code-scanning prompts and need a reliable way to receive traditional text message codes on their primary computers without reaching for a secondary mobile device every time they log in.",
+          "Facebook_headline": "Get text codes back for Google login",
+          "Facebook_lead": "Tired of scanning QR codes just to log into your Google account on a desktop computer? This tool switches mandatory QR verification back to standard six-digit text message codes.",
+          "bluesky_headline": "Bring back SMS verification for Google sign-ins",
+          "bluesky_lead": "A Chrome extension that bypasses mandatory desktop QR code verification to use traditional six-digit text codes.",
+          "devto_body": "## What it is\n\ngoogle-qr-sms-helper is an open-source JavaScript Chrome extension designed to bypass Google's mandatory cross-device QR code verification and restore traditional 6-digit SMS authentication.\n\n## How it works\n\nThe extension operates via a Manifest V3 background service worker and declarativeNetRequest rules to intercept authentication challenges. It reads the on-page challenge QR code using the browser's native BarcodeDetector API, dispatches required RPC fallback data to bypass device checks, and spoofs an iPad Mini user agent to force standard SMS options.\n\n## Key features\n\n- Injects RPC fallback data to force non-Android SMS verification states\n- Overrides request headers with an iPad Mini user agent via declarativeNetRequest\n- Decodes challenge QR codes automatically using the native BarcodeDetector API\n- Provides floating injection controls directly on Google sign-in challenge pages\n\n## Getting started\n\nTo install and run the project locally, clone the repository and load it as an unpacked extension in Chrome after configuring the initial Cloud Console entry point.\n\n```bash\ngit clone https://github.com/havenicec/google-qr-sms-helper.git\n```\n\n## When not to use it\n\nDo not use this if your security policy strictly requires hardware-based or cross-device authentication tokens, or if you prefer the default Google security prompts without modification.",
+          "seo_description": "Use this open-source Chrome extension to switch Google mandatory QR code verification back to standard six-digit SMS codes. Built for developers.",
+          "seo_query": "how to bypass google qr code verification for sms",
+          "seo_title": "Bypass Google QR Verification - Switch Back to SMS",
+          "telegraph_angle": "Explain how the extension automates the fallback from QR codes to SMS verification and discuss the trade-offs of modifying authentication request headers."
+        },
+        "tension": "You do not have your phone within arm's reach or your current automation pipeline cannot scan physical screens, halting your workflow entirely.",
+        "turn": "This browser extension intercepts the sign-in challenge flow and forces the backend to render a traditional 6-digit SMS option instead.",
+        "verdict": "An essential workaround for developers stuck with forced QR multi-factor prompts, provided you follow the initial Cloud Console entry point.",
+        "who_for": "Developers and power users locked behind desktop QR code verification who need traditional SMS codes.",
+        "why_now": "Google's forced rollout of cross-device QR authentication on desktop browsers has broken automated and headless workflows lacking secondary mobile devices nearby."
+      },
+      "homepage": "",
+      "id": 1434244891,
+      "image_url": "https://i.ibb.co/dJxw8PP8/havenicec-google-qr-sms-helper-readme-preview-0e9c7602f910.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/havenicec/google-qr-sms-helper/main/assets/cloud-shell-verify.png"
+      ],
+      "name": "google-qr-sms-helper",
+      "open_issues": 85,
+      "published_at": "2026-12-04T15:15:13.436018Z",
+      "pushed_at": "2026-10-28T15:43:15Z",
+      "readme_fp": "d73571527072faaa",
+      "repo_id": 1434244891,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 58.24,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 9943,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3682",
+      "telegram_message_id": 3682,
+      "telegraph_url": "https://telegra.ph/google-qr-sms-helper-Switch-Google-QR-Verification-Back-to-SMS-12-04",
+      "topics": [
+        "browser-automation",
+        "chrome-extension",
+        "google-auth",
+        "manifest-v3",
+        "sms-verification"
+      ],
+      "updated_at": "2026-12-04T15:09:12Z",
+      "url": "https://github.com/havenicec/google-qr-sms-helper",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
     },
     "heyputer/everything": {
       "articles": {},
@@ -17857,98 +17955,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-10-26T10:44:47Z",
-      "default_branch": "main",
-      "description": "Chrome Extension (MV3) to switch Google's mandatory QR code verification back to standard 6-digit SMS verification via iPad Mini profile & [3,null,4] RPC fallback.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1405,
-      "forks_count": 1405,
-      "full_name": "havenicec/google-qr-sms-helper",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1434244891,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/havenicec/google-qr-sms-helper/main/assets/cloud-shell-verify.png"
-      ],
-      "name": "google-qr-sms-helper",
-      "non_software_reason": "",
-      "open_issues": 83,
-      "open_issues_count": 83,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-10-28T15:43:15Z",
-      "readme": "",
-      "readme_excerpt": "# Google QR SMS Helper (`google-qr-sms-helper`)\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/Manifest-V3-1a73e8?style=flat-square&logo=googlechrome&logoColor=white\" alt=\"Manifest V3\" />\n  <img src=\"https://img.shields.io/badge/Version-1.1.0-34a853?style=flat-square\" alt=\"Version 1.1.0\" />\n  <img src=\"https://img.shields.io/badge/License-MIT-fbbc04?style=flat-square\" alt=\"MIT License\" />\n  <img src=\"https://img.shields.io/badge/Platform-Chrome%20%7C%20Edge%20%7C%20Brave-ea4335?style=flat-square\" alt=\"Platform\" />\n</p>\n\n<p align=\"center\">\n  <b>将 Google 桌面端强制跨设备扫码验证（MO-SMS / GMS Constellation）一键降级回传统的「输入手机号接收 6 位短信验证码」流程。</b><br/>\n  Switch Google's mandatory cross-device QR verification back to standard 6-digit SMS / Voice verification on desktop browsers.\n</p>\n\n---\n\n## 📦 一、安装教程 (Installation)\n\n### 方式 1：直接下载 Release 压缩包（推荐新手）\n1. 前往本仓库的 **[Releases 页面](https://github.com/havenicec/google-qr-sms-helper/releases/latest)**，下载最新的 `google-qr-sms-helper-v1.1.0.zip` 并解压到本地文件夹。\n2. 打开 Chrome / Edge / Brave 浏览器，在地址栏输入 `chrome://extensions/` 并回车。\n3. 打开页面右上角的 **「开发者模式 (Developer mode)」** 开关。\n4. 点击左上角的 **「加载已解压的扩展程序 (Load unpacked)」**，选中刚才解压出来的文件夹即可完成安装。\n\n### 方式 2：通过 Git 克隆安装\n```bas",
-      "readme_len": 5358,
-      "repo_id": 1434244891,
-      "score": 58.24,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 38.6,
-        "appeal": 0.796,
-        "burst": 0.13,
-        "community": 0.278,
-        "content": 0.481,
-        "corroboration": 0.426,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 87.43,
-        "forks_rate": 0.963,
-        "freshness": 0.0,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.926,
-        "reliability": 0.537,
-        "stars_per_day": 748.57
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-24",
-          4317,
-          793
-        ],
-        [
-          "2026-11-25",
-          5099,
-          895
-        ],
-        [
-          "2026-12-01",
-          8137,
-          1224
-        ]
-      ],
-      "stargazers_count": 9557,
-      "stars": 9557,
-      "topics": [
-        "browser-automation",
-        "chrome-extension",
-        "google-auth",
-        "manifest-v3",
-        "sms-verification"
-      ],
-      "updated_at": "2026-12-04T00:20:16Z",
-      "url": "https://github.com/havenicec/google-qr-sms-helper"
-    },
-    {
-      "archived": false,
       "contributors_count": 27,
       "created_at": "2026-11-05T15:04:31Z",
       "default_branch": "main",
@@ -28136,8 +28142,8 @@
     "havenicec/google-qr-sms-helper": {
       "first_seen_at": "2026-11-24T00:26:58.908730Z",
       "full_name": "havenicec/google-qr-sms-helper",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-04T00:25:48.816419Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-04T15:15:13.436407Z",
       "repo_id": 1434244891,
       "sources": [
         "github_search"
@@ -28160,8 +28166,8 @@
         ],
         [
           "2026-12-04",
-          9557,
-          1405
+          9943,
+          1447
         ]
       ]
     },
