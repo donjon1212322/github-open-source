@@ -31,7 +31,7 @@ from .brief_memory import (
 )
 from .http import download_bytes, sanitize
 from .media import choose_visual
-from .media_host import ImgBBMediaHost
+from .media_host import ImgBBMediaHost, RawGitHubBranchMediaHost
 from .upload import shrink_for_web_preview
 from .news import (
     NewsSourceError,
@@ -404,6 +404,25 @@ def _host_local_image(
             "IMGBB_API_KEY is empty: cards cannot be hosted on ImgBB, so the "
             "post will go out without its preview. Set the secret before publishing."
         )
+    # Owner 04.12: ImgBB went "down for maintenance" (HTTP 503 + an HTML page)
+    # and the brief published with no picture at all, because the only other
+    # candidate was Telegraph's upload endpoint, which answers HTTP 400 for
+    # every client. A `media` branch read back through raw.githubusercontent.com
+    # serves a real image/png - the fallback Telegram actually previews.
+    raw_host = RawGitHubBranchMediaHost(
+        getattr(config, "GitHub_token", ""), getattr(config, "GitHub_repository", "")
+    )
+    if raw_host.configured:
+        try:
+            return (
+                raw_host.upload_image(data, filename=filename, content_type=content_type),
+                "github-raw",
+            )
+        except Exception as exc:  # noqa: BLE001 - next host is the fallback
+            logger.warning(
+                "GitHub raw media host failed; trying Telegraph as the last host: %s",
+                sanitize(str(exc))[:240],
+            )
     # GitHub release assets serve ``application/octet-stream`` with
     # ``content-disposition: attachment``; Telegram silently drops the
     # preview for those, so that host is no longer a preview candidate.

@@ -98,7 +98,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
-      contents: read
+      # Owner 04.12: ImgBB was down for maintenance (HTTP 503 on every retry),
+      # Telegraph answers HTTP 400, and the AI Brief published with no picture.
+      # The fallback host writes cards to the dedicated ``media`` branch, which
+      # needs contents: write. Nothing else in this job pushes to the repo; the
+      # state branch stays with the persist job below.
+      contents: write
     env:
       APP_ENV: ${{ vars.APP_ENV }}
       PUBLISH_TARGET: ${{ vars.PUBLISH_TARGET }}

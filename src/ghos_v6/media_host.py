@@ -188,6 +188,186 @@ class GitHubReleaseMediaHost:
 _MEASURE_FROM = 20_000
 
 
+class RawGitHubBranchMediaHost:
+    """Serve cards from a dedicated ``media`` branch via raw.githubusercontent.
+
+    Why this exists (owner 04.12, "в брифе не вышло фото"): ImgBB was **down
+    for maintenance** - it answered ``HTTP 503`` with an HTML page, not JSON -
+    and the only remaining fallback (Telegraph upload) answers ``HTTP 400`` for
+    every client. A post whose card cannot be hosted therefore goes out with no
+    picture at all.
+
+    Release assets are not an option: GitHub serves them as
+    ``application/octet-stream`` with ``content-disposition: attachment`` and
+    Telegram silently drops the preview. ``raw.githubusercontent.com`` serves
+    the file as ``image/png`` (real content-type, no attachment header), which
+    is what Telegram needs, and it needs no extra account or key.
+
+    The branch holds nothing but cards and is rebuilt from scratch on every
+    upload with only the last ``keep_days`` of files, so it never becomes a
+    dumping ground of binaries.
+    """
+
+    def __init__(
+        self,
+        token: str,
+        repository: str,
+        *,
+        branch: str = "media",
+        keep_days: int = 7,
+        request_fn: Callable[..., tuple[int, Any, Any]] = request_json,
+        now_fn: Callable[[], datetime] = lambda: datetime.now(timezone.utc),
+    ) -> None:
+        self.token = (token or "").strip()
+        self.repository = (repository or "").strip()
+        self.branch = branch
+        self.keep_days = max(1, int(keep_days))
+        self._request = request_fn
+        self._now = now_fn
+
+    @property
+    def configured(self) -> bool:
+        return bool(self.token) and bool(_REPO_RE.match(self.repository))
+
+    def _headers(self) -> dict[str, str]:
+        return {
+            "Authorization": f"Bearer {self.token}",
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "ghos-v6-media-host",
+        }
+
+    def _call(
+        self, method: str, url: str, *, json_body: Any = None, params: dict[str, Any] | None = None
+    ) -> tuple[int, Any]:
+        status, body, _response = self._request(
+            method,
+            url,
+            headers=self._headers(),
+            json_body=json_body,
+            params=params,
+            timeout=60,
+            retries=2,
+            retry_post=False,
+        )
+        return status, body
+
+    @staticmethod
+    def _error(action: str, status: int, body: Any) -> MediaHostError:
+        return MediaHostError(
+            f"GitHub raw media host {action} failed HTTP {status}: {sanitize(str(body))[:240]}"
+        )
+
+    def _surviving_files(self, tree_sha: str) -> list[dict[str, str]]:
+        """Cards young enough to keep, as tree entries for the new commit."""
+        if not tree_sha:
+            return []
+        status, body = self._call(
+            "GET",
+            f"{_API_BASE}/repos/{self.repository}/git/trees/{tree_sha}",
+            params={"recursive": "1"},
+        )
+        if status != 200 or not isinstance(body, dict):
+            return []
+        cutoff = self._now().timestamp() - self.keep_days * 86400
+        keep: list[dict[str, str]] = []
+        for entry in body.get("tree") or []:
+            if not isinstance(entry, dict) or entry.get("type") != "blob":
+                continue
+            name = str(entry.get("path") or "")
+            stamp = name.split("/")[-1][:19]
+            try:
+                when = datetime.strptime(stamp, "%Y-%m-%dT%H%M%S").replace(
+                    tzinfo=timezone.utc
+                )
+            except ValueError:
+                continue  # not ours, or an unexpected name: leave it out
+            if when.timestamp() >= cutoff:
+                keep.append(
+                    {"path": name, "mode": "100644", "type": "blob", "sha": str(entry.get("sha"))}
+                )
+        return keep
+
+    def upload_image(
+        self,
+        data: bytes,
+        *,
+        filename: str = "card.png",
+        content_type: str = "image/png",
+    ) -> str:
+        if not self.configured:
+            raise MediaHostError("GitHub raw media host is not configured")
+        if not data:
+            raise MediaHostError("Cannot upload an empty image")
+
+        name = _safe_asset_name(filename, data)
+        stamp = self._now().strftime("%Y-%m-%dT%H%M%S")
+        path = f"cards/{stamp}-{name}"
+        repo_url = f"{_API_BASE}/repos/{self.repository}"
+
+        status, ref = self._call("GET", f"{repo_url}/git/ref/heads/{self.branch}")
+        parent = ""
+        tree_sha = ""
+        if status == 200 and isinstance(ref, dict):
+            parent = str(((ref.get("object") or {}) if isinstance(ref.get("object"), dict) else {}).get("sha") or "")
+            if parent:
+                status_c, commit = self._call("GET", f"{repo_url}/git/commits/{parent}")
+                if status_c == 200 and isinstance(commit, dict):
+                    tree_sha = str(((commit.get("tree") or {}) if isinstance(commit.get("tree"), dict) else {}).get("sha") or "")
+        elif status not in (200, 404):
+            raise self._error("ref lookup", status, ref)
+
+        status, blob = self._call(
+            "POST",
+            f"{repo_url}/git/blobs",
+            json_body={
+                "content": base64.b64encode(data).decode("ascii"),
+                "encoding": "base64",
+            },
+        )
+        if status not in (200, 201) or not isinstance(blob, dict):
+            raise self._error("blob create", status, blob)
+
+        entries = self._surviving_files(tree_sha)
+        entries.append({"path": path, "mode": "100644", "type": "blob", "sha": str(blob.get("sha"))})
+        status, tree = self._call("POST", f"{repo_url}/git/trees", json_body={"tree": entries})
+        if status not in (200, 201) or not isinstance(tree, dict):
+            raise self._error("tree create", status, tree)
+
+        status, commit = self._call(
+            "POST",
+            f"{repo_url}/git/commits",
+            json_body={
+                "message": f"media: {name}",
+                "tree": str(tree.get("sha")),
+                "parents": [parent] if parent else [],
+            },
+        )
+        if status not in (200, 201) or not isinstance(commit, dict):
+            raise self._error("commit create", status, commit)
+        new_sha = str(commit.get("sha") or "")
+
+        if parent:
+            status, body = self._call(
+                "PATCH",
+                f"{repo_url}/git/refs/heads/{self.branch}",
+                json_body={"sha": new_sha, "force": True},
+            )
+        else:
+            status, body = self._call(
+                "POST",
+                f"{repo_url}/git/refs",
+                json_body={"ref": f"refs/heads/{self.branch}", "sha": new_sha},
+            )
+        if status not in (200, 201):
+            raise self._error("ref update", status, body)
+
+        return (
+            f"https://raw.githubusercontent.com/{self.repository}/{self.branch}/"
+            f"{quote(path, safe='/')}"
+        )
+
+
 class ImgBBMediaHost:
     """Upload an image to ImgBB and return its direct CDN URL.
 
