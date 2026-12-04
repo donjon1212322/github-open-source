@@ -106,17 +106,19 @@ class DevToClient:
             raise _error("dev.to", response)
         return dict(response.json() or {})
 
-    def published_articles(self, *, limit: int = 100) -> list[dict[str, Any]]:
+    def published_articles(self, *, per_page: int = 100, page: int = 1) -> list[dict[str, Any]]:
         """Owner 04.12: read-only counters for the weekly report.
 
         dev.to exposes reactions and comments for every article; page views
         depend on the plan and come back as ``None`` when it does not, which
-        is reported honestly instead of as a zero.
+        is reported honestly instead of as a zero. The endpoint caps a page at
+        100, so the caller paginates instead of trusting one response.
         """
         response = self._request(
             "GET",
             "https://dev.to/api/articles/me/published",
-            params={"per_page": max(1, min(int(limit), 1000))},
+            params={"per_page": max(1, min(int(per_page), 1000)),
+                    "page": max(1, int(page))},
         )
         if response.status_code != 200:
             raise _error("dev.to", response)

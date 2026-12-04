@@ -675,6 +675,9 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/pipeline.py", "    _purge_lookalikes(store)",
      "    pass", "a tightened rule never cleans the queue it already filled"),
     # Owner 04.12 (B): the platforms outside Telegram get measured.
+    ("src/ghos_v6/platform_stats.py", "            if len(chunk) < per_page:\n                break",
+     "            break",
+     "dev.to counters stop at the first page of 100 articles (04.12)"),
     ("src/ghos_v6/platform_stats.py", '        "views_available": bool(with_views),',
      '        "views_available": True,',
      "dev.to views are reported as measured when the API never exposed them (04.12)"),

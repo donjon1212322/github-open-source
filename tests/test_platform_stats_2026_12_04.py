@@ -32,19 +32,24 @@ class FakeResponse:
 
 
 class FakeDevTo:
+    """Paginated like the real endpoint: a full page means "ask again"."""
+
     configured = True
 
     def __init__(self, articles) -> None:
         self.articles = articles
+        self.pages: list[int] = []
 
-    def published_articles(self, *, limit: int = 100):
-        return self.articles
+    def published_articles(self, *, per_page: int = 100, page: int = 1):
+        self.pages.append(page)
+        start = (page - 1) * per_page
+        return self.articles[start:start + per_page]
 
 
 class BrokenDevTo:
     configured = True
 
-    def published_articles(self, *, limit: int = 100):
+    def published_articles(self, *, per_page: int = 100, page: int = 1):
         raise RuntimeError("boom github_pat_" + "A" * 20)
 
 
@@ -84,6 +89,27 @@ def test_devto_counts_views_reactions_and_comments():
     assert stats["views_available"] is True
     assert stats["reactions"] == 8
     assert stats["comments"] == 2
+
+
+def test_devto_reads_every_page_not_just_the_first_hundred():
+    """Owner 04.12: the first live run reported exactly 100 articles - a page.
+
+    The counts must cover the whole archive, otherwise every total silently
+    undercounts as the channel grows.
+    """
+    client = FakeDevTo([{"page_views_count": 1, "public_reactions_count": 0,
+                         "comments_count": 0} for _ in range(250)])
+    stats = platform_stats.devto_stats(client, per_page=100)
+    assert stats["articles"] == 250
+    assert stats["views"] == 250
+    assert client.pages == [1, 2, 3]
+
+
+def test_devto_stops_paging_at_the_cap():
+    client = FakeDevTo([{"page_views_count": 1} for _ in range(1000)])
+    stats = platform_stats.devto_stats(client, per_page=100, pages=2)
+    assert stats["articles"] == 200
+    assert client.pages == [1, 2]
 
 
 def test_devto_without_page_views_says_so_instead_of_zero():
@@ -246,10 +272,10 @@ def test_devto_published_articles_requests_the_me_endpoint(monkeypatch):
         return FakeResponse(200, [{"id": 1, "public_reactions_count": 2}])
 
     monkeypatch.setattr(platforms.DevToClient, "_request", fake_request)
-    rows = platforms.DevToClient("key").published_articles(limit=9999)
+    rows = platforms.DevToClient("key").published_articles(per_page=9999, page=2)
     assert calls["url"].endswith("/api/articles/me/published")
     assert calls["method"] == "GET"
-    assert calls["params"]["per_page"] == 1000
+    assert calls["params"] == {"per_page": 1000, "page": 2}
     assert rows == [{"id": 1, "public_reactions_count": 2}]
 
 

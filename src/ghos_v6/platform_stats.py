@@ -37,12 +37,23 @@ def _unavailable(reason: str) -> dict[str, Any]:
             "reactions": 0, "comments": 0}
 
 
-def devto_stats(client: Any, *, limit: int = 100) -> dict[str, Any]:
+#: dev.to serves at most 100 articles per page; the first live run came back
+#: with exactly 100 rows, which is a page limit, not a total. Five pages is
+#: far more than the channel has ever published and still bounded.
+MAX_PAGES = 5
+
+
+def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES) -> dict[str, Any]:
     """Read dev.to article counters. Never raises."""
     if not getattr(client, "configured", False):
         return _unavailable("not_configured")
+    articles: list[dict[str, Any]] = []
     try:
-        articles = client.published_articles(limit=limit)
+        for page in range(1, max(1, pages) + 1):
+            chunk = client.published_articles(per_page=per_page, page=page)
+            articles.extend(chunk)
+            if len(chunk) < per_page:
+                break
     except Exception as exc:  # noqa: BLE001 - a report must survive a platform
         return _unavailable(f"error: {sanitize(str(exc))[:120]}")
     views = reactions = comments = 0
