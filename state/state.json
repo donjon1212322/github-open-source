@@ -395,6 +395,29 @@
     }
   },
   "dead_letters": [],
+  "external_stats": [
+    {
+      "at": "2026-12-04T09:36:41.214653+00:00",
+      "bluesky": {
+        "followers": 6,
+        "likes": 39,
+        "missing": 6,
+        "ok": true,
+        "posts": 25,
+        "replies": 1,
+        "reposts": 0
+      },
+      "date": "2026-12-04",
+      "devto": {
+        "articles": 100,
+        "comments": 2,
+        "ok": true,
+        "reactions": 23,
+        "views": 4333,
+        "views_available": true
+      }
+    }
+  ],
   "gemini_daily": {
     "day": "2026-12-03",
     "units": 36
@@ -463,7 +486,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-03T20:35:48.188129Z",
+      "finished_at": "2026-12-04T09:36:41.214653Z",
       "reason": "measured",
       "updated": 12
     },
@@ -2965,6 +2988,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Six open source model releases dropped across four repositories this week, and the thing I can't stop thinking about is a 1.24 billion parameter embedding model that actually handles 35 non-English languages without breaking a sweat.</b>\n\n🧬 <b>In this brief:</b> Clipstral · Qwen3-VL-Embedding · KVAE 3.0 · FLUX.2 · wtable-lm · Ling-3.2-air · Gemini 4 Neon · Ling-3.0-flash-VL\n\n<b>1/ Mistral releases Clipstral embedding model</b>\nMistral released Clipstral, an open embedding model with 1.24 billion parameters.\nIt maps photos, videos, and texts across multiple languages into a single vector space.\nIt supports long text queries and maintains search accuracy across 35 non-English languages.\nIt removes the strict token limits and English-only bottlenecks typical of smaller open embedding models.\n<i>the model release post is up</i>\n\n<b>2/ Kandinsky team releases KVAE 3.0 tokenizers</b>\nThe Kandinsky team updated all three KVAE 3.0 tokenizers for video, images, and audio.\nThe video tokenizer requires four times fewer tokens for the same resolution and length.\nThe image tokenizer reduced its parameter count from 218 million to 86 million.\nSignificantly lowers the compute overhead for training generative video and image models.\n<i>the official repository and technical report are live</i>\n\n<b>3/ Experimental table-compiled language model</b>\nAn independent researcher built an experimental language model where over 97% of stored bytes are compiled tables rather than trained weights.\nA small 103 million parameter network was trained on top of the 7.96 GiB frozen tables.\nThe author reports a word perplexity of 46.4 compared to 52.1 for a baseline network.\nDemonstrates a novel architecture approach for fast fact-editing without full model retraining.\n<i>the preprint and source code are available</i>\n\n<b>4/ Ling-3.2-air joins Hugging Face trends for agents</b>\nInclusionAI released Ling-3.2-air featuring 5.5 billion active parameters out of 124 billion total MoE.\nIt supports a context window of 262 thousand tokens and handles multimodal inputs.\nIt achieved 61% on AutomationBench-AA according to the authors.\nProvides developers with a massive context window option tailored for complex agentic document workflows.\n<i>the model card is up on Hugging Face</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Anthropic delayed its next Claude training start from November to January</i>\n\n<i>Are you planning to test compiled table architectures like wtable-lm for dynamic fact updates in your local pipelines?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-11-30T21:49:17.905870Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -2975,7 +2999,17 @@
       "telegram_message_id": 3668,
       "topic_key": "multimodal-embeddings-and-tokenizers",
       "video_id": "tg-20261130-8ecdad562a",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 116,
+      "views_age_hours": 83.8,
+      "views_at_24h": 72,
+      "views_history": [
+        {
+          "at": "2026-12-04T09:36:49.233061Z",
+          "reactions": 0,
+          "views": 116
+        }
+      ]
     },
     {
       "Gemini_video_input": false,
@@ -3070,6 +3104,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Three model launches showed up in four channels this week, but the thing I can't stop thinking about is an 1.1-trillion parameter beast from a surprising player.</b>\n\n🧬 <b>In this brief:</b> Ergo · Olmicro · Lens-0 · Hy-MT2-1.8B · Hy-MT3-1.8B · Opus 5.5 · GPT-6 Astra · Kimi K3.1 Pro · Llama 3.2 3B · SmolLM3 3B · Qwen3.5-4B · GPT-6-Astra\n\n<b>1/ Amazon Ergo</b>\nAmazon released Ergo, a 1.1T parameter MoE model with 55B active parameters per token.\nIt supports a 1M context window and is available under a commercial license.\nPricing is set at $1 per million input tokens and $3 per million output tokens in Bedrock.\nIt marks a major tech giant's entry into high-end open weights coding models with competitive benchmark claims.\n<i>the model card is up</i>\n\n<b>2/ Ai2 Olmicro</b>\nAi2 released five Olmicro base models ranging from 275M to 2.7B parameters with a 64K context.\nFour out of five layers are recurrent to maintain a fixed-size state, reducing KV-cache overhead.\nRL fine-tuning for 400 steps raised MATH-500 accuracy from 37.4% to 77.3%.\nThe hybrid recurrent architecture drastically reduces memory footprint for long contexts in small models.\n<i>the model weights and code are on Hugging Face</i>\n\n<b>3/ Xiaomi Lens-0</b>\nXiaomi released Lens-0, a 4B parameter VLM based on Qwen3.5-4B.\nIt adds a &lt;|mask|&gt; token and a lightweight mask decoder to output pixel-level object masks directly.\nIt simplifies data annotation pipelines by eliminating the need for a separate segmentator.\n<i>the GitHub repository and model card are public</i>\n\n<b>4/ Tencent Hy Translation</b>\nTencent launched a local browser extension running on AMD Ryzen AI chips with XDNA 2 NPUs.\nIt uses Hy-MT2-1.8B in 4-bit quantization via the FastFlowLM engine for offline translation.\nIt enables completely local, private web page translation on consumer hardware without cloud dependencies.\n<i>the extension is live in browser stores</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Google is testing Gemini 4 Helium under gemini-4-carbon-high</i>\n\n<i>Are hybrid recurrent layers like the ones in Olmicro going to replace standard KV-caching in small edge models?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-01T21:49:16.959131Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -3080,7 +3115,17 @@
       "telegram_message_id": 3672,
       "topic_key": "open-weights-and-hybrid-models",
       "video_id": "tg-20261201-86d8889ced",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 111,
+      "views_age_hours": 59.8,
+      "views_at_24h": 76,
+      "views_history": [
+        {
+          "at": "2026-12-04T09:36:48.746648Z",
+          "reactions": 0,
+          "views": 111
+        }
+      ]
     },
     {
       "Gemini_video_input": false,
@@ -3177,6 +3222,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Three model families dropped this week, and the thing I can't stop thinking about is a decision model that cuts inference cost by up to 5x.</b>\n\n🧬 <b>In this brief:</b> T-Decision-1 · Qwen3.5 · Qwen3.8 · GLM-5.4 · GLM-5.3 · Step 5 · Qwen3.5-2B-MedVL · Copernicus-57B · Perplexity Decider · Kimi K3.1 Pro · Dots · Codex\n\n<b>1/ T-Decision-1 Decision Models</b>\nReleased an open-source family of decision-making models from 0.8B to 27B parameters.\nDesigned to output a single token and probability instead of generating full text.\nAchieved 2x to 5x lower inference costs at comparable quality.\nIt bypasses the need for full text generation on classification tasks, slashing latency and cost for routing and agent validation.\n<i>the model collection and blog post are up</i>\n\n<b>2/ GLM-5.4 on API and OpenRouter</b>\nZ.ai made GLM-5.4 available in its API and OpenRouter with a 1M context window.\nPriced at $1.4 per million input tokens and $4.4 for output.\nStepFun released Step 5, an agentic MoE with 27B active parameters.\nGives developers access to cheaper, long-context vision-capable models on flexible endpoints.\n<i>available on OpenRouter and API</i>\n\n<b>3/ OpenAI Dots for ChatGPT Plus in Europe</b>\nOpenAI began rolling out Dots to ChatGPT Plus subscribers over 18 in Europe, the UK, and Switzerland.\nAllows cloud-based AI agents to run tasks like handling bug reports and tests independently.\nBrings persistent cloud-based agent workflows directly to consumer-tier subscribers.\n<i>official announcement from OpenAI</i>\n\n<b>4/ Qwen3.5-2B-MedVL Medical Vision Model</b>\nBecame the most downloaded model with over 14 thousand downloads in 30 days.\nUses 2 billion parameters to answer medical imaging questions in one or two words.\nDemonstrates the rise of ultra-specialized small vision models for medical QA tasks.\n<i>Hugging Face download stats and model card</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini 4 Live spotted in Google Cloud billing catalog</i>\n◻️ <i>Codex limit resets scheduled by specific times</i>\n◻️ <i>Anthropic cryptography papers accelerating quantum computing tasks</i>\n\n<i>What is your current workaround when high-parameter models are too slow for fast classification loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-02T21:49:12.809187Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -3187,7 +3233,19 @@
       "telegram_message_id": 3676,
       "topic_key": "model-releases-and-agents",
       "video_id": "tg-20261202-c0b3b64a93",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 92,
+      "views_age_hours": 35.8,
+      "views_at_24h": 77,
+      "views_history": [
+        {
+          "at": "2026-12-04T09:36:48.260908Z",
+          "reactions": 0,
+          "views": 92
+        }
+      ],
+      "views_measured_24h": 92,
+      "views_measured_24h_age": 35.8
     },
     {
       "Gemini_video_input": false,
@@ -3296,6 +3354,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Six major model releases dropped across channels this week, but the thing I can't stop thinking about is a 4-billion-parameter agent outperforming models nearly a hundred times its size.</b>\n\n🧬 <b>In this brief:</b> MolmoWeb 2 · DR Tulu 2 · Gemini 4 Live · Kandinsky World Model 1.5 · MiniMax M4 · Claude Opus 4.6 · GLM-5.3-Flash · Qwen3.5-397B · Gemini 3.8 Live · Cosmos3 Edge · MiniMax H3 · Fable 5.2\n\n<b>1/ MolmoWeb 2 Visual Web Agents</b>\nAi2 released MolmoWeb 2, a family of visual web agents ranging from 4B to 27B parameters.\nThe 27B model achieved 46.0% on Odysseys tasks.\nReinforcement learning on live sites improved Online-Mind2Web scores to 75.3%.\nProvides open weights and training recipes for robust browser automation agents.\n<i>the model card and Hugging Face blog are up</i>\n\n<b>2/ DR Tulu 2 Deep Research Agent</b>\nAi2 released DR Tulu 2, a 4-billion-parameter open agent for deep research.\nIt outperformed Qwen3.5-397B in two out of four tests.\nTrained using reinforcement learning in a local search simulation without commercial APIs.\nDemonstrates that small, specialized agents can rival massive foundational models in specific tasks.\n<i>the GitHub repository and weights are public</i>\n\n<b>3/ Gemini 4 Live</b>\nGoogle released Gemini 4 Live with a response latency of 0.39 seconds.\nIntroduced adjustable thinking levels, scoring 79.6% in Tau Voice v2 on high settings.\nAdded support for parallel tool calls and over 2000 voices in AI Studio and Live API.\nSubstantially lowers voice interaction latency and improves multi-step agent reliability.\n<i>the official Google blog post is live</i>\n\n<b>4/ Kandinsky World Model 1.5</b>\nSber released Kandinsky World Model 1.5 under an MIT license with 2 billion parameters.\nGenerates driving scenes for autonomous vehicle testing with precise event timing.\nOutperformed Cosmos3 Edge and MiniMax H3 in author-measured automotive benchmarks.\nOffers permissively licensed world models for simulation and synthetic data generation.\n<i>the Hugging Face release is available</i>\n\n<b>5/ MiniMax M4</b>\nMiniMax introduced M4 with 2.74 trillion total parameters and 66 billion active per token.\nRuns on Huawei Ascend chips with a 1 million token context window.\nPriced at $0.80 per million input tokens and $3.10 per million output tokens.\nProves high-parameter models can run efficiently on alternative hardware architectures.\n<i>the OpenRouter availability and pricing are public</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joint statement on post-quantum crypto urgency.</i>\n◻️ <i>MiniMax rolling out M4 on APIs and code plans.</i>\n◻️ <i>Nous Research releases Hermes Desktop redesign for macOS Nous Research merged the Hermes Desktop redesign into its main development branch, adding agent hubs, persistent workspaces and routine…</i>\n\n<i>Are you planning to test sub-10B parameter agents like DR Tulu 2 for your local research pipelines?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-03T21:53:45.943841Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -3307,7 +3366,17 @@
       "telegram_message_id": 3680,
       "topic_key": "ai-model-releases-and-agents",
       "video_id": "tg-20261203-10646e046e",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 44,
+      "views_age_hours": 11.7,
+      "views_at_24h": 70,
+      "views_history": [
+        {
+          "at": "2026-12-04T09:36:47.753053Z",
+          "reactions": 0,
+          "views": 44
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -4087,10 +4156,10 @@
       ],
       "updated_at": "2026-12-02T01:12:22Z",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "value_score": 38.63,
-      "views": 121,
-      "views_age_hours": 49.2,
-      "views_at_24h": 87,
+      "value_score": 38.01,
+      "views": 123,
+      "views_age_hours": 56.4,
+      "views_at_24h": 86,
       "views_history": [
         {
           "at": "2026-12-02T02:23:54.488066Z",
@@ -4121,6 +4190,11 @@
           "at": "2026-12-04T02:23:50.318775Z",
           "reactions": 0,
           "views": 121
+        },
+        {
+          "at": "2026-12-04T09:36:44.770594Z",
+          "reactions": 0,
+          "views": 123
         }
       ],
       "views_measured_24h": 99,
@@ -4354,7 +4428,7 @@
       "open_issues": 184,
       "published_at": "2026-12-04T01:22:32.356398Z",
       "pushed_at": "2026-12-03T05:58:41Z",
-      "reactions": 0,
+      "reactions": 1,
       "readme_fp": "f2e51f70170477ab",
       "repo_id": 1467736489,
       "revisit_of": "",
@@ -4389,15 +4463,20 @@
       ],
       "updated_at": "2026-12-04T00:54:35Z",
       "url": "https://github.com/clipy-recorder/clipy",
-      "value_score": 20.65,
-      "views": 9,
-      "views_age_hours": 1.0,
-      "views_at_24h": 47,
+      "value_score": 42.14,
+      "views": 47,
+      "views_age_hours": 8.2,
+      "views_at_24h": 91,
       "views_history": [
         {
           "at": "2026-12-04T02:23:48.423657Z",
           "reactions": 0,
           "views": 9
+        },
+        {
+          "at": "2026-12-04T09:36:41.722303Z",
+          "reactions": 1,
+          "views": 47
         }
       ],
       "visual_host": "readme",
@@ -6048,16 +6127,11 @@
       ],
       "updated_at": "2026-12-01T01:12:34Z",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "value_score": 36.8,
-      "views": 128,
-      "views_age_hours": 73.2,
-      "views_at_24h": 83,
+      "value_score": 35.85,
+      "views": 129,
+      "views_age_hours": 80.4,
+      "views_at_24h": 81,
       "views_history": [
-        {
-          "at": "2026-12-01T02:23:51.884205Z",
-          "reactions": 0,
-          "views": 11
-        },
         {
           "at": "2026-12-01T20:23:49.896622Z",
           "reactions": 0,
@@ -6092,6 +6166,11 @@
           "at": "2026-12-04T02:23:51.262038Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-04T09:36:46.308256Z",
+          "reactions": 0,
+          "views": 129
         }
       ],
       "views_measured_24h": 90,
@@ -7117,16 +7196,11 @@
       ],
       "updated_at": "2026-11-30T18:09:23Z",
       "url": "https://github.com/Jakeschincariol/day-trader-skill",
-      "value_score": 36.09,
-      "views": 122,
-      "views_age_hours": 80.2,
-      "views_at_24h": 77,
+      "value_score": 35.79,
+      "views": 125,
+      "views_age_hours": 87.4,
+      "views_at_24h": 76,
       "views_history": [
-        {
-          "at": "2026-12-01T02:23:52.223769Z",
-          "reactions": 0,
-          "views": 49
-        },
         {
           "at": "2026-12-01T20:23:50.295344Z",
           "reactions": 1,
@@ -7161,6 +7235,11 @@
           "at": "2026-12-04T02:23:51.573544Z",
           "reactions": 1,
           "views": 122
+        },
+        {
+          "at": "2026-12-04T09:36:46.789118Z",
+          "reactions": 1,
+          "views": 125
         }
       ],
       "views_measured_24h": 81,
@@ -11173,16 +11252,11 @@
       ],
       "updated_at": "2026-11-30T15:11:32Z",
       "url": "https://github.com/nexu-io/opengame",
-      "value_score": 33.68,
-      "views": 122,
-      "views_age_hours": 83.2,
-      "views_at_24h": 76,
+      "value_score": 33.39,
+      "views": 125,
+      "views_age_hours": 90.4,
+      "views_at_24h": 75,
       "views_history": [
-        {
-          "at": "2026-12-01T02:23:52.551680Z",
-          "reactions": 0,
-          "views": 57
-        },
         {
           "at": "2026-12-01T20:23:50.684385Z",
           "reactions": 0,
@@ -11217,6 +11291,11 @@
           "at": "2026-12-04T02:23:51.884470Z",
           "reactions": 0,
           "views": 122
+        },
+        {
+          "at": "2026-12-04T09:36:47.268582Z",
+          "reactions": 0,
+          "views": 125
         }
       ],
       "views_measured_24h": 80,
@@ -11335,10 +11414,10 @@
       ],
       "updated_at": "2026-12-02T17:59:18Z",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "value_score": 34.24,
-      "views": 82,
-      "views_age_hours": 32.1,
-      "views_at_24h": 73,
+      "value_score": 33.03,
+      "views": 87,
+      "views_age_hours": 39.4,
+      "views_at_24h": 70,
       "views_history": [
         {
           "at": "2026-12-02T20:23:53.252285Z",
@@ -11364,6 +11443,11 @@
           "at": "2026-12-04T02:23:49.682269Z",
           "reactions": 1,
           "views": 82
+        },
+        {
+          "at": "2026-12-04T09:36:43.753590Z",
+          "reactions": 1,
+          "views": 87
         }
       ],
       "views_measured_24h": 76,
@@ -11796,10 +11880,10 @@
       "topics": [],
       "updated_at": "2026-12-03T17:55:13Z",
       "url": "https://github.com/openai/math",
-      "value_score": 31.02,
-      "views": 36,
-      "views_age_hours": 8.1,
-      "views_at_24h": 70,
+      "value_score": 29.15,
+      "views": 49,
+      "views_age_hours": 15.3,
+      "views_at_24h": 66,
       "views_history": [
         {
           "at": "2026-12-03T20:24:02.952115Z",
@@ -11815,6 +11899,11 @@
           "at": "2026-12-04T02:23:48.731152Z",
           "reactions": 0,
           "views": 36
+        },
+        {
+          "at": "2026-12-04T09:36:42.213432Z",
+          "reactions": 0,
+          "views": 49
         }
       ],
       "visual_host": "imgbb",
@@ -13027,10 +13116,10 @@
       ],
       "updated_at": "2026-12-01T13:30:14Z",
       "url": "https://github.com/Quill400/windows-image-viewer",
-      "value_score": 36.32,
-      "views": 119,
-      "views_age_hours": 59.2,
-      "views_at_24h": 82,
+      "value_score": 35.64,
+      "views": 121,
+      "views_age_hours": 66.4,
+      "views_at_24h": 81,
       "views_history": [
         {
           "at": "2026-12-01T20:23:49.502741Z",
@@ -13066,6 +13155,11 @@
           "at": "2026-12-04T02:23:50.949095Z",
           "reactions": 0,
           "views": 119
+        },
+        {
+          "at": "2026-12-04T09:36:45.783461Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
       "views_measured_24h": 94,
@@ -13178,10 +13272,10 @@
       "topics": [],
       "updated_at": "2026-12-02T15:13:14Z",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "value_score": 32.42,
-      "views": 86,
-      "views_age_hours": 35.2,
-      "views_at_24h": 73,
+      "value_score": 31.24,
+      "views": 91,
+      "views_age_hours": 42.4,
+      "views_at_24h": 70,
       "views_history": [
         {
           "at": "2026-12-02T20:23:53.659394Z",
@@ -13207,6 +13301,11 @@
           "at": "2026-12-04T02:23:50.001634Z",
           "reactions": 0,
           "views": 86
+        },
+        {
+          "at": "2026-12-04T09:36:44.257002Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "views_measured_24h": 80,
@@ -13457,10 +13556,10 @@
       "topics": [],
       "updated_at": "2026-12-03T15:10:20Z",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "value_score": 32.61,
-      "views": 45,
-      "views_age_hours": 11.1,
-      "views_at_24h": 74,
+      "value_score": 29.74,
+      "views": 56,
+      "views_age_hours": 18.3,
+      "views_at_24h": 67,
       "views_history": [
         {
           "at": "2026-12-03T20:24:03.471739Z",
@@ -13476,6 +13575,11 @@
           "at": "2026-12-04T02:23:49.042326Z",
           "reactions": 0,
           "views": 45
+        },
+        {
+          "at": "2026-12-04T09:36:42.745585Z",
+          "reactions": 0,
+          "views": 56
         }
       ],
       "visual_host": "imgbb",
@@ -13763,10 +13867,10 @@
       ],
       "updated_at": "2026-12-03T01:12:59Z",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "value_score": 43.2,
-      "views": 99,
-      "views_age_hours": 25.2,
-      "views_at_24h": 97,
+      "value_score": 41.54,
+      "views": 106,
+      "views_age_hours": 32.4,
+      "views_at_24h": 93,
       "views_history": [
         {
           "at": "2026-12-03T02:23:51.770907Z",
@@ -13787,6 +13891,11 @@
           "at": "2026-12-04T02:23:49.355324Z",
           "reactions": 0,
           "views": 99
+        },
+        {
+          "at": "2026-12-04T09:36:43.255561Z",
+          "reactions": 0,
+          "views": 106
         }
       ],
       "views_measured_24h": 99,
@@ -15998,9 +16107,9 @@
       ],
       "updated_at": "2026-12-01T17:19:50Z",
       "url": "https://github.com/Wangdev0/ebti",
-      "value_score": 34.02,
-      "views": 110,
-      "views_age_hours": 56.2,
+      "value_score": 34.01,
+      "views": 114,
+      "views_age_hours": 63.4,
       "views_at_24h": 77,
       "views_history": [
         {
@@ -16037,6 +16146,11 @@
           "at": "2026-12-04T02:23:50.633669Z",
           "reactions": 0,
           "views": 110
+        },
+        {
+          "at": "2026-12-04T09:36:45.306280Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 84,
