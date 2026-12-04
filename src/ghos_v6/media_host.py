@@ -268,7 +268,11 @@ class ImgBBMediaHost:
         # GitHub's generic OpenGraph card. Retry transient 429/5xx/HTML
         # responses; permanent 4xx (bad key, quota) still fails immediately.
         last_error = "unknown error"
-        for attempt in range(4):
+        # Owner 04.12: the AI Brief went out without its picture because ImgBB
+        # answered with an HTML error page for the whole retry window (~7 s).
+        # Five attempts with a longer tail covers a short vendor hiccup; a real
+        # outage still fails fast enough for the caller's fallback.
+        for attempt in range(5):
             status = 0
             body: Any = None
             half_stored = False
@@ -328,6 +332,6 @@ class ImgBBMediaHost:
                 if status < 500 and status != 429 and not half_stored:
                     raise MediaHostError(last_error)
 
-            if attempt < 3:
-                self._sleep(min(2 ** attempt, 8))
+            if attempt < 4:
+                self._sleep(min(2 ** attempt, 15))
         raise MediaHostError(f"ImgBB upload exhausted retries: {last_error}")

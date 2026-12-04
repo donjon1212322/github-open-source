@@ -48,6 +48,14 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/formatter.py", "        tag = _TAG_SYNONYMS.get(tag, tag)",
      "        tag = tag",
      "a post says cpp and c_plus_plus in one tag line again (03.12)"),
+    # Owner 04.12: the repository name on the first line, a brief without a picture.
+    ("src/ghos_v6/formatter.py",
+     '        lines: list[str] = [f"{_emoji(project)} <b>{name}</b>"]',
+     '        lines: list[str] = [f"{_emoji(project)} <b>{name}</b> · 📦 {_esc(str(project.get(chr(102)+chr(117)+chr(108)+chr(108)+chr(95)+chr(110)+chr(97)+chr(109)+chr(101)) or \"\"))}"]',
+     "the first line repeats the repository name again (04.12)"),
+    ("src/ghos_v6/pipeline.py", "    record = broken[-1]",
+     "    record = live[-1]",
+     "a brief that still has no picture is never repaired (04.12)"),
     # Owner 28.11: the dev.to card came out cropped.
     ("src/ghos_v6/devto_cover.py", "    ImageFile.LOAD_TRUNCATED_IMAGES = True",
      "    ImageFile.LOAD_TRUNCATED_IMAGES = False",

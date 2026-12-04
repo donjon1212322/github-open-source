@@ -82,7 +82,10 @@ def test_formatter_escapes_and_fits():
     assert "Use only on software you own or are authorized to analyze" in rendered
     assert "──────────────" in rendered
     assert "🐍 <b>Python</b>" in rendered
-    assert "<code>example/tool</code>" in rendered
+    # Owner 04.12: the header no longer repeats the repository name; the link
+    # in the footer is the only place the repository appears, and it is markup.
+    assert "📦" not in rendered
+    assert rendered.split("\n")[0] == "🖥 <b>&lt;Tool&amp;Co&gt;</b>"
     assert "⚡ <b>Quick start</b>" in rendered
     # The judgement block is open by default: no collapsible blockquote,
     # because a tap hides the verdict from most readers.

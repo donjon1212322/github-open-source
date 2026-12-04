@@ -492,7 +492,6 @@ def format_project_post(
     """
     name_raw = str(project.get("name") or "Unknown project")
     name = _esc(name_raw)
-    full_name_raw = str(project.get("full_name") or "")
     hook = _clip(str(project.get("hook") or project.get("description") or ""), 150)
     url = _safe_url(project.get("url") or project.get("html_url"))
     homepage = _safe_url(project.get("homepage"))
@@ -557,10 +556,12 @@ def format_project_post(
         summ: str,
         show_quick: bool,
     ) -> str:
-        header = f"{_emoji(project)} <b>{name}</b>"
-        if full_name_raw and full_name_raw.lower() != name_raw.lower():
-            header += f" · 📦 <code>{_esc(full_name_raw)}</code>"
-        lines: list[str] = [header]
+        # Owner 04.12: "имя репозитория считаю вообще не нужно, оно только
+        # занимает место и отвлекает". He is right - the first line repeated
+        # the project name in a second spelling, and the repository itself is
+        # already one tap away in the links block. The header now carries the
+        # name only.
+        lines: list[str] = [f"{_emoji(project)} <b>{name}</b>"]
         if hook:
             lines.append(f"<b>{_esc(hook)}</b>")
         # "Why now" answers the reader's first question — "why should I

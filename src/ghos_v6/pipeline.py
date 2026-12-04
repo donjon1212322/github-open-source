@@ -1969,6 +1969,15 @@ def news_command(
         "telegram_message_id": message_id,
         "reason": "refreshed" if edited else "published",
     }
+    if not preview_url:
+        # Owner 04.12: an invisible failure - the brief itself is fine, the
+        # picture is missing. Recorded so it can be repaired in place by
+        # ``brief-preview-fix`` instead of waiting for a complaint.
+        store.event(
+            "brief_without_image",
+            message_id=message_id,
+            reason="card_host_unavailable",
+        )
     store.event(
         "ai_brief_republished" if edited else "ai_brief_published",
         video_id=entry.get("video_id"),
@@ -2756,6 +2765,78 @@ def report_command(config: Config, store: StateStore, *,
     mark_weekly(store, "report", sent=bool(sent), projects_7d=len(records))
     store.save()
     return {"ok": True, "sent": bool(sent), "projects_7d": len(records), "text": text}
+
+
+def brief_preview_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
+    """Owner 04.12: "посмотри в брифе не вышло фото".
+
+    The 03.12 AI Brief went out as plain text: ImgBB answered with a non-JSON
+    error page, every retry failed, and the Telegraph fallback produced no
+    usable URL, so ``preview_url`` was empty and Telegram had nothing to show.
+    The post is live and its text is stored, so the card is rendered again and
+    the *same* message is edited with the preview - no duplicate post, no lost
+    comments, no new Telegraph page.
+
+    Telegram cannot turn a text message into a photo message, but it does
+    re-fetch a link preview on edit, which is exactly what this does.
+    """
+    config.require("TELEGRAM_BOT_TOKEN")
+    topics = [t for t in (store.data.get("news_topics") or []) if isinstance(t, dict)]
+    live = [t for t in topics if int(t.get("telegram_message_id") or 0) and t.get("post_text")]
+    if not live:
+        return {"ok": True, "fixed": 0, "reason": "no_live_briefs"}
+    live.sort(key=lambda item: str(item.get("published_at") or ""))
+    broken = [t for t in live if not str(t.get("image_url") or "").startswith("https://")]
+    if not broken:
+        return {"ok": True, "fixed": 0, "reason": "every_brief_has_an_image"}
+    record = broken[-1]
+    brief = record.get("brief") if isinstance(record.get("brief"), dict) else {}
+    if not brief:
+        return {"ok": False, "reason": "no_brief_payload",
+                "message_id": record.get("telegram_message_id")}
+    names = [str(name) for name in (brief.get("models") or record.get("models") or [])]
+    stories = brief.get("stories") or []
+    try:
+        published = _parse_iso(record.get("published_at")) or datetime.now(timezone.utc)
+        date_label = published.strftime("%d %b %Y").upper()
+        with tempfile.TemporaryDirectory() as tmp:
+            card_path = render_ai_brief_card_v4(
+                str(brief.get("headline") or record.get("headline") or "AI model watch"),
+                card_hook_text(brief),
+                " · ".join(names[:2]),
+                Path(tmp) / "ai-brief.png",
+                stories=len(stories),
+                subhead=" · ".join(names[:3]),
+                facts_line="  ·  ".join(brief_number_facts(brief)[:3]),
+                date_label=date_label,
+            )
+            hosted, hosted_by = _host_local_image(
+                config, card_path.read_bytes(), filename=card_path.name
+            )
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("brief preview fix failed to render: %s", sanitize(str(exc))[:200])
+        return {"ok": False, "reason": "render_failed", "error": type(exc).__name__}
+    if not hosted:
+        return {"ok": False, "reason": "host_failed",
+                "message_id": record.get("telegram_message_id")}
+
+    telegram = TelegramClient(config.telegram_bot_token)
+    chat_id = config.telegram_chat_id
+    message_id = int(record.get("telegram_message_id") or 0)
+    telegram.edit_text(chat_id, message_id, str(record.get("post_text") or ""), preview_url=hosted)
+    record["image_url"] = hosted
+    store.event(
+        "brief_preview_fixed",
+        message_id=message_id,
+        hosted_by=hosted_by,
+        published_at=record.get("published_at"),
+    )
+    store.save()
+    return {
+        "ok": True, "fixed": 1, "message_id": message_id,
+        "hosted_by": hosted_by, "url": hosted,
+        "published_at": record.get("published_at"),
+    }
 
 
 def preview_fix_command(config: Config, store: StateStore, repo: str = "") -> dict[str, Any]:
