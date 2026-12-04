@@ -327,7 +327,10 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      """                store.event(\"card_host_failed\", repo=key, fallback=\"opengraph\")""",
      "GitHub default OpenGraph card returns on hosting failure"),
     ("src/ghos_v6/media_host.py",
-     "        for attempt in range(4):",
+     # 04.12: the retry budget grew to five attempts with a longer tail after
+     # ImgBB answered HTML errors for the whole window and the brief lost its
+     # picture; the anchor moved with it.
+     "        for attempt in range(5):",
      "        for attempt in range(1):",
      "transient ImgBB 503 is no longer retried"),
     ("src/ghos_v6/telegram.py",
