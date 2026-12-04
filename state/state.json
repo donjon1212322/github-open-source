@@ -397,16 +397,16 @@
   "dead_letters": [],
   "gemini_daily": {
     "day": "2026-12-03",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1796321839.0546021,
-      2459
+      1796346835.9266038,
+      3958
     ],
     [
-      1796321845.3480039,
-      1310
+      1796346841.4182556,
+      1427
     ]
   ],
   "last_runs": {
@@ -508,9 +508,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-03T01:14:05.406850Z",
-      "repo": "rmvdesi/obsidian-prism",
-      "telegram_message_id": 3677
+      "finished_at": "2026-12-04T01:22:32.356862Z",
+      "repo": "clipy-recorder/clipy",
+      "telegram_message_id": 3681
     },
     "publish:us_midday": {
       "finished_at": "2026-12-03T18:18:05.835762Z",
@@ -3454,8 +3454,8 @@
   "poll_obligation": {
     "created_at": "2026-12-03T18:53:51.638751Z",
     "due_at": "2026-12-10T18:53:51.638751Z",
-    "fulfilled_at": "",
-    "fulfilled_repo": "",
+    "fulfilled_at": "2026-12-04T01:22:32.356780Z",
+    "fulfilled_repo": "clipy-recorder/clipy",
     "keywords": [
       "clean",
       "room",
@@ -3467,7 +3467,7 @@
     "kind": "cover_topic",
     "poll_type": "job",
     "question": "Which of these would save you time this week? We will cover the winning job with a real open-source tool next week.",
-    "status": "open",
+    "status": "fulfilled",
     "tied": false,
     "topics": [],
     "votes": 6,
@@ -4263,6 +4263,127 @@
       "views_measured_24h": 93,
       "views_measured_24h_age": 26.1,
       "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "clipy-recorder/clipy": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 216,
+      "created_at": "2026-11-22T16:08:49Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-04T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "description_fp": "d81d0a6ed8aa5639",
+      "forks": 4280,
+      "full_name": "clipy-recorder/clipy",
+      "generated": {
+        "article_markdown": "## What it is\n\nClipy is an open-source, AI-native screen recorder that bridges the gap between visual demonstrations and text-based developer tooling. Instead of producing an isolated video file that requires manual note-taking, Clipy records your screen, audio, and camera while simultaneously generating a structured, plain-text bundle known as the AREC format.\n\nThe desktop application, CLI, and browser extensions work together to capture your workflow. As you record, it handles on-device transcription, tracks mouse clicks, records pointer movements, and extracts screenshots of key moments. The resulting artifact contains everything an AI coding assistant or a human colleague needs to understand the demonstrated flow without digging through timestamps.\n\n## Why it matters\n\nModern developer workflows increasingly rely on AI agents running inside terminals or editors like Claude Code, Cursor, and Codex. However, these agents operate primarily on text, code files, and structured context. When you encounter a complex layout bug or a multi-step interaction failure, explaining it through text prompts or manually stitching together screenshots slows down development.\n\nClipy solves this friction by converting visual actions into structured data. By feeding an AREC file directly into an agent, you supply exact transcripts, clickable moments, and visual context in a format it can immediately process and act upon.\n\n## Key features\n\n- Generate local AREC bundles containing transcripts, timestamps, and screenshots from video files or live recordings.\n- Install Claude Code plugins to watch YouTube links, Loom shares, or local video files directly from the terminal.\n- Transcribe audio locally on macOS via Apple speech, or use Whisper and Parakeet models.\n- Record screen, camera, and microphone input across macOS, Windows, Linux, mobile apps, and a Chrome extension.\n- Extract key moments automatically using rules for pointer rests, clicks, and drawings.\n\n## Quick start\n\nTo get started with the Clipy command-line interface, install the global npm package:\n\n```bash\nnpm i -g @clipy/cli\n```\n\nOnce installed, you can use the CLI to manage agent integrations and handle local context imports.\n\n## Who should try it\n\nClipy is built for developers, maintainers, and teams who spend significant time interacting with AI coding agents and need a reliable way to pass visual bug reports, design feedback, and feature walkthroughs directly into their workflow. If you rarely use AI agents for debugging or documentation, standard screen recorders will suffice.\n\n## Verdict\n\nClipy transforms how visual feedback meets text-bound AI assistants. It automates the tedious parts of bug reporting by turning standard screen captures into structured developer documentation.",
+        "article_title": "Clipy: The AI-Native Screen Recorder for Developer Agents",
+        "card_hook": "AI-native screen recording",
+        "card_subline": "Turn screen recordings into plain-text AREC files that AI agents can read",
+        "category": "AI",
+        "discussion_question": "Do you usually paste screenshots or write long descriptions when reporting UI bugs to your AI agent?",
+        "hook": "Record your screen and feed the transcript, clicks, and screenshots directly into Claude Code or Cursor.",
+        "key_features": [
+          "Generate local AREC bundles containing transcripts, timestamps, and screenshots from video files or live recordings",
+          "Install Claude Code plugins to watch YouTube links, Loom shares, or local video files directly from the terminal",
+          "Transcribe audio locally on macOS via Apple speech, or use Whisper and Parakeet models",
+          "Record screen, camera, and microphone input across macOS, Windows, Linux, mobile apps, and a Chrome extension",
+          "Extract key moments automatically using rules for pointer rests, clicks, and drawings"
+        ],
+        "llm_used": true,
+        "quick_start": "npm i -g @clipy/cli",
+        "safety": "ok",
+        "safety_reason": "The repository is a legitimate open-source screen recorder and developer utility tool with plugins for AI agents.",
+        "scene": "You record a five-minute screen capture to explain a subtle bug in your web app, upload it to a shared drive, and spend the next ten minutes typing out timecodes and screenshots just so an AI assistant or colleague can understand what went wrong.",
+        "social_text": "Turn your screen recordings into agent-readable AREC files with transcripts, clicks, and screenshots for Claude and Cursor.",
+        "summary": "Clipy captures your screen, audio, and camera while running local or cloud-based transcription to generate a structured timeline. It extracts key moments and screenshots with ffmpeg, packing everything into an open format called AREC. This plain-text bundle lets AI tools like Claude Code or Cursor parse visual bugs and workflows without manual context-switching.",
+        "surfaces": {
+          "Facebook_body": "Stop wasting time writing long explanations for software bugs. By recording your screen and talking through the problem, you can now feed the exact visual context directly into your AI coding tools without manual screenshots or context-switching.\n\nThis utility captures your screen, audio, and camera while running transcription in the background. It automatically extracts key moments, clicks, and screenshots, packing everything into a clean plain-text bundle that AI coding assistants can easily parse and understand.\n\nBuilt for developers and technical teams who frequently use AI coding environments, this tool eliminates the friction of sharing visual bugs and reproducing workflows. It works across major operating systems and supports local transcription to keep your data private and secure. Whether you are demonstrating a complex user interface glitch or sharing a quick video walkthrough, your AI assistant gets the full picture instantly.",
+          "Facebook_headline": "Share your screen and talk directly with AI coding tools",
+          "Facebook_lead": "Stop taking manual screenshots and typing long explanations. Record your screen, talk through the bug, and let your AI assistant read the visual timeline directly.",
+          "bluesky_headline": "Turn screen recordings into AI-readable bug reports",
+          "bluesky_lead": "Record your screen and talk to generate structured timelines for coding assistants.",
+          "devto_body": "## What it is\n\nClipy is an open-source Rust utility designed to bridge the gap between visual screen recordings and AI coding agents like Claude Code and Cursor. Instead of traditional video files that AI tools cannot natively inspect frame-by-frame, Clipy packages your recordings into an open plain-text format called AREC.\n\n## How it works\n\nThe application records your screen, audio, and camera inputs, processing the audio via local transcription engines like Apple Speech, Whisper, or Parakeet. It uses background tooling to extract timestamps, pointer events, clicks, and key screenshots, bundling everything into a structured timeline that AI assistants can parse.\n\n## Key features\n\n- Generate local AREC bundles containing transcripts, timestamps, and screenshots from live recordings or existing video files\n- Install terminal plugins to watch and parse YouTube links, Loom shares, or local recordings directly\n- Support for local speech transcription on macOS alongside cloud models\n- Cross-platform recording coverage spanning macOS, Windows, Linux, mobile apps, and a Chrome extension\n- Automated extraction of key moments based on mouse movements, clicks, and annotations\n\n## Getting started\n\nClone the repository from GitHub and ensure you have Rust installed. Build the project using standard cargo commands and configure your preferred transcription backend according to the documentation.\n\n## When not to use it\n\nSkip this tool if you only need basic team screen sharing or video conferencing, as the focus here is strictly on feeding structured context to AI coding workflows.",
+          "seo_description": "Record your screen and talk to generate structured transcripts and screenshots that AI coding assistants can parse directly. Built for developers.",
+          "seo_query": "record screen for AI coding assistants",
+          "seo_title": "Record screen for AI coding assistants - Clipy",
+          "telegraph_angle": "Explain how agentic coding environments demand structured visual context and why traditional video files fall short."
+        },
+        "tension": "Static video files and raw screen captures are completely opaque to developer agents, forcing you to manually transcribe errors, crop screenshots, and paste code snippets to bridge the gap between visual demonstration and text-based tooling.",
+        "turn": "Clipy automatically packages your screen recordings, transcripts, and key action frames into a standardized markdown-based AREC format that AI agents can directly parse and inspect.",
+        "verdict": "An essential utility if you frequently feed video walkthroughs and bug reports to AI coding agents, though overkill if you only need basic team screen sharing.",
+        "who_for": "Developers and teams using AI coding assistants who need a fast way to share visual bugs and reproduce workflows.",
+        "why_now": "The rise of agentic coding environments like Claude Code and Cursor creates a heavy demand for structured visual context that traditional video files simply cannot provide."
+      },
+      "homepage": "https://clipy.online",
+      "id": 1467736489,
+      "image_url": "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/claude-setup-video.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/add-to-chrome.svg",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/claude-setup-video.jpg",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/bug-recording.png",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/oss-guide-video.jpg",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/agent-handoff.png",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/share-link.png",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/draw-on-page.png",
+        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/start-recording.png"
+      ],
+      "name": "clipy",
+      "open_issues": 184,
+      "published_at": "2026-12-04T01:22:32.356398Z",
+      "pushed_at": "2026-12-03T05:58:41Z",
+      "readme_fp": "f2e51f70170477ab",
+      "repo_id": 1467736489,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.35,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1914,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3681",
+      "telegram_message_id": 3681,
+      "telegraph_url": "https://telegra.ph/Clipy-The-AI-Native-Screen-Recorder-for-Developer-Agents-12-04",
+      "topics": [
+        "agent-readable",
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "windows"
+      ],
+      "updated_at": "2026-12-04T00:54:35Z",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "visual_host": "readme",
       "visual_kind": "readme"
     },
     "debpalash/voicestudio": {
@@ -17087,211 +17208,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 216,
-      "created_at": "2026-11-22T16:08:49Z",
-      "default_branch": "main",
-      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
-      "disabled": false,
-      "fork": false,
-      "forks": 4280,
-      "forks_count": 4280,
-      "full_name": "clipy-recorder/clipy",
-      "has_readme": true,
-      "homepage": "https://clipy.online",
-      "id": 1467736489,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/add-to-chrome.svg",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/claude-setup-video.jpg",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/bug-recording.png",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/oss-guide-video.jpg",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/agent-handoff.png",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/share-link.png",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/draw-on-page.png",
-        "https://raw.githubusercontent.com/clipy-recorder/clipy/main/.github/assets/start-recording.png"
-      ],
-      "name": "clipy",
-      "non_software_reason": "",
-      "open_issues": 184,
-      "open_issues_count": 184,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-03T05:58:41Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n\t<img width=\"150\" height=\"150\" src=\".github/assets/clipy-logo.png\" alt=\"Clipy logo\">\n</p>\n\n<h1 align=\"center\">Clipy</h1>\n\n<p align=\"center\">\n\tThe open-source, AI-native screen recorder. Let your AI agents watch any video and see your screen.\n</p>\n\n<p align=\"center\">\n\t<a href=\"#give-your-ai-agent-eyes-in-30-seconds\">Quick start</a>\n\t |\n\t<a href=\"https://clipy.online/docs/clipy-local\">Clipy Local docs</a>\n\t |\n\t<a href=\"https://arecformat.org/spec\">AREC format</a>\n\t |\n\t<a href=\"https://github.com/clipy-recorder/clipy/discussions\">Discussions</a>\n\t |\n\t<a href=\"CONTRIBUTING.md\">Contribute</a>\n\t |\n\t<a href=\"https://clipy.online\">Website</a>\n</p>\n\n<p align=\"center\">\n\t<a href=\"https://www.npmjs.com/package/@clipy/cli\"><img src=\"https://img.shields.io/npm/v/@clipy/cli?label=%40clipy%2Fcli\" alt=\"npm\"></a>\n\t<a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-Apache--2.0-blue\" alt=\"License: Apache-2.0\"></a>\n\t<a href=\"https://github.com/clipy-recorder/clipy/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22\"><img src=\"https://img.shields.io/github/issues/clipy-recorder/clipy/good%20first%20issue?label=good%20first%20issues&color=7057ff\" alt=\"Good first ",
-      "readme_len": 23110,
-      "repo_id": 1467736489,
-      "score": 64.35,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 11.3,
-        "appeal": 0.537,
-        "burst": 0.648,
-        "community": 0.833,
-        "content": 0.87,
-        "corroboration": 0.426,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 791.5,
-        "forks_rate": 0.963,
-        "freshness": 0.259,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.296,
-        "reliability": 0.537,
-        "stars_per_day": 667.5
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          578,
-          2697
-        ],
-        [
-          "2026-12-01",
-          1715,
-          4220
-        ]
-      ],
-      "stargazers_count": 1913,
-      "stars": 1913,
-      "topics": [
-        "agent-readable",
-        "ai-agents",
-        "arec",
-        "claude-code",
-        "codex",
-        "cursor",
-        "local-first",
-        "macos",
-        "privacy",
-        "rust",
-        "screen-recorder",
-        "screen-recording",
-        "tauri",
-        "transcription",
-        "typescript",
-        "windows"
-      ],
-      "updated_at": "2026-12-03T19:32:09Z",
-      "url": "https://github.com/clipy-recorder/clipy"
-    },
-    {
-      "archived": false,
-      "contributors_count": 4,
-      "created_at": "2026-11-26T17:28:47Z",
-      "default_branch": "main",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "disabled": false,
-      "fork": false,
-      "forks": 229,
-      "forks_count": 229,
-      "full_name": "sol1560/Captae",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1473475459,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/downloads.png",
-        "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/library.jpg",
-        "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/onboarding.jpg",
-        "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/settings.png",
-        "https://raw.githubusercontent.com/sol1560/Captae/main/screenshots/agent.png"
-      ],
-      "name": "Captae",
-      "non_software_reason": "",
-      "open_issues": 3,
-      "open_issues_count": 3,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-03T00:24:39Z",
-      "readme": "",
-      "readme_excerpt": "# Captae\n\n简体中文 |Read english version here: [English](README.en.md)\n\n<a href=\"https://trendshift.io/repositories/382919?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-382919\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/382919/daily\" alt=\"sol1560%2FCaptae | Trendshift\" width=\"250\" height=\"55\"/></a>\n<a href=\"https://trendshift.io/repositories/382919?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-382919\" target=\"_blank\" rel=\"noopener noreferrer\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/382919/daily?language=Rust\" alt=\"sol1560%2FCaptae | Trendshift\" width=\"250\" height=\"55\"/></a>\n\nA local media downloader and manager for macOS, Windows, and Linux. Paste a link, or click \"Download\" next to a video in your browser, and Captae picks the quality, downloads it, saves it as a file that's easy to work with, and adds it to a media library you can search by subtitles.\n\nAI assistants like Claude and Cursor can also use it through MCP to download videos, find footage, and transcribe it. All your files, media, and login sessions stay on your",
-      "readme_len": 12468,
-      "repo_id": 1473475459,
-      "score": 63.0,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 7.3,
-        "appeal": 0.944,
-        "burst": 0.648,
-        "community": 0.481,
-        "content": 0.667,
-        "corroboration": 0.944,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 37.25,
-        "forks_rate": 0.741,
-        "freshness": 0.148,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.148,
-        "reliability": 0.537,
-        "stars_per_day": 297.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          640,
-          80
-        ],
-        [
-          "2026-12-02",
-          1660,
-          212
-        ],
-        [
-          "2026-12-03",
-          1772,
-          225
-        ]
-      ],
-      "stargazers_count": 1828,
-      "stars": 1828,
-      "topics": [
-        "browser-extension",
-        "downloader",
-        "mcp",
-        "media-library",
-        "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
-      ],
-      "updated_at": "2026-12-03T23:49:58Z",
-      "url": "https://github.com/sol1560/Captae"
-    },
-    {
-      "archived": false,
       "contributors_count": 63,
       "created_at": "2026-11-28T02:16:43Z",
       "default_branch": "main",
@@ -23424,8 +23340,8 @@
     "clipy-recorder/clipy": {
       "first_seen_at": "2026-11-29T00:25:34.782344Z",
       "full_name": "clipy-recorder/clipy",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-04T00:25:48.809068Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-04T01:22:32.356729Z",
       "repo_id": 1467736489,
       "sources": [
         "github_search"
@@ -23443,7 +23359,7 @@
         ],
         [
           "2026-12-04",
-          1913,
+          1914,
           4280
         ]
       ]
@@ -39317,8 +39233,8 @@
     "sol1560/captae": {
       "first_seen_at": "2026-11-29T00:25:34.780712Z",
       "full_name": "sol1560/Captae",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-04T00:25:48.808724Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-04T01:13:54.851486Z",
       "repo_id": 1473475459,
       "sources": [
         "github_search",
@@ -39342,7 +39258,7 @@
         ],
         [
           "2026-12-04",
-          1828,
+          1830,
           229
         ]
       ]

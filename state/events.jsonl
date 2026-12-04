@@ -1184,3 +1184,8 @@
 {"devto_id": 5178954, "ts": "2026-12-03T22:23:51.031464Z", "type": "news_article_published", "url": "https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8", "words": 1270}
 {"discovered": 531, "enriched": 120, "passed_gate": 63, "queued": 28, "rejections": {"curation_repo": 1, "description_not_english": 7, "fork": 1, "lookalike_installer:topic:izotope-nectar-4-free-download": 1, "narrow:topic:awesome-list": 1, "narrow:topic:dataset": 1, "no_community": 34, "no_license": 39, "no_push_date": 2, "no_readme": 2, "not_software:topic:awesome": 1, "not_software:topic:dataset": 1, "readme_not_english": 5, "stale>180d": 1, "stars<100": 11, "velocity_too_high": 1}, "ts": "2026-12-04T00:25:48.865190Z", "type": "collect_completed"}
 {"deleted": 0, "ts": "2026-12-04T00:48:10.159065Z", "type": "moderation_completed", "updates": 1}
+{"reasons": ["readme_not_english"], "repo": "sol1560/captae", "stage": "pre_llm", "ts": "2026-12-04T01:13:54.851521Z", "type": "publish_candidate_rejected"}
+{"repo": "clipy-recorder/clipy", "ts": "2026-12-04T01:22:31.284975Z", "type": "poll_card_unhosted"}
+{"preview_host": "readme", "repo": "clipy-recorder/clipy", "ts": "2026-12-04T01:22:32.030738Z", "type": "published_as_text"}
+{"repo": "clipy-recorder/clipy", "score": 64.35, "telegram_message_id": 3681, "telegraph_url": "https://telegra.ph/Clipy-The-AI-Native-Screen-Recorder-for-Developer-Agents-12-04", "ts": "2026-12-04T01:22:32.356611Z", "type": "project_published"}
+{"due_at": "2026-12-10T18:53:51.638751Z", "repo": "clipy-recorder/clipy", "ts": "2026-12-04T01:22:32.356786Z", "type": "poll_obligation_fulfilled", "winner": "an open-source, clean-room word processor in pure Rust"}
