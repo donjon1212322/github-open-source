@@ -129,3 +129,28 @@ def test_no_host_means_no_edit_and_a_clear_reason(monkeypatch, tmp_path):
     result = pipeline.brief_preview_fix_command(_Config(), store)
     assert result["ok"] is False and result["reason"] == "host_failed"
     assert _FakeTelegram.edits == []
+
+
+def test_the_broken_brief_is_chosen_over_a_newer_one_that_is_fine(monkeypatch, tmp_path):
+    """Picking "the last brief" would skip a post that is missing its picture,
+    because a later brief published fine. The target is the newest BRIEF THAT
+    IS BROKEN, not the newest brief."""
+    _FakeTelegram.edits = []
+    store = _store_with_brief(tmp_path)
+    store.data["news_topics"].append(
+        {
+            "telegram_message_id": 3682,
+            "published_at": "2026-12-04T01:22:00Z",
+            "image_url": "https://i.ibb.co/abc/fine.png",
+            "post_text": "<b>AI Brief</b> of the next day",
+            "brief": {"headline": "Next day", "hook": "A hook.", "models": ["X"], "stories": []},
+        }
+    )
+    store.save()
+    monkeypatch.setattr(pipeline, "TelegramClient", _FakeTelegram)
+    monkeypatch.setattr(pipeline, "_host_local_image",
+                        lambda *a, **k: ("https://raw.githubusercontent.com/o/n/media/cards/x.png", "github-raw"))
+    result = pipeline.brief_preview_fix_command(_Config(), store)
+    assert result["fixed"] == 1
+    assert result["message_id"] == 3680, result
+    assert [edit[1] for edit in _FakeTelegram.edits] == [3680]
