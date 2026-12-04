@@ -675,8 +675,9 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/pipeline.py", "    _purge_lookalikes(store)",
      "    pass", "a tightened rule never cleans the queue it already filled"),
     # Owner 04.12 (B): the platforms outside Telegram get measured.
-    ("src/ghos_v6/platform_stats.py", "            if len(chunk) < per_page:\n                break",
-     "            break",
+    ("src/ghos_v6/platform_stats.py",
+     "            if len(chunk) < per_page:\n                complete = True\n                break",
+     "            if True:\n                complete = True\n                break",
      "dev.to counters stop at the first page of 100 articles (04.12)"),
     ("src/ghos_v6/platform_stats.py", "    window = [item for item in rows\n              if (d := _article_date(item)) is not None and d >= cutoff]",
      "    window = rows",
