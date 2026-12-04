@@ -423,12 +423,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-04",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1796397306.5985963,
-      1390
+      1796408042.5840476,
+      3983
+    ],
+    [
+      1796408046.6477973,
+      1333
     ]
   ],
   "last_runs": {
@@ -535,9 +539,9 @@
       "telegram_message_id": 3681
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-03T18:18:05.835762Z",
-      "repo": "openai/math",
-      "telegram_message_id": 3679
+      "finished_at": "2026-12-04T18:14:25.738364Z",
+      "repo": "lobomfz/victory-xmem",
+      "telegram_message_id": 3683
     },
     "publish:us_morning": {
       "finished_at": "2026-12-04T15:15:13.436445Z",
@@ -10034,6 +10038,102 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "lobomfz/victory-xmem": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 66,
+      "created_at": "2026-11-28T02:16:43Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-04T18:44:25.738037+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 470,
+      "full_name": "lobomfz/VIctory-xmem",
+      "generated": {
+        "article_markdown": "## What it is\n\nVIctory xmem is a collection of patches and scripts designed for Linux and AMD graphics cards that implements console-style memory sharing. By utilizing a patched RADV driver, it maps a title's memory straight into the GPU, entirely removing the overhead of copying data back and forth every frame. The repository provides the source code and build infrastructure to pull, patch, and compile Mesa, vkd3d-proton, and a custom Wine server.\n\n## Why it matters\n\nRunning high-performance titles on Linux often encounters bottlenecks related to memory management and driver overhead. Standard pipelines copy allocations repeatedly, introducing latency and stutter. By bridging the gap between system memory and the GPU the way modern consoles do, this project opens up a more direct route for hardware execution on open-source drivers.\n\n## Key features\n\n- Patched RADV mapping title memory straight into the GPU without per-frame copies\n- Automated setup script fetching and building Mesa, vkd3d-proton, and Wine\n- In-game menu accessible via F1 for real-time preset and configuration changes\n- Built-in benchmark runner supporting ray-tracing and non-ray-tracing runs\n- Automatic backup of saves and settings to saves-backup/ during updates\n\n## Quick start\n\nTo get started with the project, run the setup and initialization scripts provided in the repository:\n\n```sh\n./setup.sh\n./run.sh shaders\n./run.sh play\n```\n\nThe first run will prompt for your game folder or configuration setup, preparing the required pipelines before launching.\n\n## Who should try it\n\nThis project is built specifically for Linux developers and power users running AMD GPUs who want to experiment with low-level graphics driver modifications, custom memory mapping, and performance profiling.\n\n## Verdict\n\nVIctory xmem is a specialized, technically impressive utility that removes major bottlenecks for Linux AMD setups. It requires careful configuration of system memory limits and works best when you respect its hardware prerequisites.",
+        "article_title": "VIctory xmem: Console-Style Memory Mapping for Linux and AMD GPUs",
+        "card_hook": "Console memory sharing for Linux and AMD",
+        "card_subline": "Maps title memory directly to the GPU to eliminate per-frame copying",
+        "category": "DevTools",
+        "discussion_question": "Which preset do you use for your AMD card?",
+        "hook": "Rust CLI for Linux and AMD that maps game memory straight into the GPU",
+        "key_features": [
+          "Patched RADV mapping title memory straight into the GPU without per-frame copies",
+          "Automated setup script fetching and building Mesa, vkd3d-proton, and Wine",
+          "In-game menu accessible via F1 for real-time preset and configuration changes",
+          "Built-in benchmark runner supporting ray-tracing and non-ray-tracing runs",
+          "Automatic backup of saves and settings to saves-backup/ during updates"
+        ],
+        "llm_used": true,
+        "quick_start": "./setup.sh\n./run.sh shaders\n./run.sh play",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate graphics and compatibility layer utility for running lawfully obtained software on Linux with AMD hardware.",
+        "scene": "You try to run a demanding title on Linux with an AMD card, only to watch frame rates tank as textures stutter and memory copies back and forth every single frame.",
+        "social_text": "Map game memory straight into your AMD GPU on Linux using a patched RADV layer to eliminate frame-by-frame copying.",
+        "summary": "This project patches RADV and Wine components to map a title's memory straight into an AMD graphics card on Linux, mimicking console-style memory sharing. It automates the setup of Mesa, vkd3d-proton, and Windows SDK dependencies while providing tools for shader translation and pipeline preparation. Settings and presets can be managed through an in-game menu or configuration files.",
+        "surfaces": {
+          "Facebook_body": "Playing demanding Windows games on Linux can sometimes feel sluggish, especially when handling heavy graphics and data transfers. A new open-source toolkit helps solve this by letting your system map game memory directly into your graphics card without slowing things down with extra copies between storage and memory.\n\nThis utility automates the complex setup needed to get your graphics drivers and compatibility layers working together smoothly. Once running, you can open an in-game menu to tweak settings on the fly or run built-in benchmarks to check your frame rates and ray-tracing performance.\n\nIt is designed specifically for Linux gamers running AMD hardware who want a more streamlined, console-like memory sharing experience. If you have enough system memory to spare and want to get the most out of demanding game ports, this project provides a practical way to optimize your setup.",
+          "Facebook_headline": "Make heavy Windows games run smoother on Linux AMD systems",
+          "Facebook_lead": "Get console-style memory performance on your Linux gaming setup with an automated tool that maps game memory directly to your graphics card.",
+          "bluesky_headline": "Stream Linux game memory straight to your AMD graphics card",
+          "bluesky_lead": "A Rust command-line tool that mimics console-style memory sharing to improve heavy game ports on Linux.",
+          "devto_body": "## What it is\n\nVIctory-xmem is a Rust command-line tool designed for Linux users with AMD hardware. It patches RADV and Wine components to map a game's memory straight into the GPU, mimicking console-style memory sharing to improve performance on heavy ports.\n\n## How it works\n\nThe utility automates the setup and building of Mesa, vkd3d-proton, and Windows SDK dependencies. By altering how memory is handled between the system and the graphics card, it avoids per-frame copies, resulting in a more direct pipeline for shaders and game assets.\n\n## Key features\n\n- Direct GPU memory mapping via patched RADV components\n- Automated setup script for Mesa, vkd3d-proton, and Wine\n- In-game menu accessible via the F1 key for real-time adjustments\n- Built-in benchmark runner for ray-tracing and standard runs\n- Automatic backup of saves and settings during updates\n\n## Getting started\n\nClone the repository and run the automated setup script to fetch and build the required dependencies. Ensure you have adequate system memory before starting.\n\n## When not to use it\n\nSkip this tool if you are not using Linux, do not have AMD hardware, or lack sufficient system memory to support direct GPU memory mapping.",
+          "seo_description": "Learn how VIctory-xmem maps game memory straight to your AMD graphics card on Linux for better gaming performance. Built for Linux AMD gamers.",
+          "seo_query": "map linux game memory to amd gpu",
+          "seo_title": "Map Linux Game Memory Direct to AMD GPU - VIctory-xmem",
+          "telegraph_angle": "Explain the mechanics of console-style memory sharing on Linux and the hardware trade-offs involved."
+        },
+        "tension": "Every frame wastes cycles copying data between system RAM and the GPU, causing severe stutter, unpredictable frame drops, and constant memory pressure.",
+        "turn": "This project maps the title's memory straight into the GPU via a patched RADV, eliminating redundant copies while requiring strict attention to your system's RAM and GTT limits.",
+        "verdict": "An essential toolkit for Linux AMD users tackling heavy ports, provided you have the system memory to back it up.",
+        "who_for": "Linux gamers running AMD hardware who want console-style memory mapping and tooling.",
+        "why_now": "Recent fixes in Wine for wait-on-address races make running complex memory-mapped titles on Linux stable enough for daily use."
+      },
+      "homepage": "",
+      "id": 1475098914,
+      "image_url": "https://i.ibb.co/qKRJbcV/lobomfz-VIctory-xmem-preview-c1cc71ffac77.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "VIctory-xmem",
+      "open_issues": 224,
+      "published_at": "2026-12-04T18:14:25.738061Z",
+      "pushed_at": "2026-12-04T17:30:56Z",
+      "readme_fp": "1febaa6aa2edd781",
+      "repo_id": 1475098914,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 61.7,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 2039,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3683",
+      "telegram_message_id": 3683,
+      "telegraph_url": "https://telegra.ph/VIctory-xmem-Console-Style-Memory-Mapping-for-Linux-and-AMD-GPUs-12-04",
+      "topics": [],
+      "updated_at": "2026-12-04T18:13:27Z",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "louis-cfm/coucou": {
       "articles": {
         "devto": {
@@ -17592,81 +17692,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 63,
-      "created_at": "2026-11-28T02:16:43Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 424,
-      "forks_count": 424,
-      "full_name": "lobomfz/VIctory-xmem",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1475098914,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "VIctory-xmem",
-      "non_software_reason": "",
-      "open_issues": 175,
-      "open_issues_count": 175,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-03T21:42:00Z",
-      "readme": "",
-      "readme_excerpt": "# VIctory xmem\n\n[VIctory](https://github.com/Marvisak/VIctory) on Linux with an AMD card.\nA patched RADV maps the title's memory straight into the GPU, the way the\nconsole shares it, so nothing is copied back and forth every frame.\n\nThis repository contains source code only. Use only a lawfully obtained copy of\nthe game; the project does not help obtain it and does not support unlawfully\nobtained copies.\n\n**Status:** VIctory xmem is maintained. A rewrite is being developed in a\nseparate private repository.\n\n## Quick start\n\n```sh\n./setup.sh\n./run.sh shaders\n./run.sh play\n```\n\n- The first run asks for your game folder and writes `run.conf`. You can instead\n  set `GAME=/path/to/your/dump` in it.\n- The first `play` opens the game once to learn its pipelines: it presses\n  Enter by itself, closes, prepares them all and opens again. Leave it alone\n  until then: several minutes and roughly 8 GiB of cache (empirical). If\n  interrupted, run `play` again to resume.\n- With `VICTORY_WARM=0`, the game opens at once and builds pipelines at first\n  use: missing geometry and stutter at first, improving as the cache fills.\n\n## Requirements\n\nLinux and an AMD GPU. `setup.sh` names missing tools and Me",
-      "readme_len": 10887,
-      "repo_id": 1475098914,
-      "score": 61.7,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.9,
-        "appeal": 0.167,
-        "burst": 0.648,
-        "community": 0.833,
-        "content": 0.056,
-        "corroboration": 0.944,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 71.59,
-        "forks_rate": 0.963,
-        "freshness": 0.778,
-        "growth": 0.833,
-        "growth_measured": 0,
-        "popularity": 0.241,
-        "reliability": 0.537,
-        "stars_per_day": 314.03
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-02",
-          914,
-          210
-        ]
-      ],
-      "stargazers_count": 1860,
-      "stars": 1860,
-      "topics": [],
-      "updated_at": "2026-12-04T00:23:45Z",
-      "url": "https://github.com/lobomfz/VIctory-xmem"
-    },
     {
       "archived": false,
       "contributors_count": 8,
@@ -32363,8 +32388,8 @@
     "lobomfz/victory-xmem": {
       "first_seen_at": "2026-12-02T00:25:58.346108Z",
       "full_name": "lobomfz/VIctory-xmem",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-04T00:25:48.814042Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-04T18:14:25.738333Z",
       "repo_id": 1475098914,
       "sources": [
         "github_search",
@@ -32378,8 +32403,8 @@
         ],
         [
           "2026-12-04",
-          1860,
-          424
+          2039,
+          470
         ]
       ]
     },
