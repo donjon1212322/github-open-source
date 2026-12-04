@@ -235,6 +235,9 @@ def test_report_shows_week_over_week_delta():
     assert "views not exposed" in text
     assert "reactions +6" in text
     assert "followers +4" in text
+    # Owner 04.12: no "1 replies" in a report a person reads.
+    assert "1 comment" in text
+    assert "1 comments" not in text
     assert "likes +4" in text
 
 

@@ -32,6 +32,12 @@ def _now_iso(now: datetime | None = None) -> str:
     return (now or datetime.now(timezone.utc)).isoformat()
 
 
+def _plural(count: Any, word: str) -> str:
+    """Owner 04.12: the private report is read by a person, so "1 replies" is out."""
+    value = int(count or 0)
+    return f"{value} {word if value == 1 else word + 's'}"
+
+
 def _unavailable(reason: str) -> dict[str, Any]:
     return {"ok": False, "reason": reason, "articles": 0, "views": 0,
             "reactions": 0, "comments": 0}
@@ -203,7 +209,7 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
     previous = _previous(store, 7, now=now)
     devto = sample.get("devto") or {}
     bluesky = sample.get("bluesky") or {}
-    lines = ["", "<b>Outside Telegram (7d)</b>"]
+    lines = ["", "<b>Outside Telegram</b>"]
     if devto.get("ok"):
         days = int(devto.get("window_days") or WINDOW_DAYS)
         if devto.get("views_available"):
@@ -221,8 +227,8 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
                     delta += f", {label} {change:+d}"
         lines.append(
             f"dev.to ({days}d): <b>{devto.get('articles')}</b> articles, "
-            f"{views}, {devto.get('reactions')} reactions, "
-            f"{devto.get('comments')} comments{floor}{delta}"
+            f"{views}, {_plural(devto.get('reactions'), 'reaction')}, "
+            f"{_plural(devto.get('comments'), 'comment')}{floor}{delta}"
         )
     else:
         lines.append(f"dev.to: unavailable ({devto.get('reason', 'unknown')})")
@@ -234,11 +240,14 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
                 change = int(bluesky.get(key) or 0) - int(old.get(key) or 0)
                 if change:
                     delta += f", {key} {change:+d}"
+        missing = int(bluesky.get("missing") or 0)
         lines.append(
             f"Bluesky: <b>{bluesky.get('posts')}</b> posts measured, "
-            f"{bluesky.get('likes')} likes, {bluesky.get('reposts')} reposts, "
-            f"{bluesky.get('replies')} replies, "
-            f"{bluesky.get('followers')} followers{delta}"
+            f"{_plural(bluesky.get('likes'), 'like')}, "
+            f"{_plural(bluesky.get('reposts'), 'repost')}, "
+            f"{_plural(bluesky.get('replies'), 'reply')}, "
+            f"{_plural(bluesky.get('followers'), 'follower')}{delta}"
+            + (f" ({missing} link(s) not found on the platform)" if missing else "")
         )
     else:
         lines.append(f"Bluesky: unavailable ({bluesky.get('reason', 'unknown')})")
