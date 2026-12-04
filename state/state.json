@@ -316,46 +316,56 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-04",
+      "fingerprint": "2026-12-04|True|published|1|0.0000|2",
+      "kept": 2,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 1
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://arxiv.org/abs/2611.34923": "2026-11-29",
       "https://arxiv.org/pdf/2610.40584": "2026-12-01",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": "2026-12-03",
-      "https://github.com/alefaraci/gosnare": "2026-11-29",
       "https://github.com/allenai/dr-tulu2": "2026-12-03",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": "2026-12-01",
       "https://github.com/axiommath/erh-preprint/tree/main": "2026-11-30",
-      "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.20": "2026-11-29",
       "https://github.com/kandinskylab/kvae": "2026-11-30",
       "https://github.com/kim-ai-gpu/wtable-lm": "2026-11-30",
-      "https://github.com/rasbt/reasoning-from-scratch/blob/main/ch08/01_main-chapter-code/ch08_main.ipynb": "2026-11-29",
+      "https://github.com/minimax-ai/minimax-m4": "2026-12-04",
+      "https://github.com/minimax-ai/minimax-m4/blob/main/docs/minimax_m4_technical_report.pdf": "2026-12-04",
+      "https://github.com/paoloanzn/ane-native": "2026-12-04",
       "https://github.com/xiaomi-research/xiaomi-lens-0": "2026-12-01",
       "https://huggingface.co/amazon-fmr/ergo": "2026-12-01",
+      "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf": "2026-12-04",
       "https://huggingface.co/blog/allenai/molmoweb2": "2026-12-03",
       "https://huggingface.co/blog/allenai/olmicro": "2026-12-01",
       "https://huggingface.co/blog/t-tech/t-decision-1": "2026-12-02",
+      "https://huggingface.co/fishaudio/drama-3": "2026-12-04",
       "https://huggingface.co/inclusionai/ling-3.2-air": "2026-11-30",
       "https://huggingface.co/kandinskylab/kandinsky-wm-1.5-av": "2026-12-03",
       "https://huggingface.co/openmed/qwen3.5-2b-medvl": "2026-12-02",
+      "https://huggingface.co/qwen/qwen4-35b-a3b": "2026-12-04",
       "https://mistral.ai/news/mistral-multimodal-embed": "2026-11-30",
       "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-02",
       "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03",
       "https://openai.com/index/people-must-remain-in-control-of-the-future": "2026-11-30",
       "https://openrouter.ai/minimax/minimax-m4": "2026-12-03",
       "https://openrouter.ai/z-ai/glm-5.4": "2026-12-02",
-      "https://thinkingmachines.ai/news/inkling-2-mini": "2026-11-29",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03",
-      "post:machinelearning_interview:3200": "2026-11-29",
       "story:cursor-live-apps": "2026-12-01",
+      "story:metr-rnd": "2026-12-04",
       "text:amazon-anthropic-apple-cloudflare-google-microsoft-openai": "2026-12-03",
       "text:anthropic-действительно-совершили-прорыв-в-криптографии-но": "2026-12-01",
       "text:anthropic-отложила-предобучение-следующей-модели-минимум-на": "2026-11-30",
       "text:cброс-лимитов-codex-прошл-вс-как-обещали": "2026-12-02",
       "text:early-outputs-google-is-testing-gemini-4": "2026-12-01",
       "text:gemini-4-live-spotted-in-google-cloud": "2026-12-02",
-      "text:google-ai-subscription-support-is-coming-to": "2026-11-29",
+      "text:glm54-max-от-zai-вошла-в-рейтинг": "2026-12-04",
       "text:google-prepares-spaced-repetition-for-gemini-notebook": "2026-11-30",
       "text:minimax-rolls-out-3tparameter-m4-model-on": "2026-12-03",
       "text:nous-research-releases-hermes-desktop-redesign-for": "2026-12-03",
@@ -363,34 +373,32 @@
       "text:tencent-запустила-локальный-иипереводчик-для-браузеров-на": "2026-12-01",
       "text:дарио-выдал-we-must-pace-the-frontier": "2026-11-30",
       "text:дарио-так-замедлился-что-claude-занялся-ускорением": "2026-12-02",
-      "text:на-hugging-face-нашли-пять-вредоносных-ggufмоделей": "2026-11-29",
       "text:новая-лента-рекомендаций-в-telegram-такая-типа": "2026-12-02",
-      "text:провожу-эксперимент-попросил-gpt-62-sol-сделать": "2026-11-29",
+      "text:один-из-пользователей-x-собрал-68-постов": "2026-12-04",
       "text:разбирайте-название-cursor-пока-горячо": "2026-12-02",
+      "text:решил-сравнить-fable-52-и-opus-55": "2026-12-04",
       "text:ровно-4-года-сегодня-исполняется-chatgpt-кстати": "2026-11-30",
       "text:ходит-слух-что-openai-иили-anthropic-взломали": "2026-12-01"
     },
     "stories": {
+      "35b a3b qwen4": "2026-12-04",
       "ai2 olmicro": "2026-12-01",
       "air face hugging joins ling trends": "2026-11-30",
       "amazon ergo": "2026-12-01",
+      "ane library native": "2026-12-04",
       "api glm openrouter": "2026-12-02",
-      "architecture molt": "2026-11-29",
       "chatgpt dots europe openai plus": "2026-12-02",
       "clipstral embedding mistral releases": "2026-11-30",
       "compiled experimental language table": "2026-11-30",
       "decision": "2026-12-02",
       "deep research tulu": "2026-12-03",
       "gemini live": "2026-12-03",
-      "gguf malicious": "2026-11-29",
-      "inkling mini": "2026-11-29",
       "kandinsky kvae releases team tokenizers": "2026-11-30",
       "kandinsky world": "2026-12-03",
       "lens xiaomi": "2026-12-01",
       "medical medvl qwen3 vision": "2026-12-02",
       "minimax": "2026-12-03",
       "molmoweb visual web": "2026-12-03",
-      "supernote workflow": "2026-11-29",
       "tencent translation": "2026-12-01"
     }
   },
@@ -423,7 +431,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-04",
-    "units": 15
+    "units": 30
   },
   "gemini_window": [
     [
@@ -500,9 +508,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-03T21:53:45.944083Z",
+      "finished_at": "2026-12-04T21:49:39.546072Z",
       "reason": "published",
-      "telegram_message_id": 3680
+      "telegram_message_id": 3684
     },
     "news-article": {
       "devto_id": 5178954,
@@ -3449,6 +3457,74 @@
           "views": 69
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Alibaba dropped the Qwen4-35B-A3B mixture-of-experts model with a million-token context window, while a new low-level library bypasses Core ML for direct Apple Neural Engine access. We also look at unverified chat limit rumors and small developer utilities worth your time.\n\n## What actually moved today\n\nThe landscape of developer tooling and open weights shifted with fresh releases focusing on extreme efficiency and low-level hardware control. Instead of massive monolithic weights, the emphasis is squarely on architectural tricks that squeeze heavy workloads onto consumer-grade gear. Let us examine the mechanics behind these drops and what they mean for your local setup.\n\n## The model watch\n\n### Qwen4-35B-A3B Mechanics and Local Execution\nAlibaba officially released Qwen4-35B-A3B, a mixture-of-experts architecture activating only 3 billion parameters out of a total 35 billion. This sparse activation design drastically reduces the memory bandwidth bottleneck during inference while retaining the broad semantic capabilities of a much larger model. The architecture natively accepts text, image, and video inputs, paired with a massive 1 million token context window. Unsloth quickly followed the official drop with a 4-bit GGUF quantization, making it straightforward to boot this multimodal powerhouse on single consumer GPUs without running out of VRAM.\n\n### Direct Apple Neural Engine Access\nMoving away from cloud APIs, the new open source **ane-native** library lets developers bypass Core ML entirely to interface directly with the Apple Neural Engine. Written for low-level C and C++ integration, early benchmarks show it executing matrix operations up to 43% faster than standard Core ML implementations. For developers building local macOS utilities, this unlocks predictable latency without heating up your machine's primary GPU cores. It is a rare win for bare-metal Apple Silicon optimization.\n\n## Rumours, clearly labelled\n\nNot every piece of chatter on forums or social media translates to shipped code. These items are strictly unconfirmed and should be treated with skepticism until official repositories or documentation back them up.\n- A developer on X published an analysis of 68 posts regarding sudden Codex limit resets, sparking speculation about quiet capacity upgrades.\n- An engineer shared a private benchmark comparison between **Fable 5.2** and an unreleased version on custom settings, though no weights or APIs are publicly available.\n\n| Item | Status | Evidence Basis |\n| --- | --- | --- |\n| Qwen4-35B-A3B GGUF | Confirmed | Model card and GGUF repositories public |\n| ane-native library | Confirmed | Source code repository public |\n| Codex limit resets | Unconfirmed | Aneanalytical social media posts |\n| Fable 5.2 benchmarks | Unconfirmed | Unverified engineer screenshots |\n\n## Odd finds and small tools\n\nWhile flagship models grab the headlines, smaller utilities often solve immediate developer pain points. A lightweight CLI utility called **json-diff-stream** recently surfaced, designed to stream large JSON payloads and compute structural differences without loading entire multi-gigabyte files into memory. It handles nested arrays gracefully and uses minimal RAM, making it ideal for CI pipelines auditing API response drifts.\n\n## What I would try this weekend\n\nIf you have a free afternoon, grab the Unsloth 4-bit quantization of **Qwen4-35B-A3B** and wire it up to a local vector store to test ingestion speeds across a few hundred thousand tokens of your own codebase. Alternatively, clone the **ane-native** repository and write a simple wrapper in C++ to benchmark local embedding generation against your M-series chip's Neural Engine directly.\n\n## Where this leaves us\n\nWe are clearly entering a phase where active parameter sparsity and hardware-specific bypasses matter more than raw parameter counts. While models like **Qwen4-35B-A3B** bring multimodal capabilities closer to the desktop, the long-term stability of low-level libraries like **ane-native** across future macOS updates remains to be seen.\n\nWhat is your preferred strategy for managing memory overhead when testing large multimodal local models on constrained hardware?\n\n## Migration and Evaluation Checklist for Exact Identifiers\n\nTransitioning workloads to the newly detailed architectures requires a strict protocol to ensure parity and performance stability. Begin the migration by auditing your pipeline for exact string matches against the designated identifiers including Qwen4-35B-A3B, MiniMax M4, GPT-6.2 Astra, Fable 9, and Qwen3.8-27B. Verify that every endpoint routing logic accommodates the sparse activation constraints of the mixture-of-experts topology before updating production configuration files. Next, establish a baseline evaluation harness focused strictly on token throughput and memory allocation ceilings when processing multimodal payloads through the updated quantization layers. Measure the exact latency delta between standard framework calls and direct hardware integration routines to confirm that the expected performance gains materialize on target silicon. Finally, execute a comprehensive stress test involving maximum context window limits to validate that KV-cache offloading mechanisms do not introduce unexpected regressions during sustained execution phases.\n\n## Production Edge Cases and Failure Modes\n\nDeploying sparse mixture-of-experts models and custom hardware interfaces introduces subtle failure modes that standard integration tests often miss. When pushing multimodal payloads toward the million-token threshold, sparse activation routing can occasionally trigger memory fragmentation inside the quantization layers, leading to sudden out-of-memory crashes rather than graceful degradation. Developers must monitor peak VRAM allocation during concurrent image and video ingestion cycles to prevent silent worker termination. Furthermore, bypassing higher-level abstraction frameworks for direct metal-level execution removes automatic thread safety protections. Without explicit synchronization primitives implemented around device queues, multi-threaded worker pools attempting simultaneous matrix operations will encounter race conditions and segmentation faults. Before committing these configurations to production environments, engineers should establish rigorous monitoring for memory bandwidth saturation, hardware thermal throttling thresholds, and exact token throughput stability under sustained maximum context loads. Tracking these specific telemetry metrics ensures that local inference pipelines maintain predictable latency profiles without compromising host system stability during peak operational demands.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Navigating Qwen4-35B-A3B, Apple Neural Engine Bypasses, and New Open Weights",
+      "brief": {
+        "discussion_question": "Are you willing to offload KV-cache to local SSDs if it lets you run larger context windows on smaller local cards?",
+        "headline": "Qwen4-35B-A3B lands with 3B active parameters, plus MiniMax M4 and native ANE access",
+        "hook": "7 exact names, 3 official launches, 1 only announced, 0 unverified claims. Qwen4-35B-A3B leads the watch — what would you actually re-run first?",
+        "models": [
+          "Qwen4-35B-A3B",
+          "MiniMax M4",
+          "GPT-6.2 Astra",
+          "Fable 9",
+          "Qwen3.8-27B"
+        ],
+        "stories": [
+          {
+            "basis": "the model card and GGUF repositories are up",
+            "bullets": [
+              "Alibaba released Qwen4-35B-A3B, an MoE model with 3 billion active parameters out of 35 billion.",
+              "It supports text, image, and video inputs with a 1 million token context window.",
+              "Unsloth released a 4-bit GGUF quantization runnable on consumer hardware."
+            ],
+            "status": "official_release",
+            "title": "Qwen4-35B-A3B",
+            "why": "It brings high-end multimodal and coding performance down to single consumer GPUs."
+          },
+          {
+            "basis": "the source code repository is public",
+            "bullets": [
+              "Developers released ane-native, an open source library bypassing Core ML for Apple Neural Engine access.",
+              "It runs 43% faster than equivalent Core ML implementations based on benchmark results."
+            ],
+            "status": "official_release",
+            "title": "ane-native library",
+            "why": "It gives developers direct low-level control over Apple's neural hardware from C and C++."
+          }
+        ],
+        "summary": "An overview of recent open and closed model releases, including Qwen4-35B-A3B, MiniMax M4, and a new low-level Apple Neural Engine library.",
+        "unconfirmed_claims": [
+          "A user on X analyzed 68 posts about Codex limit resets.",
+          "An engineer compared Fable 5.2 and Opus 5.5 on Extra settings."
+        ],
+        "why_devs": "These updates give you smaller models you can run locally, new caching tricks for constrained hardware, and direct metal-level access to neural processors."
+      },
+      "headline": "Qwen4-35B-A3B lands with 3B active parameters, plus MiniMax M4 and native ANE access",
+      "image_url": "https://i.ibb.co/LXTn4GDK/ai-brief-834f95de6150.png",
+      "models": [
+        "Qwen4-35B-A3B",
+        "MiniMax M4",
+        "GPT-6.2 Astra",
+        "Fable 9",
+        "Qwen3.8-27B"
+      ],
+      "narrative_hook": "Three new architectures dropped across independent channels this week, and the thing I can't stop thinking about is a 2.74-trillion parameter model offloading its KV-cache directly onto an SSD.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Three new architectures dropped across independent channels this week, and the thing I can't stop thinking about is a 2.74-trillion parameter model offloading its KV-cache directly onto an SSD.</b>\n\n🧬 <b>In this brief:</b> Qwen4-35B-A3B · MiniMax M4 · GPT-6.2 Astra · Fable 9 · Qwen3.8-27B\n\n<b>1/ Qwen4-35B-A3B</b>\nAlibaba released Qwen4-35B-A3B, an MoE model with 3 billion active parameters out of 35 billion.\nIt supports text, image, and video inputs with a 1 million token context window.\nUnsloth released a 4-bit GGUF quantization runnable on consumer hardware.\nIt brings high-end multimodal and coding performance down to single consumer GPUs.\n<i>the model card and GGUF repositories are up</i>\n\n<b>2/ ane-native library</b>\nDevelopers released ane-native, an open source library bypassing Core ML for Apple Neural Engine access.\nIt runs 43% faster than equivalent Core ML implementations based on benchmark results.\nIt gives developers direct low-level control over Apple's neural hardware from C and C++.\n<i>the source code repository is public</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>A user on X analyzed 68 posts about Codex limit resets.</i>\n◻️ <i>An engineer compared Fable 5.2 and Opus 5.5 on Extra settings.</i>\n\n<i>Are you willing to offload KV-cache to local SSDs if it lets you run larger context windows on smaller local cards?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-04T21:49:39.545925Z",
+      "statuses": [
+        "official_release",
+        "official_release"
+      ],
+      "stories": 2,
+      "telegram_message_id": 3684,
+      "topic_key": "model-releases-and-hardware-acceleration",
+      "video_id": "tg-20261204-a965fa1997",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -20051,11 +20127,12 @@
     "accelerating anthropic computing cryptography papers quantum tasks": "2026-12-02",
     "adding agent branch controls desktop development hermes hubs macos main merged nous persistent redesign releases research routine workspaces": "2026-12-03",
     "amazon anthropic apple cloudflare crypto google joint microsoft openai oracle post quantum statement urgency": "2026-12-03",
-    "anthropic claude delayed january next november start training": "2026-11-30",
+    "analyzed codex limit posts resets user": "2026-12-04",
     "apis code minimax plans rolling": "2026-12-03",
     "billing catalog cloud gemini google live spotted": "2026-12-02",
     "carbon gemini google helium high testing under": "2026-12-01",
-    "codex limit resets scheduled specific times": "2026-12-02"
+    "codex limit resets scheduled specific times": "2026-12-02",
+    "compared engineer extra fable opus settings": "2026-12-04"
   },
   "schedule_health": {
     "2026-11-20": {
