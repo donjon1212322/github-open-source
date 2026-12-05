@@ -431,16 +431,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-04",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1796408042.5840476,
-      3983
+      1796433230.7895048,
+      2564
     ],
     [
-      1796408046.6477973,
-      1333
+      1796433240.4337795,
+      1440
     ]
   ],
   "last_runs": {
@@ -546,9 +546,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-04T01:22:32.356862Z",
-      "repo": "clipy-recorder/clipy",
-      "telegram_message_id": 3681
+      "finished_at": "2026-12-05T01:15:44.164812Z",
+      "repo": "luka0x12/lyra",
+      "telegram_message_id": 3685
     },
     "publish:us_midday": {
       "finished_at": "2026-12-04T18:14:25.738364Z",
@@ -10583,6 +10583,103 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "luka0x12/lyra": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "AI",
+      "contributors_count": 2,
+      "created_at": "2026-12-02T20:52:39Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-05T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "description_fp": "797095b4853b14f6",
+      "forks": 145,
+      "full_name": "luka0x12/Lyra",
+      "generated": {
+        "article_markdown": "## What it is\n\nLyra is a decoder-only Transformer project that proves you don't need an H100 cluster to understand how LLMs are built. It is a 326M-parameter model trained from scratch on 6.4 billion tokens using nothing more than a single NVIDIA RTX 3060 Ti. Unlike many \"training\" repos that are just wrappers around Hugging Face libraries, Lyra includes the full, raw pipeline: data streaming, pretraining loops, supervised fine-tuning (SFT), and a custom terminal chat interface.\n\n## Why it matters\n\nThe barrier to entry for LLM research is often perceived as hardware cost. Lyra flips this by documenting the exact constraints of an 8GB VRAM setup. It is less about the final model performance and more about the engineering required to make training stable on consumer hardware. The repository includes a \"Failure Ledger\" in the documentation, which is arguably the most valuable part of the project. It details real-world issues like CUDA graph collisions when using `torch.compile` and the silent data loss that occurs when checkpointing logic doesn't account for optimizer states correctly.\n\n## Key features\n\n*   **Hardware-Efficient Training:** Optimized for 8GB VRAM, utilizing custom VRAM management to prevent OOM crashes.\n*   **Transparent Architecture:** Uses RMSNorm, SwiGLU, and QK-norm, with the code written to be readable rather than just performant.\n*   **Custom TUI:** Includes a training dashboard that tracks loss and hardware metrics in real-time.\n*   **Zero-Copy Data Pipeline:** A custom memmap-based data loader designed to be crash-safe during long training runs.\n*   **Full Lifecycle:** Includes scripts for pretraining, SFT, and a terminal-based chat interface for immediate testing of the resulting weights.\n\n## Quick start\n\nYou can pull the pre-trained instruct model and start chatting immediately without needing to run the training pipeline yourself:\n\n```bash\ngit clone https://huggingface.co/luka0x12/Lyra-326M-Instruct\ncd Lyra-326M-Instruct\npip install torch sentencepiece safetensors numpy\npython chat.py\n```\n\n## Who should try it\n\nIf you are a developer who has used LLMs via API but wants to understand the \"how\" of the training process, this is the best place to start. It is perfect for those who want to experiment with custom architectures or data mixtures without the overhead of massive distributed training frameworks. If you are looking for a production-ready model for commercial applications, this is not it—the weights have licensing restrictions, and the scale is purely experimental.\n\n## Verdict\n\nLyra is a masterclass in transparency. It doesn't hide the messy reality of training; it puts it front and center. It is an essential read for anyone who wants to move beyond calling `model.fit()` and actually understand the engineering constraints of modern LLMs.",
+        "article_title": "Lyra: A 326M-Parameter LLM Training Pipeline for Consumer GPUs",
+        "card_hook": "Train your own LLM on a home GPU",
+        "card_subline": "A complete 326M-parameter transformer pipeline built for consumer hardware",
+        "category": "AI",
+        "discussion_question": "When training on a single GPU, do you prioritize batch size or model depth in your experiments?",
+        "hook": "Python LLM training pipeline that fits on a single RTX 3060 Ti, including pretraining, SFT, and inference code.",
+        "key_features": [
+          "Trains on a single RTX 3060 Ti with 8GB VRAM",
+          "Includes a custom TUI dashboard for monitoring VRAM and training progress",
+          "Implements RMSNorm, SwiGLU, QK-norm, and residual scaling architectures",
+          "Provides a crash-safe, zero-copy memmap data streaming builder",
+          "Features an Ollama-style terminal chat interface with live context gauges"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://huggingface.co/luka0x12/Lyra-326M-Instruct && pip install torch sentencepiece safetensors numpy && python chat.py",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate educational tool for training LLMs and contains no malicious code.",
+        "scene": "You are staring at a PyTorch training script, watching your VRAM usage spike and crash the moment you try to scale your batch size, wondering if you need to rent a cluster just to experiment with a custom architecture.",
+        "social_text": "Train a 326M-parameter transformer on your home GPU. Lyra provides the full pipeline from pretraining to SFT, complete with a failure ledger documenting common PyTorch pitfalls.",
+        "summary": "Lyra is a decoder-only Transformer architecture designed for constrained hardware, utilizing custom data streaming and VRAM management to train on a single 8GB GPU. It replaces standard heavy-duty training frameworks with a streamlined pipeline that handles everything from pretraining on 6.4B tokens to supervised fine-tuning and terminal-based inference. The project provides a transparent look at the mechanics of training, including a failure ledger that documents common pitfalls like CUDA graph collisions and gradient accumulation errors.",
+        "surfaces": {
+          "Facebook_body": "Building artificial intelligence usually requires expensive, industrial-grade hardware that costs thousands of dollars. A new project called Lyra changes that by stripping away the complexity, allowing you to train your own models on a single, standard home graphics card.\n\nThis project provides a complete pipeline for creating and running your own AI. It handles everything from the initial training phase to the final chat interface, all while keeping memory usage low enough to fit on an 8GB card. It is designed specifically for people who want to understand how these systems are built without needing access to a massive data center.\n\nWhile this is not intended to replace professional-grade tools used by large companies, it is an excellent way to learn the mechanics of how these models actually function. If you have been curious about how AI is trained but felt intimidated by the hardware requirements, this project offers a practical, hands-on way to see the process in action on your own machine.",
+          "Facebook_headline": "Train custom AI models on your home computer",
+          "Facebook_lead": "You don't need a massive server farm to build your own artificial intelligence. A new project shows how to train a model using just a standard home graphics card.",
+          "bluesky_headline": "Train your own AI model on a standard home graphics card",
+          "bluesky_lead": "Lyra lets you run the full training pipeline—from pretraining to chat—on a single 8GB GPU.",
+          "devto_body": "## What it is\n\nLyra is a Python-based, decoder-only Transformer architecture designed to democratize the training lifecycle. Unlike enterprise frameworks that demand multi-GPU clusters, Lyra is optimized for constrained hardware, specifically targeting consumer-grade GPUs like the RTX 3060 Ti with 8GB of VRAM. It provides a full-stack experience, including pretraining, supervised fine-tuning (SFT), and terminal-based inference.\n\n## How it works\n\nLyra achieves this efficiency through custom data streaming and aggressive VRAM management. It utilizes a zero-copy memmap data streaming builder to handle large datasets without overwhelming system memory. The architecture incorporates modern techniques such as RMSNorm, SwiGLU, QK-norm, and residual scaling to maintain stability during training on limited resources.\n\n## Key features\n\n- **Hardware Efficiency:** Trains on a single 8GB VRAM GPU.\n- **Full Lifecycle:** Includes scripts for pretraining on 6.4B tokens and SFT.\n- **Monitoring:** A built-in terminal user interface (TUI) dashboard tracks VRAM usage and training metrics in real-time.\n- **Inference:** Features a terminal-based chat interface similar to Ollama, complete with live context gauges.\n- **Debugging:** Includes a 'failure ledger' documenting common pitfalls like CUDA graph collisions.\n\n## Getting started\n\nLyra is written in Python and is best suited for developers who want to experiment with model architecture. To get started, clone the repository from GitHub (luka0x12/Lyra) and ensure you have a CUDA-enabled environment. The project is designed for educational transparency, so you can inspect the training loops directly.\n\n```bash\ngit clone https://github.com/luka0x12/Lyra\ncd Lyra\n# Follow the setup instructions in the README for your specific environment\n```\n\n## When not to use it\n\nLyra is an educational tool. It is not a replacement for production-grade distributed training frameworks like PyTorch Lightning or DeepSpeed. If your goal is to train massive models or deploy in a high-traffic production environment, this project will likely hit its limits quickly. Use it to learn the mechanics, not to build the next commercial foundation model.",
+          "seo_description": "Learn how to train a decoder-only Transformer on a single 8GB GPU. Lyra provides a full pipeline for pretraining and fine-tuning on consumer hardware.",
+          "seo_query": "how to train llm on single gpu",
+          "seo_title": "Train LLMs on Consumer GPUs - Lyra Project",
+          "telegraph_angle": "Focus on the educational value of demystifying the training pipeline and the trade-offs required to make LLM training accessible on consumer hardware."
+        },
+        "tension": "The industry standard tooling often assumes multi-GPU setups, leaving you to fight OOM errors and opaque training loops that hide the actual math and data flow.",
+        "turn": "Lyra strips away the abstraction, providing a readable, single-GPU pipeline that lets you see exactly how the loss is calculated and where the memory goes, though it requires manual tuning for your specific hardware.",
+        "verdict": "An excellent educational resource for understanding the full lifecycle of a model; use it to learn how training actually works, but don't expect it to replace production-grade distributed training frameworks.",
+        "who_for": "Developers interested in the mechanics of LLM pretraining and SFT on consumer-grade hardware.",
+        "why_now": "It demonstrates that full-stack LLM training is accessible on entry-level consumer GPUs, demystifying the pipeline for those without enterprise clusters."
+      },
+      "hn_points": 5,
+      "homepage": "",
+      "id": 1481287807,
+      "image_url": "https://i.ibb.co/Y4myskmK/luka0x12-Lyra-preview-bddbde57d1b4.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [],
+      "name": "Lyra",
+      "open_issues": 4,
+      "published_at": "2026-12-05T01:15:44.164384Z",
+      "pushed_at": "2026-12-03T20:44:32Z",
+      "readme_fp": "b509c0b2f38e813a",
+      "repo_id": 1481287807,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.22,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 1410,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3685",
+      "telegram_message_id": 3685,
+      "telegraph_url": "https://telegra.ph/Lyra-A-326M-Parameter-LLM-Training-Pipeline-for-Consumer-GPUs-12-05",
+      "topics": [],
+      "updated_at": "2026-12-05T01:03:25Z",
+      "url": "https://github.com/luka0x12/Lyra",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "ly05010419/macnativegames": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -17855,119 +17952,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 54,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 227,
-      "forks_count": 227,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/compare-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/copy-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 239,
-      "open_issues_count": 239,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-05T00:11:35Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/gelenmedya/rustyfiles/releases/latest\"><img alt=\"Latest version\" src=\"https://img.shields.io/github/v/release/gelenmedya/rustyfiles?label=download&labelColor=232326&color=ff6a1a\"></a>\n  <a href=\"https://github.com/gelenmedya/rustyfiles/releases\"><img alt=\"Downloads\" src=\"https://img.shields.io/endp",
-      "readme_len": 33358,
-      "repo_id": 1449695486,
-      "score": 80.04,
-      "score_parts": {
-        "acceleration": 1.0,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.37,
-        "age_days": 27.2,
-        "appeal": 0.926,
-        "burst": 0.722,
-        "community": 0.667,
-        "content": 0.833,
-        "corroboration": 0.444,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 45.25,
-        "forks_rate": 0.963,
-        "freshness": 0.815,
-        "growth": 0.889,
-        "growth_measured": 1,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 682.75
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          871,
-          46
-        ],
-        [
-          "2026-12-01",
-          2024,
-          98
-        ],
-        [
-          "2026-12-03",
-          3063,
-          182
-        ]
-      ],
-      "stargazers_count": 3602,
-      "stars": 3602,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-05T00:23:01Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
       "contributors_count": 4,
       "created_at": "2026-11-26T17:28:47Z",
       "default_branch": "main",
@@ -18358,82 +18342,6 @@
       ],
       "updated_at": "2026-12-04T23:53:52Z",
       "url": "https://github.com/zortos293/XSEmu"
-    },
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-12-02T20:52:39Z",
-      "default_branch": "main",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "disabled": false,
-      "fork": false,
-      "forks": 145,
-      "forks_count": 145,
-      "full_name": "luka0x12/Lyra",
-      "has_readme": true,
-      "hn_points": 5,
-      "homepage": "",
-      "id": 1481287807,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [],
-      "name": "Lyra",
-      "non_software_reason": "",
-      "open_issues": 4,
-      "open_issues_count": 4,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-03T20:44:32Z",
-      "readme": "",
-      "readme_excerpt": "# Lyra-326M\n\nA 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens, on a single NVIDIA RTX 3060 Ti (8 GB VRAM), by a 14-year-old in Serbia.\n\nThis repository contains the complete pipeline: data streaming, pretraining, supervised fine-tuning (SFT), and the custom terminal chat interface.\n\n**Model Weights:**\n- Base Model: [luka0x12/Lyra-326M-base](https://huggingface.co/luka0x12/Lyra-326M-base)\n- Instruct Model: [luka0x12/Lyra-326M-Instruct](https://huggingface.co/luka0x12/Lyra-326M-Instruct)\n\n## The Build\n\n- **Pretraining (PTL-1):** 195,312 steps on a mixture of FineWeb-Edu (70%), Cosmopedia v2 (20%), and Python-Edu (10%). Reached a validation loss of 2.32 nats (perplexity 10.19).\n- **SFT (Second Voice):** ~78k examples using length-bucketed batches and assistant-only loss masking. Taught the base model to answer questions, refuse gracefully, and stop rambling.\n- **Hardware:** One RTX 3060 Ti, 32 GB system RAM. Sustained ~10,000 tok/s during pretraining. Total wall-clock time: ~180 hours. Total energy: ~57 kWh.\n\n## Repository Structure\n\n```text\nLyra/\n├── model.py              # Custom GPT architecture (RMSNorm, SwiGLU, QK-norm, residual scaling)\n├── data.py  ",
-      "readme_len": 4181,
-      "repo_id": 1481287807,
-      "score": 60.22,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.1,
-        "appeal": 0.148,
-        "burst": 0.722,
-        "community": 0.315,
-        "content": 0.0,
-        "corroboration": 0.963,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 67.51,
-        "forks_rate": 1.0,
-        "freshness": 0.37,
-        "growth": 0.889,
-        "growth_measured": 0,
-        "popularity": 0.185,
-        "reliability": 0.5,
-        "stars_per_day": 651.83
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-04",
-          549,
-          60
-        ]
-      ],
-      "stargazers_count": 1400,
-      "stars": 1400,
-      "topics": [],
-      "updated_at": "2026-12-05T00:22:15Z",
-      "url": "https://github.com/luka0x12/Lyra"
     },
     {
       "archived": false,
@@ -28150,8 +28058,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-05T00:25:28.646565Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-05T01:13:50.027901Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -28175,7 +28083,7 @@
         [
           "2026-12-05",
           3602,
-          227
+          228
         ]
       ]
     },
@@ -33825,8 +33733,8 @@
     "luka0x12/lyra": {
       "first_seen_at": "2026-12-04T00:25:48.818425Z",
       "full_name": "luka0x12/Lyra",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-05T00:25:28.648807Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-05T01:15:44.164783Z",
       "repo_id": 1481287807,
       "sources": [
         "github_search",
@@ -33840,7 +33748,7 @@
         ],
         [
           "2026-12-05",
-          1400,
+          1410,
           145
         ]
       ]
