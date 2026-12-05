@@ -32,6 +32,20 @@ def _now_iso(now: datetime | None = None) -> str:
     return (now or datetime.now(timezone.utc)).isoformat()
 
 
+def _delta_label(sample: dict[str, Any], now: datetime | None = None) -> str:
+    """Owner 05.12: "the week" is not always seven days - say which day it is.
+
+    A baseline is whatever sample is closest to a week back, within three days,
+    so the report must name its date instead of implying exactly seven.
+    """
+    try:
+        when = date.fromisoformat(str(sample.get("date")))
+    except ValueError:
+        return ""
+    gap = ((now or datetime.now(timezone.utc)).date() - when).days
+    return f" vs {when.strftime('%d.%m')} ({gap}d ago)"
+
+
 def _plural(count: Any, word: str) -> str:
     """Owner 04.12: the private report is read by a person, so "1 replies" is out."""
     value = int(count or 0)
@@ -235,6 +249,7 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
                 change = int(devto.get(key) or 0) - int(old.get(key) or 0)
                 if change:
                     delta += f", {label} {change:+d}"
+        delta += _delta_label(previous, now) if delta else ""
         lines.append(
             f"dev.to ({days}d): <b>{devto.get('articles')}</b> articles, "
             f"{views}, {_plural(devto.get('reactions'), 'reaction')}, "
@@ -250,6 +265,7 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
                 change = int(bluesky.get(key) or 0) - int(old.get(key) or 0)
                 if change:
                     delta += f", {key} {change:+d}"
+        delta += _delta_label(previous, now) if delta else ""
         missing = int(bluesky.get("missing") or 0)
         lines.append(
             f"Bluesky: <b>{bluesky.get('posts')}</b> posts measured, "

@@ -235,6 +235,8 @@ def test_report_shows_week_over_week_delta():
     assert "dev.to (30d)" in text and "32" in text
     assert "views not exposed" in text
     assert "reactions +6" in text
+    # Owner 05.12: the baseline date is named, not implied to be exactly 7 d.
+    assert "vs 27.11 (7d ago)" in text
     assert "followers +4" in text
     # Owner 04.12: no "1 replies" in a report a person reads.
     assert "1 comment" in text
