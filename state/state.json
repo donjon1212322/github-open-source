@@ -455,17 +455,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-04",
-    "units": 36
+    "day": "2026-12-05",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796433230.7895048,
-      2564
+      1796483631.975891,
+      3998
     ],
     [
-      1796433240.4337795,
-      1440
+      1796483636.0310037,
+      1376
     ]
   ],
   "last_runs": {
@@ -581,9 +581,9 @@
       "telegram_message_id": 3683
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-04T15:15:13.436445Z",
-      "repo": "havenicec/google-qr-sms-helper",
-      "telegram_message_id": 3682
+      "finished_at": "2026-12-05T15:14:21.710195Z",
+      "repo": "siliconjungle/shapeshift-labs-ink-studio",
+      "telegram_message_id": 3686
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -15017,6 +15017,102 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "siliconjungle/shapeshift-labs-ink-studio": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 2,
+      "created_at": "2026-11-16T07:44:00Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-05T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
+      "description_fp": "224703c24008c851",
+      "forks": 121,
+      "full_name": "siliconjungle/shapeshift-labs-ink-studio",
+      "generated": {
+        "article_markdown": "## What it is\n\n`@shapeshift-labs/ink-studio` is a JavaScript toolkit designed for sculpting signed-distance solids and baking them into pixel-art Gaussian splats. It runs on Node 18 or later with zero declared runtime dependencies, providing a programmatic way to build, animate, and render 3D scenes entirely through code.\n\n## Why it matters\n\nTraditional 3D pipelines often force developers into heavy native engines or complex external toolchains just to generate procedural geometry or test visual effects. This library moves that capability directly into the JavaScript ecosystem, letting developers script worlds in Node, render diagnostic buffers on the CPU, or embed the source bundle into browser applications.\n\n## Key features\n\n- Sculpt and animate signed-distance solids using JavaScript or JSON configuration files.\n- Render art frames and sprite atlases on the CPU through Node without opening a browser.\n- Import and export OBJ, glTF, and self-contained GLB files directly.\n- Drive simulations with built-in particle systems, physics, and persistent effects.\n- Drive live show control, stage animations, and adaptive story audio.\n\n## Quick start\n\nTo install the package directly from GitHub and verify the setup using the command-line interface, run:\n\n```sh\nnpm install github:siliconjungle/shapeshift-labs-ink-studio\nnpx ink-studio help\n```\n\n## Who should try it\n\nJavaScript developers, technical artists, and indie tool builders who want to script procedural 3D environments, generate pixel-art Gaussian splats, or build custom rendering pipelines without heavy engine overhead.\n\n## Verdict\n\nA capable, self-contained graphics library that brings procedural 3D authoring straight to Node. It avoids heavy runtime dependencies, making it ideal for custom pipelines and algorithmic art, even if massive production projects will still rely on traditional DCC tools.",
+        "article_title": "shapeshift-labs-ink-studio: JavaScript Toolkit for Pixel-Art Gaussian Splats",
+        "card_hook": "Sculpt pixel-art Gaussian splats in Node",
+        "card_subline": "A zero-dependency JavaScript toolkit for procedural 3D worlds and animation",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer generating 3D assets in Node or authoring them in a traditional editor?",
+        "hook": "JavaScript toolkit that sculpts signed-distance solids and bakes them into pixel-art Gaussian splats",
+        "key_features": [
+          "Sculpt and animate signed-distance solids using JavaScript or JSON configuration files",
+          "Render art frames and sprite atlases on the CPU through Node without opening a browser",
+          "Import and export OBJ, glTF, and self-contained GLB files directly",
+          "Drive simulations with built-in particle systems, physics, and persistent effects",
+          "Drive live show control, stage animations, and adaptive story audio"
+        ],
+        "llm_used": true,
+        "quick_start": "npm install github:siliconjungle/shapeshift-labs-ink-studio",
+        "safety": "ok",
+        "safety_reason": "Legitimate software development toolkit for 3D graphics and pixel-art splats.",
+        "scene": "You are trying to generate retro 3D assets programmatically, but existing pipelines require heavy game engines just to bake basic geometry.",
+        "social_text": "Sculpt signed-distance solids and bake them into pixel-art Gaussian splats using a zero-dependency JavaScript toolkit.",
+        "summary": "This library bridges signed-distance field modeling with Gaussian splat rendering entirely in JavaScript. It processes geometry through a CPU-based Node runtime or a WebGL 2 browser renderer, allowing developers to script procedural worlds and export them directly to GLB or sprite atlases.",
+        "surfaces": {
+          "Facebook_body": "Building procedural 3D graphics for retro games or custom visualizations usually requires heavy software and complex native setups. This new JavaScript toolkit lets developers sculpt shapes and animate scenes directly through code, making it easy to generate 3D assets and sprite sheets without the usual bloat. Whether you are working in Node or running things in the browser, you can script entire worlds, add particle simulations, and export self-contained files ready for your projects. It is designed specifically for JavaScript developers who want to experiment with procedural 3D and retro art styles without installing massive game engines. While heavy production pipelines might still need dedicated tools, this library offers a streamlined way to bring custom graphics to life using just the language you already know.",
+          "Facebook_headline": "Create 3D retro graphics with JavaScript",
+          "Facebook_lead": "Turn simple code into 3D shapes, animations, and retro sprite atlases without needing heavy browser engines or native software.",
+          "bluesky_headline": "Build 3D pixel art entirely in JavaScript",
+          "bluesky_lead": "A zero-dependency toolkit to sculpt procedural worlds and export them directly to standard formats.",
+          "devto_body": "## What it is\n\nshapeshift-labs-ink-studio is a JavaScript graphics library that bridges signed-distance field modeling with Gaussian splat rendering. Written in JavaScript with zero dependencies, it runs via a CPU-based Node runtime or a WebGL 2 browser renderer, allowing developers to script procedural 3D worlds and export them directly to standard 3D formats.\n\n## How it works\n\nThe library processes geometry through code or JSON configuration files. It handles signed-distance solids, particle systems, and physics simulations entirely in JavaScript. You can render art frames and sprite atlases directly through Node without needing to open a browser window, keeping your build pipeline lightweight and fast.\n\n## Key features\n\n- Sculpt and animate signed-distance solids using JavaScript or JSON configuration files\n- Render art frames and sprite atlases on the CPU through Node\n- Import and export OBJ, glTF, and self-contained GLB files directly\n- Drive simulations with built-in particle systems, physics, and persistent effects\n- Drive live show control, stage animations, and adaptive story audio\n\n## Getting started\n\nTo use the library in your project, clone the repository from siliconjungle/shapeshift-labs-ink-studio. Since it features zero dependencies and runs natively in JavaScript, you can easily integrate it into your existing Node workflows or browser-based rendering pipelines.\n\n## When not to use it\n\nWhile it provides a neat way to handle procedural graphics, heavy production pipelines with complex rendering requirements will still need a dedicated game engine. It is best suited for lightweight procedural 3D, retro games, and custom visualization pipelines rather than high-end AAA rendering.",
+          "seo_description": "Build procedural 3D graphics and retro sprite atlases in JavaScript with this zero-dependency modeling and rendering toolkit.",
+          "seo_query": "javascript 3d graphics toolkit procedural modeling",
+          "seo_title": "JavaScript 3D Graphics Toolkit - Procedural Modeling",
+          "telegraph_angle": "Explain how this toolkit brings procedural 3D and pixel-art rendering to standard JavaScript workflows, along with its practical trade-offs for developers."
+        },
+        "tension": "You spend hours configuring native toolchains and runtime dependencies for simple procedural generation tasks.",
+        "turn": "This library gives you a pure JavaScript toolkit that runs natively in Node with zero runtime dependencies to sculpt and bake splats directly.",
+        "verdict": "An impressive zero-dependency graphics toolkit for Node developers who want procedural 3D without native bloat, though heavy production pipelines will still want a dedicated engine.",
+        "who_for": "JavaScript developers building procedural 3D graphics, retro games, or custom visualization pipelines.",
+        "why_now": "Brings Gaussian splat manipulation and signed-distance modeling directly into standard JavaScript workflows without heavy native engine dependencies."
+      },
+      "homepage": "",
+      "id": 1459700211,
+      "image_url": "https://i.ibb.co/qFppMyTQ/siliconjungle-shapeshift-labs-ink-studio-preview-7f58e8e8592a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "shapeshift-labs-ink-studio",
+      "open_issues": 3,
+      "published_at": "2026-12-05T15:14:21.709813Z",
+      "pushed_at": "2026-11-26T18:21:20Z",
+      "readme_fp": "1798fc5a12dfffff",
+      "repo_id": 1459700211,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 51.22,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:gitbless"
+      ],
+      "stars": 1558,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3686",
+      "telegram_message_id": 3686,
+      "telegraph_url": "https://telegra.ph/shapeshift-labs-ink-studio-JavaScript-Toolkit-for-Pixel-Art-Gaussian-Splats-12-05",
+      "topics": [],
+      "updated_at": "2026-12-05T14:23:51Z",
+      "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "simbasjungles/free-my-tv": {
       "articles": {},
       "card_style": "",
@@ -18885,96 +18981,6 @@
       ],
       "updated_at": "2026-12-04T23:44:59Z",
       "url": "https://github.com/haydenschmitty/floorplan"
-    },
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-11-16T07:44:00Z",
-      "default_branch": "main",
-      "description": "Sculpting, animation and simulation toolkit for pixel-art Gaussian splats",
-      "disabled": false,
-      "fork": false,
-      "forks": 121,
-      "forks_count": 121,
-      "full_name": "siliconjungle/shapeshift-labs-ink-studio",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1459700211,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "shapeshift-labs-ink-studio",
-      "non_software_reason": "",
-      "open_issues": 3,
-      "open_issues_count": 3,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-11-26T18:21:20Z",
-      "readme": "",
-      "readme_excerpt": "# @shapeshift-labs/ink-studio\n\nA JavaScript toolkit for sculpting signed-distance solids, baking them into pixel-art Gaussian splats, and making them move, react, break, grow and remember what happened to them. Use it from Node, drive it through the `ink-studio` command, or embed the source bundle in an Inkwell or browser application.\n\nThe package includes geometry, materials, lighting, animation, character controls, particles, physics, procedural generation, and retained authoring. Write scenes in JavaScript or JSON, render images through the CPU-based Node and CLI tools, or draw into a canvas with the default WebGL 2 browser renderer. Browser hosts supply the editor UI and advance the scene.\n\n## Contents\n\n- [Install and run](#install-and-run)\n- [First sculpted scene](#first-sculpted-scene)\n- [Using the library in Node](#using-the-library-in-node)\n- [Scene lifecycle and splat data](#scene-lifecycle-and-splat-data)\n- [Geometry and materials](#geometry-and-materials)\n- [Scenes as JSON](#scenes-as-json)\n- [Animation and puppets](#animation-and-puppets)\n- [Particles and interaction](#particles-and-interaction)\n- [Physics and persistent effects](#physics-and-persistent-effects)\n- [Impo",
-      "readme_len": 80000,
-      "repo_id": 1459700211,
-      "score": 51.22,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 18.7,
-        "appeal": 0.667,
-        "burst": 0.722,
-        "community": 0.074,
-        "content": 0.074,
-        "corroboration": 0.963,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 11.0,
-        "forks_rate": 0.648,
-        "freshness": 0.074,
-        "growth": 0.704,
-        "growth_measured": 1,
-        "popularity": 0.407,
-        "reliability": 0.5,
-        "stars_per_day": 166.67
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:gitbless"
-      ],
-      "star_history": [
-        [
-          "2026-11-23",
-          1049,
-          88
-        ],
-        [
-          "2026-11-24",
-          1070,
-          90
-        ],
-        [
-          "2026-11-25",
-          1113,
-          96
-        ],
-        [
-          "2026-11-26",
-          1252,
-          103
-        ]
-      ],
-      "stargazers_count": 1549,
-      "stars": 1549,
-      "topics": [],
-      "updated_at": "2026-12-04T22:12:21Z",
-      "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio"
     },
     {
       "archived": false,
@@ -40693,8 +40699,8 @@
     "siliconjungle/shapeshift-labs-ink-studio": {
       "first_seen_at": "2026-11-20T00:25:29.416478Z",
       "full_name": "siliconjungle/shapeshift-labs-ink-studio",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-05T00:25:28.650722Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-05T15:14:21.710158Z",
       "repo_id": 1459700211,
       "sources": [
         "github_search",
@@ -40724,7 +40730,7 @@
         ],
         [
           "2026-12-05",
-          1549,
+          1558,
           121
         ]
       ]
