@@ -66,8 +66,9 @@ class FakeBluesky:
         return {"followersCount": self.followers}
 
     def metrics(self, urls):
-        return [self.counters[rkey.rsplit("/", 1)[-1]] for rkey in urls
-                if rkey.rsplit("/", 1)[-1] in self.counters]
+        return {"posts": [self.counters[rkey.rsplit("/", 1)[-1]] for rkey in urls
+                          if rkey.rsplit("/", 1)[-1] in self.counters],
+                "failed_batches": 0}
 
 
 class Unconfigured:
@@ -353,9 +354,65 @@ def test_bluesky_metrics_build_at_uris_from_permalinks(monkeypatch):
     client = platforms.BlueskyClient("handle", "pass")
     monkeypatch.setattr(client, "create_session",
                         lambda: {"did": "did:plc:abc", "accessJwt": "jwt"})
-    rows = client.metrics(["https://bsky.app/profile/handle/post/3kabc/"])
+    result = client.metrics(["https://bsky.app/profile/handle/post/3kabc/"])
     assert seen["uris"] == ["at://did:plc:abc/app.bsky.feed.post/3kabc"]
-    assert rows == [{"likeCount": 1}]
+    assert result == {"posts": [{"likeCount": 1}], "failed_batches": 0}
+
+
+def test_bluesky_metrics_reads_every_batch_of_25(monkeypatch):
+    """Owner 05.12: the first live run sent 33 links, measured 25 and called
+    the other 8 "not found" - a truncation reported as a platform gap."""
+    from ghos_v6 import platforms
+
+    batches: list[list[str]] = []
+
+    def fake_get(url, params=None, headers=None, timeout=None):
+        batches.append(list(params["uris"]))
+        return FakeResponse(200, {"posts": [{"likeCount": 1} for _ in params["uris"]]})
+
+    monkeypatch.setattr(platforms.requests, "get", fake_get)
+    client = platforms.BlueskyClient("handle", "pass")
+    monkeypatch.setattr(client, "create_session",
+                        lambda: {"did": "did:plc:abc", "accessJwt": "jwt"})
+    urls = [f"https://bsky.app/profile/handle/post/{i}" for i in range(33)]
+    result = client.metrics(urls)
+    assert [len(b) for b in batches] == [25, 8]
+    assert len(result["posts"]) == 33
+    assert result["failed_batches"] == 0
+
+
+def test_bluesky_keeps_the_batches_that_answered(monkeypatch):
+    """A dead second batch must not erase the first one's numbers."""
+    from ghos_v6 import platforms
+
+    calls = {"n": 0}
+
+    def fake_get(url, params=None, headers=None, timeout=None):
+        calls["n"] += 1
+        if calls["n"] == 2:
+            return FakeResponse(502, {})
+        return FakeResponse(200, {"posts": [{"likeCount": 2} for _ in params["uris"]]})
+
+    monkeypatch.setattr(platforms.requests, "get", fake_get)
+    client = platforms.BlueskyClient("handle", "pass")
+    monkeypatch.setattr(client, "create_session",
+                        lambda: {"did": "did:plc:abc", "accessJwt": "jwt"})
+    urls = [f"https://bsky.app/profile/handle/post/{i}" for i in range(30)]
+    result = client.metrics(urls)
+    assert len(result["posts"]) == 25
+    assert result["failed_batches"] == 1
+
+
+def test_a_failed_batch_is_not_reported_as_a_deleted_post():
+    records = [published_record(f"https://bsky.app/profile/x/post/{i}") for i in range(30)]
+
+    class HalfBluesky(FakeBluesky):
+        def metrics(self, urls):
+            return {"posts": [{"likeCount": 1}], "failed_batches": 1}
+
+    stats = platform_stats.bluesky_stats(HalfBluesky({}), records)
+    assert stats["failed_batches"] == 1
+    assert stats["missing"] == 0
 
 
 def test_bluesky_metrics_failure_raises_for_the_caller_to_absorb(monkeypatch):

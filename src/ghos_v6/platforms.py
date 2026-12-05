@@ -456,12 +456,19 @@ class BlueskyClient:
             raise _error("Bluesky profile", response)
         return dict(response.json() or {})
 
-    def metrics(self, urls: list[str]) -> list[dict[str, Any]]:
+    #: ``app.bsky.feed.getPosts`` accepts 25 URIs per call. The first live run
+    #: sent 33 links, silently measured 25 and reported the other 8 as
+    #: "not found" - a truncation dressed up as a platform gap. Batches now.
+    METRICS_BATCH = 25
+
+    def metrics(self, urls: list[str]) -> dict[str, Any]:
         """Likes, reposts and replies for post permalinks we published.
 
         ``app.bsky.feed.getPosts`` wants ``at://`` URIs; we only store the
         public permalink, so the rkey is taken from the link and the DID from
-        the session.
+        the session. A failing batch does not throw away the batches that
+        already answered: partial numbers plus ``failed_batches`` tell the
+        report the truth instead of pretending everything was read.
         """
         session = self.create_session()
         did = str(session.get("did") or "")
@@ -469,20 +476,29 @@ class BlueskyClient:
         for url in urls:
             rkey = str(url).rstrip("/").rsplit("/", 1)[-1]
             if rkey and did:
-                uris.append(f"at://{did}/app.bsky.feed.post/{rkey}")
-        if not uris:
-            return []
-        response = requests.get(
-            "https://bsky.social/xrpc/app.bsky.feed.getPosts",
-            params={"uris": uris[:25]},
-            headers={"Authorization": f"Bearer {session.get('accessJwt')}",
-                     "User-Agent": USER_AGENT},
-            timeout=30,
-        )
-        if response.status_code != 200:
+                uri = f"at://{did}/app.bsky.feed.post/{rkey}"
+                if uri not in uris:
+                    uris.append(uri)
+        posts: list[dict[str, Any]] = []
+        failed = 0
+        for start in range(0, len(uris), self.METRICS_BATCH):
+            batch = uris[start:start + self.METRICS_BATCH]
+            response = requests.get(
+                "https://bsky.social/xrpc/app.bsky.feed.getPosts",
+                params={"uris": batch},
+                headers={"Authorization": f"Bearer {session.get('accessJwt')}",
+                         "User-Agent": USER_AGENT},
+                timeout=30,
+            )
+            if response.status_code != 200:
+                failed += 1
+                continue
+            payload = response.json() or {}
+            posts.extend(dict(item) for item in payload.get("posts") or []
+                         if isinstance(item, dict))
+        if uris and failed == (len(uris) + self.METRICS_BATCH - 1) // self.METRICS_BATCH:
             raise _error("Bluesky metrics", response)
-        payload = response.json() or {}
-        return [dict(item) for item in payload.get("posts") or [] if isinstance(item, dict)]
+        return {"posts": posts, "failed_batches": failed}
 
 
 class FacebookClient:

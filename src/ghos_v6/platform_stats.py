@@ -136,13 +136,17 @@ def bluesky_stats(client: Any, records: list[dict[str, Any]]) -> dict[str, Any]:
     if not urls:
         return stats
     try:
-        measured = client.metrics(urls)
+        result = client.metrics(urls)
     except Exception as exc:  # noqa: BLE001
         stats["ok"] = False
         stats["reason"] = f"error: {sanitize(str(exc))[:120]}"
         return stats
+    measured = [item for item in result.get("posts") or [] if isinstance(item, dict)]
     stats["posts"] = len(measured)
-    stats["missing"] = len(urls) - len(measured)
+    # A permalink that comes back empty really is gone from the platform; an
+    # unanswered batch is not, so the two are never added together.
+    stats["failed_batches"] = int(result.get("failed_batches") or 0)
+    stats["missing"] = 0 if stats["failed_batches"] else len(urls) - len(measured)
     for item in measured:
         stats["likes"] += int(item.get("likeCount") or 0)
         stats["reposts"] += int(item.get("repostCount") or 0)
@@ -248,6 +252,8 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
             f"{_plural(bluesky.get('replies'), 'reply')}, "
             f"{_plural(bluesky.get('followers'), 'follower')}{delta}"
             + (f" ({missing} link(s) not found on the platform)" if missing else "")
+            + (f" ({int(bluesky.get('failed_batches') or 0)} batch(es) unanswered)"
+               if bluesky.get("failed_batches") else "")
         )
     else:
         lines.append(f"Bluesky: unavailable ({bluesky.get('reason', 'unknown')})")
