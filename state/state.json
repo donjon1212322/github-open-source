@@ -456,16 +456,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-05",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1796483631.975891,
-      3998
+      1796494434.3277376,
+      4019
     ],
     [
-      1796483636.0310037,
-      1376
+      1796494439.4634178,
+      1341
     ]
   ],
   "last_runs": {
@@ -576,9 +576,9 @@
       "telegram_message_id": 3685
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-04T18:14:25.738364Z",
-      "repo": "lobomfz/victory-xmem",
-      "telegram_message_id": 3683
+      "finished_at": "2026-12-05T18:14:06.242960Z",
+      "repo": "ferloom/wireless-device-battery-monitor",
+      "telegram_message_id": 3687
     },
     "publish:us_morning": {
       "finished_at": "2026-12-05T15:14:21.710195Z",
@@ -5942,6 +5942,114 @@
       ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "ferloom/wireless-device-battery-monitor": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 46,
+      "created_at": "2026-11-22T16:20:58Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-05T18:44:06.242618+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "BatteryHub - Rewritten in Rust",
+      "description_fp": "",
+      "forks": 137,
+      "full_name": "ferloom/Wireless-Device-Battery-Monitor",
+      "generated": {
+        "article_markdown": "## What it is\n\nBatteryHub is a Rust implementation of a Windows taskbar utility designed to track battery levels for wireless peripherals like mice, keyboards, headsets, and game controllers. Written from scratch to replace an older C++ tool, it sits quietly on the Windows taskbar next to the notification area, displaying real-time percentages and connection states for connected hardware.\n\n## Why it matters\n\nMost hardware manufacturers bundle their battery meters inside heavy, resource-heavy configuration suites that consume substantial RAM and background CPU cycles. BatteryHub strips away the telemetry, installers, and electron overhead, delivering the exact same functionality in a native binary that uses less than 1 MB of RAM.\n\n## Key features\n\n- Operates in under 1 MB of RAM and minimal CPU overhead.\n- Displays individual device icons and battery percentages directly on the Windows taskbar.\n- Generates hover cards featuring a 12-hour historical chart and a 12-hour forecast.\n- Allows combining dual connections (such as Bluetooth and 2.4 GHz) for a single hardware device into one history stream.\n- Features a detailed dashboard for viewing 7-day battery statistics and discharge rates.\n\n## Quick start\n\nDownload the latest setup executable from the GitHub releases page or install it via winget:\n\n```bash\nwinget install ferloom.BatteryHub\n```\n\n## Who should try it\n\nWindows developers and hardware enthusiasts who juggle multiple wireless peripherals and prefer lightweight, transparent native tools over bloated vendor software.\n\n## Verdict\n\nIt is a polished, highly efficient replacement for proprietary tray monitors. If you are on Windows and care about system resource usage, it belongs on your taskbar.",
+        "article_title": "BatteryHub: Open-Source Windows Taskbar Battery Monitor in Rust",
+        "card_hook": "Battery levels on your taskbar",
+        "card_subline": "An ultra-lightweight Rust rewrite tracking wireless devices",
+        "category": "DevTools",
+        "discussion_question": "Which wireless peripheral dies on you at the worst possible time?",
+        "hook": "Open-source Windows battery monitor for wireless mice, headsets, keyboards, and controllers that displays levels in under 1 MB of RAM",
+        "key_features": [
+          "Consumes under 1 MB of RAM and minimal CPU time",
+          "Renders device icons and percentages directly on the Windows taskbar",
+          "Provides a 12-hour historical chart and 12-hour forecast on hover",
+          "Supports joining dual connections for the same device into one history",
+          "Includes a dedicated device dashboard for 7-day battery statistics"
+        ],
+        "llm_used": true,
+        "quick_start": "winget install ferloom.BatteryHub",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source system utility and rewrite of an existing taskbar monitor.",
+        "scene": "You check your wireless mouse mid-game, only for the cursor to freeze because the proprietary vendor software failed to notify you the battery was dead.",
+        "social_text": "An ultra-lightweight Rust utility that puts wireless device battery levels right on your Windows taskbar in under 1 MB of RAM.",
+        "summary": "BatteryHub is a Rust rewrite of a taskbar utility that surfaces wireless peripheral battery levels directly next to the Windows clock. It reads device protocols for mice, headsets, and controllers without leaning on bloated runtimes, keeping CPU usage minimal.",
+        "surfaces": {
+          "Facebook_body": "Tired of heavy manufacturer background apps just to see how much battery your wireless mouse or headset has left? There is a much lighter way to keep an eye on your gear without draining your computer's resources.\n\nThis open-source Windows utility displays your exact battery percentages and device icons right next to your taskbar clock. Instead of running a bloated background program that hogs memory, it uses less than one megabyte of RAM and barely touches your processor. Hover over the icon to view a twelve-hour history and forecast of your power usage, or open the dashboard for a full week of statistics.\n\nIt is built specifically for Windows power users and developers who run multiple wireless peripherals and want reliable, low-overhead monitoring without the vendor bloat. Please note that this is designed strictly for Windows machines.",
+          "Facebook_headline": "Stop heavy software just to check your battery",
+          "Facebook_lead": "See your wireless mouse, headset, and keyboard battery levels right next to the Windows clock using less than one megabyte of memory.",
+          "bluesky_headline": "See wireless battery levels in under 1 megabyte",
+          "bluesky_lead": "A tiny Windows taskbar utility built in Rust that tracks mice, keyboards, and headsets without bloat.",
+          "devto_body": "## What it is\n\nBatteryHub is a lightweight, open-source Windows taskbar utility written in Rust. It tracks the battery levels of wireless mice, keyboards, headsets, and controllers, displaying levels and device icons directly next to the Windows clock.\n\n## How it works\n\nWritten entirely in Rust, the application reads peripheral device protocols directly to poll battery status. By avoiding heavy runtimes and frameworks, it consumes under 1 MB of RAM and minimal CPU time, serving as a clean replacement for bloated proprietary vendor software.\n\n## Key features\n\n- Consumes under 1 MB of RAM and minimal CPU time\n- Renders device icons and percentages directly on the Windows taskbar\n- Provides a 12-hour historical chart and 12-hour forecast on hover\n- Supports joining dual connections for the same device into one history\n- Includes a dedicated device dashboard for 7-day battery statistics\n\n## Getting started\n\nClone the repository from GitHub and compile the Rust project using Cargo:\n\n```bash\ngit clone https://github.com/ferloom/Wireless-Device-Battery-Monitor.git\ncd Wireless-Device-Battery-Monitor\ncargo build --release\n```\n\nEnsure your wireless peripherals are powered on and connected to your Windows system before launching the executable.\n\n## When not to use it\n\nSkip this tool if you require cross-platform support, as it is strictly built for Windows systems.",
+          "seo_description": "Track wireless mouse and headset battery levels on Windows with a tiny open-source utility using under 1 MB of RAM.",
+          "seo_query": "windows wireless mouse battery monitor open source",
+          "seo_title": "Lightweight Windows Wireless Battery Monitor - Open Source",
+          "telegraph_angle": "Explain how this Rust rewrite replaces bloated vendor tray apps for Windows wireless peripherals and why the original project migration happened."
+        },
+        "tension": "Vendor configuration suites often swallow hundreds of megabytes of RAM just to display a simple percentage, forcing you to trade system resources for basic visibility.",
+        "turn": "This Rust recode drops memory usage below 1 MB while retaining protocol support for major hardware brands, though it remains strictly tied to Windows.",
+        "verdict": "An essential utility if you run a multi-peripheral Windows setup and hate bloated vendor tray apps, as long as you do not need cross-platform support.",
+        "who_for": "Windows developers and power users using multiple wireless peripherals who want low-overhead battery tracking.",
+        "why_now": "The original C++ project went offline due to a GitHub account suspension, making this actively maintained Rust recode the reliable path forward."
+      },
+      "homepage": "",
+      "id": 1467747965,
+      "image_url": "https://i.ibb.co/C58HHdcN/ferloom-Wireless-Device-Battery-Monitor-preview-a2b0602e232d.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/screenshot-card.png",
+        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/screenshot-taskbar.png",
+        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/batteryhub.png"
+      ],
+      "name": "Wireless-Device-Battery-Monitor",
+      "open_issues": 105,
+      "published_at": "2026-12-05T18:14:06.242644Z",
+      "pushed_at": "2026-12-04T21:43:42Z",
+      "readme_fp": "6993b8044420d7c9",
+      "repo_id": 1467747965,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 63.93,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1495,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3687",
+      "telegram_message_id": 3687,
+      "telegraph_url": "https://telegra.ph/BatteryHub-Open-Source-Windows-Taskbar-Battery-Monitor-in-Rust-12-05",
+      "topics": [
+        "battery",
+        "dualsense",
+        "logitech",
+        "razer",
+        "rust",
+        "steelseries",
+        "taskbar",
+        "windows"
+      ],
+      "updated_at": "2026-12-05T18:04:31Z",
+      "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "frigadehq/yogurt": {
       "articles": {
@@ -18291,98 +18399,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 46,
-      "created_at": "2026-11-22T16:20:58Z",
-      "default_branch": "main",
-      "description": "BatteryHub - Rewritten in Rust",
-      "disabled": false,
-      "fork": false,
-      "forks": 133,
-      "forks_count": 133,
-      "full_name": "ferloom/Wireless-Device-Battery-Monitor",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1467747965,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/screenshot-card.png",
-        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/screenshot-taskbar.png",
-        "https://raw.githubusercontent.com/ferloom/Wireless-Device-Battery-Monitor/main/res/batteryhub.png"
-      ],
-      "name": "Wireless-Device-Battery-Monitor",
-      "non_software_reason": "",
-      "open_issues": 85,
-      "open_issues_count": 85,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-04T21:43:42Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"res/batteryhub.png\" width=\"112\" alt=\"BatteryHub icon\"></p>\n\n<h1 align=\"center\">BatteryHub v2.6</h1>\n\n<p align=\"center\">\n<b>An ultra-lightweight Rust implementation of BatteryHub for Windows.</b><br>\nBattery levels of your wireless mouse, headset, keyboard and controller, right on the taskbar,<br>\nin <b>under 1 MB of RAM</b> and under half a second of CPU time a minute.\n</p>\n\n<p align=\"center\">\n<a href=\"../../releases/latest\"><img src=\"https://img.shields.io/github/v/release/ferloom/Wireless-Device-Battery-Monitor?label=download&logo=windows\" alt=\"Latest release\"></a>\n<a href=\"../../releases\"><img src=\"https://img.shields.io/github/downloads/ferloom/Wireless-Device-Battery-Monitor/total?label=downloads&logo=github\" alt=\"Total downloads\"></a>\n<a href=\"../../actions/workflows/ci.yml\"><img src=\"../../actions/workflows/ci.yml/badge.svg\" alt=\"CI\"></a>\n<img src=\"https://img.shields.io/badge/written%20in-Rust-dea584?logo=rust\" alt=\"Written in Rust\">\n<img src=\"https://img.shields.io/badge/license-GPL--3.0-blue\" alt=\"GPL-3.0\">\n<a href=\"https://discord.gg/aVp2E7a9tb\"><img src=\"https://img.shields.io/badge/chat-Discord-5865F2?logo=discord&logoColor=white\" alt=\"Disco",
-      "readme_len": 80000,
-      "repo_id": 1467747965,
-      "score": 63.93,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 12.3,
-        "appeal": 0.407,
-        "burst": 0.722,
-        "community": 0.926,
-        "content": 0.519,
-        "corroboration": 0.444,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 21.67,
-        "forks_rate": 0.852,
-        "freshness": 0.593,
-        "growth": 0.889,
-        "growth_measured": 1,
-        "popularity": 0.222,
-        "reliability": 0.5,
-        "stars_per_day": 310.67
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-30",
-          476,
-          68
-        ],
-        [
-          "2026-12-03",
-          1122,
-          111
-        ]
-      ],
-      "stargazers_count": 1408,
-      "stars": 1408,
-      "topics": [
-        "battery",
-        "dualsense",
-        "logitech",
-        "razer",
-        "rust",
-        "steelseries",
-        "taskbar",
-        "windows"
-      ],
-      "updated_at": "2026-12-05T00:17:41Z",
-      "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor"
-    },
-    {
-      "archived": false,
       "contributors_count": 14,
       "created_at": "2026-10-25T05:25:45Z",
       "default_branch": "main",
@@ -27633,8 +27649,8 @@
     "ferloom/wireless-device-battery-monitor": {
       "first_seen_at": "2026-11-30T00:25:43.400510Z",
       "full_name": "ferloom/Wireless-Device-Battery-Monitor",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-05T00:25:28.648136Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-05T18:14:06.242926Z",
       "repo_id": 1467747965,
       "sources": [
         "github_search"
@@ -27652,8 +27668,8 @@
         ],
         [
           "2026-12-05",
-          1408,
-          133
+          1495,
+          137
         ]
       ]
     },
