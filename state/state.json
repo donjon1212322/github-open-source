@@ -470,11 +470,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-04T13:33:52.805572Z",
+      "finished_at": "2026-12-05T13:39:24.534625Z",
       "published": true,
       "reason": "published",
-      "repo": "clipy-recorder/clipy",
-      "url": "https://dev.to/githubopensource/record-screen-for-ai-coding-assistants-clipy-e5j"
+      "repo": "luka0x12/lyra",
+      "url": "https://dev.to/githubopensource/train-llms-on-consumer-gpus-lyra-project-371f"
     },
     "collect": {
       "discovered": 424,
@@ -10689,7 +10689,13 @@
       "visual_kind": "card"
     },
     "luka0x12/lyra": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5191224,
+          "published_at": "2026-12-05T13:39:24.534491Z",
+          "url": "https://dev.to/githubopensource/train-llms-on-consumer-gpus-lyra-project-371f"
+        }
+      },
       "card_style": "editorial_daily",
       "category": "AI",
       "contributors_count": 2,
@@ -10703,6 +10709,7 @@
       },
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "description_fp": "797095b4853b14f6",
+      "devto_cover_url": "https://raw.githubusercontent.com/donjon1212322/github-open-source/media/cards/2026-12-05T133920-luka0x12-lyra-devto-cover-b842441112a6.png",
       "forks": 145,
       "full_name": "luka0x12/Lyra",
       "generated": {
