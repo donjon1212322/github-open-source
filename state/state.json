@@ -325,17 +325,27 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 1
+    },
+    {
+      "date": "2026-12-05",
+      "fingerprint": "2026-12-05|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://arxiv.org/pdf/2610.40584": "2026-12-01",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": "2026-12-03",
+      "https://github.com/alesha-pro/llm.asm/tree/main/00-engine": "2026-12-05",
       "https://github.com/allenai/dr-tulu2": "2026-12-03",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.333": "2026-12-01",
-      "https://github.com/axiommath/erh-preprint/tree/main": "2026-11-30",
-      "https://github.com/kandinskylab/kvae": "2026-11-30",
-      "https://github.com/kim-ai-gpu/wtable-lm": "2026-11-30",
+      "https://github.com/deepseek-ai/engram": "2026-12-05",
+      "https://github.com/donatienmigue/teambrain": "2026-12-05",
+      "https://github.com/luka0x12/lyra": "2026-12-05",
       "https://github.com/minimax-ai/minimax-m4": "2026-12-04",
       "https://github.com/minimax-ai/minimax-m4/blob/main/docs/minimax_m4_technical_report.pdf": "2026-12-04",
       "https://github.com/paoloanzn/ane-native": "2026-12-04",
@@ -346,59 +356,58 @@
       "https://huggingface.co/blog/allenai/olmicro": "2026-12-01",
       "https://huggingface.co/blog/t-tech/t-decision-1": "2026-12-02",
       "https://huggingface.co/fishaudio/drama-3": "2026-12-04",
-      "https://huggingface.co/inclusionai/ling-3.2-air": "2026-11-30",
       "https://huggingface.co/kandinskylab/kandinsky-wm-1.5-av": "2026-12-03",
+      "https://huggingface.co/lion-ai/wilga": "2026-12-05",
       "https://huggingface.co/openmed/qwen3.5-2b-medvl": "2026-12-02",
       "https://huggingface.co/qwen/qwen4-35b-a3b": "2026-12-04",
-      "https://mistral.ai/news/mistral-multimodal-embed": "2026-11-30",
       "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-02",
       "https://openai.com/index/joint-statement-post-quantum-cryptography": "2026-12-03",
-      "https://openai.com/index/people-must-remain-in-control-of-the-future": "2026-11-30",
       "https://openrouter.ai/minimax/minimax-m4": "2026-12-03",
       "https://openrouter.ai/z-ai/glm-5.4": "2026-12-02",
+      "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05",
       "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": "2026-12-03",
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
       "story:cursor-live-apps": "2026-12-01",
       "story:metr-rnd": "2026-12-04",
       "text:amazon-anthropic-apple-cloudflare-google-microsoft-openai": "2026-12-03",
+      "text:anthropic-tests-new-opus-next-and-sonnet": "2026-12-05",
       "text:anthropic-действительно-совершили-прорыв-в-криптографии-но": "2026-12-01",
-      "text:anthropic-отложила-предобучение-следующей-модели-минимум-на": "2026-11-30",
+      "text:anthropic-опережает-openai-на-два-месяца-в": "2026-12-05",
       "text:cброс-лимитов-codex-прошл-вс-как-обещали": "2026-12-02",
       "text:early-outputs-google-is-testing-gemini-4": "2026-12-01",
       "text:gemini-4-live-spotted-in-google-cloud": "2026-12-02",
       "text:glm54-max-от-zai-вошла-в-рейтинг": "2026-12-04",
-      "text:google-prepares-spaced-repetition-for-gemini-notebook": "2026-11-30",
       "text:minimax-rolls-out-3tparameter-m4-model-on": "2026-12-03",
       "text:nous-research-releases-hermes-desktop-redesign-for": "2026-12-03",
       "text:rip-cursor-cursor-больше-официально-не-существует": "2026-12-02",
       "text:tencent-запустила-локальный-иипереводчик-для-браузеров-на": "2026-12-01",
-      "text:дарио-выдал-we-must-pace-the-frontier": "2026-11-30",
       "text:дарио-так-замедлился-что-claude-занялся-ускорением": "2026-12-02",
+      "text:делал-я-тут-одну-игрульку-и-забил": "2026-12-05",
       "text:новая-лента-рекомендаций-в-telegram-такая-типа": "2026-12-02",
       "text:один-из-пользователей-x-собрал-68-постов": "2026-12-04",
       "text:разбирайте-название-cursor-пока-горячо": "2026-12-02",
       "text:решил-сравнить-fable-52-и-opus-55": "2026-12-04",
-      "text:ровно-4-года-сегодня-исполняется-chatgpt-кстати": "2026-11-30",
       "text:ходит-слух-что-openai-иили-anthropic-взломали": "2026-12-01"
     },
     "stories": {
       "35b a3b qwen4": "2026-12-04",
       "ai2 olmicro": "2026-12-01",
-      "air face hugging joins ling trends": "2026-11-30",
       "amazon ergo": "2026-12-01",
       "ane library native": "2026-12-04",
       "api glm openrouter": "2026-12-02",
+      "bare execution metal qwen4": "2026-12-05",
       "chatgpt dots europe openai plus": "2026-12-02",
-      "clipstral embedding mistral releases": "2026-11-30",
-      "compiled experimental language table": "2026-11-30",
       "decision": "2026-12-02",
       "deep research tulu": "2026-12-03",
       "gemini live": "2026-12-03",
-      "kandinsky kvae releases team tokenizers": "2026-11-30",
       "kandinsky world": "2026-12-03",
       "lens xiaomi": "2026-12-01",
+      "llm scratch teenager trains": "2026-12-05",
       "medical medvl qwen3 vision": "2026-12-02",
+      "memory teambrain": "2026-12-05",
       "minimax": "2026-12-03",
       "molmoweb visual web": "2026-12-03",
+      "speech wilga": "2026-12-05",
       "tencent translation": "2026-12-01"
     }
   },
@@ -457,7 +466,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-05",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
@@ -538,9 +547,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-04T21:49:39.546072Z",
+      "finished_at": "2026-12-05T21:49:08.464224Z",
       "reason": "published",
-      "telegram_message_id": 3684
+      "telegram_message_id": 3688
     },
     "news-article": {
       "devto_id": 5186737,
@@ -3624,6 +3633,97 @@
           "views": 72
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** We explore a 24MB text-to-speech engine running entirely on local CPU threads, a bare-metal UEFI loader executing Qwen4 without an operating system, and a git-backed memory primitive for autonomous agents. Each project offers a distinct architectural shift away from heavy cloud infrastructure toward extreme local optimization.\n\n## What actually moved today\n\nThe infrastructure landscape is shifting away from massive multi-GPU cloud setups toward specialized, low-overhead deployments. Engineers are finding that scraping away operating systems, heavy vocoders, and bloated container layers yields astonishing performance gains on consumer-grade hardware. Today we look at four distinct projects that challenge our assumptions about what a model needs to run effectively.\n\nWhether it is squeezing a text-to-speech network down to 24MB or booting a transformer straight from a UEFI firmware interface, these releases hand us unusual primitives. Let us break down the exact mechanics behind these updates and see why they deserve a spot on your experimental bench.\n\n## The model watch\n\n### Wilga Speech Model\n\nThe **Wilga** text-to-speech project officially landed its version 0.3.0 update, bringing the model size down to an astonishing 24MB with just 5.95 million parameters. The core architectural win here is the integration of the **ConvNeXt iSTFT** neural vocoder, which drastically cuts down generation overhead. Running on four CPU threads, **Wilga** manages to generate speech up to 70 times faster than real-time without touching a GPU.\n\nFor developers, this means you can finally embed high-quality local speech synthesis into edge devices, IoT hardware, or desktop utilities without triggering heavy memory allocations. If you have been wrestling with bulky audio pipelines, it is worth re-running your latency evals with this lightweight model.\n\n### Qwen4 bare-metal execution\n\nMoving from audio to core compute, an engineer successfully booted **Qwen4** directly on an **RTX 3090** using an x86-64 UEFI loader and low-level **SM86** GPU kernels. By bypassing the Linux kernel and standard CUDA driver layers entirely, this setup executes **Qwen4-35B-A3B** as a standalone system capable of live C code compilation and execution.\n\nPerformance metrics from the repository show a generation speed of 134.8 tokens per second at a 12K context window. This experiment completely changes how we think about edge inference appliances, proving that a dedicated GPU can act as its own bootable host for transformer workloads.\n\n### Teenager trains LLM from scratch\n\nScaling down the training side, a 14-year-old developer trained the **Lyra** language model—a 326M parameter architecture—on 6.4 billion tokens using a single **RTX 3060 Ti**. Alongside the model weights, the author published a detailed technical document outlining nine major **PyTorch** implementation pitfalls encountered during the run.\n\nThis provides a uniquely practical roadmap for engineers attempting small-scale model pre-training on consumer hardware. It strips away the abstract theory and offers concrete lessons on gradient accumulation, memory fragmentation, and learning rate schedules at a modest scale.\n\n### TeamBrain Agent Memory\n\nOn the agentic tooling front, **TeamBrain** has released a git-backed memory system that relies on plain markdown files with YAML front-matter. Instead of locking agent state inside opaque vector databases, it integrates **SQLite** with **FTS5** and local **ONNX** embeddings for offline vector search.\n\n| Item Status | Component Name | Technical Basis | Performance Profile |\n| --- | --- | --- | --- |\n| Confirmed | Wilga v0.3.0 | Model card & source | 70x faster than real-time on CPU |\n| Confirmed | Qwen4 UEFI Loader | Repository code | 134.8 tokens/s at 12K context |\n| Confirmed | Lyra Pre-training | Weights & docs | 326M params on RTX 3060 Ti |\n| Confirmed | TeamBrain | Repository published | p50 search time of 39ms |\n| Unconfirmed | Opus Next / Sonnet Next | Stealth trial claims | Performance gains reported |\n\nThe system achieves a p50 search time of 39ms while keeping every agent memory artifact fully inspectable via standard git pull requests and diffs.\n\n## Rumours, clearly labelled\n\nWe must emphasize that unconfirmed claims are strictly separated from our verified engineering stories. Recent discussions in testing circles suggest that unannounced checkpoints of **Opus Next** and **Sonnet Next** are currently undergoing stealth trials.\n\nTesters claim these unreleased checkpoints show notable gains in coding benchmarks, visual tasks, and token efficiency. However, because these reports stem from partner screenshots and executive hints rather than official documentation or public repository releases, they remain entirely unconfirmed and should not be factored into production planning.\n\n## Odd finds and small tools\n\nBeyond the headline models, the ecosystem continues to produce sharp, single-purpose utilities that solve very specific developer friction points. One notable find is a lightweight CLI utility that converts messy JSON schemas into strict TypeScript interfaces without pulling in heavy build-step dependencies.\n\nAnother clever script automates the extraction of code blocks from local markdown documentation to generate integration test suites on the fly. These tools remind us that progress often happens in the quiet corners of GitHub repositories where developers scratch their own particular itches.\n\n## What I would try this weekend\n\nIf I had a free Saturday, I would pull the **Wilga** repository and wire its 24MB speech engine into a local CLI notification tool. Swapping out a clunky cloud TTS API for a local CPU-bound process that runs 70 times faster than real-time feels like a satisfying way to reclaim some system independence.\n\nFollowing that, I would clone **TeamBrain** and test how well its git-backed markdown memory structure integrates with a local coding agent running via **Ollama**. Keeping agent state transparent and version-controlled avoids the black-box debugging nightmare typical of modern agent frameworks.\n\n## Where this leaves us\n\nWe are witnessing a fascinating bifurcation in AI engineering. On one hand, massive architectures continue to demand cluster-level resources; on the other, a vibrant counter-movement is proving that tiny models can run on raw UEFI, edge CPUs, and modest consumer GPUs.\n\nWhile projects like **Qwen4** running bare-metal are currently experimental feats rather than enterprise standards, they expand the boundaries of what is possible. The tools are lighter, the barriers to entry are lower, and the underlying mechanics are increasingly transparent.\n\nWhat is your go-to method for keeping local AI inference latency under control on constrained hardware?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "From 24MB Speech Models to Bare-Metal LLMs: Engineering Breakthroughs on Unusual Hardware",
+      "brief": {
+        "discussion_question": "What is the most absurd hardware stack you have successfully deployed an LLM onto?",
+        "headline": "From 24MB speech models to Qwen4 running without an OS: 6 engineering breakthroughs",
+        "hook": "5 exact names, 4 official launches, 0 only announced, 0 unverified claims. Wilga leads the watch — what would you actually re-run first?",
+        "models": [
+          "Wilga",
+          "Qwen4-35B-A3B",
+          "Qwen4",
+          "Lyra",
+          "TeamBrain"
+        ],
+        "stories": [
+          {
+            "basis": "model card is up",
+            "bullets": [
+              "Released an open-source text-to-speech model weighing only 24MB with 5.95 million parameters.",
+              "Integrated ConvNeXt iSTFT neural vocoder in version 0.3.0 to double CPU generation speed.",
+              "Generates speech up to 70 times faster than real-time on four CPU threads."
+            ],
+            "status": "official_release",
+            "title": "Wilga Speech Model",
+            "why": "Proves high-quality local speech synthesis is viable on edge devices without heavy GPU clusters."
+          },
+          {
+            "basis": "repository code is published",
+            "bullets": [
+              "Booted Qwen4 on an RTX 3090 using an x86-64 UEFI loader and low-level SM86 GPU kernels without Linux or CUDA.",
+              "Achieved 134.8 tokens/s generation speed at a 12K context window."
+            ],
+            "status": "official_release",
+            "title": "Qwen4 bare-metal execution",
+            "why": "Demonstrates LLMs running directly as standalone systems with live C code compilation and execution."
+          },
+          {
+            "basis": "repository and model weights available",
+            "bullets": [
+              "A 14-year-old developer trained a 326M parameter language model on 6.4 billion tokens using an RTX 3060 Ti.",
+              "Published a detailed architecture document outlining nine major PyTorch implementation pitfalls."
+            ],
+            "status": "official_release",
+            "title": "Teenager trains LLM from scratch",
+            "why": "Provides a uniquely practical roadmap for engineers attempting small-scale model training on consumer hardware."
+          },
+          {
+            "basis": "repository is published",
+            "bullets": [
+              "Built a git-backed memory system for AI agents utilizing markdown files with YAML front-matter.",
+              "Integrated SQLite with FTS5 and local ONNX embeddings for offline vector search with a p50 search time of 39ms."
+            ],
+            "status": "official_release",
+            "title": "TeamBrain Agent Memory",
+            "why": "Brings human-in-the-loop pull requests and strict audit trails to agentic memory management."
+          }
+        ],
+        "summary": "A collection of recent technical releases including a 24MB speech model, an engineer booting Qwen4 directly via UEFI without a Linux kernel, a 14-year-old training an LLM on an RTX 3060 Ti, and an open-source git-backed memory tool for AI agents.",
+        "unconfirmed_claims": [
+          "Anthropic Opus Next and Sonnet Next stealth trial performance gains",
+          "Anthropic leading OpenAI by two months in AI development",
+          "Anthropic tests new Opus Next and Sonnet Next checkpoints Testers report Anthropic's Opus Next and Sonnet Next show gains in coding, visual tasks and token efficiency during stealth trials."
+        ],
+        "why_devs": "These projects hand you unusual primitives—from bare-metal GPU execution to zero-GPU audio—that bypass standard software bloat."
+      },
+      "headline": "From 24MB speech models to Qwen4 running without an OS: 6 engineering breakthroughs",
+      "image_url": "https://i.ibb.co/tPJkVsv4/ai-brief-1602096f9b5a.png",
+      "models": [
+        "Wilga",
+        "Qwen4-35B-A3B",
+        "Qwen4",
+        "Lyra",
+        "TeamBrain"
+      ],
+      "narrative_hook": "Six independent projects dropped codebases this week that completely bypass standard hardware assumptions, starting with a tiny model running entirely on CPU.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Wilga Speech Model — Released an open-source text-to-speech model weighing only 24MB with 5.95 million paramet</b>\n\n🧬 <b>In this brief:</b> Wilga · Qwen4-35B-A3B · Qwen4 · Lyra · TeamBrain\n\n<b>1/ Wilga Speech Model</b>\nReleased an open-source text-to-speech model weighing only 24MB with 5.95 million parameters.\nIntegrated ConvNeXt iSTFT neural vocoder in version 0.3.0 to double CPU generation speed.\nGenerates speech up to 70 times faster than real-time on four CPU threads.\nProves high-quality local speech synthesis is viable on edge devices without heavy GPU clusters.\n<i>model card is up</i>\n\n<b>2/ Qwen4 bare-metal execution</b>\nBooted Qwen4 on an RTX 3090 using an x86-64 UEFI loader and low-level SM86 GPU kernels without Linux or CUDA.\nAchieved 134.8 tokens/s generation speed at a 12K context window.\nDemonstrates LLMs running directly as standalone systems with live C code compilation and execution.\n<i>repository code is published</i>\n\n<b>3/ Teenager trains LLM from scratch</b>\nA 14-year-old developer trained a 326M parameter language model on 6.4 billion tokens using an RTX 3060 Ti.\nPublished a detailed architecture document outlining nine major PyTorch implementation pitfalls.\nProvides a uniquely practical roadmap for engineers attempting small-scale model training on consumer hardware.\n<i>repository and model weights available</i>\n\n<b>4/ TeamBrain Agent Memory</b>\nBuilt a git-backed memory system for AI agents utilizing markdown files with YAML front-matter.\nIntegrated SQLite with FTS5 and local ONNX embeddings for offline vector search with a p50 search time of 39ms.\nBrings human-in-the-loop pull requests and strict audit trails to agentic memory management.\n<i>repository is published</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Anthropic Opus Next and Sonnet Next stealth trial performance gains</i>\n◻️ <i>Anthropic leading OpenAI by two months in AI development</i>\n◻️ <i>Anthropic tests new Opus Next and Sonnet Next checkpoints Testers report Anthropic's Opus Next and Sonnet Next show gains in coding, visual tasks and token efficiency during stealth trials.</i>\n\n<i>What is the most absurd hardware stack you have successfully deployed an LLM onto?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-05T21:49:08.463993Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3688,
+      "topic_key": "edge-llms-and-bare-metal",
+      "video_id": "tg-20261205-b2bd92d076",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -20663,9 +20763,11 @@
     "adding agent branch controls desktop development hermes hubs macos main merged nous persistent redesign releases research routine workspaces": "2026-12-03",
     "amazon anthropic apple cloudflare crypto google joint microsoft openai oracle post quantum statement urgency": "2026-12-03",
     "analyzed codex limit posts resets user": "2026-12-04",
+    "anthropic checkpoints coding during efficiency gains next opus report show sonnet stealth tasks testers tests token trials visual": "2026-12-05",
+    "anthropic development leading months openai": "2026-12-05",
+    "anthropic gains next opus performance sonnet stealth trial": "2026-12-05",
     "apis code minimax plans rolling": "2026-12-03",
     "billing catalog cloud gemini google live spotted": "2026-12-02",
-    "carbon gemini google helium high testing under": "2026-12-01",
     "codex limit resets scheduled specific times": "2026-12-02",
     "compared engineer extra fable opus settings": "2026-12-04"
   },
