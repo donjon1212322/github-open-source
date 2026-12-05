@@ -429,29 +429,30 @@
       }
     },
     {
-      "at": "2026-12-05T07:12:49.069223+00:00",
+      "at": "2026-12-05T20:23:46.505088+00:00",
       "bluesky": {
         "failed_batches": 0,
         "followers": 6,
-        "likes": 51,
+        "likes": 55,
         "missing": 0,
         "ok": true,
-        "posts": 33,
+        "posts": 36,
         "replies": 3,
         "reposts": 1
       },
       "date": "2026-12-05",
       "devto": {
-        "articles": 55,
+        "articles": 56,
         "comments": 2,
         "complete": true,
         "ok": true,
         "reactions": 7,
-        "views": 1881,
+        "views": 1923,
         "views_available": true,
-        "views_per_article": 34.2,
+        "views_per_article": 34.3,
         "window_days": 30
-      }
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -526,7 +527,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-05T07:12:49.069223Z",
+      "finished_at": "2026-12-05T20:23:46.505088Z",
       "reason": "measured",
       "updated": 12
     },
@@ -3180,9 +3181,9 @@
       "topic_key": "open-weights-and-hybrid-models",
       "video_id": "tg-20261201-86d8889ced",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 117,
-      "views_age_hours": 81.4,
-      "views_at_24h": 73,
+      "views": 125,
+      "views_age_hours": 94.6,
+      "views_at_24h": 74,
       "views_history": [
         {
           "at": "2026-12-04T09:36:48.746648Z",
@@ -3213,6 +3214,11 @@
           "at": "2026-12-05T07:12:54.167309Z",
           "reactions": 0,
           "views": 117
+        },
+        {
+          "at": "2026-12-05T20:23:54.251397Z",
+          "reactions": 0,
+          "views": 125
         }
       ]
     },
@@ -3323,9 +3329,9 @@
       "topic_key": "model-releases-and-agents",
       "video_id": "tg-20261202-c0b3b64a93",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 101,
-      "views_age_hours": 57.4,
-      "views_at_24h": 70,
+      "views": 110,
+      "views_age_hours": 70.6,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-04T09:36:48.260908Z",
@@ -3356,6 +3362,11 @@
           "at": "2026-12-05T07:12:53.855440Z",
           "reactions": 0,
           "views": 101
+        },
+        {
+          "at": "2026-12-05T20:23:53.771280Z",
+          "reactions": 0,
+          "views": 110
         }
       ],
       "views_measured_24h": 92,
@@ -3481,9 +3492,9 @@
       "topic_key": "ai-model-releases-and-agents",
       "video_id": "tg-20261203-10646e046e",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 78,
-      "views_age_hours": 33.3,
-      "views_at_24h": 68,
+      "views": 90,
+      "views_age_hours": 46.5,
+      "views_at_24h": 66,
       "views_history": [
         {
           "at": "2026-12-04T09:36:47.753053Z",
@@ -3514,6 +3525,11 @@
           "at": "2026-12-05T07:12:53.553083Z",
           "reactions": 0,
           "views": 78
+        },
+        {
+          "at": "2026-12-05T20:23:53.304666Z",
+          "reactions": 0,
+          "views": 90
         }
       ],
       "views_measured_24h": 75,
@@ -3588,9 +3604,9 @@
       "topic_key": "model-releases-and-hardware-acceleration",
       "video_id": "tg-20261204-a965fa1997",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 38,
-      "views_age_hours": 9.4,
-      "views_at_24h": 68,
+      "views": 72,
+      "views_age_hours": 22.6,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-05T02:23:55.204061Z",
@@ -3601,6 +3617,11 @@
           "at": "2026-12-05T07:12:53.240943Z",
           "reactions": 0,
           "views": 38
+        },
+        {
+          "at": "2026-12-05T20:23:52.812192Z",
+          "reactions": 0,
+          "views": 72
         }
       ]
     }
@@ -4382,16 +4403,11 @@
       ],
       "updated_at": "2026-12-02T01:12:22Z",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "value_score": 35.92,
-      "views": 128,
-      "views_age_hours": 78.0,
-      "views_at_24h": 81,
+      "value_score": 37.35,
+      "views": 139,
+      "views_age_hours": 91.2,
+      "views_at_24h": 84,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:51.595775Z",
-          "reactions": 0,
-          "views": 117
-        },
         {
           "at": "2026-12-04T02:23:50.318775Z",
           "reactions": 0,
@@ -4426,6 +4442,11 @@
           "at": "2026-12-05T07:12:52.256578Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-05T20:23:52.323993Z",
+          "reactions": 0,
+          "views": 139
         }
       ],
       "views_measured_24h": 99,
@@ -4709,10 +4730,10 @@
       ],
       "updated_at": "2026-12-04T00:54:35Z",
       "url": "https://github.com/clipy-recorder/clipy",
-      "value_score": 38.42,
-      "views": 90,
-      "views_age_hours": 29.8,
-      "views_at_24h": 82,
+      "value_score": 37.24,
+      "views": 103,
+      "views_age_hours": 43.0,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-04T02:23:48.423657Z",
@@ -4748,6 +4769,11 @@
           "at": "2026-12-05T07:12:50.379761Z",
           "reactions": 1,
           "views": 90
+        },
+        {
+          "at": "2026-12-05T20:23:49.449041Z",
+          "reactions": 1,
+          "views": 103
         }
       ],
       "views_measured_24h": 85,
@@ -6039,6 +6065,7 @@
       "open_issues": 105,
       "published_at": "2026-12-05T18:14:06.242644Z",
       "pushed_at": "2026-12-04T21:43:42Z",
+      "reactions": 0,
       "readme_fp": "6993b8044420d7c9",
       "repo_id": 1467747965,
       "revisit_of": "",
@@ -6065,6 +6092,17 @@
       ],
       "updated_at": "2026-12-05T18:04:31Z",
       "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
+      "value_score": 43.32,
+      "views": 26,
+      "views_age_hours": 2.2,
+      "views_at_24h": 97,
+      "views_history": [
+        {
+          "at": "2026-12-05T20:23:47.021014Z",
+          "reactions": 0,
+          "views": 26
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -6670,10 +6708,10 @@
       ],
       "updated_at": "2026-12-04T15:09:12Z",
       "url": "https://github.com/havenicec/google-qr-sms-helper",
-      "value_score": 38.3,
-      "views": 63,
-      "views_age_hours": 16.0,
-      "views_at_24h": 82,
+      "value_score": 34.17,
+      "views": 78,
+      "views_age_hours": 29.1,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-04T20:23:50.321749Z",
@@ -6689,8 +6727,15 @@
           "at": "2026-12-05T07:12:50.055842Z",
           "reactions": 1,
           "views": 63
+        },
+        {
+          "at": "2026-12-05T20:23:48.958618Z",
+          "reactions": 1,
+          "views": 78
         }
       ],
+      "views_measured_24h": 78,
+      "views_measured_24h_age": 29.1,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -10482,10 +10527,10 @@
       "topics": [],
       "updated_at": "2026-12-04T18:13:27Z",
       "url": "https://github.com/lobomfz/VIctory-xmem",
-      "value_score": 28.3,
-      "views": 43,
-      "views_age_hours": 13.0,
-      "views_at_24h": 64,
+      "value_score": 25.89,
+      "views": 60,
+      "views_age_hours": 26.2,
+      "views_at_24h": 58,
       "views_history": [
         {
           "at": "2026-12-04T20:23:49.936547Z",
@@ -10501,8 +10546,15 @@
           "at": "2026-12-05T07:12:49.735499Z",
           "reactions": 0,
           "views": 43
+        },
+        {
+          "at": "2026-12-05T20:23:48.481730Z",
+          "reactions": 0,
+          "views": 60
         }
       ],
+      "views_measured_24h": 60,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -10918,10 +10970,10 @@
       "topics": [],
       "updated_at": "2026-12-05T01:03:25Z",
       "url": "https://github.com/luka0x12/Lyra",
-      "value_score": 33.64,
-      "views": 34,
-      "views_age_hours": 6.0,
-      "views_at_24h": 76,
+      "value_score": 44.66,
+      "views": 86,
+      "views_age_hours": 19.1,
+      "views_at_24h": 100,
       "views_history": [
         {
           "at": "2026-12-05T02:23:49.916147Z",
@@ -10932,6 +10984,11 @@
           "at": "2026-12-05T07:12:49.428266Z",
           "reactions": 0,
           "views": 34
+        },
+        {
+          "at": "2026-12-05T20:23:47.994058Z",
+          "reactions": 0,
+          "views": 86
         }
       ],
       "visual_host": "imgbb",
@@ -12173,16 +12230,11 @@
       ],
       "updated_at": "2026-12-02T17:59:18Z",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "value_score": 30.34,
-      "views": 94,
-      "views_age_hours": 61.0,
-      "views_at_24h": 64,
+      "value_score": 31.05,
+      "views": 101,
+      "views_age_hours": 74.1,
+      "views_at_24h": 65,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:50.322307Z",
-          "reactions": 1,
-          "views": 78
-        },
         {
           "at": "2026-12-04T02:23:49.682269Z",
           "reactions": 1,
@@ -12217,6 +12269,11 @@
           "at": "2026-12-05T07:12:51.631658Z",
           "reactions": 1,
           "views": 94
+        },
+        {
+          "at": "2026-12-05T20:23:51.325859Z",
+          "reactions": 1,
+          "views": 101
         }
       ],
       "views_measured_24h": 76,
@@ -12649,16 +12706,11 @@
       "topics": [],
       "updated_at": "2026-12-03T17:55:13Z",
       "url": "https://github.com/openai/math",
-      "value_score": 24.56,
-      "views": 67,
-      "views_age_hours": 36.9,
-      "views_at_24h": 56,
+      "value_score": 25.87,
+      "views": 81,
+      "views_age_hours": 50.1,
+      "views_at_24h": 58,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:48.737292Z",
-          "reactions": 0,
-          "views": 17
-        },
         {
           "at": "2026-12-04T02:23:48.731152Z",
           "reactions": 0,
@@ -12693,6 +12745,11 @@
           "at": "2026-12-05T07:12:50.689111Z",
           "reactions": 0,
           "views": 67
+        },
+        {
+          "at": "2026-12-05T20:23:49.916087Z",
+          "reactions": 0,
+          "views": 81
         }
       ],
       "views_measured_24h": 61,
@@ -14063,16 +14120,11 @@
       "topics": [],
       "updated_at": "2026-12-02T15:13:14Z",
       "url": "https://github.com/QuixiAI/nvdriver",
-      "value_score": 28.57,
-      "views": 96,
-      "views_age_hours": 64.0,
-      "views_at_24h": 65,
+      "value_score": 30.4,
+      "views": 107,
+      "views_age_hours": 77.2,
+      "views_at_24h": 68,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:51.089587Z",
-          "reactions": 0,
-          "views": 82
-        },
         {
           "at": "2026-12-04T02:23:50.001634Z",
           "reactions": 0,
@@ -14107,6 +14159,11 @@
           "at": "2026-12-05T07:12:51.939672Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-05T20:23:51.825913Z",
+          "reactions": 0,
+          "views": 107
         }
       ],
       "views_measured_24h": 80,
@@ -14357,16 +14414,11 @@
       "topics": [],
       "updated_at": "2026-12-03T15:10:20Z",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "value_score": 24.67,
-      "views": 70,
-      "views_age_hours": 40.0,
-      "views_at_24h": 56,
+      "value_score": 26.77,
+      "views": 85,
+      "views_age_hours": 53.1,
+      "views_at_24h": 60,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:49.228831Z",
-          "reactions": 0,
-          "views": 32
-        },
         {
           "at": "2026-12-04T02:23:49.042326Z",
           "reactions": 0,
@@ -14401,6 +14453,11 @@
           "at": "2026-12-05T07:12:51.005154Z",
           "reactions": 0,
           "views": 70
+        },
+        {
+          "at": "2026-12-05T20:23:50.381669Z",
+          "reactions": 0,
+          "views": 85
         }
       ],
       "views_measured_24h": 66,
@@ -14690,16 +14747,11 @@
       ],
       "updated_at": "2026-12-03T01:12:59Z",
       "url": "https://github.com/RMvdesi/obsidian-prism",
-      "value_score": 37.63,
-      "views": 121,
-      "views_age_hours": 54.0,
-      "views_at_24h": 85,
+      "value_score": 38.5,
+      "views": 130,
+      "views_age_hours": 67.2,
+      "views_at_24h": 86,
       "views_history": [
-        {
-          "at": "2026-12-03T20:35:49.786758Z",
-          "reactions": 0,
-          "views": 93
-        },
         {
           "at": "2026-12-04T02:23:49.355324Z",
           "reactions": 0,
@@ -14734,6 +14786,11 @@
           "at": "2026-12-05T07:12:51.321771Z",
           "reactions": 0,
           "views": 121
+        },
+        {
+          "at": "2026-12-05T20:23:50.853811Z",
+          "reactions": 0,
+          "views": 130
         }
       ],
       "views_measured_24h": 99,
@@ -15223,6 +15280,7 @@
       "open_issues": 3,
       "published_at": "2026-12-05T15:14:21.709813Z",
       "pushed_at": "2026-11-26T18:21:20Z",
+      "reactions": 0,
       "readme_fp": "1798fc5a12dfffff",
       "repo_id": 1459700211,
       "revisit_of": "",
@@ -15241,6 +15299,17 @@
       "topics": [],
       "updated_at": "2026-12-05T14:23:51Z",
       "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
+      "value_score": 46.58,
+      "views": 44,
+      "views_age_hours": 5.2,
+      "views_at_24h": 104,
+      "views_history": [
+        {
+          "at": "2026-12-05T20:23:47.498145Z",
+          "reactions": 0,
+          "views": 44
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
