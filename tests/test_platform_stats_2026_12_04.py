@@ -220,12 +220,12 @@ def test_sample_is_replaced_within_one_day_not_duplicated():
 def test_report_shows_week_over_week_delta():
     now = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
     store = FakeStore({"external_stats": [
-        {"date": "2026-11-27",
+        {"date": "2026-11-27", "version": platform_stats.SAMPLE_VERSION,
          "devto": {"ok": True, "articles": 30, "views": 0, "views_available": False,
                    "reactions": 10, "comments": 1},
          "bluesky": {"ok": True, "posts": 28, "likes": 5, "reposts": 0,
                      "replies": 1, "followers": 40}},
-        {"date": "2026-12-04",
+        {"date": "2026-12-04", "version": platform_stats.SAMPLE_VERSION,
          "devto": {"ok": True, "articles": 32, "views": 0, "views_available": False,
                    "reactions": 16, "comments": 1},
          "bluesky": {"ok": True, "posts": 31, "likes": 9, "reposts": 2,
@@ -250,17 +250,17 @@ def test_the_week_delta_uses_the_older_sample_not_yesterdays():
     """
     now = datetime(2026, 12, 4, 20, 0, tzinfo=timezone.utc)
     store = FakeStore({"external_stats": [
-        {"date": "2026-11-27",
+        {"date": "2026-11-27", "version": platform_stats.SAMPLE_VERSION,
          "devto": {"ok": True, "articles": 10, "views": 0, "views_available": False,
                    "reactions": 50, "comments": 0},
          "bluesky": {"ok": True, "posts": 5, "likes": 100, "reposts": 0,
                      "replies": 0, "followers": 10}},
-        {"date": "2026-12-03",
+        {"date": "2026-12-03", "version": platform_stats.SAMPLE_VERSION,
          "devto": {"ok": True, "articles": 31, "views": 0, "views_available": False,
                    "reactions": 15, "comments": 0},
          "bluesky": {"ok": True, "posts": 30, "likes": 8, "reposts": 0,
                      "replies": 0, "followers": 43}},
-        {"date": "2026-12-04",
+        {"date": "2026-12-04", "version": platform_stats.SAMPLE_VERSION,
          "devto": {"ok": True, "articles": 32, "views": 0, "views_available": False,
                    "reactions": 17, "comments": 0},
          "bluesky": {"ok": True, "posts": 31, "likes": 9, "reposts": 0,
@@ -271,6 +271,28 @@ def test_the_week_delta_uses_the_older_sample_not_yesterdays():
     text = "\n".join(platform_stats.report_lines(store, now=now))
     assert "reactions -33" in text  # 17 now vs 50 a week ago
     assert "followers +34" in text
+
+
+def test_a_sample_from_older_measuring_code_is_not_used_as_a_baseline():
+    """Owner 05.12: the 04.12 Bluesky read was truncated, so it is not a baseline."""
+    now = datetime(2026, 12, 11, 20, 0, tzinfo=timezone.utc)
+    store = FakeStore({"external_stats": [
+        {"date": "2026-12-04",  # no "version": the truncated read
+         "devto": {"ok": True, "articles": 55, "views": 1967, "views_available": True,
+                   "views_per_article": 35.8, "reactions": 13, "comments": 2,
+                   "complete": True, "window_days": 30},
+         "bluesky": {"ok": True, "posts": 25, "likes": 38, "reposts": 0,
+                     "replies": 1, "followers": 6, "missing": 8}},
+        {"date": "2026-12-11", "version": platform_stats.SAMPLE_VERSION,
+         "devto": {"ok": True, "articles": 55, "views": 2400, "views_available": True,
+                   "views_per_article": 43.6, "reactions": 18, "comments": 3,
+                   "complete": True, "window_days": 30},
+         "bluesky": {"ok": True, "posts": 33, "likes": 51, "reposts": 1,
+                     "replies": 3, "followers": 6, "missing": 0}},
+    ]})
+    assert platform_stats._previous(store, 7, now=now) == {}
+    text = "\n".join(platform_stats.report_lines(store, now=now))
+    assert "reactions +" not in text and "likes +" not in text
 
 
 def test_a_half_read_month_is_labelled_as_a_floor():

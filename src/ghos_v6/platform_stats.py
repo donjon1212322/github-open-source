@@ -51,6 +51,10 @@ def _unavailable(reason: str) -> dict[str, Any]:
 MAX_PAGES = 10
 #: Long enough to smooth a quiet week, short enough to react to a change.
 WINDOW_DAYS = 30
+#: Samples are only comparable with samples from the same measuring code. On
+#: 05.12 the Bluesky read was fixed (25 of 33 posts were being measured), so a
+#: delta against the 04.12 sample would compare a truncation with a total.
+SAMPLE_VERSION = 2
 
 
 def _article_date(article: dict[str, Any]) -> date | None:
@@ -161,7 +165,7 @@ def record_sample(store: Any, sample: dict[str, Any], *, now: datetime | None = 
         history = []
         store.data["external_stats"] = history
     stamp = (now or datetime.now(timezone.utc)).date().isoformat()
-    sample = {"date": stamp, **sample}
+    sample = {"date": stamp, "version": SAMPLE_VERSION, **sample}
     history[:] = [item for item in history if isinstance(item, dict) and item.get("date") != stamp]
     history.append(sample)
     history.sort(key=lambda item: str(item.get("date") or ""))
@@ -194,6 +198,8 @@ def _previous(store: Any, days: int = 7, *, now: datetime | None = None) -> dict
     best: dict[str, Any] = {}
     best_gap = 10**6
     for item in history:
+        if item.get("version") != SAMPLE_VERSION:
+            continue
         try:
             when = date.fromisoformat(str(item.get("date")))
         except ValueError:
