@@ -515,7 +515,7 @@
       "week": "2026-W48"
     },
     "facebook-handoff": {
-      "finished_at": "2026-12-04T18:31:24.652093Z",
+      "finished_at": "2026-12-05T18:31:13.657301Z",
       "queued": 1,
       "reason": "queued"
     },
@@ -5962,6 +5962,11 @@
           "attempts": 0,
           "due_at": "2026-12-05T18:44:06.242618+00:00",
           "status": "pending"
+        },
+        "facebook_sheet": {
+          "at": "2026-12-05T18:31:14.751468Z",
+          "status": "queued",
+          "via": "make.com"
         }
       },
       "description": "BatteryHub - Rewritten in Rust",
