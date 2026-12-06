@@ -325,10 +325,14 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      'return (intro + "\\n\\n---\\n\\n" if intro else "") + markdown + footer',
      'return (intro + "\\n\\n" if intro else "") + markdown + footer',
      "TL;DR loses its visual rule"),
+    # Owner 06.12: Mastodon is a real surface again, so the old guard ("never
+    # comes back") no longer describes the risk. The risk is the reverse now: a
+    # platform that switches itself on. The flag must be the only thing that
+    # decides, and a literal `True` must be caught by a test.
     ("src/ghos_v6/pipeline.py",
-     '    enabled = {\n        "bluesky": config.feature_bluesky,\n',
-     '    enabled = {\n        "bluesky": config.feature_bluesky,\n        "mastodon": False,\n',
-     "Mastodon reintroduced into crossposts"),
+     '        "mastodon": config.feature_mastodon,',
+     '        "mastodon": True,',
+     "Mastodon posts even with its feature flag off"),
     (".github/workflows/pipeline.yml",
      "article|article-update|article-unseries|devto-remove|news",
      "article|article-unseries|devto-remove|news",

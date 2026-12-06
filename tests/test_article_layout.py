@@ -115,6 +115,10 @@ def test_mastodon_cannot_post_unless_it_is_switched_on_deliberately():
     assert "mastodon" in inspect.getsource(pipeline.process_crossposts).lower()
     # The instance asks for the bot label; the client adds it itself.
     assert "#hachybots" in inspect.getsource(platforms.MastodonClient).lower()
+    # And the flag is the only switch: a literal `True` here would post to a
+    # timeline the owner never agreed to.
+    source = inspect.getsource(pipeline.process_crossposts)
+    assert '"mastodon": config.feature_mastodon' in source
 
 
 def test_article_update_command_is_wired_end_to_end():
