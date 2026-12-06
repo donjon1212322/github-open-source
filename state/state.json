@@ -466,16 +466,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-05",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1796494434.3277376,
-      4019
+      1796519629.6549792,
+      4007
     ],
     [
-      1796494439.4634178,
-      1341
+      1796519633.5389125,
+      1359
     ]
   ],
   "last_runs": {
@@ -577,9 +577,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-05T01:15:44.164812Z",
-      "repo": "luka0x12/lyra",
-      "telegram_message_id": 3685
+      "finished_at": "2026-12-06T01:14:00.277184Z",
+      "repo": "niko1221/strata",
+      "telegram_message_id": 3689
     },
     "publish:us_midday": {
       "finished_at": "2026-12-05T18:14:06.242960Z",
@@ -12207,6 +12207,108 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "niko1221/strata": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 437,
+      "created_at": "2026-09-24T16:40:20Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-06T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description_fp": "06c0ade1d32d7ecc",
+      "forks": 6025,
+      "full_name": "Niko1221/Strata",
+      "generated": {
+        "article_markdown": "## What it is\n\nStrata is a free, open-source C++ inference engine designed to run large AI models directly on consumer desktop hardware. Rather than relying on cloud-based APIs, it provides a unified runtime that targets multiple hardware backends including NVIDIA GeForce, AMD Radeon, Intel Arc, and Apple Silicon. The project delivers both a desktop application and a command-line interface, letting developers chat, write code, and process images locally without creating an account.\n\n## Why it matters\n\nRunning large language models locally has traditionally required tedious manual configuration of dependencies, compilation flags, and quantization formats tailored to specific graphics cards. Strata removes this friction by packaging models into specific memory tiers—such as compact, balanced, and ultra profiles—that map directly to common VRAM capacities. By exposing standard OpenAI- and Anthropic-compatible endpoints, it lets developers plug local models directly into tools like Claude Code and Codex CLI.\n\n## Key features\n\n- Cross-platform hardware support spanning NVIDIA, AMD, Intel, and Apple GPUs.\n- OpenAI- and Anthropic-compatible APIs for seamless integration with coding assistants.\n- Pre-configured model memory packs tailored for specific VRAM constraints.\n- Dual interface options featuring a full desktop app and a terminal monitor.\n- Automated installation scripts for Linux, macOS, and Windows.\n\n## Quick start\n\nTo install Strata on Linux or macOS, run the following terminal command:\n\n```sh\ncurl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n```\n\nAfter installation, launch the terminal interface by executing:\n\n```sh\nstrata launch\n```\n\n## Who should try it\n\nThis project fits developers who want to run advanced AI models on their own machines for privacy, offline use, or cost reasons. It is especially useful if you already maintain powerful desktop hardware with dedicated GPUs and want to connect local models to your existing terminal coding workflows.\n\n## Verdict\n\nStrata is a well-packaged engine that drastically simplifies local AI deployment. While it cannot magically expand your physical VRAM, its hardware abstraction and pre-built model tiers make local inference remarkably straightforward.",
+        "article_title": "Niko1221/Strata: Local AI Inference Engine for Consumer Hardware",
+        "card_hook": "Run large AI models locally",
+        "card_subline": "One-click install inference engine for Windows, Linux, and Mac",
+        "category": "AI",
+        "discussion_question": "Which local coding tool do you usually connect your self-hosted models to?",
+        "hook": "C++ AI inference engine that runs large models locally on consumer hardware",
+        "key_features": [
+          "Supports NVIDIA, AMD, Intel Arc, and Apple Silicon hardware",
+          "Provides OpenAI- and Anthropic-compatible APIs for coding tools",
+          "Includes pre-configured model packs tailored for specific VRAM sizes",
+          "Offers both a desktop app and a terminal interface via strata launch",
+          "Bundles automated installer scripts for Linux, macOS, and Windows"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh",
+        "safety": "ok",
+        "safety_reason": "",
+        "scene": "You want to test a coding assistant locally, but setting up custom CUDA paths and manual quantization scripts consumes your entire afternoon.",
+        "social_text": "Run large AI models locally across NVIDIA, AMD, Intel, and Apple Silicon with an open-source C++ inference engine.",
+        "summary": "Strata is a local AI inference engine built in C++ that packages model weights into tailored memory packs for different hardware setups. It provides both a desktop application and a terminal interface while exposing OpenAI- and Anthropic-compatible endpoints. The engine automatically downloads appropriate binaries for your GPU on first launch and handles complex quantization layers underneath.",
+        "surfaces": {
+          "Facebook_body": "Running large artificial intelligence models usually requires expensive cloud services or complicated setups that fail on standard computers. A new open source utility lets you run powerful AI models directly on your own desktop or laptop hardware without sending your data to external servers.\n\nThe tool works by automatically preparing the model files specifically for your computer graphics card during the first launch. It manages complex memory layers in the background so you get smooth performance whether you use an Apple computer, an Nvidia card, or AMD hardware.\n\nIt includes both a visual desktop application and a command line interface, alongside standard connections that work with existing coding tools. This makes it an ideal solution for developers and hobbyists who want complete control over their local AI setup without relying on cloud providers.",
+          "Facebook_headline": "Run large AI models on your own computer",
+          "Facebook_lead": "Skip the cloud and run large AI models directly on your desktop hardware with automatic setup for any graphics card.",
+          "bluesky_headline": "Run large AI models locally on your consumer hardware",
+          "bluesky_lead": "A local inference engine for developers who want to run powerful models without cloud APIs.",
+          "devto_body": "## What it is\n\nStrata is a C++ inference engine designed to run large language models locally on consumer hardware. It handles model weights, memory packs, and quantization layers automatically, providing both a desktop app and a command line interface.\n\n## How it works\n\nBuilt in C++, Strata downloads appropriate binaries for your specific GPU on first launch. It packages model weights into tailored memory packs designed for different hardware setups, managing complex quantization layers underneath to optimize performance.\n\n## Key features\n\n- Supports NVIDIA, AMD, Intel Arc, and Apple Silicon hardware\n- Provides OpenAI- and Anthropic-compatible APIs for coding tools\n- Includes pre-configured model packs tailored for specific VRAM sizes\n- Offers both a desktop app and a terminal interface via strata launch\n- Bundles automated installer scripts for Linux, macOS, and Windows\n\n## Getting started\n\nTo install Strata, clone the repository and run the automated installer script for your operating system:\n\n```bash\ngit clone https://github.com/Niko1221/Strata.git\ncd Strata\n./install.sh\n```\n\nLaunch the application using the terminal interface to start serving models locally.\n\n## When not to use it\n\nDo not use Strata if your computer lacks the VRAM or memory bandwidth required to load large parameter models, as performance will degrade significantly on underpowered hardware.",
+          "seo_description": "Run large AI models locally on your consumer hardware with Strata, a C++ inference engine supporting NVIDIA, AMD, Intel, and Apple Silicon.",
+          "seo_query": "run large ai models locally c++ inference engine",
+          "seo_title": "Run AI models locally - C++ inference engine for consumer hardware",
+          "telegraph_angle": "Explain the architectural trade-offs of running large models locally versus cloud APIs and what hardware specs are truly required."
+        },
+        "tension": "Cloud APIs leak proprietary code, while manual local setups fail with obscure memory allocation errors across different GPU architectures.",
+        "turn": "Strata handles the cross-platform hardware setup and model sizing in a single installer, though you still need sufficient VRAM for larger models.",
+        "verdict": "An essential utility for developers running local AI tools, provided you have the hardware to back it up.",
+        "who_for": "Developers wanting to run large language models locally without relying on cloud APIs.",
+        "why_now": "Local hardware memory bandwidth and quantization formats finally make running 35B parameter models practical on desktop GPUs."
+      },
+      "homepage": "",
+      "id": 1385946301,
+      "image_url": "https://i.ibb.co/LzYr06gc/niko1221-strata-readme-preview-a5b5498f8007.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/qwen.svg",
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/hunyuan.svg",
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/thinking-machines.png",
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/app-chat.png",
+        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/terminal-monitor.png"
+      ],
+      "name": "Strata",
+      "open_issues": 2194,
+      "published_at": "2026-12-06T01:14:00.276847Z",
+      "pushed_at": "2026-12-05T21:13:44Z",
+      "readme_fp": "9c1c4ed8f447f6cf",
+      "repo_id": 1385946301,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 61.71,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 52019,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3689",
+      "telegram_message_id": 3689,
+      "telegraph_url": "https://telegra.ph/Niko1221Strata-Local-AI-Inference-Engine-for-Consumer-Hardware-12-06",
+      "topics": [],
+      "updated_at": "2026-12-06T01:12:30Z",
+      "url": "https://github.com/Niko1221/Strata",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "nwflower/reims-go": {
       "articles": {},
       "card_style": "",
@@ -18581,97 +18683,6 @@
       ],
       "updated_at": "2026-12-06T00:20:58Z",
       "url": "https://github.com/BaaRai/ARTEX"
-    },
-    {
-      "archived": false,
-      "contributors_count": 437,
-      "created_at": "2026-09-24T16:40:20Z",
-      "default_branch": "main",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "disabled": false,
-      "fork": false,
-      "forks": 6022,
-      "forks_count": 6022,
-      "full_name": "Niko1221/Strata",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1385946301,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/qwen.svg",
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/hunyuan.svg",
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/thinking-machines.png",
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/app-chat.png",
-        "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/terminal-monitor.png"
-      ],
-      "name": "Strata",
-      "non_software_reason": "",
-      "open_issues": 2189,
-      "open_issues_count": 2189,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-05T21:13:44Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"app/host/public/brand/strata-lockup-dark.svg\">\n    <img src=\"app/host/public/brand/strata-lockup-light.svg\" alt=\"Strata\" width=\"340\">\n  </picture>\n</p>\n\n<h3 align=\"center\">Run powerful AI on your own computer.</h3>\n<p align=\"center\">Chat, code and work with images, locally.</p>\n\n<p align=\"center\">\n  <a href=\"#models\">Models</a> · <a href=\"#install\"><b>Install</b></a> ·\n  <a href=\"#hardware\">Hardware</a> · <a href=\"#tools\">Tools</a> ·\n  <a href=\"#help\">Help</a> · <a href=\"#support-strata\">Support</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Niko1221/Strata/releases/latest\"><img src=\"https://img.shields.io/github/v/release/Niko1221/Strata?label=download&color=0ab887\" alt=\"Download Strata\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/Niko1221/Strata\" alt=\"MIT license\"></a>\n  <a href=\"https://github.com/sponsors/Niko1221\"><img src=\"https://img.shields.io/badge/Sponsor-EA4AAA?logo=githubsponsors&logoColor=fff\" alt=\"Sponsor Strata on GitHub Sponsors\"></a>\n  <a href=\"https://buymeacoffee.com/strataengine\"><img src=\"https://img.shields.io/badge/Buy_me_a_coffee-F",
-      "readme_len": 14824,
-      "repo_id": 1385946301,
-      "score": 61.71,
-      "score_parts": {
-        "acceleration": 0.909,
-        "acceleration_known": 1,
-        "acceleration_ratio": 2.6,
-        "age_days": 72.3,
-        "appeal": 0.407,
-        "burst": 0.13,
-        "community": 0.926,
-        "content": 0.241,
-        "corroboration": 0.37,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 87.0,
-        "forks_rate": 0.907,
-        "freshness": 0.667,
-        "growth": 0.63,
-        "growth_measured": 1,
-        "popularity": 1.0,
-        "reliability": 0.537,
-        "stars_per_day": 564.62
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-24",
-          47470,
-          5326
-        ],
-        [
-          "2026-11-28",
-          48724,
-          5502
-        ],
-        [
-          "2026-12-02",
-          49834,
-          5660
-        ]
-      ],
-      "stargazers_count": 51987,
-      "stars": 51987,
-      "topics": [],
-      "updated_at": "2026-12-06T00:23:42Z",
-      "url": "https://github.com/Niko1221/Strata"
     },
     {
       "archived": false,
@@ -37346,8 +37357,8 @@
     "niko1221/strata": {
       "first_seen_at": "2026-11-04T12:14:31.132200Z",
       "full_name": "Niko1221/Strata",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-06T00:25:26.015351Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-06T01:14:00.277157Z",
       "repo_id": 1385946301,
       "sources": [
         "github_search"
@@ -37370,8 +37381,8 @@
         ],
         [
           "2026-12-06",
-          51987,
-          6022
+          52019,
+          6025
         ]
       ]
     },
