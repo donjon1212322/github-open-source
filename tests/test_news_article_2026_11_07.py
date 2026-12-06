@@ -155,8 +155,15 @@ def test_article_slot_publishes_the_stored_gemini_markdown(monkeypatch, tmp_path
 
     assert result["published"] is True
     assert result["words"] > 400
-    assert captured[0]["title"] == "A real Gemini-written title"
-    assert captured[0]["body"] == _long_markdown()
+    # Owner 06.12 (option B): the model identifier leads the title, because the
+    # model name is what people search for.
+    assert captured[0]["title"] == "Inkling 2 Small + GPT-6 Cyber: A real Gemini-written title"
+    # Owner 06.12: the brief article ends with a way out - the channel and any
+    # write-up of a project the text names. Nothing else is appended.
+    assert captured[0]["body"].startswith(_long_markdown().rstrip())
+    assert captured[0]["body"].rstrip().endswith("comments.")
+    assert "## Where to go next" in captured[0]["body"]
+    assert "https://t.me/GitHub_Open_Source" in captured[0]["body"]
     assert "This is a standalone companion" not in captured[0]["body"]
     assert "## Status" not in captured[0]["body"]
     assert "['" not in captured[0]["body"]
@@ -184,8 +191,10 @@ def test_missing_markdown_is_rebuilt_by_gemini_not_by_a_template(monkeypatch, tm
     result = pipeline.news_article_command(cfg, store)
 
     assert result["published"] is True
-    assert captured[0]["title"] == "Rebuilt by Gemini"
-    assert captured[0]["body"] == _long_markdown()
+    assert captured[0]["title"] == "Inkling 2 Small + GPT-6 Cyber: Rebuilt by Gemini"
+    assert captured[0]["body"].startswith(_long_markdown().rstrip())
+    # The stored markdown stays exactly what Gemini wrote: the links block is
+    # added at publish time, so a second publish cannot stack a second copy.
     assert store.data["news_topics"][-1]["article_markdown"] == _long_markdown()
 
 

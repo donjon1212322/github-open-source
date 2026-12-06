@@ -18,7 +18,13 @@ from . import dedup, insights, platform_stats, polls
 from .cards import render_ai_brief_card, render_ai_brief_card_v4, render_digest_card
 from .config import Config, telegram_message_link
 from .devto_cover import build_devto_cover
-from .content_adapters import build_crosspost_text, image_alt_text, public_telegram_link
+from .content_adapters import (
+    build_crosspost_text,
+    image_alt_text,
+    news_article_title,
+    public_telegram_link,
+    with_news_links,
+)
 from .formatter import CHANNEL_TAG_DIVIDER, format_project_post
 from .gate import GateConfig, evaluate, lookalike_installer_reason
 from .Gemini import GeminiClient, generate_project_content, is_transient_error
@@ -3349,7 +3355,13 @@ def news_article_command(config: Config, store: StateStore) -> dict[str, Any]:
             }
     if not markdown:
         return {"ok": True, "published": False, "reason": "article_not_ready"}
-    title = (title or str(topic.get("headline") or "AI model watch"))[:120]
+    # Owner 06.12 (option B): the model identifier is the query. The brief's own
+    # ``models`` list supplies it, so the title says Qwen4-35B-A3B instead of
+    # "Navigating Apple Neural Engine Bypasses".
+    title = news_article_title(
+        (title or str(topic.get("headline") or "AI model watch"))[:120],
+        topic.get("brief") or {},
+    )
 
     # dev.to re-encodes main_image into 1000x420 fit=cover. The 1200x630
     # Telegram card loses its masthead and footer there, so host a dedicated
@@ -3359,6 +3371,10 @@ def news_article_command(config: Config, store: StateStore) -> dict[str, Any]:
     # generated before the normalisation fix. Structural only, no new prose.
     from .content_adapters import ensure_h3_subheadings  # noqa: PLC0415
     markdown = ensure_h3_subheadings(markdown)
+    # Owner 06.12: 27 brief articles on dev.to carried zero links - not to a
+    # repository, not to the channel. Give the reader a next step and our own
+    # write-ups the internal link.
+    markdown = with_news_links(markdown, (store.data.get("published") or {}).values())
     devto = DevToClient(config.dev_api_key)
     try:
         result = devto.publish_markdown(

@@ -6,7 +6,7 @@ an Editorial "Sunday Edition" variant.
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable
 
@@ -935,6 +935,56 @@ def render_ai_brief_card(
     return output_path
 
 
+def _week_label(records: Iterable[dict[str, Any]]) -> str:
+    """The week this digest belongs to, in the card's own voice.
+
+    A forwarded picture with no date is a picture of nothing in particular: the
+    reader cannot tell whether it is current. The label comes from the records
+    themselves, so it cannot disagree with the post it belongs to.
+    """
+    stamps = [
+        parsed
+        for parsed in (
+            _parse_day(record.get("published_at")) for record in (records or [])
+        )
+        if parsed
+    ]
+    if not stamps:
+        return ""
+    last = max(stamps)
+    start = last - timedelta(days=6)
+    # Uppercase month abbreviations without a locale dependency.
+    months = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN",
+              "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
+    if start.month == last.month:
+        return f"WEEK OF {start.day:02d}–{last.day:02d} {months[last.month - 1]} {last.year}"
+    return (f"WEEK OF {start.day:02d} {months[start.month - 1]}"
+            f"–{last.day:02d} {months[last.month - 1]} {last.year}")
+
+
+def _parse_day(value: Any) -> Any:
+    from datetime import date as _date  # local: keeps module import list short
+
+    text = str(value or "")[:10]
+    try:
+        return _date.fromisoformat(text)
+    except ValueError:
+        return None
+
+
+def _card_one_liner(record: dict[str, Any]) -> str:
+    """What the project is, in one clipped line, from copy we already wrote."""
+    generated = record.get("generated") or {}
+    text = str(generated.get("hook") or record.get("description") or "").strip()
+    if not text:
+        return ""
+    text = " ".join(text.split())
+    if len(text) > 74:
+        cut = text[:74].rsplit(" ", 1)[0]
+        text = cut + "…"
+    return text
+
+
 def render_digest_card(records: Iterable[dict[str, Any]], output_path: Path) -> Path:
     image = Image.new("RGB", (W, H), (247, 239, 222))
     draw = ImageDraw.Draw(image)
@@ -943,7 +993,8 @@ def render_digest_card(records: Iterable[dict[str, Any]], output_path: Path) -> 
     draw.line((55, 92, 1145, 92), fill="#b3342a", width=3)
     draw.text((58, 110), "SUNDAY EDITION · WEEK IN REVIEW", font=_font("sans", 18, True), fill="#b3342a")
     draw.text((56, 138), "Top 5 of the Week", font=_font("serif", 72, True), fill="#111111")
-    y = 240
+    draw.text((1145, 148), _week_label(records), font=_font("sans", 20, True), fill="#1b1710", anchor="ra")
+    y = 236
     for index, record in enumerate(list(records)[:5], 1):
         name = str(record.get("name") or record.get("full_name") or "Project")
         meta = " · ".join(part for part in [str(record.get("language") or ""), str(record.get("category") or "")] if part)
@@ -960,12 +1011,18 @@ def render_digest_card(records: Iterable[dict[str, Any]], output_path: Path) -> 
         # a clear gutter before the longest meta line ("TypeScript · DevTools").
         draw.text((680, y + 6), meta, font=_font("sans", 19), fill="#5c5c5c")
         draw.text((1135, y + 1), metric, font=_font("serif", 27, True), fill="#111111", anchor="ra")
-        y += 58
-        draw.line((60, y - 10, 1140, y - 10), fill="#cdbfa6", width=3)
+        # Owner 06.12: the digest is the post readers forward, and a forwarded
+        # picture used to show five names and nothing about what they are. One
+        # clipped line per pick makes the image answer that on its own.
+        one_liner = _card_one_liner(record)
+        if one_liner:
+            draw.text((115, y + 36), one_liner, font=_font("sans", 19), fill="#4a4a4a")
+        y += 72
+        draw.line((60, y - 12, 1140, y - 12), fill="#cdbfa6", width=3)
     # Human-readable only: no internal counters, no service labels.
     note = "This week's five picks · GitHub stars shown"
-    draw.text((58, 562), note, font=_font("sans", 19), fill="#5c5c5c")
-    draw.text((1145, 590), BRAND, font=_font("sans", 19, True), fill="#b3342a", anchor="ra")
+    draw.text((58, 592), note, font=_font("sans", 18), fill="#5c5c5c")
+    draw.text((1145, 600), BRAND, font=_font("sans", 18, True), fill="#b3342a", anchor="ra")
     output_path.parent.mkdir(parents=True, exist_ok=True)
     image.save(output_path)
     return output_path

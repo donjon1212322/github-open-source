@@ -15,7 +15,7 @@ benefit first, proof points second, details progressively disclosed.
 from __future__ import annotations
 
 import re
-from typing import Any
+from typing import Any, Iterable
 
 from .formatter import _canonical_tag, _language_icon as _shared_language_icon
 
@@ -876,3 +876,92 @@ def build_devto_body(record: dict[str, Any], generated: dict[str, Any] | None = 
     # A rule after the TL;DR block and before the first H2 keeps the article
     # scannable: summary, body with real sections, then the discussion block.
     return (intro + "\n\n---\n\n" if intro else "") + markdown + footer
+
+
+#: Names shorter than this are not searchable enough to link on: a project
+#: called "go" or "ai" would match half the article.
+_MIN_LINKABLE_NAME = 4
+_WHERE_NEXT_HEADING = "## Where to go next"
+
+
+def news_article_title(title: str, brief: dict[str, Any] | None = None) -> str:
+    """Lead a news article title with the model names people search for.
+
+    Owner 06.12: the brief articles are the longest text we publish on dev.to
+    and the ones with a real query behind them ("Qwen4-35B-A3B memory
+    requirements" is searched; "Navigating Qwen4-35B-A3B, Apple Neural Engine
+    Bypasses, and New Open Weights" is not). The identifiers come from the
+    brief's own ``models`` list, so nothing is invented.
+    """
+    from .news import brief_model_names  # noqa: PLC0415 - avoids a cycle
+
+    clean_title = clean_text(title)
+    names = [clean_text(name) for name in brief_model_names(brief or {}) if clean_text(name)]
+    if not clean_title or not names:
+        return clean_title
+    lowered = clean_title.lower()
+    if any(name.lower() in lowered for name in names):
+        return clean_title
+    rest = clean_title[0].upper() + clean_title[1:]
+    # Two names only while the result stays readable: a title is clicked, not
+    # matched keyword by keyword. dev.to truncates at 120, and a cut-off title
+    # is worse than a plain one.
+    for lead in (" + ".join(names[:2]), names[0]):
+        candidate = f"{lead}: {rest}"
+        if len(candidate) <= 100:
+            return candidate
+    return clean_title
+
+
+def related_devto_articles(
+    markdown: str, records: Iterable[dict[str, Any]], limit: int = 3
+) -> list[tuple[str, str]]:
+    """Our own write-ups about projects this article names.
+
+    The brief carries no repository URLs, so the honest links we can add are
+    the ones we already own: an article that mentions llm.asm should point at
+    the llm.asm write-up instead of leaving the reader with nothing. Only a
+    name that literally appears in the text is linked.
+    """
+    text = str(markdown or "")
+    found: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    for record in records or []:
+        if not isinstance(record, dict):
+            continue
+        name = clean_text(record.get("name") or record.get("full_name") or "")
+        url = str((((record.get("articles") or {}).get("devto") or {}).get("url")) or "")
+        if len(name) < _MIN_LINKABLE_NAME or not url.startswith("https://") or name in seen:
+            continue
+        if not re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text, flags=re.I):
+            continue
+        seen.add(name)
+        found.append((name, url))
+        if len(found) >= limit:
+            break
+    return found
+
+
+def with_news_links(
+    markdown: str,
+    records: Iterable[dict[str, Any]] | None = None,
+    *,
+    channel_url: str = TELEGRAM_CHANNEL_URL,
+) -> str:
+    """Give the brief article somewhere to go.
+
+    Owner 06.12, reading the live profile: the 27 news articles on dev.to have
+    **not one outbound link** - no repository, no channel, nothing. A reader
+    who finishes 1 000 words about a model has no next step, and the page
+    passes no signal to anything we own. Idempotent: re-publishing an edited
+    article does not stack a second copy of the block.
+    """
+    text = str(markdown or "").rstrip()
+    if _WHERE_NEXT_HEADING in text:
+        return text
+    links = [f"- [More open-source picks on Telegram]({channel_url})"]
+    for name, url in related_devto_articles(text, list(records or [])):
+        links.append(f"- [{name} — our write-up]({url})")
+    if len(links) == 1:
+        links.append("- Seen a tool worth featuring? Suggest it in the comments.")
+    return text + "\n\n" + _WHERE_NEXT_HEADING + "\n\n" + "\n".join(links) + "\n"
