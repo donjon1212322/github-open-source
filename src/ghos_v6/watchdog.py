@@ -79,8 +79,13 @@ _SLOT_ENTRIES: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = (
 
 
 def _midday_post_enabled() -> bool:
-    """Owner 04.12 experiment: two posts a day, midday chair off by default."""
-    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
+    """Owner 04.12 experiment: two posts a day, midday chair off by default.
+
+    Delegates to ``pipeline.midday_post_enabled``: one switch, four clocks.
+    """
+    from .pipeline import midday_post_enabled  # local import: no cycle
+
+    return midday_post_enabled()
 
 
 # Owner 04.12: during the two-post experiment there is no midday post, so the

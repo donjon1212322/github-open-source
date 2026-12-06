@@ -54,6 +54,12 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/formatter.py", "        elif tag in haystack:",
      "        elif True:", "a bare repo label fills a tag slot again (04.12)"),
     # Owner 04.12: two posts a day, cap on crossposts, channel bio.
+    ("src/ghos_v6/pipeline.py", '    if slot == "us_midday" and not midday_post_enabled():',
+     "    if False:",
+     "the external clock publishes the third post again - the 06.12 finding (06.12)"),
+    ("src/ghos_v6/pipeline.py", '    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}',
+     '    return True',
+     "two posts a day becomes three without anyone deciding it (06.12)"),
     ("src/ghos_v6/watchdog.py", 'if entry[0] != "publish:us_midday" or _midday_post_enabled()',
      'if True', "the watchdog hunts a chair that was switched off (04.12)"),
     ("src/ghos_v6/pipeline.py", "        left = max(0, per_day_cap - published_today(platform))",

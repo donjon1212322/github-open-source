@@ -80,13 +80,15 @@ def test_yesterdays_marker_does_not_block_todays_slot(monkeypatch, tmp_path):
 
 def test_daily_limit_records_a_finished_slot(monkeypatch, tmp_path):
     _forbid_network(monkeypatch)
+    # 06.12: the midday chair is retired during the two-post experiment, so the
+    # daily-limit rule is exercised on a chair that still exists.
     store = _store(tmp_path, count=3)
 
-    result = pipeline.publish_slot(_config(), store, "us_midday")
+    result = pipeline.publish_slot(_config(), store, "us_morning")
 
     assert result["reason"] == "daily_limit_reached"
     assert result["published_today"] == 3
-    slot = store.data["last_runs"]["publish:us_midday"]
+    slot = store.data["last_runs"]["publish:us_morning"]
     assert slot["finished_at"].startswith(DAY)
     assert slot["reason"] == "daily_limit_reached"
     assert slot["published"] is False

@@ -30,6 +30,7 @@ from .pipeline import (
     poll_replace_command,
     facebook_handoff_command,
     learn_command,
+    midday_post_enabled,
     metrics_command,
     moderation_command,
     news_command,
@@ -331,9 +332,10 @@ def _record_news_outcome(config: Config, store: StateStore, result: dict[str, An
 def _midday_post_enabled() -> bool:
     """Owner 04.12 experiment: two posts a day, the 18:13Z chair is off.
 
-    Rollback is an env change, not a deploy: MIDDAY_POST_ENABLED=true.
+    The rule itself lives in ``pipeline.midday_post_enabled`` so the cron, the
+    external clock, the watchdog and a manual dispatch cannot disagree.
     """
-    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
+    return midday_post_enabled()
 
 
 def _run_scheduled(config: Config, store: StateStore, schedule: str, *,

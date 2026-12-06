@@ -128,6 +128,9 @@ def _sunday(monkeypatch, tmp_path):
 
 
 def test_the_midday_project_slot_is_retired_on_sunday(tmp_path, monkeypatch):
+    # 06.12: the Sunday barrier is the second line of defence, so it is checked
+    # with the experiment switched off - otherwise the first barrier answers.
+    monkeypatch.setenv("MIDDAY_POST_ENABLED", "true")
     store = _store(tmp_path)
     _sunday(monkeypatch, tmp_path)
     config = pipeline.Config(telegram_bot_token="x", telegram_test_channel_id=123)

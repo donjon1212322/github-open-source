@@ -688,6 +688,21 @@ def _article_markdown(record_candidate: dict[str, Any], generated: dict[str, Any
     )
 
 MAX_PROJECT_POSTS_PER_DAY = 3
+
+
+def midday_post_enabled() -> bool:
+    """Owner 04.12 experiment: two posts a day, the 18:13Z chair is off.
+
+    The switch lives here, in the one function every caller can reach, because
+    on 06.12 the owner looked at the channel and saw three posts a day while
+    the code claimed two. The cron route was gated, the external Cloudflare
+    clock was not: it dispatches ``publish`` with ``slot=us_midday`` every day,
+    and ``publish_slot`` had no idea the chair was retired. A rule that only
+    one of three clocks obeys is not a rule.
+
+    Rollback stays an env change, not a deploy: MIDDAY_POST_ENABLED=true.
+    """
+    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
 # A provider-wide capacity spike (503 "high demand", 429 quota) or a dropped
 # connection says nothing about the project it interrupted. It must not count towards the per-candidate
 # failure budget and must never remove anything from the queue: on 23.11 two
@@ -768,6 +783,15 @@ def _crosspost_due(now: datetime | None = None) -> datetime:
 
 
 def publish_slot(config: Config, store: StateStore, slot: str = "manual") -> dict[str, Any]:
+    # Checked before the token and before anything else: a retired chair must
+    # be refused identically whether it arrived from the GitHub cron, the
+    # external Cloudflare clock, the watchdog or a hand-run dispatch.
+    if slot == "us_midday" and not midday_post_enabled():
+        store.event("publish_skipped", slot=slot, reason="two_post_experiment")
+        result = {"ok": True, "published": False,
+                  "reason": "two_post_experiment", "slot": slot}
+        _finish_publish_slot(store, slot, result)
+        return result
     config.require("TELEGRAM_BOT_TOKEN")
     chat_id = config.telegram_chat_id
     # Owner decision (2026-11-06): idempotent slots. GitHub schedule is
