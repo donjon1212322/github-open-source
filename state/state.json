@@ -20764,12 +20764,6 @@
     "compared engineer extra fable opus settings": "2026-12-04"
   },
   "schedule_health": {
-    "2026-11-21": {
-      "last_schedule": "53 19 * * *",
-      "late_ignored": 17,
-      "notified": true,
-      "skipped_brief": ""
-    },
     "2026-11-22": {
       "last_schedule": "23 18 * * *",
       "late_ignored": 14,
@@ -20851,6 +20845,12 @@
     "2026-12-05": {
       "last_schedule": "17 0,18,19,20,21,22,23 * * *",
       "late_ignored": 14,
+      "notified": true,
+      "skipped_brief": ""
+    },
+    "2026-12-06": {
+      "last_schedule": "13 18 * * *",
+      "late_ignored": 1,
       "notified": true,
       "skipped_brief": ""
     }
