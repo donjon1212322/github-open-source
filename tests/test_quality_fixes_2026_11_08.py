@@ -293,6 +293,10 @@ def test_quality_fix_updates_the_live_post_and_article_in_place(monkeypatch, tmp
     monkeypatch.setattr(pipeline, "DevToClient", FakeDevTo)
     monkeypatch.setattr(pipeline, "_host_local_image", lambda *a, **k: ("https://i.ibb.co/new-card.png", "imgbb"))
     monkeypatch.setattr(pipeline, "_ensure_devto_cover", lambda *a, **k: "https://i.ibb.co/devto-cover.png")
+    # Owner 06.12: the brief gets its own cover, drawn from the model names, so
+    # this path no longer letterboxes the Telegram card. Here it is disabled on
+    # purpose: this test is about the refresh mechanics, not the artwork.
+    monkeypatch.setattr(pipeline, "_ensure_news_cover", lambda *a, **k: "")
     for key, value in (
         ("TELEGRAM_BOT_TOKEN", "test-tg"),
         ("GEMINI_API_KEY", "test-gemini"),

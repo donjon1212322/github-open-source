@@ -18,6 +18,7 @@ from . import dedup, insights, platform_stats, polls
 from .cards import render_ai_brief_card, render_ai_brief_card_v4, render_digest_card
 from .config import Config, telegram_message_link
 from .devto_cover import build_devto_cover
+from .news_cover import render_news_cover
 from .content_adapters import (
     build_crosspost_text,
     image_alt_text,
@@ -1401,6 +1402,32 @@ def process_crossposts(config: Config, store: StateStore) -> dict[str, Any]:
                 summary["failed"] += 1
     store.save()
     return summary
+
+
+def _ensure_news_cover(config: Config, topic: dict[str, Any]) -> str:
+    """A cover drawn for the brief itself, not letterboxed from the card.
+
+    Owner 06.12: the brief has no single project to show, so a cropped project
+    card said nothing about it. This one carries the model names - the thing a
+    reader searching for the article would recognise - and the brief's date.
+    """
+    existing = str(topic.get("news_cover_url") or "")
+    if existing.startswith("https://"):
+        return existing
+    try:
+        cover = render_news_cover(topic)
+    except Exception as exc:  # noqa: BLE001 - fall back to the project path
+        logger.warning("news cover render failed: %s", sanitize(str(exc))[:200])
+        return ""
+    url, _host = _host_local_image(
+        config,
+        cover,
+        filename=_safe_image_stem(topic) + "-news-cover.png",
+        content_type="image/png",
+    )
+    if url:
+        topic["news_cover_url"] = url
+    return url
 
 
 def _devto_duplicate_url(owned: list[dict[str, Any]], record: dict[str, Any]) -> str:
@@ -3366,7 +3393,9 @@ def news_article_command(config: Config, store: StateStore) -> dict[str, Any]:
     # dev.to re-encodes main_image into 1000x420 fit=cover. The 1200x630
     # Telegram card loses its masthead and footer there, so host a dedicated
     # cover first (owner 08.11: "карточка обрезана").
-    cover_url = _ensure_devto_cover(config, topic) or str(topic.get("image_url") or "")
+    cover_url = (_ensure_news_cover(config, topic)
+                 or _ensure_devto_cover(config, topic)
+                 or str(topic.get("image_url") or ""))
     # Owner 11.11: guarantee the agreed H2/H3 structure even for markdown
     # generated before the normalisation fix. Structural only, no new prose.
     from .content_adapters import ensure_h3_subheadings  # noqa: PLC0415
@@ -3485,6 +3514,7 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     topic["image_url"] = preview_url
     topic["brief"] = brief
     topic["devto_cover_url"] = ""  # force a fresh 1000x420 cover
+    topic["news_cover_url"] = ""  # and a fresh brief cover (owner 06.12)
 
     client = GeminiClient(config.Gemini_api_key, config.Gemini_model,
                           daily_cap=GeminiDailyCap(store))
@@ -3493,7 +3523,8 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     markdown = article["article_markdown"]
     topic["article_title"] = title
     topic["article_markdown"] = markdown
-    cover_url = _ensure_devto_cover(config, topic) or preview_url
+    cover_url = (_ensure_news_cover(config, topic)
+                 or _ensure_devto_cover(config, topic) or preview_url)
     article_id = marker.get("devto_id")
     devto = DevToClient(config.dev_api_key)
     if article_id:
