@@ -15,24 +15,115 @@ import argparse
 import collections
 import datetime as dt
 import json
+import re
 import statistics
 import sys
+import zipfile
 from pathlib import Path
 
 SHEET = "Активность"
 BURST = 3.0  # a day is a burst when it carries 3x the median day
 
 
-def read_days(path: Path) -> dict[dt.date, tuple[int, int]]:
-    import openpyxl  # imported here so the tool is optional for the pipeline
+EXCEL_EPOCH = dt.date(1899, 12, 30)  # the date Excel's serial 1 stands for
 
-    book = openpyxl.load_workbook(path, data_only=True)
-    if SHEET not in book.sheetnames:
-        raise SystemExit(f"{path} has no {SHEET!r} sheet")
+
+def _column_index(reference: str) -> int:
+    letters = "".join(ch for ch in reference if ch.isalpha())
+    index = 0
+    for ch in letters:
+        index = index * 26 + (ord(ch.upper()) - 64)
+    return index - 1
+
+
+def _sheet_path(book: zipfile.ZipFile, sheet: str) -> str:
+    """Find the XML part for one sheet, by name.
+
+    The report runs in CI where openpyxl is not installed, so the workbook is
+    read the same way any xlsx reader does it: a zip of XML parts.
+    """
+    names = {n.lower(): n for n in book.namelist()}
+    workbook = book.read("xl/workbook.xml").decode("utf-8", "replace")
+    rels = book.read("xl/_rels/workbook.xml.rels").decode("utf-8", "replace")
+    targets = dict(re.findall(r'Id="([^"]+)"[^>]*Target="([^"]+)"', rels))
+    targets.update({k: v for v, k in re.findall(r'Target="([^"]+)"[^>]*Id="([^"]+)"', rels)})
+    for match in re.finditer(r"<sheet[^>]*>", workbook):
+        tag = match.group(0)
+        if f'name="{sheet}"' not in tag:
+            continue
+        rid = re.search(r'r:id="([^"]+)"', tag) or re.search(r'id="([^"]+)"', tag)
+        target = targets.get(rid.group(1), "") if rid else ""
+        target = target.lstrip("/")
+        for candidate in (f"xl/{target}", target, f"xl/{target.split('xl/')[-1]}"):
+            if candidate.lower() in names:
+                return names[candidate.lower()]
+    raise SystemExit(f"no {sheet!r} sheet in the workbook")
+
+
+def _shared_strings(book: zipfile.ZipFile) -> list[str]:
+    try:
+        blob = book.read("xl/sharedStrings.xml").decode("utf-8", "replace")
+    except KeyError:
+        return []
+    return [
+        "".join(re.findall(r"<t[^>]*>([^<]*)</t>", si))
+        for si in re.findall(r"<si>(.*?)</si>", blob, flags=re.S)
+    ]
+
+
+def _cell_value(cell: str, shared: list[str]) -> str:
+    kind = re.search(r't="([^"]+)"', cell)
+    value = re.search(r"<v>([^<]*)</v>", cell)
+    inline = re.search(r"<is>.*?<t[^>]*>([^<]*)</t>", cell, flags=re.S)
+    if kind and kind.group(1) == "s" and value:
+        index = int(value.group(1))
+        return shared[index] if 0 <= index < len(shared) else ""
+    if inline:
+        return inline.group(1)
+    return value.group(1) if value else ""
+
+
+def _as_date(value: str) -> dt.date | None:
+    text = str(value or "").strip()
+    if not text:
+        return None
+    if re.fullmatch(r"\d+(\.0+)?", text):
+        serial = int(float(text))
+        # 1904 date system is not used by Telegram exports; 1970+ is our data.
+        return EXCEL_EPOCH + dt.timedelta(days=serial) if serial > 1000 else None
+    for pattern in ("%Y-%m-%d", "%d.%m.%Y", "%Y-%m-%dT%H:%M:%S"):
+        try:
+            return dt.datetime.strptime(text[: len(pattern) + 6].strip(), pattern).date()
+        except ValueError:
+            continue
+    try:
+        return dt.date.fromisoformat(text[:10])
+    except ValueError:
+        return None
+
+
+def read_days(path: Path) -> dict[dt.date, tuple[int, int]]:
+    if not path.exists():
+        raise SystemExit(f"{path} does not exist")
     days: dict[dt.date, tuple[int, int]] = {}
-    for date, views, shares in book[SHEET].iter_rows(min_row=2, values_only=True):
-        if isinstance(date, dt.datetime):
-            days[date.date()] = (int(views or 0), int(shares or 0))
+    with zipfile.ZipFile(path) as book:
+        shared = _shared_strings(book)
+        sheet = book.read(_sheet_path(book, SHEET)).decode("utf-8", "replace")
+    for row in re.findall(r"<row[^>]*>(.*?)</row>", sheet, flags=re.S)[1:]:
+        values: dict[int, str] = {}
+        for cell in re.findall(r"<c[^>]*>.*?</c>|<c[^>]*/>", row, flags=re.S):
+            reference = re.search(r'r="([A-Z]+)\d+"', cell)
+            if reference:
+                values[_column_index(reference.group(1))] = _cell_value(cell, shared)
+        date = _as_date(values.get(0, ""))
+        if not date:
+            continue
+        try:
+            views = int(float(values.get(1, "") or 0))
+            shares = int(float(values.get(2, "") or 0))
+        except ValueError:
+            continue
+        days[date] = (views, shares)
     return days
 
 
