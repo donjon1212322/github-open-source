@@ -613,7 +613,7 @@ class MastodonClient:
         response = requests.get(
             f"{self.instance}/api/v1/accounts/{self._account_id()}/statuses",
             headers=self._headers(),
-            params={"limit": 40, "exclude_replies": "true", "exclude_reblogs": "true"},
+            params={"limit": "40", "exclude_replies": "true", "exclude_reblogs": "true"},
             timeout=30,
         )
         if response.status_code != 200:
