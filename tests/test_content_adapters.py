@@ -125,6 +125,8 @@ def test_tag_cleanup_and_public_telegram_discussion_link():
     assert "#Security" in tags
     assert "SecurityAndAnalysis" not in tags
     assert "Antidetect" not in tags
-    assert devto_tags(record, generated) == ["opensource", "typescript", "security", "ai"]
+    # Owner 06.12: the order is now dev.to's own tag ranking, not the order the
+    # fields happen to be read in - "ai" is dev.to's #1 tag, "security" #11.
+    assert devto_tags(record, generated) == ["opensource", "typescript", "ai", "security"]
 
     assert "Discuss this pick on Telegram" in build_devto_body(record, generated)

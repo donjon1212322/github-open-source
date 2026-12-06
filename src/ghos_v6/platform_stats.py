@@ -18,6 +18,7 @@ into the caller - a platform that is down or not configured simply reports
 """
 from __future__ import annotations
 
+import html
 from datetime import date, datetime, timedelta, timezone
 from typing import Any
 
@@ -117,6 +118,19 @@ def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES,
             views += page_views
             with_views += 1
     per_article = round(views / len(window), 1) if with_views and window else 0.0
+    # Owner 06.12: "does the surface bring traffic" is answered by the average,
+    # but "which title works" is answered by the best few articles. Titles are
+    # the only lever we control on a search surface, so the report names them.
+    top: list[dict[str, Any]] = []
+    if with_views:
+        ranked = sorted(
+            (item for item in window if isinstance(item.get("page_views_count"), int)),
+            key=lambda item: -int(item.get("page_views_count") or 0),
+        )[:3]
+        top = [{"title": sanitize(str(item.get("title") or ""))[:90],
+                "views": int(item.get("page_views_count") or 0),
+                "reactions": int(item.get("public_reactions_count") or 0)}
+               for item in ranked]
     return {
         "ok": True,
         "window_days": window_days,
@@ -126,6 +140,7 @@ def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES,
         "views_available": bool(with_views),
         "reactions": reactions,
         "comments": comments,
+        "top_articles": top,
         # False means the page cap ran out before the archive did: the window
         # numbers are then a floor, not the whole month.
         "complete": complete,
@@ -255,6 +270,11 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
             f"{views}, {_plural(devto.get('reactions'), 'reaction')}, "
             f"{_plural(devto.get('comments'), 'comment')}{floor}{delta}"
         )
+        for article in (devto.get("top_articles") or [])[:3]:
+            lines.append(
+                f"  · {html.escape(str(article.get('title') or ''))[:70]} — "
+                f"{article.get('views')} views"
+            )
     else:
         lines.append(f"dev.to: unavailable ({devto.get('reason', 'unknown')})")
     if bluesky.get("ok"):

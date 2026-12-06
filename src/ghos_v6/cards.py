@@ -137,23 +137,69 @@ def stack_icons(candidate: dict[str, Any], limit: int = 4) -> list[tuple[str, Im
     return [(label, icon) for label, _slug, icon, _colour in stack_entries(candidate, limit)]
 
 
+def _language_slug(language: str) -> str:
+    return _LANGUAGE_ICONS.get(str(language or "").strip().lower(), "")
+
+
+def _code_badge(code: str, size: int) -> Image.Image:
+    """Typographic chip for a language nobody has drawn a logo for.
+
+    Lean and Assembly have no Simple Icons mark, and borrowing a neighbour's
+    logo (AssemblyScript for "Assembly") would be a claim the project does not
+    make. The chip repeats the language's own short name in the card's ink, the
+    same way the hero falls back to a monogram - honest, and it means the stack
+    row still appears on those four cards.
+    """
+    key = (f"code:{code}", size)
+    cached = _ICON_CACHE.get(key)
+    if cached is not None:
+        return cached
+    badge = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    painter = ImageDraw.Draw(badge)
+    _rounded(painter, (0, 0, size - 1, size - 1), max(3, size // 7), fill="#b3342a")
+    font = _fit(painter, code, "serif", int(size * 0.58), size - 6, True, 8)
+    painter.text((size / 2, size / 2 - 1), code, font=font, fill="#f7efde", anchor="mm")
+    _ICON_CACHE[key] = badge
+    return badge
+
+
 def stack_entries(
     candidate: dict[str, Any], limit: int = 4, size: int = 34
 ) -> list[tuple[str, str, Image.Image, Image.Image | None]]:
-    """``[(label, slug, ink_icon, colour_icon)]`` for the stack row."""
+    """``[(label, slug, ink_icon, colour_icon)]`` for the stack row.
+
+    Owner 06.12: "в большинстве постов иконок просто нет". The row was drawn
+    only when it had two entries, and the only reliable entry used to be the
+    primary language - so 73 of 96 cards showed nothing at all. The card now
+    reads GitHub's own language breakdown (bytes per language), which gives a
+    real second and third entry for almost every repository, and only then
+    falls back to tools named in the description or the topics.
+    """
     seen: set[str] = set()
     found: list[tuple[str, str, Image.Image, Image.Image | None]] = []
 
-    def add(label: str, slug: str) -> None:
-        if not slug or slug in seen or len(found) >= limit:
+    def add(label: str, slug: str, badge: str = "") -> None:
+        key = slug or (f"code:{badge}" if badge else "")
+        if not key or key in seen or len(found) >= limit:
             return
-        icon = load_brand_icon(slug, size)
+        icon = load_brand_icon(slug, size) if slug else None
+        if icon is None and badge:
+            icon = _code_badge(badge, size)
         if icon is not None:
-            seen.add(slug)
-            found.append((label, slug, icon, load_colour_icon(slug, size)))
+            seen.add(key)
+            found.append((label, key, icon, load_colour_icon(slug, size) if slug else None))
 
-    language = str(candidate.get("language") or "")
-    add(language or "", _LANGUAGE_ICONS.get(language.strip().lower(), ""))
+    language = str(candidate.get("language") or "").strip()
+    # The primary language always gets a slot: a real mark when we have one,
+    # its own short name otherwise.
+    if language:
+        add(language, _language_slug(language), _lang_code(language))
+    # GitHub's own breakdown: honest evidence of what else is inside.
+    breakdown = candidate.get("languages")
+    if isinstance(breakdown, dict):
+        ordered = sorted(breakdown.items(), key=lambda item: -int(item[1] or 0))
+        for name, _bytes in ordered:
+            add(str(name), _language_slug(str(name)))
     haystack = " ".join(
         [str(candidate.get("description") or ""), " ".join(candidate.get("topics") or [])]
     ).lower()
@@ -366,6 +412,14 @@ def _lang_code(language: str) -> str:
         "Ruby": "Rb",
         "PHP": "PHP",
         "Swift": "Sw",
+        # Languages with no artwork of their own: the monogram and the stack
+        # chip carry the name instead of a borrowed logo.
+        "Lean": "Ln",
+        "Assembly": "Asm",
+        "Objective-C": "ObjC",
+        "HTML": "H5",
+        "CSS": "CS",
+        "C": "C",
     }
     return mapping.get(language, (language or "OS")[:2].upper())
 
@@ -471,7 +525,9 @@ def _draw_stack_row(
     edge: full labels → shorter labels → icons only.
     """
     entries = stack_entries(candidate, limit=4, size=size)
-    if len(entries) <= 1:
+    # An empty row is the only reason to draw nothing. The old guard demanded
+    # two entries, which is why most cards showed no stack at all (owner 06.12).
+    if not entries:
         return
     font = _font("sans", 15, True)
     gaps = {"icon_text": 7, "item": 30, "icon_only": 16}
@@ -547,7 +603,9 @@ def render_editorial_card(
     # strips, whatever the name length does to the title size.  When a
     # "built with" row is present the copy band gives up its space.
     stack = stack_icons(candidate, limit=4)
-    has_stack = len(stack) > 1
+    # Owner 06.12: one honest icon beats an empty row. A lone primary
+    # language still tells the reader what the project is written in.
+    has_stack = len(stack) >= 1
     band_top = 165 + int(title_font.size * 1.26) + 10
     band_bottom = 398 if has_stack else 452
     hook_font = sub_font = None

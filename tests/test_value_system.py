@@ -431,7 +431,11 @@ def test_jargon_audit_and_seo_fallbacks():
     # SEO title from the surface copy wins when it fits the 50-60 window
     titled = {"hook": "x", "article_title": "Graphify: Turn Any Codebase into a Knowledge Graph",
               "surfaces": {"seo_title": "Turn codebases into knowledge graphs - Graphify"}}
-    assert build_devto_title(record, titled) == "Turn codebases into knowledge graphs - Graphify"
+    # Owner 06.12: the title must carry a phrase people search for. The
+    # surface copy wins, and "(open source)" is appended because the title had
+    # no searched phrase - every project we publish is open source.
+    assert build_devto_title(record, titled) == (
+        "Turn codebases into knowledge graphs - Graphify (open source)")
     # description never ends in an ellipsis
     described = {"surfaces": {"seo_description": "A very long description " * 12}}
     assert not build_seo_description(record, described).endswith("…")

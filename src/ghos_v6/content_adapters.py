@@ -32,12 +32,72 @@ _LANG_TAG = {
 
 _DEVTO_TAG_ALIASES = {
     "agent-skills": "ai",
-    "developer-tools": "devtools",
+    "developer-tools": "tools",
+    "developer_tools": "tools",
+    "developer-tool": "tools",
+    "developertools": "tools",
+    "devtools": "tools",
     "security-and-analysis": "security",
     "security and analysis": "security",
-    "developertools": "devtools",
     "machine-learning": "machinelearning",
     "open-source": "opensource",
+    # Categories our own ranker uses, mapped to the dev.to tag for that field.
+    "games": "gamedev",
+    "game": "gamedev",
+    "web": "webdev",
+    "cli": "tools",
+    "productivity tools": "productivity",
+    "ai agents": "agents",
+}
+
+#: dev.to's own tag list, in the order its API returns it: GET /api/tags,
+#: measured 06.12.2026 (100 tags). dev.to is a search surface, and a tag that
+#: is not in this vocabulary is a dead end - it creates a tag page nobody
+#: browses. Order is the platform's own ranking, so the first tags it returns
+#: are the ones readers actually follow.
+_DEVTO_TAG_ORDER = (
+    "ai", "webdev", "programming", "javascript", "productivity", "beginners",
+    "tutorial", "python", "devops", "opensource", "security", "react", "career",
+    "discuss", "automation", "machinelearning", "architecture", "news", "api",
+    "archlinux", "blockchain", "node", "aws", "java", "typescript", "web3",
+    "crypto", "cloud", "css", "database", "llm", "testing", "android", "learning",
+    "showdev", "agents", "rust", "startup", "cybersecurity", "linux", "kubernetes",
+    "performance", "php", "seo", "nextjs", "github", "go", "datascience",
+    "reviews", "mobile", "frontend", "html", "softwaredevelopment", "tools",
+    "marketing", "docker", "saas", "dotnet", "codenewbie", "development",
+    "backend", "design", "devchallenge", "bitcoin", "software", "gamedev",
+    "angular", "coding", "softwareengineering", "azure", "data", "mcp", "git",
+    "postgres", "csharp", "watercooler", "cryptocurrency", "education", "privacy",
+    "vue", "sql", "computerscience", "laravel", "algorithms", "ruby", "flutter",
+    "ios", "reactnative", "community", "codepen", "science", "chatgpt",
+    "wordpress", "vscode", "tooling", "writing", "serverless", "analytics",
+    "claude", "networking",
+)
+_DEVTO_TAG_RANK = {name: index for index, name in enumerate(_DEVTO_TAG_ORDER)}
+
+#: GitHub language → the dev.to tag a reader actually follows. A language with
+#: no dev.to tag (C++, Swift, Kotlin, Shell) contributes no tag instead of a
+#: dead one.
+_DEVTO_LANGUAGE_TAGS = {
+    "javascript": "javascript", "typescript": "typescript", "python": "python",
+    "java": "java", "go": "go", "rust": "rust", "php": "php", "ruby": "ruby",
+    "c#": "csharp", ".net": "dotnet", "html": "html", "css": "css", "vue": "vue",
+    "dart": "flutter", "swift": "ios", "kotlin": "android",
+}
+
+#: Words a project uses about itself → the dev.to tag for that field. Only
+#: words the post itself contains count; nothing is assumed.
+_DEVTO_KEYWORD_TAGS = {
+    "ai": "ai", "llm": "llm", "agent": "agents", "agents": "agents",
+    "mcp": "mcp", "docker": "docker", "kubernetes": "kubernetes", "linux": "linux",
+    "self-hosted": "opensource", "selfhosted": "opensource", "cli": "tools",
+    "api": "api", "database": "database", "sql": "sql", "security": "security",
+    "privacy": "privacy", "automation": "automation", "productivity": "productivity",
+    "game": "gamedev", "gamedev": "gamedev", "vscode": "vscode", "git": "git",
+    "nextjs": "nextjs", "react": "react", "vue": "vue", "svelte": "javascript",
+    "postgres": "postgres", "wordpress": "wordpress", "chatgpt": "chatgpt",
+    "claude": "claude", "tutorial": "tutorial", "beginners": "beginners",
+    "command line": "tools", "emulator": "gamedev", "raises": "machinelearning",
 }
 
 _GENERIC_TOPICS = {"github", "awesome", "awesome-list", "open-source", "opensource"}
@@ -359,28 +419,54 @@ def hashtags(
     return " ".join(f"#{tag}" for tag in tags[:limit])
 
 
+def _devto_tag(value: Any) -> str:
+    """One dev.to tag people can actually follow, or "" if it does not exist."""
+    if _blocked_tag_value(value):
+        return ""
+    raw = clean_text(value).lower()
+    raw = _DEVTO_TAG_ALIASES.get(raw, raw)
+    tag = re.sub(r"[^a-z0-9]+", "", _LANG_TAG.get(raw, raw))[:30]
+    if not _valid_tag(tag) or tag not in _DEVTO_TAG_RANK:
+        return ""
+    return tag
+
+
 def devto_tags(record: dict[str, Any], generated: dict[str, Any] | None = None) -> list[str]:
+    """Up to four dev.to tags, chosen from dev.to's own measured vocabulary.
+
+    Owner 06.12: dev.to is the only surface that compounds (Google indexes it),
+    yet the tag line was built from GitHub topics - words dev.to does not
+    serve, so every article sat on a tag page nobody browses. Tags now come
+    from the platform's own list, ordered by its ranking, and a language with
+    no dev.to tag (C++, Swift) contributes none instead of a dead one.
+    """
     generated = _generated(record, generated)
     tags: list[str] = []
 
     def add(value: Any) -> None:
-        if _blocked_tag_value(value):
-            return
-        raw = clean_text(value).lower()
-        raw = _DEVTO_TAG_ALIASES.get(raw, raw)
-        tag = re.sub(r"[^a-z0-9]+", "", _LANG_TAG.get(raw, raw))[:30]
-        if _valid_tag(tag) and tag not in tags:
+        tag = _devto_tag(value)
+        if tag and tag not in tags:
             tags.append(tag)
 
     add("opensource")
-    add(record.get("language"))
-    add(generated.get("category") or record.get("category"))
-    for topic in record.get("topics") or []:
-        add(topic)
-        if len(tags) >= 4:
-            break
-    if len(tags) < 4:
-        add("GitHub")
+    # The language is the most specific search word a reader types, so it is
+    # never displaced by a broader topic.
+    add(_DEVTO_LANGUAGE_TAGS.get(clean_text(record.get("language")).lower(), ""))
+    ranked: list[tuple[int, str]] = []
+    haystack = " ".join([
+        clean_text(record.get("description")),
+        " ".join(str(t) for t in (record.get("topics") or [])),
+    ]).lower()
+    for value in [generated.get("category") or record.get("category"), *(record.get("topics") or [])]:
+        tag = _devto_tag(value)
+        if tag and tag not in tags:
+            ranked.append((_DEVTO_TAG_RANK.get(tag, 10_000), tag))
+    for word, tag in _DEVTO_KEYWORD_TAGS.items():
+        if re.search(rf"(?<![a-z]){re.escape(word)}(?![a-z])", haystack) and tag not in tags:
+            ranked.append((_DEVTO_TAG_RANK.get(tag, 10_000), tag))
+    for _rank, tag in sorted(ranked):
+        if tag not in tags and len(tags) < 4:
+            tags.append(tag)
     return tags[:4]
 
 
@@ -580,18 +666,40 @@ def build_devto_title(record: dict[str, Any], generated: dict[str, Any] | None =
     hook = _hook(record, generated).rstrip(".")
     seo_title = surface_field(generated, "seo_title")
     if 35 <= len(seo_title) <= 70:
-        return seo_title
+        return _with_seo_phrase(seo_title, record)
     generated_title = clean_text(generated.get("article_title") or "")
     generic = "what it does and why" in generated_title.lower()
     if generated_title and not generic and len(generated_title) <= 125:
-        return generated_title
+        return _with_seo_phrase(generated_title, record)
     if hook and not hook.lower().startswith(name.lower()):
         candidate = f"{name}: {hook[0].upper() + hook[1:] if len(hook) > 1 else hook.upper()}"
         if len(candidate) <= 125:
-            return candidate
+            return _with_seo_phrase(candidate, record)
     if generated_title and not generic:
-        return clip_text(generated_title, 125)
+        return clip_text(_with_seo_phrase(generated_title, record), 125)
     return clip_text(f"{name}: a practical open-source breakdown", 125)
+
+
+#: Phrases people actually type into Google when they look for a project like
+#: ours. The title is the strongest ranking signal on the one surface that
+#: compounds, and most of our titles carried none of them (owner 06.12).
+_SEO_PHRASES = ("open source", "open-source", "self-hosted", "self hosted",
+                "alternative", "vs ")
+
+
+def _with_seo_phrase(title: str, record: dict[str, Any]) -> str:
+    """Append "(open source)" when the title carries no searched phrase.
+
+    Honest by construction: every project we publish *is* open source, so this
+    adds a true word rather than a keyword. Skipped when it would push the
+    title past dev.to's comfortable length or when a phrase is already there.
+    """
+    lowered = title.lower()
+    if any(phrase in lowered for phrase in _SEO_PHRASES):
+        return title
+    if len(title) + len(" (open source)") > 80:
+        return title
+    return f"{title} (open source)"
 
 
 def build_seo_description(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:

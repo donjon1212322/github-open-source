@@ -266,6 +266,20 @@ class GitHubApi:
             return None
         return data
 
+    def languages(self, full_name: str) -> dict[str, int]:
+        """Bytes per language, straight from GitHub (owner 06.12).
+
+        The card only ever showed the *primary* language, so 73 of 96 posts
+        had a single icon and the stack row was never drawn. The breakdown is
+        the honest second and third entry: it says what the repository is
+        actually made of, not what a keyword match guessed.
+        """
+        status, data, _ = self._get_with_retry(f"/repos/{full_name}/languages")
+        if status != 200 or not isinstance(data, dict):
+            return {}
+        rows = {str(k): int(v) for k, v in data.items() if isinstance(v, int) and v > 0}
+        return dict(sorted(rows.items(), key=lambda item: -item[1])[:5])
+
     def contributors_count(self, full_name: str) -> int:
         status, data, response = self._get_with_retry(
             f"/repos/{full_name}/contributors",
@@ -668,6 +682,7 @@ def enrich_candidate(
         candidate["enrich_failed"] = True
         logger.warning("Enrichment incomplete for %s: repository metadata unavailable", full_name)
     candidate["contributors_count"] = api.contributors_count(full_name)
+    candidate["languages"] = api.languages(full_name)
     readme = api.readme(full_name)
     candidate["has_readme"] = bool(readme.strip())
     candidate["readme"] = readme

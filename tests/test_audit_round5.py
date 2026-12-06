@@ -183,6 +183,9 @@ def test_enrich_candidate_force_refetches_metadata():
         def contributors_count(self, full_name):
             return 2
 
+        def languages(self, full_name):
+            return {"Python": 1000}
+
         def readme(self, full_name):
             return "A project. " * 100
 

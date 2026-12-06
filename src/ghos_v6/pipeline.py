@@ -608,6 +608,10 @@ def _public_record_candidate(candidate: dict[str, Any]) -> dict[str, Any]:
         "forks",
         "open_issues",
         "contributors_count",
+        # Owner 06.12: the card shows a stack row, and the weekly report can
+        # now say what the week was made of. Kept in state so a re-render does
+        # not need another API call.
+        "languages",
         "topics",
         "license",
         "created_at",
