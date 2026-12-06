@@ -1281,3 +1281,4 @@
 {"minutes_late": 42.7, "schedule": "17 0,18,19,20,21,22,23 * * *", "ts": "2026-12-05T23:59:42.129937Z", "type": "late_schedule_ignored"}
 {"minutes_late": 353.1, "schedule": "13 18 * * *", "ts": "2026-12-06T00:06:04.522358Z", "type": "late_schedule_ignored"}
 {"minutes_late": 357.4, "schedule": "23 18 * * *", "ts": "2026-12-06T00:20:23.431637Z", "type": "late_schedule_ignored"}
+{"discovered": 390, "enriched": 120, "passed_gate": 76, "queued": 28, "rejections": {"description_not_english": 10, "fork": 1, "narrow:topic:plugin": 1, "narrow:topic:prompt-library": 1, "narrow:topic:tutorial": 1, "no_community": 12, "no_license": 21, "no_push_date": 5, "no_readme": 6, "not_software:topic:images": 1, "not_software:topic:prompt-library": 1, "not_software:topic:tutorial": 1, "readme_not_english": 5, "stale>180d": 1, "stars<100": 15, "velocity_too_high": 1}, "ts": "2026-12-06T00:25:26.052566Z", "type": "collect_completed"}
