@@ -74,3 +74,13 @@ def test_the_block_links_our_own_write_up_when_the_text_names_it():
     body = with_news_links("A story about llm.asm and its 14 KB binary.", records)
     assert "https://dev.to/x/llm-1" in body
     assert "llm.asm — our write-up" in body
+
+
+def test_the_links_block_stops_at_three_write_ups():
+    """A round-up that names eight projects must not become a link farm."""
+    names = ["alpha", "bravo", "charlie", "delta", "echo", "foxtrot"]
+    markdown = "We looked at " + ", ".join(names) + " today."
+    records = [{"name": name, "articles": {"devto": {"url": f"https://dev.to/x/{name}-1"}}}
+               for name in names]
+    linked = related_devto_articles(markdown, records)
+    assert len(linked) == 3, linked
