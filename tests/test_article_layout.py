@@ -100,18 +100,21 @@ def test_ai_brief_separates_the_channel_from_the_tags():
     ) < brief.index("#AINews #OpenSource")
 
 
-def test_mastodon_is_gone_from_the_project():
-    assert not hasattr(platforms, "MastodonClient")
-    assert not hasattr(Config(), "feature_mastodon")
-    assert not hasattr(Config(), "mastodon_access_token")
-    assert "mastodon" not in inspect.getsource(pipeline.process_crossposts).lower()
-    assert not any("mastodon" in key.lower() for key in Gemini.SURFACE_KEYS)
-    for path in (
-        REPO / ".env.example",
-        REPO / ".env.keys.template",
-        *sorted((REPO / ".github" / "workflows").glob("*.yml")),
-    ):
-        assert "mastodon" not in path.read_text(encoding="utf-8").lower(), path.name
+def test_mastodon_cannot_post_unless_it_is_switched_on_deliberately():
+    """Mastodon was removed from the project once and the owner reversed it (06.12).
+
+    The old guard forbade the name entirely. It is now a real surface, so the
+    guard changes shape instead of disappearing: the client must exist, the
+    flag must default to off, and a missing flag must mean "never posts" -
+    a bot that goes live because a secret happened to be set is exactly the
+    failure the original guard was protecting against.
+    """
+    assert hasattr(platforms, "MastodonClient")
+    assert Config().feature_mastodon is False
+    assert Config(mastodon_token="t", feature_mastodon=False).feature_mastodon is False
+    assert "mastodon" in inspect.getsource(pipeline.process_crossposts).lower()
+    # The instance asks for the bot label; the client adds it itself.
+    assert "#hachybots" in inspect.getsource(platforms.MastodonClient).lower()
 
 
 def test_article_update_command_is_wired_end_to_end():

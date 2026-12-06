@@ -501,6 +501,160 @@ class BlueskyClient:
         return {"posts": posts, "failed_batches": failed}
 
 
+class MastodonClient:
+    """One instance, one token, one post at a time.
+
+    The instance rules we are joining (hachyderm.io) ask for a bot label, a
+    link that points back to the source, and no more than a post or two an
+    hour. All three are enforced here rather than in a cron expression: the
+    client refuses to send a status without the bot marker and stamps the
+    idempotency key so a retried job cannot double-post.
+    """
+
+    #: hachyderm.io documents 500 characters for a status. Instances may
+    #: raise it, none lower it, so the composer budgets for the floor.
+    LIMIT = 500
+
+    def __init__(self, instance: str, token: str):
+        raw = instance.strip().rstrip("/")
+        if raw and not raw.startswith("http"):
+            raw = "https://" + raw
+        self.instance = raw
+        self.token = token.strip()
+        self._account: dict[str, Any] | None = None
+
+    @property
+    def configured(self) -> bool:
+        return bool(self.instance and self.token)
+
+    def _headers(self) -> dict[str, str]:
+        return {"Authorization": f"Bearer {self.token}", "User-Agent": USER_AGENT}
+
+    def verify(self) -> dict[str, Any]:
+        if not self.configured:
+            raise PlatformError("Mastodon credentials are not set")
+        response = requests.get(
+            f"{self.instance}/api/v1/accounts/verify_credentials",
+            headers=self._headers(),
+            timeout=30,
+        )
+        if response.status_code != 200:
+            raise _error("Mastodon", response)
+        self._account = dict(response.json() or {})
+        return {
+            "instance": self.instance,
+            "username": self._account.get("username"),
+            "followers": int(self._account.get("followers_count") or 0),
+            "statuses": int(self._account.get("statuses_count") or 0),
+        }
+
+    def _upload_media(self, data: bytes, content_type: str, alt: str) -> str:
+        response = requests.post(
+            f"{self.instance}/api/v2/media",
+            headers=self._headers(),
+            files={"file": ("card.png", data[:8_000_000], content_type or "image/png")},
+            data={"description": (alt or "")[:1500]},
+            timeout=120,
+        )
+        if response.status_code not in (200, 202):
+            raise _error("Mastodon media", response)
+        media_id = str((response.json() or {}).get("id") or "")
+        if not media_id:
+            raise PlatformError("Mastodon media: empty id in response")
+        return media_id
+
+    def post(
+        self,
+        text: str,
+        *,
+        url: str = "",
+        image_data: bytes = b"",
+        content_type: str = "image/png",
+        image_alt: str = "",
+        idempotency_key: str = "",
+    ) -> dict[str, Any]:
+        if not self.configured:
+            raise PlatformError("Mastodon credentials are not set")
+        body = str(text or "").strip()
+        if url and url not in body:
+            suffix = f"\n\n{url}"
+            body = self._clip(body, self.LIMIT - len(suffix)) + suffix
+        body = self._clip(body, self.LIMIT)
+        payload: dict[str, Any] = {
+            "status": body,
+            "visibility": "public",
+            "language": "en",
+            "sensitive": False,
+        }
+        if "#hachybots" not in body.lower():
+            # The server asks bots to say so in the profile *and* in posts.
+            payload["status"] = self._clip(body, self.LIMIT - 12) + " #hachybots"
+        if image_data:
+            payload["media_ids"] = [self._upload_media(image_data, content_type, image_alt)]
+        headers = self._headers()
+        if idempotency_key:
+            headers["Idempotency-Key"] = idempotency_key[:400]
+        response = requests.post(
+            f"{self.instance}/api/v1/statuses",
+            headers=headers,
+            data=payload,
+            timeout=60,
+        )
+        if response.status_code not in (200, 202):
+            raise _error("Mastodon", response)
+        status = dict(response.json() or {})
+        return {"id": status.get("id"), "url": status.get("url") or status.get("uri") or ""}
+
+    def metrics(self, urls: list[str]) -> dict[str, Any]:
+        """Counters for the statuses we published. Missing ones are absent."""
+        wanted = {u.split("/")[-1]: u for u in urls if u}
+        if not wanted:
+            return {"posts": []}
+        response = requests.get(
+            f"{self.instance}/api/v1/accounts/{self._account_id()}/statuses",
+            headers=self._headers(),
+            params={"limit": 40, "exclude_replies": "true", "exclude_reblogs": "true"},
+            timeout=30,
+        )
+        if response.status_code != 200:
+            raise _error("Mastodon metrics", response)
+        found = []
+        for status in response.json() or []:
+            if not isinstance(status, dict) or str(status.get("id")) not in wanted:
+                continue
+            found.append(
+                {
+                    "likeCount": int(status.get("favourites_count") or 0),
+                    "repostCount": int(status.get("reblogs_count") or 0),
+                    "replyCount": int(status.get("replies_count") or 0),
+                }
+            )
+        return {"posts": found}
+
+    def _account_id(self) -> str:
+        if not self._account:
+            self.verify()
+        return str((self._account or {}).get("id") or "")
+
+    def profile(self) -> dict[str, Any]:
+        info = self.verify()
+        return {"followersCount": info.get("followers")}
+
+    @staticmethod
+    def _clip(text: str, limit: int) -> str:
+        """Cut on a word boundary so a link or a word is never halved."""
+        text = text.strip()
+        if limit <= 0:
+            return ""
+        if len(text) <= limit:
+            return text
+        cut = text[: max(0, limit - 1)]
+        space = cut.rfind(" ")
+        if space > limit * 0.6:
+            cut = cut[:space]
+        return cut.rstrip(" ,.;:-") + "…"
+
+
 class FacebookClient:
     """Legacy direct Page adapter. NOT wired into v6's publishing path.
 

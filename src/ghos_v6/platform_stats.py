@@ -149,15 +149,41 @@ def devto_stats(client: Any, *, per_page: int = 100, pages: int = MAX_PAGES,
 
 def bluesky_stats(client: Any, records: list[dict[str, Any]]) -> dict[str, Any]:
     """Read Bluesky counters for the posts we know about. Never raises."""
+    return mirror_stats(client, records, "bluesky", "https://bsky.app/profile/")
+
+
+def mastodon_stats(client: Any, records: list[dict[str, Any]]) -> dict[str, Any]:
+    """Same measurement for Mastodon. Absent until the instance lets us in."""
+    return mirror_stats(client, records, "mastodon", "")
+
+
+def mirror_stats(
+    client: Any,
+    records: list[dict[str, Any]],
+    platform: str,
+    url_prefix: str,
+) -> dict[str, Any]:
+    """Counters for a mirror surface: followers plus per-post engagement.
+
+    Both mirrors expose the same three numbers under different names
+    (likeCount/repostCount vs favourites/reblogs), which is why this is one
+    function with a platform key rather than two copies that drift.
+    """
     if not getattr(client, "configured", False):
         return _unavailable("not_configured")
     urls: list[str] = []
     for record in records:
-        info = (record.get("crossposts") or {}).get("bluesky") or {}
+        info = (record.get("crossposts") or {}).get(platform) or {}
         if info.get("status") != "published":
             continue
         url = str(info.get("url") or "")
-        if url.startswith("https://bsky.app/profile/"):
+        if not url_prefix:
+            # Mastodon permalinks carry the instance host, which we do not
+            # hardcode: any http permalink the client produced is ours.
+            ok = url.startswith("http")
+        else:
+            ok = url.startswith(url_prefix)
+        if ok:
             urls.append(url)
     stats: dict[str, Any] = {"ok": True, "posts": 0, "likes": 0, "reposts": 0,
                              "replies": 0, "followers": 0, "missing": 0}
@@ -203,7 +229,7 @@ def record_sample(store: Any, sample: dict[str, Any], *, now: datetime | None = 
 
 def collect(config: Any, store: Any, *, now: datetime | None = None) -> dict[str, Any]:
     """Measure both external surfaces and store the sample."""
-    from .platforms import BlueskyClient, DevToClient  # local: avoid import cycles
+    from .platforms import BlueskyClient, DevToClient, MastodonClient  # local: avoid import cycles
 
     devto = devto_stats(DevToClient(getattr(config, "dev_api_key", "")))
     bluesky = bluesky_stats(
@@ -211,7 +237,12 @@ def collect(config: Any, store: Any, *, now: datetime | None = None) -> dict[str
                       getattr(config, "bluesky_app_password", "")),
         list((store.data.get("published") or {}).values()),
     )
-    sample = {"devto": devto, "bluesky": bluesky, "at": _now_iso(now)}
+    mastodon = mastodon_stats(
+        MastodonClient(getattr(config, "mastodon_instance", ""),
+                       getattr(config, "mastodon_token", "")),
+        list((store.data.get("published") or {}).values()),
+    )
+    sample = {"devto": devto, "bluesky": bluesky, "mastodon": mastodon, "at": _now_iso(now)}
     record_sample(store, sample, now=now)
     store.event("external_stats_collected", devto_articles=devto.get("articles"),
                 bluesky_posts=bluesky.get("posts"))
@@ -299,4 +330,17 @@ def report_lines(store: Any, *, now: datetime | None = None) -> list[str]:
         )
     else:
         lines.append(f"Bluesky: unavailable ({bluesky.get('reason', 'unknown')})")
+    mastodon = sample.get("mastodon") or {}
+    if mastodon.get("reason") == "not_configured":
+        pass  # the instance has not accepted us yet: silence, not a red line
+    elif mastodon.get("ok"):
+        lines.append(
+            f"Mastodon: <b>{mastodon.get('posts')}</b> posts measured, "
+            f"{_plural(mastodon.get('likes'), 'favourite')}, "
+            f"{_plural(mastodon.get('reposts'), 'boost')}, "
+            f"{_plural(mastodon.get('replies'), 'reply')}, "
+            f"{_plural(mastodon.get('followers'), 'follower')}"
+        )
+    elif mastodon.get("reason") and mastodon.get("reason") != "not_configured":
+        lines.append(f"Mastodon: unavailable ({mastodon.get('reason')})")
     return lines

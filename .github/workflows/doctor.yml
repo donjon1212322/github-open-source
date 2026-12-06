@@ -47,9 +47,12 @@ jobs:
       DEV_API_KEY: ${{ secrets.DEV_API_KEY }}
       BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
       BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE }}
+      MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
       FEATURE_TELEGRAPH: ${{ vars.FEATURE_TELEGRAPH }}
       FEATURE_DEVTO: ${{ vars.FEATURE_DEVTO }}
       FEATURE_BLUESKY: ${{ vars.FEATURE_BLUESKY }}
+      FEATURE_MASTODON: ${{ vars.FEATURE_MASTODON }}
       FEATURE_AI_BRIEF: ${{ vars.FEATURE_AI_BRIEF }}
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6

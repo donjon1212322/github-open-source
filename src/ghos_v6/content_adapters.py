@@ -652,12 +652,57 @@ def build_crosspost_text(
     key = clean_text(platform).lower()
     if key == "bluesky":
         return build_bluesky_text(record, generated)
+    if key in {"mastodon", "hachyderm"}:
+        return build_mastodon_text(record, generated)
     if key == "facebook":
         return build_Facebook_text(record, generated)
     # Any future platform still has to carry the return loop: a crosspost
     # that does not point back to the channel is a donation, not growth.
     lead = clip_text(_lead(record, _generated(record, generated)), 380)
     return f"{lead}\n\n{telegram_cta_line(record)}"
+
+
+#: Mastodon instances keep the 500-character default; hachyderm.io does too.
+#: The composer budgets below it so the bot label always fits at the end.
+MASTODON_LIMIT = 500
+
+
+def build_mastodon_text(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:
+    """One status for Mastodon: what it is, what it needs, where it lives.
+
+    Different network, different habits. A Mastodon reader expects a link and
+    a reason to click it; the reply-culture means a question works here where
+    it would die on Bluesky. Hashtags are CamelCase because screen readers
+    and the instance's own search both split them that way.
+    """
+    generated = _generated(record, generated)
+    url = repo_url(record) or breakdown_url(record)
+    tg_line = telegram_cta_line(record, compact=True)
+    # "#C" is not a tag anyone follows; single letters are dropped.
+    tags = " ".join(tag for tag in hashtags(record, generated, limit=2, camel=True).split()
+                    if len(tag) > 3)
+    tail_parts = [p for p in (url, tg_line) if p]
+    tail = "\n".join(tail_parts)
+    suffix = f"{tail}\n{tags}" if tags else tail
+    room = MASTODON_LIMIT - len(suffix) - 24  # 24: bot label + breathing space
+    lead = surface_field(generated, "mastodon_headline") or _lead(record, generated)
+    lead = clip_text(lead, max(90, min(150, room - 60)))
+    parts = [lead]
+    remaining = room - len(lead) - 2
+    if remaining >= 45:
+        # A concrete requirement is the most useful second line we own.
+        requirement = next(
+            (clean_text(item) for item in requirements_bullets(generated) if clean_text(item)),
+            "",
+        )
+        detail = requirement or next((clean_text(f) for f in _features(generated) if clean_text(f)), "")
+        if detail:
+            detail = clip_text(detail, max(40, min(remaining, 120)))
+            if requirement:
+                detail = f"What it needs: {detail}"
+            parts.append(detail)
+    body = "\n\n".join(part for part in parts if part)
+    return f"{body}\n\n{suffix}" if suffix else body
 
 
 def build_devto_title(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:

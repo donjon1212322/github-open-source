@@ -20,6 +20,7 @@
 | `TELEGRAPH_ACCESS_TOKEN` | Одноразово: `https://api.telegra.ph/createAccount?short_name=GitHubOpenSource&author_name=GitHub%20Open%20Source` | Сохранить сразу: повторный вызов создаст новый аккаунт |
 | `DEV_API_KEY` | dev.to → **Settings → Extensions → DEV API Keys** → Generate API Key | Тот же аккаунт, что публикует статьи |
 | `BLUESKY_APP_PASSWORD` | bsky.app → **Settings → Privacy & Security → App Passwords** → Add App Password | Не основной пароль; handle — в `BLUESKY_HANDLE` |
+| `MASTODON_TOKEN` | hachyderm.io → **Preferences → Development → New application** → scope `write:statuses`, `write:media`, `read:statuses` | Доступ выдаётся только после одобрения заявки на аккаунт; домен — в `MASTODON_INSTANCE` |
 | `GOOGLE_SERVICE_ACCOUNT_JSON` | Google Cloud Console → см. раздел 3 | Один строкой, весь JSON; для записи в Google Sheet |
 
 **Не нужен и не запрашивается:** `FACEBOOK_PAGE_ACCESS_TOKEN`,
@@ -42,11 +43,13 @@
 | `TELEGRAM_SOURCE_CHANNELS` | публичные каналы через запятую | Источники discovery, без `@` |
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | До миграции модели |
 | `BLUESKY_HANDLE` | `name.bsky.social` | Тот же аккаунт, что app password |
+| `MASTODON_INSTANCE` | `hachyderm.io` | Только домен, без `https://` |
 | `FACEBOOK_SHEETS_ID` | ID между `/d/` и `/edit` | Из URL таблицы |
 | `FACEBOOK_SHEETS_RANGE` | `facebook!A1` | Имя вкладки + `!A1`; дефолт уже в коде |
 | `FEATURE_TELEGRAPH` | `true` | Полный разбор на Telegraph |
 | `FEATURE_DEVTO` | `true` | Статья дня |
 | `FEATURE_BLUESKY` | `true` | Кросс-пост лучшего поста дня |
+| `FEATURE_MASTODON` | `false` | Включить, когда аккаунт на инстансе одобрен и токен проверен `doctor` |
 | `FEATURE_AI_BRIEF` | `true` | Ежедневный AI Brief |
 | `FEATURE_SHEETS_HANDOFF` | `true` | Только после шагов 3–4 |
 

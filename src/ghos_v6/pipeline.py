@@ -61,7 +61,7 @@ from .news import (
     synthesize_brief,
 )
 from .telegram_discovery import build_digest_material
-from .platforms import BlueskyClient, DevToClient, PlatformError
+from .platforms import BlueskyClient, DevToClient, MastodonClient, PlatformError
 from .rank import obligation_matches, rank_candidates, select_candidate
 from .sources import (
     GitHubApi,
@@ -1157,6 +1157,7 @@ def publish_slot(config: Config, store: StateStore, slot: str = "manual") -> dic
                 "card_style": visual.card_style,
                 "crossposts": {
                     "bluesky": {"status": "pending" if config.feature_bluesky else "disabled", "due_at": due.isoformat(), "attempts": 0},
+                    "mastodon": {"status": "pending" if config.feature_mastodon else "disabled", "due_at": due.isoformat(), "attempts": 0},
                 },
                 "articles": {},
             }
@@ -1263,10 +1264,13 @@ def process_crossposts(config: Config, store: StateStore) -> dict[str, Any]:
         if platform not in clients:
             if platform == "bluesky":
                 clients[platform] = BlueskyClient(config.bluesky_handle, config.bluesky_app_password)
+            elif platform == "mastodon":
+                clients[platform] = MastodonClient(config.mastodon_instance, config.mastodon_token)
         return clients.get(platform)
 
     enabled = {
         "bluesky": config.feature_bluesky,
+        "mastodon": config.feature_mastodon,
     }
 
     per_day_cap = _crosspost_daily_cap()

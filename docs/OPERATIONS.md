@@ -77,7 +77,9 @@ PYTHONPATH=src python3 -m ghos_v6.cli news --force
 не изменился ли формат спонсорской строки у канала.
 
 **Кросс-посты не уходят.**
-Проверить `FEATURE_BLUESKY`. Для Facebook —
+Проверить `FEATURE_BLUESKY` и — для Mastodon — `FEATURE_MASTODON` вместе с
+`MASTODON_INSTANCE`/`MASTODON_TOKEN`: без обоих флаг остаётся выключенным, и
+это ожидаемое состояние, пока инстанс не одобрит аккаунт. Для Facebook —
 `FEATURE_SHEETS_HANDOFF` и наличие `GOOGLE_SERVICE_ACCOUNT_JSON`; Page-токен
 не нужен и в v6 не читается.
 Потом `crossposts.*.status` в записи поста: `pending` → `sent` или

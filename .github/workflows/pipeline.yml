@@ -124,9 +124,12 @@ jobs:
       DEV_API_KEY: ${{ secrets.DEV_API_KEY }}
       BLUESKY_HANDLE: ${{ vars.BLUESKY_HANDLE }}
       BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      MASTODON_INSTANCE: ${{ vars.MASTODON_INSTANCE }}
+      MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
       FEATURE_TELEGRAPH: ${{ vars.FEATURE_TELEGRAPH }}
       FEATURE_DEVTO: ${{ vars.FEATURE_DEVTO }}
       FEATURE_BLUESKY: ${{ vars.FEATURE_BLUESKY }}
+      FEATURE_MASTODON: ${{ vars.FEATURE_MASTODON }}
       FEATURE_AI_BRIEF: ${{ vars.FEATURE_AI_BRIEF }}
       # Owner 11.11: explicit rollback switch (default true in config.py).
       FEATURE_TELEGRAM_DISCOVERY: ${{ vars.FEATURE_TELEGRAM_DISCOVERY }}

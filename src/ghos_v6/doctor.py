@@ -15,7 +15,7 @@ from .config import Config
 from .Gemini import GeminiClient
 from .http import sanitize
 from .news import fetch_worldofai_entries
-from .platforms import BlueskyClient, DevToClient
+from .platforms import BlueskyClient, DevToClient, MastodonClient
 from .sources import GitHubApi
 from .telegram import TelegramClient
 from .telegraph import TelegraphClient
@@ -87,6 +87,7 @@ def run_doctor(
         "TELEGRAPH_ACCESS_TOKEN": bool(config.telegraph_access_token),
         "DEV_API_KEY": bool(config.dev_api_key),
         "BLUESKY_APP_PASSWORD": bool(config.bluesky_app_password),
+        "MASTODON_TOKEN": bool(config.mastodon_token),
     }
     checks["env_presence"] = presence
 
@@ -265,6 +266,15 @@ def run_doctor(
             checks["bluesky"] = {"ok": True, **result}
         except BaseException as exc:  # noqa: BLE001
             checks["bluesky"] = {"ok": False, "error": _safe_error(exc)}
+
+    if config.mastodon_token and config.mastodon_instance:
+        try:
+            # verify() is a read: it names the account the token belongs to
+            # without posting anything to the timeline.
+            checks["mastodon"] = {"ok": True, **MastodonClient(
+                config.mastodon_instance, config.mastodon_token).verify()}
+        except BaseException as exc:  # noqa: BLE001
+            checks["mastodon"] = {"ok": False, "error": _safe_error(exc)}
 
     # Facebook is published by make.com from a sheet row. v6 deliberately
     # holds no Page id/token, so there is no Graph API call to verify here.
