@@ -465,17 +465,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-05",
-    "units": 24
+    "day": "2026-12-06",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796519629.6549792,
-      4007
+      1796570028.7420619,
+      4087
     ],
     [
-      1796519633.5389125,
-      1359
+      1796570048.5209692,
+      1397
     ]
   ],
   "last_runs": {
@@ -589,9 +589,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-05T15:14:21.710195Z",
-      "repo": "siliconjungle/shapeshift-labs-ink-studio",
-      "telegram_message_id": 3686
+      "finished_at": "2026-12-06T15:14:14.762150Z",
+      "repo": "seearms/keystone",
+      "telegram_message_id": 3690
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -15189,6 +15189,129 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "seearms/keystone": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 14,
+      "created_at": "2026-12-01T19:40:17Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-06T18:00:00+00:00",
+          "status": "pending"
+        }
+      },
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "description_fp": "b80bc7f54bf65b10",
+      "forks": 129,
+      "full_name": "seeARMS/keystone",
+      "generated": {
+        "article_markdown": "## What it is\n\nKeystone is a free, open-source software project that acts as a virtual AI Key and AI Port for UniFi Protect. Instead of purchasing proprietary Ubiquiti hardware for advanced computer vision features, you can run Keystone on your own computer or home server. It adopts directly into UniFi Protect as a native device, enabling features like plain-English search and event descriptions using local models.\n\n## Why it matters\n\nAdvanced NVR features often come with steep hardware costs or cloud subscription requirements. Keystone bridges the gap by leveraging local compute resources and open-source models. It allows both UniFi cameras and third-party ONVIF devices to benefit from modern computer vision capabilities entirely on a local network, keeping video data private and avoiding vendor lock-in.\n\n## Key features\n\n- Type plain-English search queries or upload reference photos directly in Protect's native search bar.\n- Generate detailed event descriptions using local vision models like Ollama.\n- Add smart detections to up to 10 HD third-party ONVIF cameras through a virtual AI Port.\n- Run local face recognition and enhance blurry face crops on supported cameras.\n- Read license plates locally and map them to known vehicles.\n- Transcribe audio events and support native Protect audio alarms.\n\n## Quick start\n\nTo run Keystone using Docker Compose on a Linux host, use the following commands:\n\n```bash\nmkdir keystone && cd keystone\ncurl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/docker-compose.yml\ncurl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/setup-compose.py\npython3 setup-compose.py\ndocker compose up -d\n```\n\n## Who should try it\n\nThis project is built for homelab enthusiasts, self-hosters, and UniFi Protect users who want to expand their camera system's intelligence without purchasing expensive hardware upgrades or relying on cloud services.\n\n## Verdict\n\nKeystone is a well-designed solution for bringing local AI capabilities to UniFi Protect. While setting up vision models requires some configuration, it successfully removes hardware barriers for advanced camera automation and search.",
+        "article_title": "Keystone: Open-Source Virtual AI Key and AI Port for UniFi Protect",
+        "card_hook": "Free AI Key for UniFi Protect",
+        "card_subline": "Run open models on your hardware for local search and camera detections without subscriptions",
+        "category": "DevTools",
+        "discussion_question": "Which third-party cameras are you planning to pair with the virtual AI Port?",
+        "hook": "Open-source virtual AI Key and AI Port for UniFi Protect that adds local plain-English search and camera detections",
+        "key_features": [
+          "Type plain-English search queries or upload reference photos directly in Protect's search bar",
+          "Generate detailed event descriptions using local vision models or APIs",
+          "Add smart detections to up to 10 HD third-party ONVIF cameras via a virtual AI Port",
+          "Run local face recognition and enhance blurry face crops on G4 and G5 cameras",
+          "Read license plates locally and file them under Protect's Known Vehicles",
+          "Transcribe audio and support Protect Smart Audio alarms without cloud dependencies"
+        ],
+        "llm_used": true,
+        "quick_start": "docker compose up -d",
+        "safety": "ok",
+        "safety_reason": "Legitimate self-hosted utility for local camera NVR integration.",
+        "scene": "You are scrolling through hours of UniFi Protect event footage trying to find a specific delivery truck while paying for cloud subscriptions or expensive hardware.",
+        "social_text": "Run a free virtual AI Key and AI Port for UniFi Protect on your own hardware with local search and detections.",
+        "summary": "Keystone acts as a virtual AI Key and AI Port for UniFi Protect, allowing local hardware to handle computer vision tasks. It integrates directly into Protect as a native device without requiring database modifications or patched system files. The system processes video streams using local models to enable search and detection features entirely on your own network.",
+        "surfaces": {
+          "Facebook_body": "Keep your home security footage entirely private while adding advanced smart search and detection features to your existing camera setup. Instead of paying for expensive manufacturer hardware upgrades, this open-source tool lets you run computer vision models locally on your own network. You can type everyday words into your camera system to find specific events, automatically read license plates, and even bring third-party cameras into your main dashboard.\n\nThe system works by acting as a virtual hardware bridge, plugging directly into your existing video recorder software without needing messy database modifications or patched system files. It intercepts video streams, processes them through efficient local AI models, and feeds the results right back into your familiar viewing interface.\n\nThis is built specifically for homelab administrators and privacy-focused camera owners who have the spare hardware required to run local vision models. If you want modern camera intelligence while keeping all of your video data strictly on your own hardware, this free project gives you full control over your security setup.",
+          "Facebook_headline": "Add smart search to your home security cameras",
+          "Facebook_lead": "Use local AI to search your home security camera footage with plain English and connect third-party cameras without buying brand-name hubs.",
+          "bluesky_headline": "Search home cameras with plain English",
+          "bluesky_lead": "Run local AI on UniFi Protect to find events without sending video to the cloud.",
+          "devto_body": "## What it is\n\nKeystone is an open-source Python tool that acts as a virtual AI Key and AI Port for UniFi Protect. It enables local computer vision tasks like natural language search and smart detections entirely on your own network without modifying database files or system patches.\n\n## How it works\n\nKeystone integrates natively into UniFi Protect as a virtual device. It captures video streams from your setup, processes them using local vision models or configured APIs, and feeds the detection events and descriptions directly back into the native camera interface.\n\n## Key features\n\n- Plain-English search and reference photo uploads in the Protect search bar\n- Detailed event descriptions via local vision models\n- Smart detections for up to 10 HD third-party ONVIF cameras\n- Local face recognition and face enhancement for G4 and G5 cameras\n- Local license plate reading integrated with Known Vehicles\n\n## Getting started\n\nClone the repository from GitHub, ensure you have a Python environment ready with the necessary local model runtimes, and configure Keystone to connect with your UniFi Protect instance and local hardware.\n\n## When not to use it\n\nDo not use this if you lack the local hardware resources required to run vision models smoothly, or if you rely exclusively on official manufacturer support for your security stack.",
+          "seo_description": "Add plain-English search and local AI camera detections to UniFi Protect using your own hardware with this open-source Python tool.",
+          "seo_query": "local ai search for unifi protect",
+          "seo_title": "Local AI Search for UniFi Protect - Keystone",
+          "telegraph_angle": "Explain the architectural approach of using a virtual hardware bridge to bring local AI features and third-party cameras to UniFi Protect."
+        },
+        "tension": "Native AI features require buying costly Ubiquiti hardware like the AI Key and AI Port, locking advanced search and third-party camera integration behind proprietary gear.",
+        "turn": "Keystone provides a free, self-hosted virtual AI Key and AI Port that integrates directly into Protect, though event descriptions still require a configured vision model.",
+        "verdict": "An essential tool for homelabbers with UniFi cameras who want advanced AI features locally, provided you have the hardware to run the models.",
+        "who_for": "Homelab administrators and UniFi Protect users who want local AI camera features without buying Ubiquiti hardware.",
+        "why_now": "Local vision models and efficient open-source runtimes have matured enough to run NVR intelligence on commodity hardware."
+      },
+      "homepage": "https://keystone.armstr.ng",
+      "id": 1479797392,
+      "image_url": "https://i.ibb.co/4ZKfQ4jp/seearms-keystone-readme-preview-184c4f34e5b6.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "CSS": 6533,
+        "Dockerfile": 2403,
+        "Python": 2903611,
+        "Shell": 65081,
+        "TypeScript": 252460
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/seeARMS/keystone/main/docs/images/protect-devices.png",
+        "https://raw.githubusercontent.com/seeARMS/keystone/main/docs/images/dashboard-light.png"
+      ],
+      "name": "keystone",
+      "open_issues": 47,
+      "published_at": "2026-12-06T15:14:14.761711Z",
+      "pushed_at": "2026-12-06T05:39:33Z",
+      "readme_fp": "8d8a57ad4d9a2481",
+      "repo_id": 1479797392,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 58.52,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1148,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3690",
+      "telegram_message_id": 3690,
+      "telegraph_url": "https://telegra.ph/Keystone-Open-Source-Virtual-AI-Key-and-AI-Port-for-UniFi-Protect-12-06",
+      "topics": [
+        "ai-key",
+        "computer-vision",
+        "home-assistant",
+        "homelab",
+        "local-ai",
+        "nvr",
+        "ollama",
+        "onvif",
+        "pgvector",
+        "proxmox",
+        "security-camera",
+        "self-hosted",
+        "ubiquiti",
+        "unifi",
+        "unifi-protect",
+        "unraid"
+      ],
+      "updated_at": "2026-12-06T15:07:59Z",
+      "url": "https://github.com/seeARMS/keystone",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "seedds/nxnative": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -19101,100 +19224,6 @@
       ],
       "updated_at": "2026-12-06T00:12:57Z",
       "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
-      "contributors_count": 13,
-      "created_at": "2026-12-01T19:40:17Z",
-      "default_branch": "main",
-      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
-      "disabled": false,
-      "fork": false,
-      "forks": 119,
-      "forks_count": 119,
-      "full_name": "seeARMS/keystone",
-      "has_readme": true,
-      "homepage": "https://keystone.armstr.ng",
-      "id": 1479797392,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/seeARMS/keystone/main/docs/images/protect-devices.png",
-        "https://raw.githubusercontent.com/seeARMS/keystone/main/docs/images/dashboard-light.png"
-      ],
-      "name": "keystone",
-      "non_software_reason": "",
-      "open_issues": 48,
-      "open_issues_count": 48,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-05T22:50:04Z",
-      "readme": "",
-      "readme_excerpt": "# Keystone\n\n**A free, virtual AI Key and AI Port for UniFi Protect.**\n\n**[Website](https://keystone.armstr.ng)** · [Dashboard demo](https://keystone.armstr.ng/demo/) · [Install](#quick-start) · [Turn on features](#after-adopting-in-protect) · [Hardware](#hardware--sizing) · [FAQ](https://keystone.armstr.ng/#faq)\n\n[![Latest Keystone release](https://img.shields.io/github/v/release/seeARMS/keystone)](https://github.com/seeARMS/keystone/releases/latest)\n[![CI status on main](https://github.com/seeARMS/keystone/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/seeARMS/keystone/actions/workflows/ci.yml?query=branch%3Amain)\n[![Apache 2.0 license](https://img.shields.io/badge/License-Apache_2.0-blue)](LICENSE)\n[![Sponsor Keystone](https://img.shields.io/badge/Sponsor-Keystone-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/seeARMS)\n\nUniFi Protect's best AI features — plain-English search, detailed event descriptions, face and license plate recognition, and smart detections on third-party cameras — normally require Ubiquiti's AI Key ($799) and AI Port ($199 for up to three HD cameras). **Keystone** is free software that takes their plac",
-      "readme_len": 80000,
-      "repo_id": 1479797392,
-      "score": 58.52,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.2,
-        "appeal": 0.722,
-        "burst": 0.648,
-        "community": 0.63,
-        "content": 0.87,
-        "corroboration": 0.37,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 28.35,
-        "forks_rate": 0.519,
-        "freshness": 0.741,
-        "growth": 0.63,
-        "growth_measured": 0,
-        "popularity": 0.074,
-        "reliability": 0.537,
-        "stars_per_day": 257.74
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-06",
-          1082,
-          119
-        ]
-      ],
-      "stargazers_count": 1082,
-      "stars": 1082,
-      "topics": [
-        "ai-key",
-        "computer-vision",
-        "home-assistant",
-        "homelab",
-        "local-ai",
-        "nvr",
-        "ollama",
-        "onvif",
-        "pgvector",
-        "proxmox",
-        "security-camera",
-        "self-hosted",
-        "ubiquiti",
-        "unifi",
-        "unifi-protect",
-        "unraid"
-      ],
-      "updated_at": "2026-12-06T00:19:30Z",
-      "url": "https://github.com/seeARMS/keystone"
     },
     {
       "archived": false,
@@ -41693,8 +41722,8 @@
     "seearms/keystone": {
       "first_seen_at": "2026-12-06T00:25:26.014040Z",
       "full_name": "seeARMS/keystone",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-06T00:25:26.014042Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-06T15:14:14.762120Z",
       "repo_id": 1479797392,
       "sources": [
         "github_search"
@@ -41702,8 +41731,8 @@
       "star_history": [
         [
           "2026-12-06",
-          1082,
-          119
+          1148,
+          129
         ]
       ]
     },
