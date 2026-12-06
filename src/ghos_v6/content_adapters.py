@@ -820,6 +820,56 @@ def ensure_h3_subheadings(text: Any) -> str:
     return "\n".join(lines) if candidates else raw
 
 
+#: Section head the requirements block is inserted under, and the heads it is
+#: allowed to sit in front of - reading order, not decoration: a reader decides
+#: whether they *can* run the thing before they read how to install it.
+_REQUIREMENTS_HEAD = "## What you need"
+_REQUIREMENTS_BEFORE = ("## Getting started", "## How to run", "## When not to use it",
+                        "## Discuss")
+
+
+def requirements_bullets(generated: dict[str, Any] | None) -> list[str]:
+    """Facts about what running the project takes, or nothing at all.
+
+    Owner 06.12: the sections describe the repository, but people search
+    "how much VRAM does it need" and "does it run on Windows". The lines come
+    from the per-surface call, which is instructed to return an empty list
+    when the material does not state a requirement - an invented number is
+    worse than a missing section.
+    """
+    surfaces = (generated or {}).get("surfaces") or {}
+    raw = surfaces.get("devto_requirements") if isinstance(surfaces, dict) else None
+    if not isinstance(raw, list):
+        return []
+    bullets: list[str] = []
+    for item in raw:
+        text = clean_text(item)
+        if not text or len(text) > 160 or text in bullets:
+            continue
+        bullets.append(text)
+        if len(bullets) == 4:
+            break
+    return bullets
+
+
+def insert_requirements(markdown: str, bullets: list[str]) -> str:
+    """Put "What you need" before the install steps.
+
+    Idempotent: an article that already has the section is returned untouched,
+    so re-publishing an edited piece cannot stack two of them.
+    """
+    text = str(markdown or "")
+    if not bullets or _REQUIREMENTS_HEAD in text:
+        return text
+    block = "\n".join([_REQUIREMENTS_HEAD, ""] + [f"- {line}" for line in bullets]) + "\n\n"
+    lowered = text.lower()
+    for head in _REQUIREMENTS_BEFORE:
+        index = lowered.find(head.lower())
+        if index > 0:
+            return text[:index] + block + text[index:]
+    return text.rstrip() + "\n\n" + block
+
+
 def build_devto_body(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:
     generated = _generated(record, generated)
     # dev.to publishes its own technical article. Telegraph keeps the shared
@@ -831,6 +881,7 @@ def build_devto_body(record: dict[str, Any], generated: dict[str, Any] | None = 
     markdown = normalize_article_markdown(
         _strip_leading_h1(str(devto_body or generated.get("article_markdown") or ""))
     )
+    markdown = insert_requirements(markdown, requirements_bullets(generated))
     summary = _sentences(_summary(record, generated), 330)
     who = clip_text(generated.get("who_for"), 220)
     proof_bits = [

@@ -94,6 +94,9 @@ SURFACES_SCHEMA: dict[str, Any] = {
                 "seo_title": {"type": "STRING"},
                 "seo_description": {"type": "STRING"},
                 "seo_query": {"type": "STRING"},
+                # Owner 06.12: the section a searcher actually wants - "what do
+                # I need to run this". Facts only, from the material below.
+                "devto_requirements": {"type": "ARRAY", "items": {"type": "STRING"}},
             },
             "required": [
                 "bluesky_headline",
@@ -106,6 +109,7 @@ SURFACES_SCHEMA: dict[str, Any] = {
                 "seo_title",
                 "seo_description",
                 "seo_query",
+                "devto_requirements",
             ],
         }
     },
@@ -593,6 +597,13 @@ Per field:
   install command if documented, the limits that matter. This article must
   NOT be a restatement of the Telegraph breakdown — different angle: here
   it is practical and hands-on, there it is an editorial explainer.
+- devto_requirements: 0 to 4 lines, each <= 90 characters, answering "what
+  do I need to run this": operating systems, RAM or VRAM, a required runtime
+  or toolchain, an account or paid key, disk space. ONLY facts stated in the
+  material below - if the material does not say, return an empty list. These
+  lines are printed under "What you need" and a made-up number is worse than
+  no section at all. No marketing: "8 GB of VRAM" not "your GPU will thank
+  you".
 - telegraph_angle: one sentence telling the Telegraph editor which angle
   this page takes, so the two pages do not cover the same ground. Example:
   "Explain the problem it solves and who it is for, with the trade-offs".
@@ -624,13 +635,24 @@ facts below do not state.
             "seo_description": 220,
             "seo_query": 100,
         }
-        cleaned: dict[str, str] = {}
+        cleaned: dict[str, Any] = {}
         for key in SURFACE_KEYS:
             raw = str(surfaces.get(key) or "")
             cleaner = _clean_markdown if key in MARKDOWN_SURFACE_KEYS else _clean_text
             value = cleaner(raw, limits.get(key, 400))
             if value:
                 cleaned[key] = value
+        # Arrays are cleaned item by item; the empty case drops the whole key,
+        # so the article simply has no "What you need" section.
+        requirements = surfaces.get("devto_requirements")
+        if isinstance(requirements, list):
+            kept = [
+                _clean_text(str(item), 120)
+                for item in requirements
+                if _clean_text(str(item), 120)
+            ]
+            if kept:
+                cleaned["devto_requirements"] = kept[:4]
         return cleaned
 
 
