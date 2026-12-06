@@ -661,22 +661,38 @@ def build_crosspost_text(
 
 
 def build_devto_title(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:
+    """The H1 dev.to puts in front of a searcher.
+
+    Two rules, both measured. The title has to contain the phrase people search
+    for ("open source" and friends) and it has to contain the project name: the
+    strongest long tail a page like ours owns is the repository's own name, and
+    the surface copy Gemini writes for the search snippet often leaves it out
+    ("Run AI models locally - C++ inference engine...", 06.12).
+    """
+    return _finalize_title(_raw_devto_title(record, generated), record)
+
+
+def _finalize_title(title: str, record: dict[str, Any]) -> str:
+    return _with_seo_phrase(_with_project_name(clean_text(title), record), record)
+
+
+def _raw_devto_title(record: dict[str, Any], generated: dict[str, Any] | None = None) -> str:
     generated = _generated(record, generated)
     name = record_name(record)
     hook = _hook(record, generated).rstrip(".")
     seo_title = surface_field(generated, "seo_title")
     if 35 <= len(seo_title) <= 70:
-        return _with_seo_phrase(seo_title, record)
+        return seo_title
     generated_title = clean_text(generated.get("article_title") or "")
     generic = "what it does and why" in generated_title.lower()
     if generated_title and not generic and len(generated_title) <= 125:
-        return _with_seo_phrase(generated_title, record)
+        return generated_title
     if hook and not hook.lower().startswith(name.lower()):
         candidate = f"{name}: {hook[0].upper() + hook[1:] if len(hook) > 1 else hook.upper()}"
         if len(candidate) <= 125:
-            return _with_seo_phrase(candidate, record)
+            return candidate
     if generated_title and not generic:
-        return clip_text(_with_seo_phrase(generated_title, record), 125)
+        return clip_text(generated_title, 125)
     return clip_text(f"{name}: a practical open-source breakdown", 125)
 
 
@@ -685,6 +701,22 @@ def build_devto_title(record: dict[str, Any], generated: dict[str, Any] | None =
 #: compounds, and most of our titles carried none of them (owner 06.12).
 _SEO_PHRASES = ("open source", "open-source", "self-hosted", "self hosted",
                 "alternative", "vs ")
+
+
+def _with_project_name(title: str, record: dict[str, Any]) -> str:
+    """Put the repository name in front when the title left it out.
+
+    Owner 06.12: half the articles had a query-shaped title with no project
+    name in it, so a search for the repository found everyone else's page.
+    Done only when the result still fits a title: a cut-off H1 helps nobody.
+    """
+    name = clean_text(record_name(record))
+    if not name or not title or name.lower() in title.lower():
+        return title
+    prefix = f"{name}: "
+    rest = title if not title[:1].islower() else title[:1].upper() + title[1:]
+    candidate = prefix + rest
+    return candidate if len(candidate) <= 80 else title
 
 
 def _with_seo_phrase(title: str, record: dict[str, Any]) -> str:

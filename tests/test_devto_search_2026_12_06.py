@@ -155,3 +155,32 @@ def test_the_report_line_shows_the_best_title():
     assert "SoduWork" in text and "120 views" in text
     # A title is data, not markup: it must not be able to break the report HTML.
     assert "<b>agents</b>" not in text
+
+
+def test_the_project_name_leads_when_the_surface_title_left_it_out():
+    """Read off the live profile 06.12: "Run AI models locally - C++ inference
+    engine for consumer hardware" carried no project name at all, so a search
+    for the repository itself found everyone else's page."""
+    title = build_devto_title(
+        record(name="Strata", full_name="Niko1221/Strata"),
+        {"surfaces": {"seo_title": "Run AI models locally in C++ on consumer hardware"}},
+    )
+    assert title.startswith("Strata: "), title
+
+
+def test_the_name_is_not_put_twice():
+    title = build_devto_title(
+        record(name="Strata", full_name="Niko1221/Strata"),
+        {"surfaces": {"seo_title": "Strata: run local LLMs on consumer hardware"}},
+    )
+    assert title.lower().count("strata") == 1, title
+
+
+def test_a_title_that_would_overflow_keeps_its_measured_shape():
+    """Prefixing a long surface title would cut the phrase off instead."""
+    long_title = "Kubernetes observability for small teams without a platform crew"
+    title = build_devto_title(
+        record(name="Observability", full_name="x/observability"),
+        {"surfaces": {"seo_title": long_title}},
+    )
+    assert len(title) <= 80, title
