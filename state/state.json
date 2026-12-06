@@ -480,11 +480,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-05T13:39:24.534625Z",
+      "finished_at": "2026-12-06T13:34:12.009230Z",
       "published": true,
       "reason": "published",
-      "repo": "luka0x12/lyra",
-      "url": "https://dev.to/githubopensource/train-llms-on-consumer-gpus-lyra-project-371f"
+      "repo": "niko1221/strata",
+      "url": "https://dev.to/githubopensource/run-ai-models-locally-c-inference-engine-for-consumer-hardware-open-source-4nm7"
     },
     "collect": {
       "discovered": 390,
@@ -12260,7 +12260,13 @@
       "visual_kind": "readme"
     },
     "niko1221/strata": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5198010,
+          "published_at": "2026-12-06T13:34:12.009088Z",
+          "url": "https://dev.to/githubopensource/run-ai-models-locally-c-inference-engine-for-consumer-hardware-open-source-4nm7"
+        }
+      },
       "card_style": "",
       "category": "AI",
       "contributors_count": 437,
@@ -12274,6 +12280,7 @@
       },
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_fp": "06c0ade1d32d7ecc",
+      "devto_cover_url": "https://i.ibb.co/1fq7vKF6/niko1221-strata-devto-cover-0a4bb211a855.png",
       "forks": 6025,
       "full_name": "Niko1221/Strata",
       "generated": {
