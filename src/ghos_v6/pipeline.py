@@ -3002,7 +3002,8 @@ def channel_description_command(config: Config, store: StateStore, text: str = "
     }
 
 
-def brief_preview_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
+def brief_preview_fix_command(config: Config, store: StateStore, *,
+                              force: bool = False) -> dict[str, Any]:
     """Owner 04.12: "посмотри в брифе не вышло фото".
 
     The 03.12 AI Brief went out as plain text: ImgBB answered with a non-JSON
@@ -3022,9 +3023,15 @@ def brief_preview_fix_command(config: Config, store: StateStore) -> dict[str, An
         return {"ok": True, "fixed": 0, "reason": "no_live_briefs"}
     live.sort(key=lambda item: str(item.get("published_at") or ""))
     broken = [t for t in live if not str(t.get("image_url") or "").startswith("https://")]
-    if not broken:
+    if force:
+        # Owner 07.12: the card's design changed, and a post with a working
+        # picture is exactly the one that needs the new one. `force` re-renders
+        # the newest brief in place; the message id, text and comments stay.
+        record = live[-1]
+    elif broken:
+        record = broken[-1]
+    else:
         return {"ok": True, "fixed": 0, "reason": "every_brief_has_an_image"}
-    record = broken[-1]
     brief = record.get("brief") if isinstance(record.get("brief"), dict) else {}
     if not brief:
         return {"ok": False, "reason": "no_brief_payload",

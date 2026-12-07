@@ -50,6 +50,10 @@ on:
         description: Comma-separated dev.to ids for article-unseries / devto-remove
         type: string
         default: ""
+      force_card:
+        description: Re-render the AI Brief card even when the post already has one
+        type: boolean
+        default: false
       preview_fix_repo:
         description: owner/name of a published project for preview-fix (blank image replacement)
         type: string
@@ -167,6 +171,7 @@ jobs:
           COMMAND: ${{ inputs.command }}
           SLOT: ${{ inputs.slot }}
           FORCE_NEWS: ${{ inputs.force_news }}
+          FORCE_CARD: ${{ inputs.force_card }}
           REFRESH_NEWS: ${{ inputs.refresh_news }}
           ARTICLE_IDS: ${{ inputs.article_ids }}
           PREVIEW_FIX_REPO: ${{ inputs.preview_fix_repo }}
@@ -210,6 +215,10 @@ jobs:
                 echo "::error::invalid repo: $PREVIEW_FIX_REPO"; exit 1
               fi
               ghos-v6 preview-fix --repo "$PREVIEW_FIX_REPO"
+            elif [[ "$COMMAND" == "brief-preview-fix" ]]; then
+              card_flags=()
+              if [[ "$FORCE_CARD" == "true" ]]; then card_flags+=(--force); fi
+              ghos-v6 brief-preview-fix "${card_flags[@]}"
             else
               ghos-v6 "$COMMAND"
             fi

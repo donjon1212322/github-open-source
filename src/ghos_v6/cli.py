@@ -108,9 +108,13 @@ def _parser() -> argparse.ArgumentParser:
         "channel-description",
         help="Apply the reviewed channel bio (search keywords, <=255 chars)",
     )
-    sub.add_parser(
+    card_fix = sub.add_parser(
         "brief-preview-fix",
         help="Give a published AI Brief its picture back, edited in place",
+    )
+    card_fix.add_argument(
+        "--force", action="store_true",
+        help="Re-render even when the post already has a picture (new card design)",
     )
     sub.add_parser("poll-preview", help="Dry run: show this week's adaptive poll without publishing")
     sub.add_parser("poll-replace", help="Replace today's published poll with the adaptive one, in place")
@@ -484,7 +488,7 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "channel-description":
             result = channel_description_command(config, store)
         elif args.command == "brief-preview-fix":
-            result = brief_preview_fix_command(config, store)
+            result = brief_preview_fix_command(config, store, force=args.force)
         elif args.command == "poll-preview":
             result = poll_preview_command(config, store)
         elif args.command == "poll-replace":
