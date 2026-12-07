@@ -125,3 +125,45 @@ def test_the_prompt_bans_the_headline_habits_the_owner_called_weak():
         prompt = source
     for needed in ("press-release verbs", "parameter counts", "while"):
         assert needed in prompt.lower(), needed
+
+
+def test_one_model_brief_fills_the_inside_line_with_its_stories():
+    """Owner 07.12: the real card was left with a void under the benefit line."""
+    brief = {
+        "models": ["Qwen4-35B-A3B"],
+        "stories": [
+            {"title": "Google DeepMind's Humanity's First Exam"},
+            {"title": "OpenAI four-spheres paper"},
+            {"title": "MiniMax M4 release"},
+        ],
+    }
+    line = news.brief_card_inside(brief)
+    assert line.startswith("Qwen4-35B-A3B")
+    assert "Google DeepMind's Humanity's First Exam" in line
+    assert len(line.split(" · ")) == 4  # the lead model plus three stories
+
+
+def test_inside_line_puts_model_names_before_story_titles():
+    brief = {"models": ["Qwen4-35B-A3B", "MiniMax M4"],
+             "stories": [{"title": "Story one"}, {"title": "Story two"}]}
+    items = news.brief_card_inside(brief).split(" · ")
+    assert items[:2] == ["Qwen4-35B-A3B", "MiniMax M4"]
+    assert "Story one" in items
+
+
+def test_a_comparison_bullet_does_not_become_a_run_on_fact():
+    """"from 96 to 98 percent ... down to 85.8" printed as one fact on the card."""
+    brief = {"stories": [{"bullets": [
+        "Benchmark scores went from 96 to 98 percent accuracy down to 85.8 on drift",
+    ]}]}
+    facts = news.brief_number_facts(brief)
+    assert facts == ["98 percent accuracy"], facts
+
+
+def test_units_a_reader_recognises_are_not_dropped():
+    for bullet, expected in (
+        ("Cuts memory to 35 MB on a phone", "memory to 35 MB on a phone"),
+        ("Delivers 6x faster decode on CPU", "6x faster decode on CPU"),
+        ("Trained on 1.6T tokens in 42 hours", "1.6T tokens"),
+    ):
+        assert news.brief_number_facts({"stories": [{"bullets": [bullet]}]}) == [expected]

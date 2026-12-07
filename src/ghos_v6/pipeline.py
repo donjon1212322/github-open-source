@@ -49,6 +49,7 @@ from .upload import shrink_for_web_preview
 from .news import (
     NewsSourceError,
     _clip_preserving,
+    brief_card_inside,
     brief_model_names,
     brief_stories,
     brief_number_facts,
@@ -1979,7 +1980,8 @@ def news_command(
                 "stories": len(stories),
                 # Owner 08.11: the supporting lines must carry concrete
                 # facts, not a description of our own process.
-                "subhead": " · ".join(names[:3]),
+                # Owner 07.12: a brief around one model left this line empty.
+                "subhead": brief_card_inside(brief),
                 # Numbers, not the same model names twice (owner 08.11).
                 "facts_line": "  ·  ".join(brief_number_facts(brief)[:3]),
                 "date_label": datetime.now(timezone.utc).strftime("%d %b %Y").upper(),
@@ -3048,7 +3050,7 @@ def brief_preview_fix_command(config: Config, store: StateStore, *,
                 " · ".join(names[:2]),
                 Path(tmp) / "ai-brief.png",
                 stories=len(stories),
-                subhead=" · ".join(names[:3]),
+                subhead=brief_card_inside(brief),
                 facts_line="  ·  ".join(brief_number_facts(brief)[:3]),
                 date_label=date_label,
             )
@@ -3502,7 +3504,7 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
                 " · ".join(names[:2]),
                 Path(tmp) / "ai-brief.png",
                 stories=len(stories),
-                subhead=" · ".join(names[:3]),
+                subhead=brief_card_inside(brief),
                 facts_line="  ·  ".join(brief_number_facts(brief)[:3]),
                 date_label=str(topic.get("published_at") or "")[:10],
             )

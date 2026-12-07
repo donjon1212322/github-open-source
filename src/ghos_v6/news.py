@@ -864,7 +864,35 @@ _FACT_LEAD_VERBS = frozenset({
     "scored", "delivers", "delivered", "cuts", "cut", "gets", "got", "sees",
     "saw", "posts", "posted", "records", "recorded", "boasts", "drops",
     "dropped", "adds", "added", "runs", "ran", "brings", "brought",
+    "trained", "built", "shipped", "released", "launched", "improved",
+    "reduced", "boosted", "accelerated", "processed", "generated", "saves",
+    "saved", "keeps", "kept", "uses", "used", "offers", "offered",
 })
+
+
+#: Words that carry no fact by themselves. They are trimmed only at the EDGES
+#: of the phrase: "98 percent on SWE-bench" keeps its "on", while a bullet that
+#: compares numbers ("from 96 to 98 percent") must not leave "from ... to".
+_FACT_EDGE_FILLER = frozenset({
+    "from", "to", "and", "than", "by", "up", "down", "into", "over", "at", "in",
+    "of", "with", "on", "the", "a", "an", "is", "was", "were", "are", "be",
+    "that", "which", "also", "now", "still", "just",
+})
+
+
+def _trim_fact_edges(text: str) -> str:
+    """Drop filler words and filler verbs from both ends of a fact."""
+    parts = str(text or "").split()
+
+    def filler(word: str) -> bool:
+        clean = word.lower().strip(",.:;")
+        return clean in _FACT_EDGE_FILLER or clean in _FACT_LEAD_VERBS
+
+    while parts and filler(parts[0]):
+        parts.pop(0)
+    while parts and filler(parts[-1]):
+        parts.pop()
+    return " ".join(parts)
 
 
 def _fact_with_context(text: str, start: int, end: int, limit: int = 56) -> str:
@@ -876,16 +904,25 @@ def _fact_with_context(text: str, start: int, end: int, limit: int = 56) -> str:
     are enough to carry the metric, and leading filler verbs are dropped so
     the strip stays a fact instead of a sentence.
     """
-    head = str(text[:start]).split()[-3:]
-    tail = str(text[end:]).split()[:4]
+    # A second number in the window means the bullet compares two metrics
+    # ("from 96 to 98 percent ... down to 85.8"): the card printed all three
+    # as one run-on fact. Words carrying digits are cut, so the phrase keeps
+    # exactly one number - the one it is about.
+    head: list[str] = []
+    for word in reversed(str(text[:start]).split()):
+        if any(char.isdigit() for char in word) or len(head) == 3:
+            break
+        head.insert(0, word)
+    tail: list[str] = []
+    for word in str(text[end:]).split():
+        if any(char.isdigit() for char in word) or len(tail) == 4:
+            break
+        tail.append(word)
     words = " ".join([*head, " ".join(str(text[start:end]).split()), *tail])
     words = " ".join(words.split())
     while len(words) > limit and " " in words:
         words = words.rsplit(" ", 1)[0]
-    lowered = [part.lower().strip(",.:;") for part in words.split()]
-    while lowered and lowered[0] in _FACT_LEAD_VERBS:
-        words = words.split(" ", 1)[1] if " " in words else ""
-        lowered = [part.lower().strip(",.:;") for part in words.split()]
+    words = _trim_fact_edges(words)
     return words.rstrip(" ,.;:")
 
 
@@ -897,9 +934,11 @@ def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
     """
     import re as _re  # local: news.py already imports re at module level
     facts: list[str] = []
+    # Units a reader of a card actually recognises. Without MB/GB the strip
+    # silently dropped "35 MB" - a headline number of the whole story.
     pattern = _re.compile(
-        r"\b\d[\d.,]*\s*(?:seconds|percent|%|B|bits|parameters|"
-        r"vulnerabilities|per second|minutes|hours)\b", _re.I
+        r"\b\d[\d.,]*\s*(?:per second|vulnerabilities|parameters|seconds|minutes|"
+        r"hours|tokens|MB|GB|KB|TB|B|T|x|ms|bits|percent|%)\b", _re.I
     )
     for story in brief_stories(brief):
         for line in story.get("bullets") or []:
@@ -1195,6 +1234,28 @@ def brief_stories(brief: dict[str, Any]) -> list[dict[str, Any]]:
             }
         ]
     return []
+
+
+def brief_card_inside(brief: dict[str, Any], limit: int = 3) -> str:
+    """What the card says is "also inside": other models, then story titles.
+
+    Owner 07.12: a brief built around ONE model left the "Also inside" line
+    empty, and the card fell back to a large void under the benefit line.
+    The other stories are the reason to open the brief, so their titles fill
+    the line when there is no second model name.
+    """
+    items: list[str] = []
+    for name in brief.get("models") or []:
+        text = " ".join(str(name).split())
+        if text and text not in items:
+            items.append(text)
+    for story in brief_stories(brief):
+        title = " ".join(str(story.get("title") or "").split())
+        if title and title not in items:
+            items.append(title)
+        if len(items) >= limit + 1:
+            break
+    return " · ".join(items[: limit + 1])
 
 
 def card_hook_text(brief: dict[str, Any]) -> str:
