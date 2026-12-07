@@ -581,6 +581,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-07T20:23:47.444610+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 7,
+        "likes": 59,
+        "missing": 0,
+        "ok": true,
+        "posts": 40,
+        "replies": 3,
+        "reposts": 1
+      },
+      "date": "2026-12-07",
+      "devto": {
+        "articles": 59,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 6,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 797
+          },
+          {
+            "reactions": 0,
+            "title": "Four Model Releases and New Context Controls Hit the Wire This Week",
+            "views": 80
+          },
+          {
+            "reactions": 0,
+            "title": "Optimizing Token Costs and Mid-Tier Reasoning With Gemini 4 Neon",
+            "views": 80
+          }
+        ],
+        "views": 1935,
+        "views_available": true,
+        "views_per_article": 32.8,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -651,7 +702,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-06T20:23:46.587394Z",
+      "finished_at": "2026-12-07T20:23:47.444610Z",
       "reason": "measured",
       "updated": 12
     },
@@ -3623,15 +3674,10 @@
       "topic_key": "ai-model-releases-and-agents",
       "video_id": "tg-20261203-10646e046e",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 101,
-      "views_age_hours": 76.5,
-      "views_at_24h": 64,
+      "views": 106,
+      "views_age_hours": 94.5,
+      "views_at_24h": 63,
       "views_history": [
-        {
-          "at": "2026-12-04T09:44:40.045511Z",
-          "reactions": 0,
-          "views": 44
-        },
         {
           "at": "2026-12-04T20:23:54.667427Z",
           "reactions": 0,
@@ -3666,6 +3712,11 @@
           "at": "2026-12-07T02:24:01.040751Z",
           "reactions": 0,
           "views": 101
+        },
+        {
+          "at": "2026-12-07T20:23:53.467710Z",
+          "reactions": 0,
+          "views": 106
         }
       ],
       "views_measured_24h": 75,
@@ -3740,9 +3791,9 @@
       "topic_key": "model-releases-and-hardware-acceleration",
       "video_id": "tg-20261204-a965fa1997",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 89,
-      "views_age_hours": 52.6,
-      "views_at_24h": 63,
+      "views": 94,
+      "views_age_hours": 70.6,
+      "views_at_24h": 61,
       "views_history": [
         {
           "at": "2026-12-05T02:23:55.204061Z",
@@ -3773,6 +3824,11 @@
           "at": "2026-12-07T02:24:00.512901Z",
           "reactions": 0,
           "views": 89
+        },
+        {
+          "at": "2026-12-07T20:23:53.092714Z",
+          "reactions": 0,
+          "views": 94
         }
       ],
       "views_measured_24h": 75,
@@ -3870,9 +3926,9 @@
       "topic_key": "edge-llms-and-bare-metal",
       "video_id": "tg-20261205-b2bd92d076",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 78,
-      "views_age_hours": 28.6,
-      "views_at_24h": 73,
+      "views": 86,
+      "views_age_hours": 46.6,
+      "views_at_24h": 63,
       "views_history": [
         {
           "at": "2026-12-06T02:23:56.892500Z",
@@ -3888,6 +3944,11 @@
           "at": "2026-12-07T02:23:59.969801Z",
           "reactions": 0,
           "views": 78
+        },
+        {
+          "at": "2026-12-07T20:23:52.710219Z",
+          "reactions": 0,
+          "views": 86
         }
       ],
       "views_measured_24h": 78,
@@ -3944,7 +4005,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Six different model drops crossed our feeds this week, but the one I can't stop thinking about is a 35 MB plugin that forces a model to loop through its own layers.</b>\n\n🧬 <b>In this brief:</b> Qwen4-35B-A3B\n\n<b>1/ Google DeepMind's Humanity's First Exam</b>\nGoogle DeepMind shown a 544-task benchmark testing model reliability on simple operations across multiple repeated runs.\nTop models drop from 96 to 98 percent accuracy down to 85.8 percent when required to pass every repeated attempt without error.\nHigh benchmark scores do not translate to reliable daily execution in production.\n<i>the arXiv paper is published</i>\n\n<b>2/ OpenAI Exotic Four-Spheres Paper</b>\nOpenAI published a research paper titled Exotic four-spheres detected by Khovanov homology addressing aspects of the Poincaré conjecture.\nThe work explores smooth structures in four dimensions.\nIt demonstrates frontier AI labs pushing into advanced theoretical mathematics research.\n<i>the preprint is available on AlphaXiv</i>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n◻️ <i>Grok 4.8 teaser hints at December 9 release date</i>\n◻️ <i>Sonnet 5.5 SVG controller test performance claims</i>\n◻️ <i>Impact Relay multi-model API pricing and access availability</i>\n\n<i>How do you currently measure whether your LLM pipeline is reliable enough for boring, repetitive production tasks?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-06T21:49:31.536591Z",
-      "reactions": 0,
+      "reactions": 1,
       "statuses": [
         "research_report",
         "research_report"
@@ -3954,14 +4015,19 @@
       "topic_key": "ai-reasoning-and-reliability",
       "video_id": "tg-20261206-07e0e019ae",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 14,
-      "views_age_hours": 4.6,
-      "views_at_24h": 35,
+      "views": 64,
+      "views_age_hours": 22.6,
+      "views_at_24h": 67,
       "views_history": [
         {
           "at": "2026-12-07T02:23:59.483021Z",
           "reactions": 0,
           "views": 14
+        },
+        {
+          "at": "2026-12-07T20:23:52.356590Z",
+          "reactions": 1,
+          "views": 64
         }
       ]
     }
@@ -4712,6 +4778,7 @@
       "open_issues": 24,
       "published_at": "2026-12-07T15:18:15.868439Z",
       "pushed_at": "2026-12-01T10:10:38Z",
+      "reactions": 0,
       "readme_fp": "524621c87fc78d25",
       "repo_id": 1471167766,
       "revisit_of": "",
@@ -4731,6 +4798,17 @@
       "topics": [],
       "updated_at": "2026-12-07T15:03:46Z",
       "url": "https://github.com/baidu/Unlimited-SVG",
+      "value_score": 46.16,
+      "views": 43,
+      "views_age_hours": 5.1,
+      "views_at_24h": 102,
+      "views_history": [
+        {
+          "at": "2026-12-07T20:23:47.842869Z",
+          "reactions": 0,
+          "views": 43
+        }
+      ],
       "visual_host": "github-raw",
       "visual_kind": "readme"
     },
@@ -5171,16 +5249,11 @@
       ],
       "updated_at": "2026-12-04T00:54:35Z",
       "url": "https://github.com/clipy-recorder/clipy",
-      "value_score": 34.51,
-      "views": 112,
-      "views_age_hours": 73.0,
+      "value_score": 34.0,
+      "views": 119,
+      "views_age_hours": 91.0,
       "views_at_24h": 72,
       "views_history": [
-        {
-          "at": "2026-12-04T09:44:33.774424Z",
-          "reactions": 1,
-          "views": 47
-        },
         {
           "at": "2026-12-04T20:23:50.708557Z",
           "reactions": 1,
@@ -5215,6 +5288,11 @@
           "at": "2026-12-07T02:23:57.408312Z",
           "reactions": 1,
           "views": 112
+        },
+        {
+          "at": "2026-12-07T20:23:51.220425Z",
+          "reactions": 1,
+          "views": 119
         }
       ],
       "views_measured_24h": 85,
@@ -6533,10 +6611,10 @@
       ],
       "updated_at": "2026-12-05T18:04:31Z",
       "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
-      "value_score": 32.27,
-      "views": 81,
-      "views_age_hours": 32.2,
-      "views_at_24h": 72,
+      "value_score": 29.31,
+      "views": 91,
+      "views_age_hours": 50.2,
+      "views_at_24h": 65,
       "views_history": [
         {
           "at": "2026-12-05T20:23:47.021014Z",
@@ -6557,6 +6635,11 @@
           "at": "2026-12-07T02:23:54.850959Z",
           "reactions": 0,
           "views": 81
+        },
+        {
+          "at": "2026-12-07T20:23:49.346012Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "views_measured_24h": 77,
@@ -7166,9 +7249,9 @@
       ],
       "updated_at": "2026-12-04T15:09:12Z",
       "url": "https://github.com/havenicec/google-qr-sms-helper",
-      "value_score": 30.46,
-      "views": 92,
-      "views_age_hours": 59.1,
+      "value_score": 30.12,
+      "views": 99,
+      "views_age_hours": 77.1,
       "views_at_24h": 63,
       "views_history": [
         {
@@ -7205,6 +7288,11 @@
           "at": "2026-12-07T02:23:56.934428Z",
           "reactions": 1,
           "views": 92
+        },
+        {
+          "at": "2026-12-07T20:23:50.848723Z",
+          "reactions": 1,
+          "views": 99
         }
       ],
       "views_measured_24h": 78,
@@ -11000,10 +11088,10 @@
       "topics": [],
       "updated_at": "2026-12-04T18:13:27Z",
       "url": "https://github.com/lobomfz/VIctory-xmem",
-      "value_score": 24.14,
-      "views": 77,
-      "views_age_hours": 56.2,
-      "views_at_24h": 54,
+      "value_score": 23.58,
+      "views": 82,
+      "views_age_hours": 74.2,
+      "views_at_24h": 53,
       "views_history": [
         {
           "at": "2026-12-04T20:23:49.936547Z",
@@ -11039,6 +11127,11 @@
           "at": "2026-12-07T02:23:56.403224Z",
           "reactions": 0,
           "views": 77
+        },
+        {
+          "at": "2026-12-07T20:23:50.464884Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
       "views_measured_24h": 60,
@@ -11458,10 +11551,10 @@
       "topics": [],
       "updated_at": "2026-12-05T01:03:25Z",
       "url": "https://github.com/luka0x12/Lyra",
-      "value_score": 35.27,
-      "views": 109,
-      "views_age_hours": 49.1,
-      "views_at_24h": 78,
+      "value_score": 33.47,
+      "views": 113,
+      "views_age_hours": 67.1,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-05T02:23:49.916147Z",
@@ -11492,6 +11585,11 @@
           "at": "2026-12-07T02:23:55.880358Z",
           "reactions": 0,
           "views": 109
+        },
+        {
+          "at": "2026-12-07T20:23:50.081191Z",
+          "reactions": 0,
+          "views": 113
         }
       ],
       "views_measured_24h": 92,
@@ -12422,15 +12520,20 @@
       "topics": [],
       "updated_at": "2026-12-07T01:12:13Z",
       "url": "https://github.com/mxhm11cr/WSM",
-      "value_score": 17.77,
-      "views": 8,
-      "views_age_hours": 1.2,
-      "views_at_24h": 39,
+      "value_score": 45.02,
+      "views": 86,
+      "views_age_hours": 19.2,
+      "views_at_24h": 100,
       "views_history": [
         {
           "at": "2026-12-07T02:23:53.423255Z",
           "reactions": 0,
           "views": 8
+        },
+        {
+          "at": "2026-12-07T20:23:48.217661Z",
+          "reactions": 0,
+          "views": 86
         }
       ],
       "visual_host": "imgbb",
@@ -12885,10 +12988,10 @@
       "topics": [],
       "updated_at": "2026-12-06T01:12:30Z",
       "url": "https://github.com/Niko1221/Strata",
-      "value_score": 41.12,
-      "views": 93,
-      "views_age_hours": 25.2,
-      "views_at_24h": 91,
+      "value_score": 36.53,
+      "views": 106,
+      "views_age_hours": 43.2,
+      "views_at_24h": 81,
       "views_history": [
         {
           "at": "2026-12-06T02:23:51.197187Z",
@@ -12904,6 +13007,11 @@
           "at": "2026-12-07T02:23:54.363669Z",
           "reactions": 0,
           "views": 93
+        },
+        {
+          "at": "2026-12-07T20:23:48.963354Z",
+          "reactions": 0,
+          "views": 106
         }
       ],
       "views_measured_24h": 93,
@@ -13498,16 +13606,11 @@
       "topics": [],
       "updated_at": "2026-12-03T17:55:13Z",
       "url": "https://github.com/openai/math",
-      "value_score": 26.5,
-      "views": 94,
-      "views_age_hours": 80.1,
-      "views_at_24h": 59,
+      "value_score": 25.65,
+      "views": 98,
+      "views_age_hours": 98.1,
+      "views_at_24h": 57,
       "views_history": [
-        {
-          "at": "2026-12-04T09:44:34.295210Z",
-          "reactions": 0,
-          "views": 49
-        },
         {
           "at": "2026-12-04T20:23:51.082180Z",
           "reactions": 0,
@@ -13542,6 +13645,11 @@
           "at": "2026-12-07T02:23:57.876515Z",
           "reactions": 0,
           "views": 94
+        },
+        {
+          "at": "2026-12-07T20:23:51.595444Z",
+          "reactions": 0,
+          "views": 98
         }
       ],
       "views_measured_24h": 61,
@@ -15206,16 +15314,11 @@
       "topics": [],
       "updated_at": "2026-12-03T15:10:20Z",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "value_score": 26.46,
-      "views": 95,
-      "views_age_hours": 83.1,
-      "views_at_24h": 59,
+      "value_score": 26.65,
+      "views": 103,
+      "views_age_hours": 101.1,
+      "views_at_24h": 60,
       "views_history": [
-        {
-          "at": "2026-12-04T09:44:34.817456Z",
-          "reactions": 0,
-          "views": 56
-        },
         {
           "at": "2026-12-04T20:23:51.528713Z",
           "reactions": 0,
@@ -15250,6 +15353,11 @@
           "at": "2026-12-07T02:23:58.412103Z",
           "reactions": 0,
           "views": 95
+        },
+        {
+          "at": "2026-12-07T20:23:51.976417Z",
+          "reactions": 0,
+          "views": 103
         }
       ],
       "views_measured_24h": 66,
@@ -15844,10 +15952,10 @@
       ],
       "updated_at": "2026-12-06T15:07:59Z",
       "url": "https://github.com/seeARMS/keystone",
-      "value_score": 35.21,
-      "views": 48,
-      "views_age_hours": 11.2,
-      "views_at_24h": 78,
+      "value_score": 29.54,
+      "views": 71,
+      "views_age_hours": 29.2,
+      "views_at_24h": 66,
       "views_history": [
         {
           "at": "2026-12-06T20:23:46.981101Z",
@@ -15858,8 +15966,15 @@
           "at": "2026-12-07T02:23:53.898530Z",
           "reactions": 0,
           "views": 48
+        },
+        {
+          "at": "2026-12-07T20:23:48.594796Z",
+          "reactions": 0,
+          "views": 71
         }
       ],
+      "views_measured_24h": 71,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -16234,10 +16349,10 @@
       "topics": [],
       "updated_at": "2026-12-05T14:23:51Z",
       "url": "https://github.com/siliconjungle/shapeshift-labs-ink-studio",
-      "value_score": 31.72,
-      "views": 83,
-      "views_age_hours": 35.2,
-      "views_at_24h": 70,
+      "value_score": 27.96,
+      "views": 88,
+      "views_age_hours": 53.2,
+      "views_at_24h": 62,
       "views_history": [
         {
           "at": "2026-12-05T20:23:47.498145Z",
@@ -16258,6 +16373,11 @@
           "at": "2026-12-07T02:23:55.337219Z",
           "reactions": 0,
           "views": 83
+        },
+        {
+          "at": "2026-12-07T20:23:49.700242Z",
+          "reactions": 0,
+          "views": 88
         }
       ],
       "views_measured_24h": 80,

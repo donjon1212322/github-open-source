@@ -1360,3 +1360,5 @@
 {"deleted": 0, "ts": "2026-12-07T18:47:53.236425Z", "type": "moderation_completed", "updates": 1}
 {"slot": "facebook-handoff", "ts": "2026-12-07T19:00:51.785205Z", "type": "watchdog_verified"}
 {"discovered": 428, "enriched": 120, "passed_gate": 74, "queued": 28, "rejections": {"blocklist:collection of viral videos": 1, "blocklist:jailbreak": 1, "curation_repo": 1, "description_not_english": 11, "external_download_host": 2, "farm_template:free_platform_template": 1, "narrow:library:sdk": 1, "narrow:topic:awesome-list": 1, "narrow:topic:plugin": 1, "narrow:topic:tutorial": 1, "no_community": 9, "no_license": 22, "no_push_date": 1, "no_readme": 1, "not_software:topic:awesome": 1, "not_software:topic:tutorial": 1, "readme_not_english": 5, "stale>180d": 1, "stars<100": 8, "velocity_too_high": 2}, "ts": "2026-12-07T19:42:13.859396Z", "type": "collect_completed"}
+{"briefs": 4, "channel": "GitHub_Open_Source", "posts": 12, "ts": "2026-12-07T20:23:53.468574Z", "type": "metrics_collected", "updated": 12}
+{"bluesky_posts": 40, "devto_articles": 59, "ts": "2026-12-07T20:23:54.682036Z", "type": "external_stats_collected"}
