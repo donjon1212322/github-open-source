@@ -1849,7 +1849,7 @@ def format_ai_brief_digest(brief: dict[str, Any]) -> str:
                 lines.append("<i>◻️ Not confirmed — treat this as a rumour.</i>")
             lines.append("")
         if rumours:
-            lines += ["<b>◻️ Rumours we're keeping an eye on</b>", ""]
+            lines += ["<b>👀 Rumours we're keeping an eye on</b>", ""]
             lines += [f"◻️ <i>{_esc(item)}</i>" for item in rumours]
             lines.append("")
         lines += [

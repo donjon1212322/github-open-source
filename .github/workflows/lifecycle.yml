@@ -21,6 +21,10 @@ permissions:
 concurrency:
   group: state-writer
   cancel-in-progress: false
+  # Same reason as pipeline.yml and watchdog.yml: with the default `single`
+  # queue a newer run in the group leaves this one unable to enqueue, and the
+  # run dies before it gets a job (startup_failure, 07.12).
+  queue: max
 
 jobs:
   guard:

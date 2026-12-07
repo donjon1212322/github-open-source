@@ -325,3 +325,18 @@ def test_brief_repair_fixes_3579_in_place_and_prunes_gossip_memory(monkeypatch, 
     again = pipeline.brief_dedup_fix_command(Config.from_env(), store)
     assert again["reason"] == "already_clean"
     assert len(calls) == 1
+
+
+def test_a_brief_published_with_the_old_checkbox_header_is_still_repairable():
+    """07.12: header glyph changed, posts already out keep the checkbox."""
+    from ghos_v6.pipeline import replace_rumour_block
+
+    legacy = (
+        "<b>Hook</b>\n\n<b>◻️ Rumours we're keeping an eye on</b>\n\n"
+        "◻️ <i>first claim</i>\n◻️ <i>second claim</i>\n\nQuestion?\n"
+    )
+    fixed = replace_rumour_block(legacy, ["only claim"])
+    assert fixed is not None
+    assert "👀 Rumours we're keeping an eye on" in fixed
+    assert "first claim" not in fixed and "only claim" in fixed
+    assert fixed.endswith("Question?\n")

@@ -187,3 +187,21 @@ def test_the_inside_line_never_repeats_the_model_printed_in_large_type():
     assert inside_items("Qwen4-35B-A3B · MiniMax M4", "Qwen4-35B-A3B", "") == "MiniMax M4"
 
 
+
+
+def test_a_title_that_starts_with_the_big_model_name_is_not_also_inside():
+    from ghos_v6.cards import inside_items
+
+    line = inside_items(
+        "Qwen4-35B-A3B lands with 3B active parameters · MiniMax M4 ships native ANE access",
+        "Qwen4-35B-A3B",
+        "Qwen4-35B-A3B runs a 35 MB plugin that loops it through its own layers",
+    )
+    assert line == "MiniMax M4 ships native ANE access", line
+
+
+def test_a_repeat_beats_an_empty_inside_line():
+    from ghos_v6.cards import inside_items
+
+    line = inside_items("Qwen4-35B-A3B lands with 3B active parameters", "Qwen4-35B-A3B", "")
+    assert line == "Qwen4-35B-A3B lands with 3B active parameters", line

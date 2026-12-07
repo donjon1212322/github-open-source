@@ -3579,7 +3579,11 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     }
 
 
-_RUMOUR_HEADER = "<b>◻️ Rumours we're keeping an eye on</b>"
+# The eye replaced the empty checkbox on 07.12: the header used the same glyph
+# as the rumour lines under it, so it read as one more rumour. Old posts still
+# carry the checkbox, and the repair path must keep finding them.
+_RUMOUR_HEADER = "<b>👀 Rumours we're keeping an eye on</b>"
+_RUMOUR_HEADERS = (_RUMOUR_HEADER, "<b>◻️ Rumours we're keeping an eye on</b>")
 
 
 def replace_rumour_block(text_html: str, claims: list[str]) -> str | None:
@@ -3587,9 +3591,10 @@ def replace_rumour_block(text_html: str, claims: list[str]) -> str | None:
 
     Everything else — hook, stories, question, card link — stays byte-identical.
     """
-    if _RUMOUR_HEADER not in text_html:
+    header = next((h for h in _RUMOUR_HEADERS if h in text_html), "")
+    if not header:
         return None
-    head, tail = text_html.split(_RUMOUR_HEADER, 1)
+    head, tail = text_html.split(header, 1)
     match = re.match(r"\n\n(?:◻️ <i>.*?</i>\n?)+", tail, re.S)
     if not match:
         return None

@@ -1216,10 +1216,22 @@ def inside_items(subhead: str, primary: str, benefit: str) -> str:
              if item.strip()]
     primary_lower = " ".join(str(primary or "").split()).lower()
     benefit_lower = " ".join(str(benefit or "").split()).lower()
-    return "  ·  ".join(
-        item for item in items
-        if item.lower() not in primary_lower and item.lower() not in benefit_lower
-    )
+
+    def already_said(item: str) -> bool:
+        # "Qwen4-35B-A3B lands with 3B active parameters" is the same model the
+        # card already prints in 96 px and repeats in the benefit line, so the
+        # name appearing INSIDE a title counts as a repeat, not just equality.
+        lowered = item.lower()
+        return (
+            lowered in benefit_lower
+            or lowered in primary_lower
+            or (bool(primary_lower) and primary_lower in lowered)
+        )
+
+    kept = [item for item in items if not already_said(item)]
+    # An empty line under the benefit was the very defect this function exists
+    # to fix, so a repeat still beats a hole.
+    return "  ·  ".join(kept or items)
 
 
 def render_ai_brief_card_v5(
