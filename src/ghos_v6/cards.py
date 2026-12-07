@@ -1322,9 +1322,12 @@ def render_ai_brief_card_v5(
     prefix = "Also inside:  "
     inside_font = _font("sans", 26, False)
     room = width - int(draw.textlength(prefix, font=inside_font))
+    # A story already named in the benefit line must not be named again three
+    # lines below it: the live card read "…Humanity's First Exam" twice.
+    benefit_lower = benefit.lower()
     others = "  ·  ".join(
         item for item in (" ".join(str(subhead or "").split()).split(" · "))
-        if item and item.lower() not in names.lower()
+        if item and item.lower() not in names.lower() and item.lower() not in benefit_lower
     )
     inside = _items_that_fit(draw, others, inside_font, room)
     if inside:
