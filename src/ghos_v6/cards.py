@@ -1205,6 +1205,23 @@ def _items_that_fit(draw: Any, text: str, font: Any, width: int) -> str:
     return "  ·  ".join(chosen)
 
 
+def inside_items(subhead: str, primary: str, benefit: str) -> str:
+    """The names the card prints under "Also inside".
+
+    Two things are dropped, both learned from the live card: the model already
+    printed in large type, and any story already named in the benefit line -
+    the 06.12 card said "Humanity's First Exam" twice on one screen.
+    """
+    items = [item.strip() for item in " ".join(str(subhead or "").split()).split("·")
+             if item.strip()]
+    primary_lower = " ".join(str(primary or "").split()).lower()
+    benefit_lower = " ".join(str(benefit or "").split()).lower()
+    return "  ·  ".join(
+        item for item in items
+        if item.lower() not in primary_lower and item.lower() not in benefit_lower
+    )
+
+
 def render_ai_brief_card_v5(
     headline: str,
     standfirst: str,
@@ -1322,13 +1339,7 @@ def render_ai_brief_card_v5(
     prefix = "Also inside:  "
     inside_font = _font("sans", 26, False)
     room = width - int(draw.textlength(prefix, font=inside_font))
-    # A story already named in the benefit line must not be named again three
-    # lines below it: the live card read "…Humanity's First Exam" twice.
-    benefit_lower = benefit.lower()
-    others = "  ·  ".join(
-        item for item in (" ".join(str(subhead or "").split()).split(" · "))
-        if item and item.lower() not in names.lower() and item.lower() not in benefit_lower
-    )
+    others = inside_items(subhead, names, benefit)
     inside = _items_that_fit(draw, others, inside_font, room)
     if inside:
         draw.text((margin, min(cursor + 44, 440)), prefix + inside, font=inside_font, fill=dim)

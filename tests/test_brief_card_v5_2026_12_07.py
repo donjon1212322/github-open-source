@@ -169,14 +169,21 @@ def test_units_a_reader_recognises_are_not_dropped():
         assert news.brief_number_facts({"stories": [{"bullets": [bullet]}]}) == [expected]
 
 
-def test_the_inside_line_does_not_repeat_the_benefit_line(tmp_path):
+def test_the_inside_line_does_not_repeat_the_benefit_line():
     """The live card named "Humanity's First Exam" in both lines."""
-    from ghos_v6.cards import _items_that_fit, _font  # noqa: F401  (API check)
-    path = render_ai_brief_card_v5(
-        "", "Google DeepMind's Humanity's First Exam — a 544-task benchmark",
-        "Qwen4-35B-A3B", tmp_path / "dup.png",
-        stories=2,
-        subhead="Google DeepMind's Humanity's First Exam · OpenAI four-spheres",
-        facts_line="", date_label="2026-12-06",
+    from ghos_v6.cards import inside_items
+
+    line = inside_items(
+        "Google DeepMind's Humanity's First Exam · OpenAI four-spheres",
+        "Qwen4-35B-A3B",
+        "Google DeepMind's Humanity's First Exam — a 544-task benchmark",
     )
-    assert path.exists()
+    assert line == "OpenAI four-spheres", line
+
+
+def test_the_inside_line_never_repeats_the_model_printed_in_large_type():
+    from ghos_v6.cards import inside_items
+
+    assert inside_items("Qwen4-35B-A3B · MiniMax M4", "Qwen4-35B-A3B", "") == "MiniMax M4"
+
+
