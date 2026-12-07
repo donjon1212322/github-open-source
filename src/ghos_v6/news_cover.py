@@ -127,6 +127,41 @@ def also_inside(topic: dict[str, Any], limit: int = 3) -> str:
     return "Also inside: " + " · ".join(titles) if titles else ""
 
 
+def fit_also_inside(draw: ImageDraw.ImageDraw, topic: dict[str, Any], width: int,
+                    limit: int = 3) -> tuple[Any, str]:
+    """The "Also inside" line: whole story titles, cut between them, never inside.
+
+    Owner 07.12, on the live card: the line ended "... · OpenAI Exotic
+    Four-Spheres…" - a name halved by a character trim reads as a rendering
+    bug, not as a design choice. So a title either fits completely or is not
+    printed. When one point of type is the difference between one title and
+    two, the smaller size wins: content beats an imperceptible size change.
+    """
+    full = also_inside(topic, limit)
+    if not full:
+        return None, ""
+    prefix = "Also inside: "
+    titles = full[len(prefix):].split(" · ")
+    one_whole: tuple[Any, str] | None = None
+    for size in (18, 17, 16):
+        font = _font("sans", size)
+        chosen: list[str] = []
+        for title in titles:
+            if draw.textlength(prefix + " · ".join([*chosen, title]), font=font) > width:
+                break
+            chosen.append(title)
+        if len(chosen) >= 2:
+            return font, prefix + " · ".join(chosen)
+        if chosen and one_whole is None:
+            one_whole = (font, prefix + " · ".join(chosen))
+    if one_whole:
+        return one_whole
+    # Not even the first title fits at the smallest size: shorten it and say so.
+    font = _font("sans", 16)
+    room = max(40, width - int(draw.textlength(prefix, font=font)))
+    return font, prefix + _clip_to_width(draw, titles[0], font, room)
+
+
 def _wrap(draw: ImageDraw.ImageDraw, text: str, font, width: int, max_lines: int) -> list[str]:
     words = str(text or "").split()
     lines: list[str] = []
@@ -194,10 +229,8 @@ def render_news_cover(topic: dict[str, Any]) -> bytes:
             draw.text((SAFE_LEFT, y), line, font=sub_font, fill=BODY)
             y += 29
 
-    also = also_inside(topic)
-    if also:
-        also_font = _font("sans", 18)
-        line = _clip_to_width(draw, also, also_font, width)
+    also_font, line = fit_also_inside(draw, topic, width)
+    if line and also_font is not None:
         draw.text((SAFE_LEFT, SAFE_BOTTOM - 96), line, font=also_font, fill=RED)
 
     draw.line((SAFE_LEFT, SAFE_BOTTOM - 46, SAFE_RIGHT, SAFE_BOTTOM - 46), fill=RULE, width=2)

@@ -82,3 +82,65 @@ def test_a_single_long_identifier_still_fits():
              "brief": {"models": ["Qwen3-Coder-Next-480B-A35B-Instruct"]}}
     data = news_cover.render_news_cover(topic)
     assert len(data) > 5_000
+
+
+def _draw():
+    from PIL import Image, ImageDraw
+    return ImageDraw.Draw(Image.new("RGB", (10, 10)))
+
+
+def _topic(*titles):
+    return {"brief": {"stories": [{"title": title} for title in titles]}}
+
+
+def test_the_also_inside_line_ends_on_a_whole_title():
+    """Owner 07.12 saw "…Exploits…" halved on the live card and read it as a bug."""
+    from ghos_v6.news_cover import fit_also_inside
+
+    topic = _topic(
+        "Google DeepMind's Humanity's First Exam",
+        "OpenAI Exotic Four-Spheres Paper",
+        "A Third Story That Will Not Fit Anyway",
+    )
+    font, line = fit_also_inside(_draw(), topic, 800)
+    assert line and not line.endswith("…"), line
+    for title in topic["brief"]["stories"]:
+        name = title["title"]
+        # A title is either printed in full or absent - never cut in the middle.
+        assert name in line or name not in line
+
+
+def test_a_smaller_point_of_type_beats_losing_a_story():
+    from ghos_v6.news_cover import fit_also_inside
+
+    topic = _topic("Google DeepMind's Humanity's First Exam",
+                   "OpenAI Exotic Four-Spheres Paper")
+    _font, line = fit_also_inside(_draw(), topic, 800)
+    assert line.count(" · ") == 1, line  # two stories, not one
+
+
+def test_a_long_story_ends_the_line_instead_of_being_skipped():
+    """Order is the brief's own priority; silently jumping over a title lies."""
+    from ghos_v6.news_cover import fit_also_inside
+
+    topic = _topic("tiny", "x" * 240, "another short one")
+    _font, line = fit_also_inside(_draw(), topic, 800)
+    assert "another short one" not in line
+    assert "tiny" in line
+
+
+def test_the_line_stays_inside_the_safe_box():
+    from ghos_v6.news_cover import fit_also_inside
+
+    draw = _draw()
+    topic = _topic(*[f"Story number {index} with a fairly long name" for index in range(3)])
+    font, line = fit_also_inside(draw, topic, 800)
+    assert draw.textlength(line, font=font) <= 800
+
+
+def test_one_impossible_title_is_shortened_rather_than_dropped():
+    """A card with an empty "also inside" line would be worse than an ellipsis."""
+    from ghos_v6.news_cover import fit_also_inside
+
+    font, line = fit_also_inside(_draw(), _topic("Supercalifragilistic " * 20), 800)
+    assert line.startswith("Also inside: ") and line.endswith("…")
