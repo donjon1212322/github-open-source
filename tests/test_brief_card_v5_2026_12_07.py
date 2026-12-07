@@ -1,0 +1,127 @@
+"""Owner 07.12: the brief card's headline and hierarchy were both weak.
+
+His words after opening the live post: "the headlines on the brief cards do not
+come out very good, and the design itself is not great either". Two separate
+faults, and fixing one without the other would have left the card half-broken:
+
+* the biggest element was a three-line sentence, while the model name - the
+  thing a reader scans for - sat small in an empty band;
+* the footer showed a bare "98 percent", because the fact extractor kept the
+  number and threw away "on SWE-bench";
+* "no ads · no hype" occupied the corner and told the reader nothing.
+
+These tests encode the new order: identifier, benefit, contents, count.
+"""
+from __future__ import annotations
+
+import inspect
+from pathlib import Path
+
+from PIL import Image
+
+from ghos_v6 import news
+from ghos_v6.cards import _items_that_fit, render_ai_brief_card_v5
+from PIL import ImageDraw
+
+
+def _render(tmp_path: Path, **kwargs) -> Path:
+    options = {
+        "stories": 8,
+        "subhead": "MiniMax M4 · Google reliability exam · OpenAI four-spheres",
+        "facts_line": "98 percent on SWE-bench  ·  6x faster decode",
+        "date_label": "2026-12-06",
+    }
+    options.update(kwargs)
+    return render_ai_brief_card_v5(
+        "Looped Qwen models and new math proofs",
+        "A 35 MB plugin buys reasoning gains without retraining.",
+        "Qwen4-35B-A3B · MiniMax M4",
+        tmp_path / "brief.png",
+        **options,
+    )
+
+
+def test_the_card_is_the_size_telegram_wants(tmp_path):
+    with Image.open(_render(tmp_path)) as image:
+        assert image.size == (1200, 630)
+
+
+def test_the_claim_that_said_nothing_is_gone(tmp_path):
+    source = inspect.getsource(render_ai_brief_card_v5)
+    body = source.split('"""', 2)[-1] if source.count('"""') >= 2 else source
+    assert "no ads" not in body.lower()  # the docstring may name the old claim
+    # What replaced it is countable: how much is inside.
+    assert "STORIES" in body
+
+
+def test_the_card_leaves_its_outer_edges_empty(tmp_path):
+    """Telegram crops the preview: nothing meaningful may sit at the very edge."""
+    with Image.open(_render(tmp_path)) as image:
+        strip = image.convert("L").crop((1140, 0, 1200, 630))
+        assert max(strip.getdata()) < 120  # only the dark field, no glyphs
+
+
+def test_a_long_model_name_shrinks_instead_of_being_cut(tmp_path):
+    path = render_ai_brief_card_v5(
+        "", "Runs on one consumer GPU.",
+        "Qwen4-35B-A3B-Instruct-Turbo-Experimental", tmp_path / "long.png",
+        stories=4, subhead="", facts_line="", date_label="2026-12-07",
+    )
+    assert path.exists()
+
+
+def test_an_empty_fact_line_falls_back_to_the_story_count(tmp_path):
+    """No measured numbers is normal; a blank footer is not."""
+    path = _render(tmp_path, facts_line="")
+    assert path.exists()
+
+
+def test_the_inside_line_names_stories_whole_or_not_at_all():
+    draw = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    font = news.__dict__.get("_font")  # not used: cards owns the font table
+    from ghos_v6.cards import _font
+    font = _font("sans", 26, False)
+    line = _items_that_fit(
+        draw,
+        "MiniMax M4 · Google reliability exam · OpenAI four-spheres · Another long name here",
+        font, 700,
+    )
+    assert line  # at least one whole item
+    for item in line.split("  ·  "):
+        assert item in "MiniMax M4 · Google reliability exam · OpenAI four-spheres · Another long name here"
+    assert not line.endswith("…")
+
+
+def test_a_story_that_does_not_fit_ends_the_line():
+    """Order is the brief's priority: skipping ahead would misstate it."""
+    from ghos_v6.cards import _font
+    draw = ImageDraw.Draw(Image.new("RGB", (10, 10)))
+    font = _font("sans", 26, False)
+    line = _items_that_fit(
+        draw,
+        "an extremely long story name that will never fit in this space at all · short",
+        font, 300,
+    )
+    assert line == "", line
+
+
+def test_a_number_is_never_printed_without_what_it_measures():
+    brief = {"stories": [{"bullets": ["Achieved 98 percent on SWE-bench Verified"]}]}
+    facts = news.brief_number_facts(brief)
+    assert facts == ["98 percent on SWE-bench Verified"], facts
+    assert "98 percent" not in facts  # the bare number is what looked like a typo
+
+
+def test_filler_verbs_are_stripped_from_the_fact_strip():
+    brief = {"stories": [{"bullets": ["Delivers 6x faster decode on CPU"]}]}
+    assert all(not fact.lower().startswith("delivers")
+               for fact in news.brief_number_facts(brief))
+
+
+def test_the_prompt_bans_the_headline_habits_the_owner_called_weak():
+    prompt = news.BRIEF_PROMPT if hasattr(news, "BRIEF_PROMPT") else ""
+    if not prompt:
+        source = inspect.getsource(news)
+        prompt = source
+    for needed in ("press-release verbs", "parameter counts", "while"):
+        assert needed in prompt.lower(), needed

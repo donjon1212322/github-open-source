@@ -661,9 +661,15 @@ CONTENT RULES:
   a complete noun phrase - never a dangling fragment from a chapter name.
 
 MAKE IT INTERESTING (owner correction 2026-11-04: "все сухо, не интересно"):
-- card_hook is ONE short line for the cover card, at most 90 characters,
+- card_hook is ONE short line for the cover card, at most 70 characters,
   ending on a complete phrase. It is the hook condensed for a 1200x630
   image, never a sentence cut in half.
+  Order: the exact model name first, then ONE consequence for the reader
+  ("Qwen4-35B-A3B: reasoning gains without retraining").
+  Banned as the hook: parameter counts ("26.4B parameters", "1.1T MoE"),
+  press-release verbs (drops, lands, unveils, announces, dominates, hit
+  feeds), and two stories glued with "while" / "plus" / "and also" - the
+  second story belongs in the story list, not in the headline.
 - hook is ONE sentence that makes a developer want to read on: a concrete
   number, a surprising contrast or an unresolved tension. It must lead with
   the MODEL stories, contain a number or an exact technical name, be at most
@@ -851,6 +857,38 @@ def _looks_like_service_copy(text: Any) -> bool:
 
 
 
+#: Verbs that carry no meaning for a reader of the card's fact strip: a
+#: number is only useful with the thing it measures, never alone.
+_FACT_LEAD_VERBS = frozenset({
+    "achieved", "achieves", "reaches", "reached", "hits", "hit", "scores",
+    "scored", "delivers", "delivered", "cuts", "cut", "gets", "got", "sees",
+    "saw", "posts", "posted", "records", "recorded", "boasts", "drops",
+    "dropped", "adds", "added", "runs", "ran", "brings", "brought",
+})
+
+
+def _fact_with_context(text: str, start: int, end: int, limit: int = 56) -> str:
+    """The number plus the words that make it mean something.
+
+    Owner 07.12, on the live card: the footer read "98 percent" - a number
+    with no subject, which reads as a typo. The old code kept only the regex
+    match and threw away "on SWE-bench". Three words before and four after
+    are enough to carry the metric, and leading filler verbs are dropped so
+    the strip stays a fact instead of a sentence.
+    """
+    head = str(text[:start]).split()[-3:]
+    tail = str(text[end:]).split()[:4]
+    words = " ".join([*head, " ".join(str(text[start:end]).split()), *tail])
+    words = " ".join(words.split())
+    while len(words) > limit and " " in words:
+        words = words.rsplit(" ", 1)[0]
+    lowered = [part.lower().strip(",.:;") for part in words.split()]
+    while lowered and lowered[0] in _FACT_LEAD_VERBS:
+        words = words.split(" ", 1)[1] if " " in words else ""
+        lowered = [part.lower().strip(",.:;") for part in words.split()]
+    return words.rstrip(" ,.;:")
+
+
 def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
     """Concrete numbers from audited bullets, for the card's fact strip.
 
@@ -868,7 +906,7 @@ def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
             match = pattern.search(str(line))
             if not match:
                 continue
-            fact = " ".join(match.group(0).split())
+            fact = _fact_with_context(str(line), match.start(), match.end())
             if fact and fact not in facts:
                 facts.append(fact)
             if len(facts) >= limit:
@@ -1373,14 +1411,18 @@ FACT RULES (owner corrections 04-07.11.2026):
   than four is incomplete. Include at least one rare/collection/odd-tool item
   if the material contains one.
 - eligible=false ONLY when nothing factual at all can be extracted.
-- headline covers the whole digest (60-130 chars), leads with model news.
+- headline covers the whole digest (60-130 chars), leads with model news,
+  one thought: no "while"-joined second story, no parameter counts, no
+  press-release verbs.
 - `hook` is the opening intrigue sentence described in STYLE. `summary`
   frames the whole digest.
 - `card_hook` is the LARGE HEADLINE printed on the cover card (both in
-  Telegram and on dev.to). It must be INTRIGUE PLUS ONE CONCRETE FACT: a
-  model name, a number, a measured change or a surprising contrast. Think
-  "A 35-year-old math problem fell on a Tuesday." — a complete sentence
-  with meaning that makes a developer want to read the brief.
+  Telegram and on dev.to). The card prints the model name in large type
+  above this line, so the line is the CONSEQUENCE, not the identifier:
+  at most 70 characters, one thought, a complete phrase, no ellipsis.
+  Banned: parameter counts as the hook ("26.4B parameters", "1.1T MoE"),
+  press-release verbs (drops, lands, unveils, announces, dominates, "hit
+  feeds"), and two stories glued with "while" / "plus" / "and also".
   NEVER output counters such as "N exact names", "K official launches",
   "0 only announced", "unverified claims", "stories / rumours kept".
   NEVER end on "..." or cut the phrase mid-clause. At most 100 characters.

@@ -15,7 +15,11 @@ from pathlib import Path
 from typing import Any
 
 from . import dedup, insights, platform_stats, polls
-from .cards import render_ai_brief_card, render_ai_brief_card_v4, render_digest_card
+from .cards import (
+    render_ai_brief_card,
+    render_ai_brief_card_v5,
+    render_digest_card,
+)
 from .config import Config, telegram_message_link
 from .devto_cover import build_devto_cover
 from .news_cover import render_news_cover
@@ -1970,7 +1974,7 @@ def news_command(
             # The card uses the HOOK, not the dry summary, and knows how
             # many stories it represents (owner feedback 04.11.2026).
             standfirst = card_hook_text(brief)
-            card_fn = render_ai_brief_card_v4 if use_telegram else render_ai_brief_card
+            card_fn = render_ai_brief_card_v5 if use_telegram else render_ai_brief_card
             card_kwargs: dict[str, Any] = {
                 "stories": len(stories),
                 # Owner 08.11: the supporting lines must carry concrete
@@ -3031,7 +3035,7 @@ def brief_preview_fix_command(config: Config, store: StateStore) -> dict[str, An
         published = _parse_iso(record.get("published_at")) or datetime.now(timezone.utc)
         date_label = published.strftime("%d %b %Y").upper()
         with tempfile.TemporaryDirectory() as tmp:
-            card_path = render_ai_brief_card_v4(
+            card_path = render_ai_brief_card_v5(
                 str(brief.get("headline") or record.get("headline") or "AI model watch"),
                 card_hook_text(brief),
                 " · ".join(names[:2]),
@@ -3485,7 +3489,7 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     preview_url = str(topic.get("image_url") or "")
     try:
         with tempfile.TemporaryDirectory() as tmp:
-            card = render_ai_brief_card_v4(
+            card = render_ai_brief_card_v5(
                 str(brief.get("headline") or "AI model watch"),
                 card_hook_text(brief),
                 " · ".join(names[:2]),

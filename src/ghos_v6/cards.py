@@ -1170,3 +1170,178 @@ def render_ai_brief_card_v4(
     image.save(output_path)
     return output_path
 
+
+
+#: Font sizes below this are unreadable after Telegram re-compresses the card
+#: (owner 08.11: masthead and footer "disappeared"). Nothing small goes lower.
+BRIEF_CARD_MIN_SMALL = 24
+
+
+def _fit_one_line(draw: Any, text: str, width: int,
+                  sizes: tuple[int, ...]) -> tuple[Any, str]:
+    """Largest size at which `text` still fits on one line, else the smallest."""
+    font = _font("sans", sizes[-1], True)
+    for size in sizes:
+        candidate = _font("sans", size, True)
+        if draw.textlength(text, font=candidate) <= width:
+            return candidate, text
+    return font, text
+
+
+def _items_that_fit(draw: Any, text: str, font: Any, width: int) -> str:
+    """Drop whole "·" items until the line fits; never cut inside an item.
+
+    Same rule as the news cover (owner 07.12): a half-printed name reads as a
+    rendering bug, so a story is either fully named or left out.
+    """
+    items = [item.strip() for item in " ".join(str(text or "").split()).split("·")
+             if item.strip()]
+    chosen: list[str] = []
+    for item in items:
+        candidate = "  ·  ".join([*chosen, item])
+        if draw.textlength(candidate, font=font) > width:
+            break
+        chosen.append(item)
+    return "  ·  ".join(chosen)
+
+
+def render_ai_brief_card_v5(
+    headline: str,
+    standfirst: str,
+    models_line: str,
+    output_path: Path,
+    *,
+    stories: int = 0,
+    rumours: int = 0,
+    subhead: str = "",
+    facts_line: str = "",
+    date_label: str = "",
+) -> Path:
+    """Cover card, owner-approved order 07.12: identifier, benefit, contents.
+
+    The v4 card printed a three-line sentence as the biggest element and the
+    model name as the smallest, in an empty band - owner's reading was that
+    the headlines "come out weak and the design is not great", and the
+    hierarchy was half the reason. What a reader scans for is WHICH model;
+    the reason to open is WHAT is inside. So the identifier is the largest
+    thing on the card, one benefit line sits under it, the other stories
+    follow, and the footer counts what is inside instead of claiming
+    "no ads · no hype" (that claim cost attention and said nothing).
+
+    Kept from v4 on purpose: the cyan spine, the mono masthead, the three
+    colours, the absence of a grid (it moired after Telegram's re-compression)
+    and the 24 px floor for small text.
+    """
+    from datetime import date as _date  # local: keeps the module import light
+    from PIL import Image, ImageDraw
+
+    cyan = (110, 226, 255)
+    mint = (140, 248, 208)
+    gold = (255, 205, 120)
+    white = (244, 249, 255)
+    dim = (188, 208, 232)
+    rule = (52, 78, 118)
+    margin = 64
+    width = W - 2 * margin
+
+    image = Image.new("RGB", (W, H), (8, 12, 22))
+    draw = ImageDraw.Draw(image)
+    draw.rectangle([0, 0, 12, H], fill=cyan)
+
+    label = " ".join(str(date_label or "").split())
+    try:
+        label = _date.fromisoformat(label[:10]).strftime("%d %b %Y").upper()
+    except ValueError:
+        pass
+    if not label:
+        label = "TELEGRAM SOURCES"
+
+    mono = _font("mono", 24, True)
+    mono_s = _font("mono", 23, False)
+    draw.text((margin, 46), f"AI BRIEF  /  {label}", font=mono, fill=cyan)
+    handle = "@GitHub_Open_Source"
+    draw.text((W - margin - draw.textlength(handle, font=mono_s), 48),
+              handle, font=mono_s, fill=dim)
+    draw.line([(margin, 108), (W - margin, 108)], fill=rule, width=2)
+
+    def wrap(text: str, font: Any, max_width: int, max_lines: int = 2) -> list[str]:
+        out: list[str] = []
+        current = ""
+        for word in str(text or "").split():
+            trial = (current + " " + word).strip()
+            if draw.textlength(trial, font=font) <= max_width:
+                current = trial
+                continue
+            if current:
+                out.append(current)
+            current = word
+            if len(out) == max_lines:
+                return out
+        if current and len(out) < max_lines:
+            out.append(current)
+        return out
+
+    # 1. The identifier: ONE model, as large as it can be. A second name in
+    # the same block only makes the pair smaller and harder to scan - the
+    # supporting names belong in the "Also inside" line.
+    raw_names = " ".join(str(models_line or "").split()).strip(" ·")
+    if not raw_names:
+        raw_names = " ".join(str(headline or "AI model watch").split())
+    parts = [part.strip() for part in raw_names.split("·") if part.strip()]
+    names = parts[0] if parts else "AI model watch"
+    ident_font = _font("sans", 96, True)
+    ident_lines = [names]
+    for size, line_h in ((96, 108), (84, 96), (72, 84), (64, 76), (56, 66)):
+        font = _font("sans", size, True)
+        candidate = wrap(names, font, width, max_lines=2)
+        if len(candidate) * line_h <= 226 and all(
+            draw.textlength(line, font=font) <= width for line in candidate
+        ):
+            ident_font, ident_lines = font, candidate
+            break
+    top = 150
+    for index, line in enumerate(ident_lines):
+        draw.text((margin - 2, top + index * int(ident_font.size * 1.12)), line,
+                  font=ident_font, fill=white)
+    cursor = top + len(ident_lines) * int(ident_font.size * 1.12) + 18
+
+    # 2. One benefit line: why a reader should care. Gold, never more than two lines.
+    benefit = " ".join(str(standfirst or "").split())
+    if benefit:
+        for size in (38, 34, 30):
+            font = _font("sans", size, False)
+            lines = wrap(benefit, font, width, max_lines=2)
+            if len(lines) <= 2:
+                break
+        for index, line in enumerate(lines):
+            draw.text((margin, cursor + index * int(size * 1.24)), line,
+                      font=font, fill=gold)
+        cursor += len(lines) * int(size * 1.24) + 14
+
+    # 3. What else is inside: whole names only, in the brief's own order.
+    prefix = "Also inside:  "
+    inside_font = _font("sans", 26, False)
+    room = width - int(draw.textlength(prefix, font=inside_font))
+    others = "  ·  ".join(
+        item for item in (" ".join(str(subhead or "").split()).split(" · "))
+        if item and item.lower() not in names.lower()
+    )
+    inside = _items_that_fit(draw, others, inside_font, room)
+    if inside:
+        draw.text((margin, min(cursor + 44, 440)), prefix + inside, font=inside_font, fill=dim)
+
+    # 4. Footer: the measured facts on the left, what is inside on the right.
+    draw.line([(margin, 532), (W - margin, 532)], fill=rule, width=2)
+    footer = _font("mono", BRIEF_CARD_MIN_SMALL, True)
+    facts = " ".join(str(facts_line or "").split())
+    left = _items_that_fit(draw, facts, footer, int(width * 0.62)) if facts else ""
+    if not left:
+        left = f"{stories or 5} STORIES INSIDE".upper()
+    draw.text((margin, 556), left, font=footer, fill=mint)
+    right = f"{stories} STORIES".upper() if left != f"{stories or 5} STORIES INSIDE".upper() \
+        else "EVERY DAY, ONE BRIEF"
+    draw.text((W - margin - draw.textlength(right, font=footer), 556),
+              right, font=footer, fill=dim)
+
+    image.save(output_path)
+    return output_path
