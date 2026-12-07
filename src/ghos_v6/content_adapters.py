@@ -1055,9 +1055,33 @@ def with_news_links(
     text = str(markdown or "").rstrip()
     if _WHERE_NEXT_HEADING in text:
         return text
-    links = [f"- [More open-source picks on Telegram]({channel_url})"]
+    links: list[str] = []
+    # Owner 07.12, reading the live brief: the closing paragraph already sent
+    # the reader to the channel, and the block repeated that link 200 words
+    # later. Two identical invitations are not a call to action, they are
+    # noise - so the block adds only what the article is missing.
+    channel_missing = not _mentions_channel(text, channel_url)
+    if channel_missing:
+        links.append(f"- [More open-source picks on Telegram]({channel_url})")
     for name, url in related_devto_articles(text, list(records or [])):
         links.append(f"- [{name} — our write-up]({url})")
-    if len(links) == 1:
+    if not links:
+        # The brief already points somewhere: an empty "next" heading would be
+        # worse than no heading at all.
+        return text
+    if channel_missing and len(links) == 1:
         links.append("- Seen a tool worth featuring? Suggest it in the comments.")
     return text + "\n\n" + _WHERE_NEXT_HEADING + "\n\n" + "\n".join(links) + "\n"
+
+
+def _mentions_channel(text: str, channel_url: str) -> bool:
+    """Whether the article already links the channel, in any spelling."""
+    def bare(value: str) -> str:
+        lowered = value.strip().lower().rstrip("/")
+        for prefix in ("https://", "http://"):
+            if lowered.startswith(prefix):
+                lowered = lowered[len(prefix):]
+        return lowered
+
+    needle = bare(channel_url)
+    return bool(needle) and needle in bare(text)

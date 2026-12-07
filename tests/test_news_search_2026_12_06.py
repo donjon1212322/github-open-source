@@ -84,3 +84,28 @@ def test_the_links_block_stops_at_three_write_ups():
                for name in names]
     linked = related_devto_articles(markdown, records)
     assert len(linked) == 3, linked
+
+
+def test_the_channel_link_is_not_printed_twice_when_the_brief_already_has_it():
+    """Owner 07.12: the live article linked the channel twice in one screen.
+
+    The brief's own closing paragraph sends the reader to the channel; the
+    block repeated it verbatim a few paragraphs later. A block that adds
+    nothing should not be added at all.
+    """
+    body = "## Where this leaves us\n\nFeedback is in the channel: https://t.me/GitHub_Open_Source"
+    assert with_news_links(body, []) == body
+
+
+def test_an_already_linked_channel_still_gets_our_own_write_up():
+    records = [{"name": "llm.asm", "articles": {"devto": {"url": "https://dev.to/x/llm-1"}}}]
+    body = "llm.asm is covered. Ping us at t.me/GitHub_Open_Source"
+    out = with_news_links(body, records)
+    assert "https://dev.to/x/llm-1" in out
+    assert out.lower().count("t.me/github_open_source") == 1
+
+
+def test_the_block_still_appears_when_the_article_has_no_link_at_all():
+    out = with_news_links("## The model watch\n\nA thousand words.", [])
+    assert "## Where to go next" in out
+    assert "https://t.me/GitHub_Open_Source" in out
