@@ -646,12 +646,12 @@
   ],
   "gemini_daily": {
     "day": "2026-12-08",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1796743036.247403,
-      4042
+      1796743974.9452164,
+      1492
     ]
   ],
   "last_runs": {
@@ -769,9 +769,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-07T15:18:15.868827Z",
-      "repo": "baidu/unlimited-svg",
-      "telegram_message_id": 3696
+      "finished_at": "2026-12-08T15:33:16.473678Z",
+      "repo": "hkuds/game-anything",
+      "telegram_message_id": 3699
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -7588,6 +7588,138 @@
       ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "hkuds/game-anything": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 7,
+      "created_at": "2026-12-06T05:12:35Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-08T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-08T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "description_fp": "33326ea41614f519",
+      "forks": 347,
+      "full_name": "HKUDS/Game-Anything",
+      "generated": {
+        "article_markdown": "## What it is\n\nGame-Anything is a framework designed to turn abstract concepts into interactive browser games. Rather than writing a game engine from scratch, you use the provided CLI harness to interface with your AI coding assistant. You describe a learning goal—such as understanding Big-O complexity or music theory—and the system scaffolds the game logic, rules, and assets. It is built around a loop of learning, building, playing, and reflecting, where the game itself serves as the environment for testing your understanding.\n\n## Why it matters\n\nMost educational software is passive: you read, you watch, or you take a quiz. Game-Anything shifts the burden of learning onto the player by forcing them to make decisions within a ruleset that encodes the subject matter. If you are learning about sorting algorithms, you don't just read about them; you play a game where you must choose the right algorithm to sort crates efficiently, or you lose. This makes the knowledge concrete and testable. For developers, it provides a structured way to use AI for \"vibe coding\" without getting lost in the boilerplate of game development.\n\n## Key features\n\n- **CLI Harness:** Manage the entire lifecycle of your game, from initialization to serving and verification, using a unified command-line interface.\n- **Template System:** Start with pre-built templates for common genres like room management, reducing the time spent on initial setup.\n- **Agent Integration:** Every game acts as an environment where AI agents can train, allowing for testing of game-theoretic strategies and reinforcement learning.\n- **Verification Tools:** Use built-in checks to ensure that your game is playable, understandable for newcomers, and that the rules are logically sound before you publish.\n- **Cross-Platform:** Games are built to be accessible via keyboard, mouse, or touch, ensuring they work across different devices.\n\n## Quick start\n\nTo run one of the existing games (like the sorting algorithm example) after installing the dependencies, use the following command from the repository root:\n\n```bash\nnode harness/cli/ga.mjs serve games/sorter\n```\n\n## Who should try it\n\nThis project is for developers who want to create educational tools or simulations but don't want to spend weeks building a game engine. It is also useful for AI researchers who need a lightweight, browser-based environment to test agent strategies in a controlled, rule-based setting. If you are looking for a AAA game engine, this is not it; if you are looking to turn a complex topic into a playable, interactive experience, it is a great starting point.\n\n## Verdict\n\nGame-Anything is a pragmatic approach to educational content creation. It doesn't promise to build a masterpiece for you, but it effectively removes the friction of setting up a game environment. It is best suited for those who have a specific concept they want to teach and are comfortable iterating with an AI assistant to refine the mechanics.",
+        "article_title": "Using Game-Anything to build interactive learning games with AI",
+        "card_hook": "Turn any topic into an interactive game",
+        "card_subline": "Use AI to build browser games that teach concepts through decision-making and feedback",
+        "category": "DevTools",
+        "discussion_question": "What concept have you struggled to teach or learn that would actually be easier to grasp as a game?",
+        "hook": "Open-source platform for turning any subject into an interactive browser game using AI.",
+        "key_features": [
+          "CLI harness for serving, verifying, and packaging games locally",
+          "Template-based development supporting diverse genres like room management and space games",
+          "Integrated AI agent API for training and testing game-theoretic strategies",
+          "Cross-device support including keyboard, mouse, and touch controls",
+          "Built-in verification tools to ensure game rules and mechanics remain consistent"
+        ],
+        "llm_used": true,
+        "quick_start": "node harness/cli/ga.mjs serve games/sorter",
+        "safety": "ok",
+        "safety_reason": "Educational tool for game development.",
+        "scene": "You are trying to explain a complex sorting algorithm or a music theory concept to a peer, but they keep glazing over during the lecture. You know they learn better by doing, but building a custom simulation from scratch takes weeks of frontend work you don't have.",
+        "social_text": "Stop lecturing and start playing. Game-Anything uses AI to turn any subject into an interactive browser game, letting you learn through decisions and immediate feedback instead of passive reading.",
+        "summary": "Game-Anything integrates with AI coding assistants to transform learning goals into playable browser games. It uses a structured workflow where users define a topic, and the AI generates game rules, art, and mechanics that encode the subject matter. The platform includes a CLI harness for serving, verifying, and packaging these games for the community GameHub.",
+        "surfaces": {
+          "Facebook_body": "Learning a new subject can often feel like reading endless pages of text without any way to test your understanding. Instead of just reviewing notes, imagine being able to play through the material as an interactive browser game where the rules and art are built around the topic you want to master. This open-source platform bridges the gap by using artificial intelligence to transform your study goals into playable games with custom mechanics, multiple genres, and touch controls. Whether you are trying to memorize historical events, scientific concepts, or complex professional workflows, you can generate a practice environment in minutes. It includes built-in tools to verify that the game rules stay consistent and a command-line harness to run everything locally on your machine. This project is ideal for educators, instructional designers, and developers who want to create engaging interactive learning experiences without building a game from scratch.",
+          "Facebook_headline": "Turn any subject into an interactive learning game",
+          "Facebook_lead": "Transform learning goals and abstract concepts into playable browser games using artificial intelligence assistance.",
+          "bluesky_headline": "Turn any study topic into an interactive browser game",
+          "bluesky_lead": "A new open-source platform that uses artificial intelligence to build playable educational games.",
+          "devto_body": "## What it is\n\nGame-Anything is an open-source JavaScript platform designed to transform learning goals and educational topics into playable browser games using artificial intelligence. Instead of manually coding rules or designing assets, developers and educators can use structured workflows to generate custom game mechanics that encode specific subject matter.\n\n## How it works\n\nThe platform integrates with AI coding assistants to generate game rules, art, and mechanics based on a defined topic. It provides a command-line interface harness that lets you serve, verify, and package these games locally. The system includes built-in verification tools to ensure that the generated game rules and mechanics remain consistent during development.\n\n## Key features\n\n- CLI harness for serving, verifying, and packaging games locally\n- Template-based development supporting diverse genres like room management and space games\n- Integrated AI agent API for training and testing game-theoretic strategies\n- Cross-device support including keyboard, mouse, and touch controls\n- Built-in verification tools for rule consistency\n\n## Getting started\n\nTo start using Game-Anything, clone the repository from GitHub and ensure you have a JavaScript runtime installed along with your preferred AI coding assistant integration. Use the provided CLI commands to initialize your project, define your learning topic, and run the local server to test your new browser game.\n\n## When not to use it\n\nSkip this tool if you are looking for a general-purpose game engine for commercial game development. It is specifically optimized for rapid prototyping of educational games and interactive practice environments rather than complex, production-ready video games.",
+          "devto_requirements": [
+            "JavaScript runtime",
+            "AI coding assistant integration"
+          ],
+          "seo_description": "Turn any study topic or learning goal into an interactive browser game using artificial intelligence. Built for developers and educators.",
+          "seo_query": "turn any subject into a browser game open source",
+          "seo_title": "Open-source tool to turn topics into games - Game-Anything",
+          "telegraph_angle": "Explain how Game-Anything bridges the gap between AI coding assistants and structured educational content, focusing on the trade-offs of using automated generators for learning games."
+        },
+        "tension": "You end up relying on static diagrams or passive quizzes that fail to capture the nuance of the logic. You spend hours debugging UI boilerplate instead of refining the actual educational content, and the final result is often too rigid to allow for real experimentation.",
+        "turn": "This project provides a CLI harness that lets you describe a topic to an AI assistant, which then scaffolds the game logic and rules for you. It does not write the entire game perfectly on the first try, but it handles the boilerplate, leaving you to iterate on the mechanics and feedback loops.",
+        "verdict": "A solid tool for rapid prototyping of educational games; skip it if you're looking for a general-purpose game engine, but keep it if you want to turn concepts into interactive practice environments.",
+        "who_for": "Developers and educators who want to build interactive learning experiences using AI assistance.",
+        "why_now": "It bridges the gap between vibe coding and structured educational content, allowing users to turn abstract concepts into testable, interactive environments."
+      },
+      "homepage": "https://agx.cool",
+      "id": 1485412935,
+      "image_url": "https://i.ibb.co/pvTTgsLh/HKUDS-Game-Anything-preview-1b8031848bc2.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "C#": 9533,
+        "CSS": 586801,
+        "HTML": 134778,
+        "JavaScript": 7171539,
+        "Python": 313080
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/sorter/store/play.gif",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/harmony/store/play.gif",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/objection/store/play.gif",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/cover-wall.webp",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/bridge.en.webp",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/circuits.en.webp",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/ecology.en.webp",
+        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/genetics.en.webp"
+      ],
+      "name": "Game-Anything",
+      "open_issues": 7,
+      "published_at": "2026-12-08T15:33:16.473353Z",
+      "pushed_at": "2026-12-08T14:36:42Z",
+      "readme_fp": "14d8f6d7fc503c9d",
+      "repo_id": 1485412935,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 67.31,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 3373,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3699",
+      "telegram_message_id": 3699,
+      "telegraph_url": "https://telegra.ph/Using-Game-Anything-to-build-interactive-learning-games-with-AI-12-08",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "updated_at": "2026-12-08T15:29:54Z",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "holyarrs/holyarrs": {
       "articles": {
@@ -19769,108 +19901,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 4,
-      "created_at": "2026-12-06T05:12:35Z",
-      "default_branch": "main",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "disabled": false,
-      "fork": false,
-      "forks": 227,
-      "forks_count": 227,
-      "full_name": "HKUDS/Game-Anything",
-      "has_readme": true,
-      "homepage": "https://agx.cool",
-      "id": 1485412935,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "C#": 9533,
-        "CSS": 586801,
-        "HTML": 134778,
-        "JavaScript": 7167679,
-        "Python": 313080
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/sorter/store/play.gif",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/harmony/store/play.gif",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/games/objection/store/play.gif",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/cover-wall.webp",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/bridge.en.webp",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/circuits.en.webp",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/ecology.en.webp",
-        "https://raw.githubusercontent.com/HKUDS/Game-Anything/main/assets/readme/covers/genetics.en.webp"
-      ],
-      "name": "Game-Anything",
-      "non_software_reason": "",
-      "open_issues": 8,
-      "open_issues_count": 8,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-07T16:57:24Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\nEnglish · [简体中文](README_zh.md)\n\n<img src=\"assets/readme/avatar.webp\" width=\"96\" height=\"96\" alt=\"Game-Anything logo\">\n\n<h1>Game-Anything: Play Games. Learn Anything</h1>\n\n<p><strong>Turn anything you want to learn into an interactive game—with AI.</strong></p>\n\n<p><strong>\"寓教于乐，玩中学，学中玩\"</strong></p>\n\n<p><a href=\"https://agx.cool/\"><img src=\"assets/readme/agx-mark.svg\" height=\"28\" align=\"absmiddle\" alt=\"AGX logo\"></a> <a href=\"https://agx.cool/\"><b>AGX: Agent-native Gaming Platform for Learning</b></a></p>\n\n<!-- BEGIN SITE BADGES -->\n\n[![Node.js 20.10 or later](https://img.shields.io/badge/Node.js-20.10%2B-339933?style=flat&logo=nodedotjs&logoColor=white)][node-requirement] [![Python 3.10 or later](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)][python-requirement] [![CI workflow](https://img.shields.io/github/actions/workflow/status/HKUDS/Game-Anything/test.yml?style=flat&logo=githubactions&logoColor=white&label=CI)][ci-workflow] [![MIT License](https://img.shields.io/badge/License-MIT-yellow?style=flat)][project-license]\n\n<!-- END SITE BADGES -->\n\n[![Play on GameHub](https://img.shields.io/badge/Play-on%20GameHub-D9",
-      "readme_len": 37642,
-      "repo_id": 1485412935,
-      "score": 67.31,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.8,
-        "appeal": 0.407,
-        "burst": 0.63,
-        "community": 0.407,
-        "content": 0.889,
-        "corroboration": 0.963,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 126.05,
-        "forks_rate": 0.981,
-        "freshness": 0.481,
-        "growth": 0.833,
-        "growth_measured": 0,
-        "popularity": 0.63,
-        "reliability": 0.5,
-        "stars_per_day": 1305.48
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-08",
-          2351,
-          227
-        ]
-      ],
-      "stargazers_count": 2351,
-      "stars": 2351,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "updated_at": "2026-12-08T00:23:04Z",
-      "url": "https://github.com/HKUDS/Game-Anything"
-    },
     {
       "archived": false,
       "contributors_count": 178,
@@ -32607,8 +32637,8 @@
     "hkuds/game-anything": {
       "first_seen_at": "2026-12-08T00:25:50.105505Z",
       "full_name": "HKUDS/Game-Anything",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-08T00:25:50.105530Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-08T15:33:16.473651Z",
       "repo_id": 1485412935,
       "sources": [
         "github_search",
@@ -32617,8 +32647,8 @@
       "star_history": [
         [
           "2026-12-08",
-          2351,
-          227
+          3373,
+          347
         ]
       ]
     },
@@ -51425,12 +51455,7 @@
     }
   },
   "suppressed": {},
-  "transient_skips": {
-    "publish:us_morning": {
-      "at": "2026-12-08T15:17:19.252888Z",
-      "reason": "gemini_capacity"
-    }
-  },
+  "transient_skips": {},
   "value_model": {
     "language_multipliers": {
       "assembly": 1.0,
