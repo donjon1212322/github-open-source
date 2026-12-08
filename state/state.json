@@ -787,13 +787,13 @@
       "telegram_message_id": 3700
     },
     "news-article": {
-      "devto_id": 5209096,
-      "finished_at": "2026-12-07T22:23:55.538919Z",
+      "devto_id": 5217805,
+      "finished_at": "2026-12-08T22:23:50.966768Z",
       "published": true,
-      "title": "Qwen4-35B-A3B + DeepSeek V4 Flash: Running Massive MoE Models Locally Without Breaking the Bank",
-      "topic_key": "local-llm-inference",
-      "url": "https://dev.to/githubopensource/qwen4-35b-a3b-deepseek-v4-flash-running-massive-moe-models-locally-without-breaking-the-bank-5ge1",
-      "words": 1235
+      "title": "VisionPsy2 + Claude: Navigating New Image Models and Local Vision Systems in Production",
+      "topic_key": "ai-model-releases",
+      "url": "https://dev.to/githubopensource/visionpsy2-claude-navigating-new-image-models-and-local-vision-systems-in-production-21ap",
+      "words": 1134
     },
     "poll-close": {
       "finished_at": "2026-12-03T18:53:51.638962Z",
@@ -4332,6 +4332,7 @@
         "Lean 4"
       ],
       "narrative_hook": "Five model releases and one math verification framework hit developer feeds this week, and the thing I can't stop thinking about is how quickly small local models are eating massive cloud solutions.",
+      "news_cover_url": "https://i.ibb.co/rKy6Mjsr/project-news-cover-6d5ab4d623d5.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Google released Nano Banana 3 with support for transparent PNGs, multi-layer separation, and SVG exports.</b>\n\n🧬 <b>In this brief:</b> gemini-nano-banana-3 · VisionPsy2 · Claude · Opus 5.5 · Nano Banana 2.1 · Nano Banana Pro · Lean 4\n\n<b>1/ Nano Banana 3</b>\nGoogle released Nano Banana 3 with support for transparent PNGs, multi-layer separation, and SVG exports.\nPricing is set at $0.0336 per 1K image output.\nIt turns image generation into a structured vector and layer editing pipeline directly inside the Gemini API.\n<i>the official Google blog and changelog are up</i>\n\n<b>2/ VisionPsy2</b>\nTether AI Research released VisionPsy2 in 490M and 850M parameter variants.\nThe model runs locally on smartphones without internet access.\nSub-billion parameter vision models can now outperform much larger legacy systems on edge devices.\n<i>the Hugging Face model blog is up</i>\n\n<b>3/ Claude Harness Anti-Patterns</b>\nAnthropic published an analysis of outdated harness rules that waste tokens and degrade task performance.\nIntroduced audit commands in Claude Code to check prompts and harness logic.\nRemoving redundant guardrail checks drastically cuts token costs without hurting accuracy.\n<i>the official GitHub documentation is up</i>\n\n<b>4/ Formal Papers</b>\nGoogle DeepMind opened Formal Papers, a collection of mathematical formalizations on Lean 4.\nIncludes PaperLib for reusable definitions and machine-verifiable proofs.\nIt bridges abstract academic research with machine-checkable code execution.\n<i>the official GitHub repository is up</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>NYT report on elliptic curve encryption vulnerabilities found by AI models</i>\n◻️ <i>Unannounced checkpoint routing for Sonnet next</i>\n◻️ <i>Industrial CEO profile using AI agents</i>\n\n<i>What is your current approach to running sub-billion parameter vision models on edge hardware?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-08T21:49:27.196667Z",
