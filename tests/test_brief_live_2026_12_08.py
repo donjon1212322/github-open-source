@@ -57,15 +57,24 @@ def test_the_models_line_follows_the_models_that_are_actually_inside():
     assert fixed.endswith("tail")
 
 
-def test_a_long_fact_takes_the_footer_instead_of_vanishing(tmp_path):
+def test_a_long_fact_takes_the_footer_instead_of_vanishing(tmp_path, monkeypatch):
     """The first fact missed the narrow column by 15 px, so the footer fell back
     to a story counter and the measured numbers disappeared silently."""
     from PIL import Image, ImageChops
 
-    from ghos_v6.cards import render_ai_brief_card_v5
+    from ghos_v6 import cards
+
+    # The real font decided this test: here the fact missed the narrow column
+    # by 15 px, on the CI runner it fit, and the mutation walked through. The
+    # rule under test is the fallback, not the metrics, so fitting is pinned:
+    # the narrow column refuses, the wide one accepts.
+    def fit_only_wide(draw, value, font, width):
+        return value if width >= 900 else ""
+
+    monkeypatch.setattr(cards, "_items_that_fit", fit_only_wide)
 
     def footer(facts: str, name: str):
-        out = render_ai_brief_card_v5(
+        out = cards.render_ai_brief_card_v5(
             "", "A new open-source Rust inference engine named Magnitude allows running 180B parameter models",
             "Magnitude", tmp_path / name, stories=5,
             subhead="DeepSeek V4 Flash · MiniMax-M4",
