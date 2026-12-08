@@ -1000,6 +1000,20 @@ def _narrative_hook(brief: dict[str, Any]) -> str:
     return title if len(title) <= 150 else _clip(title, 150)
 
 
+_OLD_MASTHEADS = (
+    "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>",
+    "🛰️ <b>AI Brief</b> · <i>no ads · no hype</i>",
+)
+
+
+def replace_masthead(text_html: str) -> str:
+    """Drop the "no ads, no hype" claim from an already published brief."""
+    for old in _OLD_MASTHEADS:
+        if old in text_html:
+            return text_html.replace(old, "🛰️ <b>AI Brief</b>", 1)
+    return text_html
+
+
 def replace_models_line(text_html: str, models_line: str) -> str:
     """Sync the "In this brief" line with the models the brief covers."""
     if not models_line:
@@ -1468,7 +1482,9 @@ def format_ai_brief(brief: dict[str, Any]) -> str:
 
     def render() -> str:
         lines = [
-            "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>",
+            # Owner 08.12: "no ads, no hype" is a claim, not information -
+            # the masthead says what the post is and stops there.
+            "🛰️ <b>AI Brief</b>",
             f"📌 <i>{len(stories)} stories · model watch</i>",
             "",
             f"<b>{_esc(headline)}</b>",
@@ -1953,7 +1969,7 @@ def format_ai_brief_digest(brief: dict[str, Any]) -> str:  # noqa: C901
     models_line = " · ".join(names[:12])
 
     def render() -> str:
-        lines = ["🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>", ""]
+        lines = ["🛰️ <b>AI Brief</b>", ""]
         if hook:
             lines += [f"<b>{_esc(hook)}</b>", ""]
         if models_line:

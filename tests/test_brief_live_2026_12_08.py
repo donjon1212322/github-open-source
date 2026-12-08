@@ -135,3 +135,15 @@ def test_a_participle_after_a_personal_subject_is_repaired():
         "They showed FreeHand, a minimal framework."
     assert fix_subject_verb_agreement("It was shown to work.") == "It was shown to work."
     assert fix_subject_verb_agreement("The paper shown here is old.") == "The paper shown here is old."
+
+
+def test_the_post_does_not_claim_no_ads_no_hype():
+    """Owner 08.12: "зачем эта информация про no ads, no hype"."""
+    from ghos_v6.news import format_ai_brief_digest, replace_masthead
+
+    rendered = format_ai_brief_digest(_brief())
+    assert "no ads" not in rendered.lower()
+    assert rendered.startswith("🛰️ <b>AI Brief</b>")
+
+    published = "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Hook</b>\n\ntail"
+    assert replace_masthead(published) == "🛰️ <b>AI Brief</b>\n\n<b>Hook</b>\n\ntail"

@@ -57,6 +57,7 @@ from .news import (
     card_hook_text,
     card_identifier,
     fix_subject_verb_agreement,
+    replace_masthead,
     replace_models_line,
     dedupe_claims,
     extract_primary_urls,
@@ -3712,7 +3713,8 @@ def brief_dedup_fix_command(config: Config, store: StateStore) -> dict[str, Any]
     # so the "In this brief" line cannot keep a model the card no longer names.
     synced = replace_models_line(text, " · ".join(brief_covered_names(brief)[:12]))
     models_repaired = synced != text
-    text = fix_subject_verb_agreement(synced)
+    # 08.12: the owner asked what "no ads, no hype" is doing in the post.
+    text = replace_masthead(fix_subject_verb_agreement(synced))
     if post_text and text == post_text:
         return {"ok": True, "reason": "already_clean", "message_id": message_id,
                 "claims": claims}
