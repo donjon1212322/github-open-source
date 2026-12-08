@@ -1049,6 +1049,71 @@ def fix_repeated_adverb(markdown: str) -> str:
     return "\n".join(out)
 
 
+_ARTICLE_BEFORE_NUMBER_RE = re.compile(r"\b(an?)(\s+)(\d[\d,]*(?:\.\d+)?)")
+_NUMBER_WORDS = {
+    0: "zero", 1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six",
+    7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve",
+    13: "thirteen", 14: "fourteen", 15: "fifteen", 16: "sixteen",
+    17: "seventeen", 18: "eighteen", 19: "nineteen",
+}
+_TENS_WORDS = {
+    2: "twenty", 3: "thirty", 4: "forty", 5: "fifty", 6: "sixty",
+    7: "seventy", 8: "eighty", 9: "ninety",
+}
+
+
+def _first_spoken_word(number: str) -> str:
+    """The first word a reader hears for a written number ("180" -> "one")."""
+    digits = number.split(".")[0].replace(",", "")
+    if not digits.isdigit():
+        return ""
+    value = int(digits)
+    if value < 20:
+        return _NUMBER_WORDS[value]
+    if value < 100:
+        return _TENS_WORDS[value // 10]
+    if value < 1000:
+        return _NUMBER_WORDS[value // 100]
+    for chunk, scale in ((1_000_000, 10**9), (1_000, 1_000_000)):
+        if value < scale:
+            return _first_spoken_word(str(value // chunk)) or "one"
+    return "one"  # "a billion", "a trillion" - the scale word leads
+
+
+def fix_indefinite_article(markdown: str) -> str:
+    """Pick ``a``/``an`` by the sound of the number that follows it.
+
+    08.12, live article: "instead of forcing an 180B parameter model".
+    "180" is spoken "one hundred eighty", so it takes "a"; "8B" and "18B"
+    keep "an". Only article+number pairs are touched, never "an hour".
+    """
+    out: list[str] = []
+    in_code = False
+    for line in str(markdown or "").splitlines():
+        if line.strip().startswith("```"):
+            in_code = not in_code
+            out.append(line)
+            continue
+        if in_code or not line.strip():
+            out.append(line)
+            continue
+
+        def repair(match: re.Match[str]) -> str:
+            digits = match.group(3).split(".")[0].replace(",", "")
+            # "1100" is read both ways ("eleven hundred", "one thousand one
+            # hundred"), so the article there is not ours to judge.
+            if digits.isdigit() and 1100 <= int(digits) <= 1999 and int(digits) % 100 == 0:
+                return match.group(0)
+            first = _first_spoken_word(match.group(3))
+            if not first:
+                return match.group(0)
+            wants_an = first.startswith(("eigh", "eleven"))
+            return ("an" if wants_an else "a") + match.group(2) + match.group(3)
+
+        out.append(_ARTICLE_BEFORE_NUMBER_RE.sub(repair, line))
+    return "\n".join(out)
+
+
 def news_article_title(title: str, brief: dict[str, Any] | None = None) -> str:
     """Lead a news article title with the model names people search for.
 

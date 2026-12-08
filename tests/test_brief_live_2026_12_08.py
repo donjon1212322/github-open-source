@@ -257,3 +257,24 @@ def test_publish_markdown_sends_the_hand_written_description(monkeypatch):
     sent.clear()
     client.publish_markdown("Title", "Body")
     assert "description" not in sent["json"]["article"]  # type: ignore[index]
+
+
+def test_the_article_before_a_number_follows_how_it_is_spoken():
+    """Live article: "instead of forcing an 180B parameter model"."""
+    from ghos_v6.content_adapters import fix_indefinite_article
+
+    assert fix_indefinite_article("forcing an 180B parameter model") == (
+        "forcing a 180B parameter model"
+    )
+    # Numbers that are spoken with a vowel sound keep "an", and a missing one
+    # is added - "eight", "eighteen" and "eighty" all start with a vowel.
+    assert fix_indefinite_article("an 8B model") == "an 8B model"
+    assert fix_indefinite_article("a 8B model") == "an 8B model"
+    assert fix_indefinite_article("an 18B model") == "an 18B model"
+    assert fix_indefinite_article("an 11B model") == "an 11B model"
+    # "1100" reads two ways, so the fix keeps its hands off.
+    assert fix_indefinite_article("an 1100 token window") == "an 1100 token window"
+    # Prose the fix has no business in stays byte-identical.
+    assert fix_indefinite_article("we waited an hour") == "we waited an hour"
+    code = "```\nan 180B\n```"
+    assert fix_indefinite_article(code) == code
