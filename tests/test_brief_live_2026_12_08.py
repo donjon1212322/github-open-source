@@ -147,3 +147,17 @@ def test_the_post_does_not_claim_no_ads_no_hype():
 
     published = "🛰️ <b>AI Brief</b> · <i>no ads, no hype</i>\n\n<b>Hook</b>\n\ntail"
     assert replace_masthead(published) == "🛰️ <b>AI Brief</b>\n\n<b>Hook</b>\n\ntail"
+
+
+def test_the_dev_to_title_leads_with_names_the_reader_can_find():
+    """The live dev.to title led with Qwen4-35B-A3B, covered by no story."""
+    from ghos_v6.content_adapters import news_article_title
+    from ghos_v6.news import brief_exact_names
+
+    brief = _brief()
+    assert brief_exact_names(brief) == ["DeepSeek V4 Flash", "mmBERT"]
+    title = news_article_title(
+        "Running Massive MoE Models Locally Without Breaking the Bank", brief
+    )
+    assert title.startswith("DeepSeek V4 Flash + mmBERT:"), title
+    assert "Qwen4" not in title

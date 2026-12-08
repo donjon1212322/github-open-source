@@ -16,7 +16,11 @@ from ghos_v6.content_adapters import (
 BRIEF = {
     "headline": "Navigating Apple Neural Engine Bypasses and New Open Weights",
     "models": ["Qwen4-35B-A3B", "Clipstral"],
-    "stories": [{"title": "Wilga speech", "models": ["Wilga"]}],
+    # 08.12: a title may only lead with a name a story covers.
+    "stories": [
+        {"title": "Qwen4-35B-A3B on Apple silicon", "models": ["Qwen4-35B-A3B"]},
+        {"title": "Clipstral voice clone", "models": ["Clipstral"]},
+    ],
 }
 
 

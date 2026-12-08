@@ -989,14 +989,21 @@ def news_article_title(title: str, brief: dict[str, Any] | None = None) -> str:
     Bypasses, and New Open Weights" is not). The identifiers come from the
     brief's own ``models`` list, so nothing is invented.
     """
-    from .news import brief_model_names  # noqa: PLC0415 - avoids a cycle
+    from .news import brief_exact_names  # noqa: PLC0415 - avoids a cycle
 
     clean_title = clean_text(title)
-    names = [clean_text(name) for name in brief_model_names(brief or {}) if clean_text(name)]
+    # 08.12: the dev.to title led with Qwen4-35B-A3B while no story of that
+    # brief covered it - the same false label the card carried. Only names a
+    # reader can find inside the brief may lead a title.
+    names = [clean_text(name) for name in brief_exact_names(brief or {}) if clean_text(name)]
     if not clean_title or not names:
         return clean_title
     lowered = clean_title.lower()
-    if any(name.lower() in lowered for name in names):
+    # Any identifier already in the title ends the question, including one the
+    # strict list dropped: prepending another name would give the H1 two of them.
+    from .news import brief_model_names as _all_names  # noqa: PLC0415
+
+    if any(name.lower() in lowered for name in (_all_names(brief or {}) or names)):
         return clean_title
     rest = clean_title[0].upper() + clean_title[1:]
     # Two names only while the result stays readable: a title is clicked, not

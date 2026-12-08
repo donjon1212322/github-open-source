@@ -1250,14 +1250,8 @@ def _compact(value: Any) -> str:
     return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
 
 
-def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
-    """Keep only the names the brief actually covers.
-
-    Owner 08.12: the card announced Qwen4-35B-A3B in 96 px while not one of the
-    five stories was about it - the model came from Gemini's list and never
-    reached the text. A name nobody can find inside the brief is a false label
-    on the card and in the "In this brief" line.
-    """
+def _haystack(brief: dict[str, Any]) -> str:
+    """Everything a reader can find inside the brief, as one string."""
     parts: list[str] = [str(brief.get("summary") or "")]
     for raw_story in brief.get("stories") or []:
         # A story that declares the model in its own `models` list covers it,
@@ -1269,7 +1263,18 @@ def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
         parts.append(str(story.get("title") or ""))
         parts.append(" ".join(str(x) for x in (story.get("bullets") or [])))
         parts.append(str(story.get("why") or ""))
-    haystack = " ".join(parts)
+    return " ".join(parts)
+
+
+def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
+    """Keep only the names the brief actually covers.
+
+    Owner 08.12: the card announced Qwen4-35B-A3B in 96 px while not one of the
+    five stories was about it - the model came from Gemini's list and never
+    reached the text. A name nobody can find inside the brief is a false label
+    on the card and in the "In this brief" line.
+    """
+    haystack = _haystack(brief)
     packed = _compact(haystack)
     if not packed:
         return names
@@ -1282,6 +1287,18 @@ def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
         if core in packed or any(core.startswith(tok) for tok in tokens):
             kept.append(name)
     return kept or names
+
+
+def brief_exact_names(brief: dict[str, Any]) -> list[str]:
+    """Covered names whose spelling appears in the brief literally.
+
+    A vendor prefix is not enough for copy a reader will see in a title:
+    "MiniMax-M4" matched a story about "MiniMax MFlashKV" only because the
+    vendor matches. Titles and headlines take this stricter list.
+    """
+    packed = _compact(_haystack(brief))
+    exact = [name for name in brief_covered_names(brief) if _compact(name) in packed]
+    return exact or brief_covered_names(brief)
 
 
 def brief_model_names(brief: dict[str, Any]) -> list[str]:

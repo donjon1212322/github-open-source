@@ -86,7 +86,17 @@ def test_synthesize_news_article_uses_gemini_and_returns_normalised_markdown():
                 "why_it_matters": "Cheaper evals.",
                 "status": "official_release",
                 "basis": "model card published",
-            }
+            },
+            {
+                # 08.12: a name may lead the dev.to title only when a story
+                # actually carries it, so the fixture must carry both.
+                "title": "GPT-6 Cyber",
+                "models": ["GPT-6 Cyber"],
+                "what_happened": ["A GPT-6 Cyber checkpoint was compared."],
+                "why_it_matters": "Watch the evals.",
+                "status": "unconfirmed_rumour",
+                "basis": "leak claims",
+            },
         ],
         "unconfirmed_claims": ["Astra on Friday"],
     }
@@ -138,7 +148,15 @@ def _topic(day: str, *, with_article: bool = True) -> dict[str, object]:
                     "why": "Cheaper evals.",
                     "status": "official_release",
                     "basis": "model card published",
-                }
+                },
+                {
+                    # 08.12: both names lead the title, so both must be inside.
+                    "title": "GPT-6 Cyber",
+                    "bullets": ["A GPT-6 Cyber checkpoint was compared."],
+                    "why": "Watch the evals.",
+                    "status": "unconfirmed_rumour",
+                    "basis": "leak claims",
+                },
             ],
             "unconfirmed_claims": ["Astra on Friday"],
         },
