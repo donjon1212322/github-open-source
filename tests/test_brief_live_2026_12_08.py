@@ -55,3 +55,52 @@ def test_the_models_line_follows_the_models_that_are_actually_inside():
     assert "Qwen4" not in fixed
     assert "In this brief:</b> DeepSeek V4 Flash · mmBERT" in fixed
     assert fixed.endswith("tail")
+
+
+def test_a_long_fact_takes_the_footer_instead_of_vanishing(tmp_path):
+    """The first fact missed the narrow column by 15 px, so the footer fell back
+    to a story counter and the measured numbers disappeared silently."""
+    from PIL import Image, ImageChops
+
+    from ghos_v6.cards import render_ai_brief_card_v5
+
+    def footer(facts: str, name: str):
+        out = render_ai_brief_card_v5(
+            "", "A new open-source Rust inference engine named Magnitude allows running 180B parameter models",
+            "Magnitude", tmp_path / name, stories=5,
+            subhead="DeepSeek V4 Flash · MiniMax-M4",
+            facts_line=facts, date_label="07 DEC 2026",
+        )
+        return Image.open(out).convert("RGB").crop((0, 540, 1200, 600))
+
+    counter = footer("", "counter.png")
+    long_fact = footer(
+        "Magnitude allows running 180B parameter models  ·  speeds up to 56 tokens per second",
+        "fact.png",
+    )
+    diff = ImageChops.difference(counter, long_fact).getbbox()
+    assert diff is not None, "the long fact rendered exactly like the counter"
+    assert diff[2] > 400, diff
+
+
+def test_the_big_name_belongs_to_the_story_the_benefit_talks_about():
+    """Qwen4-35B-A3B was 96 px tall while the benefit line described an engine."""
+    from ghos_v6.news import card_hook_text, card_identifier
+
+    brief = _brief()
+    benefit = card_hook_text(brief)
+    name = card_identifier(brief, benefit)
+    assert name == "Magnitude", name
+    assert name != "DeepSeek V4 Flash"
+
+
+def test_a_model_named_in_the_benefit_wins_over_the_story_title():
+    """Coherence by construction: the 96 px name must be in the line below it."""
+    from ghos_v6.news import card_identifier
+
+    brief = {
+        "models": ["DeepSeek V4 Flash"],
+        "stories": [{"title": "SGLang 1.0 Paged Experts",
+                     "bullets": ["SGLang 1.0 lets DeepSeek V4 Flash run on 16GB of VRAM."]}],
+    }
+    assert card_identifier(brief, "DeepSeek V4 Flash runs on 16GB of VRAM") == "DeepSeek V4 Flash"

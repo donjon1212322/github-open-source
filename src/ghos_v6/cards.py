@@ -1361,11 +1361,21 @@ def render_ai_brief_card_v5(
     footer = _font("mono", BRIEF_CARD_MIN_SMALL, True)
     facts = " ".join(str(facts_line or "").split())
     left = _items_that_fit(draw, facts, footer, int(width * 0.62)) if facts else ""
+    # 08.12: the first fact missed the narrow column by 15 px and the whole
+    # footer fell back to a story counter - the measured numbers vanished
+    # silently. A fact may take the full width; the counter gives way to it.
+    wide = False
+    if facts and not left:
+        left = _items_that_fit(draw, facts, footer, int(width * 0.9))
+        wide = bool(left)
     if not left:
         left = f"{stories or 5} STORIES INSIDE".upper()
     draw.text((margin, 556), left, font=footer, fill=mint)
-    right = f"{stories} STORIES".upper() if left != f"{stories or 5} STORIES INSIDE".upper() \
-        else "EVERY DAY, ONE BRIEF"
+    if wide:
+        right = ""
+    else:
+        right = f"{stories} STORIES".upper() if left != f"{stories or 5} STORIES INSIDE".upper() \
+            else "EVERY DAY, ONE BRIEF"
     draw.text((W - margin - draw.textlength(right, font=footer), 556),
               right, font=footer, fill=dim)
 

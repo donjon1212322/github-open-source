@@ -876,7 +876,8 @@ _FACT_LEAD_VERBS = frozenset({
 _FACT_EDGE_FILLER = frozenset({
     "from", "to", "and", "than", "by", "up", "down", "into", "over", "at", "in",
     "of", "with", "on", "the", "a", "an", "is", "was", "were", "are", "be",
-    "that", "which", "also", "now", "still", "just",
+    "that", "which", "also", "now", "still", "just", "using", "via", "across",
+    "instead", "while", "when", "running",
 })
 
 
@@ -1323,6 +1324,31 @@ def brief_stories(brief: dict[str, Any]) -> list[dict[str, Any]]:
     return []
 
 
+def card_identifier(brief: dict[str, Any], benefit: str = "") -> str:
+    """The one name printed in 96 px - and it must match the benefit line.
+
+    Owner 08.12: the card announced Qwen4-35B-A3B, a model no story covered.
+    A plain "first covered name" is not enough either: with the benefit line
+    talking about one story, a name from another story reads as a mix-up.
+    """
+    names = brief_covered_names(brief)
+    lowered_benefit = " ".join(str(benefit or "").split()).lower()
+    for name in names:
+        if name.lower() in lowered_benefit:
+            return name
+    stories = brief_stories(brief)
+    if stories:
+        head = str(stories[0].get("title") or "").split()
+        if head:
+            first = head[0].strip(",:;—-")
+            if len(first) >= 4 and first[:1].isupper() and first.isalnum():
+                return first
+        title = " ".join(str(stories[0].get("title") or "").split())
+        if title and not names:
+            return title[:40]
+    return names[0] if names else ""
+
+
 def brief_card_inside(brief: dict[str, Any], limit: int = 3) -> str:
     """What the card says is "also inside": other models, then story titles.
 
@@ -1332,7 +1358,7 @@ def brief_card_inside(brief: dict[str, Any], limit: int = 3) -> str:
     the line when there is no second model name.
     """
     items: list[str] = []
-    for name in brief.get("models") or []:
+    for name in brief_covered_names(brief):
         text = " ".join(str(name).split())
         if text and text not in items:
             items.append(text)

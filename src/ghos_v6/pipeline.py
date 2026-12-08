@@ -55,6 +55,7 @@ from .news import (
     brief_stories,
     brief_number_facts,
     card_hook_text,
+    card_identifier,
     replace_models_line,
     dedupe_claims,
     extract_primary_urls,
@@ -3047,10 +3048,11 @@ def brief_preview_fix_command(config: Config, store: StateStore, *,
         published = _parse_iso(record.get("published_at")) or datetime.now(timezone.utc)
         date_label = published.strftime("%d %b %Y").upper()
         with tempfile.TemporaryDirectory() as tmp:
+            benefit = card_hook_text(brief)
             card_path = render_ai_brief_card_v5(
                 str(brief.get("headline") or record.get("headline") or "AI model watch"),
-                card_hook_text(brief),
-                " · ".join(names[:2]),
+                benefit,
+                " · ".join([card_identifier(brief, benefit)] if card_identifier(brief, benefit) else names[:2]),
                 Path(tmp) / "ai-brief.png",
                 stories=len(stories),
                 subhead=brief_card_inside(brief),
@@ -3501,10 +3503,11 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     preview_url = str(topic.get("image_url") or "")
     try:
         with tempfile.TemporaryDirectory() as tmp:
+            benefit = card_hook_text(brief)
             card = render_ai_brief_card_v5(
                 str(brief.get("headline") or "AI model watch"),
-                card_hook_text(brief),
-                " · ".join(names[:2]),
+                benefit,
+                " · ".join([card_identifier(brief, benefit)] or names[:1]),
                 Path(tmp) / "ai-brief.png",
                 stories=len(stories),
                 subhead=brief_card_inside(brief),
