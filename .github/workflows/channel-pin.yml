@@ -1,0 +1,43 @@
+name: Channel pin
+
+# Posts one hand-written message to the channel and pins it.
+# dry_run is on by default: the first click prints the exact payload,
+# the second one sends and pins.
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "Message file (Telegram HTML)"
+        type: string
+        default: "content/pinned_start_here.html"
+      dry_run:
+        description: "Print the payload instead of sending"
+        type: boolean
+        default: true
+      unpin_id:
+        description: "Also unpin this message id (0 = keep everything pinned)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  pin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      MAIN_TELEGRAM_CHANNEL: ${{ vars.MAIN_TELEGRAM_CHANNEL || vars.TELEGRAM_MAIN_CHANNEL_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Post and pin
+        run: |
+          python tools/pin_message.py \
+            --file "${{ inputs.file }}" \
+            --unpin-id "${{ inputs.unpin_id }}" \
+            ${{ inputs.dry_run && '--dry-run' || '' }}
