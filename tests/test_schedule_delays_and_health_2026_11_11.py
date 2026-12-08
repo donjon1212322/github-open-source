@@ -252,7 +252,7 @@ def test_weekly_report_states_schedule_health_and_poll_signal(monkeypatch, tmp_p
 def test_article_slot_guarantees_h3_before_publishing(monkeypatch, tmp_path):
     captured: dict[str, str] = {}
 
-    def fake_publish(self, title, body, *, tags=(), cover_url=""):
+    def fake_publish(self, title, body, *, tags=(), cover_url="", description=""):
         captured["body"] = body
         return {"id": 5009999, "url": "https://dev.to/githubopensource/h3-1"}
 

@@ -25,7 +25,9 @@ from .devto_cover import build_devto_cover
 from .news_cover import render_news_cover
 from .content_adapters import (
     build_crosspost_text,
+    fix_repeated_adverb,
     image_alt_text,
+    news_article_description,
     news_article_title,
     public_telegram_link,
     with_news_links,
@@ -3428,6 +3430,9 @@ def news_article_command(config: Config, store: StateStore) -> dict[str, Any]:
     # repository, not to the channel. Give the reader a next step and our own
     # write-ups the internal link.
     markdown = with_news_links(markdown, (store.data.get("published") or {}).values())
+    # 08.12, live article: "dynamically swapping … dynamically". Same adverb
+    # twice in one sentence, and the meta description opened with "TL;DR".
+    markdown = fix_repeated_adverb(markdown)
     devto = DevToClient(config.dev_api_key)
     try:
         result = devto.publish_markdown(
@@ -3435,6 +3440,7 @@ def news_article_command(config: Config, store: StateStore) -> dict[str, Any]:
             markdown,
             tags=("ai", "opensource", "machinelearning", "news"),
             cover_url=cover_url,
+            description=news_article_description(markdown),
         )
     except Exception as exc:  # noqa: BLE001
         reason = sanitize(str(exc))[:300]

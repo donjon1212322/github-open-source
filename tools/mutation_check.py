@@ -387,6 +387,18 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/Gemini.py",
      'MARKDOWN_SURFACE_KEYS = frozenset({"devto_body", "Facebook_body"})',
      "MARKDOWN_SURFACE_KEYS = frozenset()", "Markdown surfaces flattened again"),
+    # 08.12, live article: the slug was fine but the snippet opened with
+    # "TL;DR" and the SGLang paragraph said "dynamically" twice.
+    ("src/ghos_v6/content_adapters.py",
+     '        line = _TLDR_PREFIX_RE.sub("", line)',
+     '        line = line', "the snippet opens with the TL;DR label again (08.12)"),
+    ("src/ghos_v6/content_adapters.py",
+     "                    if core in seen and previous not in _ADVERB_INTENSIFIERS:",
+     "                    if False:",
+     "an adverb said twice in one sentence stays twice (08.12)"),
+    ("src/ghos_v6/platforms.py",
+     '            article["description"] = description.strip()[:160]',
+     '            pass', "dev.to invents the description from paragraph one (08.12)"),
     ("src/ghos_v6/content_adapters.py",
      'return (intro + "\\n\\n---\\n\\n" if intro else "") + markdown + footer',
      'return (intro + "\\n\\n" if intro else "") + markdown + footer',

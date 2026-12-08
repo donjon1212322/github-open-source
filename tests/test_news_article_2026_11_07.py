@@ -115,9 +115,10 @@ def test_synthesize_news_article_uses_gemini_and_returns_normalised_markdown():
 def _wire(monkeypatch) -> tuple[list[dict[str, str]], Config]:
     captured: list[dict[str, str]] = []
 
-    def fake_publish(self, title, body, *, tags=(), cover_url=""):
+    def fake_publish(self, title, body, *, tags=(), cover_url="", description=""):
         captured.append(
-            {"title": title, "body": body, "tags": list(tags), "cover_url": cover_url}
+            {"title": title, "body": body, "tags": list(tags),
+             "cover_url": cover_url, "description": description}
         )
         return {"id": 987654, "url": "https://dev.to/githubopensource/full-long-read-1"}
 

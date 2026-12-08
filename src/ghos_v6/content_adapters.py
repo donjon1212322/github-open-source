@@ -980,6 +980,75 @@ _MIN_LINKABLE_NAME = 4
 _WHERE_NEXT_HEADING = "## Where to go next"
 
 
+_TLDR_PREFIX_RE = re.compile(r"^\s*(?:>\s*)?\*\*TL;DR:?\*\*\s*", re.I)
+
+
+def news_article_description(markdown: str, limit: int = 155) -> str:
+    """The meta description a search engine will show.
+
+    08.12: dev.to builds it from the first paragraph, and our first paragraph
+    starts with "> **TL;DR**" - so every snippet began with the label. The
+    label is a reading aid on the page, not part of the sentence.
+    """
+    text = str(markdown or "")
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line or line.startswith(("#", "---", "|", "```")):
+            continue
+        line = _TLDR_PREFIX_RE.sub("", line)
+        line = re.sub(r"^>\s*", "", line)
+        line = re.sub(r"[*_`>]+", "", line)
+        line = " ".join(line.split())
+        if len(line.split()) < 6:
+            continue
+        return clip_text(line, limit)
+    return ""
+
+
+_DUPLICATE_ADVERB_RE = re.compile(r"\b([A-Za-z]{4,}ly)\b")
+# "very slowly, very slowly" is emphasis, not a slip: dropping the second word
+# there would leave "very slowly, very". An intensifier in front of both copies
+# means the writer meant it.
+_ADVERB_INTENSIFIERS = frozenset(
+    {"very", "really", "quite", "so", "too", "extremely", "more", "most", "less", "as", "that"}
+)
+
+
+def fix_repeated_adverb(markdown: str) -> str:
+    """Drop an adverb said twice in one sentence.
+
+    08.12, live article: "dynamically swapping expert weights from system
+    memory dynamically". Only the second occurrence of the SAME "-ly" word in
+    the same sentence is removed, and only outside code fences, so the fix
+    cannot rewrite normal prose.
+    """
+    out: list[str] = []
+    in_code = False
+    for line in str(markdown or "").splitlines():
+        if line.strip().startswith("```"):
+            in_code = not in_code
+            out.append(line)
+            continue
+        if in_code or not line.strip():
+            out.append(line)
+            continue
+        fixed_sentences = []
+        for sentence in re.split(r"(?<=[.!?])\s+", line):
+            seen: set[str] = set()
+            kept: list[str] = []
+            for word in sentence.split(" "):
+                core = word.strip(r""".,;:!?"'()[]""").lower()
+                if _DUPLICATE_ADVERB_RE.fullmatch(core):
+                    previous = kept[-1].strip(r""".,;:!?"'()[]""").lower() if kept else ""
+                    if core in seen and previous not in _ADVERB_INTENSIFIERS:
+                        continue
+                    seen.add(core)
+                kept.append(word)
+            fixed_sentences.append(" ".join(kept))
+        out.append(" ".join(fixed_sentences))
+    return "\n".join(out)
+
+
 def news_article_title(title: str, brief: dict[str, Any] | None = None) -> str:
     """Lead a news article title with the model names people search for.
 

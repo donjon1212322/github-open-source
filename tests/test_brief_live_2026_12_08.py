@@ -180,3 +180,80 @@ def test_the_cover_does_not_list_a_story_under_a_name_it_already_printed():
     line = also_inside(topic)
     assert "DeepSeek" not in line, line
     assert "Magnitude NVMe inference engine" in line
+
+
+def test_the_meta_description_does_not_open_with_the_tldr_label():
+    """dev.to builds the snippet from paragraph one — which began "> **TL;DR**"."""
+    from ghos_v6.content_adapters import news_article_description
+
+    body = "> **TL;DR** Local inference engines are finally bridging the gap between models and hardware.\n\n## Body\n"
+    description = news_article_description(body)
+    assert description.startswith("Local inference engines"), description
+    assert "TL;DR" not in description
+    assert len(description) <= 155
+
+
+def test_an_adverb_said_twice_in_one_sentence_is_said_once():
+    """Live article: "dynamically swapping … dynamically"."""
+    from ghos_v6.content_adapters import fix_repeated_adverb
+
+    text = "The change involves dynamically swapping weights from system memory dynamically rather than holding them."
+    assert fix_repeated_adverb(text) == (
+        "The change involves dynamically swapping weights from system memory rather than holding them."
+    )
+    # Code blocks are left alone: a duplicated word there may be the point.
+    code = "```\nrun run\n```"
+    assert fix_repeated_adverb(code) == code
+
+
+def test_deliberate_emphasis_is_not_touched_by_the_adverb_fix():
+    """Owner's rule: fix a slip, never rewrite what the writer meant.
+
+    "very slowly, very slowly" is emphasis; dropping the second copy would
+    leave "very slowly, very" - a worse sentence than the repetition.
+    """
+    from ghos_v6.content_adapters import fix_repeated_adverb
+
+    emphatic = "The cache drains very slowly, very slowly, and then all at once."
+    assert fix_repeated_adverb(emphatic) == emphatic
+    # A sentence without the slip stays byte-identical.
+    clean = "Weights move quickly between tiers, and the scheduler adapts likewise."
+    assert fix_repeated_adverb(clean) == clean
+
+
+def test_the_description_skips_short_lines_and_headings():
+    """A two-word standfirst must not become the snippet."""
+    from ghos_v6.content_adapters import news_article_description
+
+    body = "# Title\n\nShort.\n\n---\n\nThe real sentence explains what changed and why a reader should care.\n"
+    description = news_article_description(body)
+    assert description.startswith("The real sentence"), description
+
+
+def test_publish_markdown_sends_the_hand_written_description(monkeypatch):
+    """The snippet is ours, not the first paragraph dev.to scrapes."""
+    from ghos_v6 import platforms
+
+    sent: dict[str, object] = {}
+
+    class _Response:
+        status_code = 201
+
+        def json(self):
+            return {"id": 1, "url": "https://dev.to/x"}
+
+    monkeypatch.setattr(
+        platforms.DevToClient, "_request",
+        lambda self, method, url, **kw: (sent.update(kw), _Response())[1],
+    )
+    client = platforms.DevToClient("key")
+    client.publish_markdown(
+        "Title", "Body", tags=("ai",), cover_url="https://x/y.png", description="  Our own sentence.  "
+    )
+    article = sent["json"]["article"]  # type: ignore[index]
+    assert article["description"] == "Our own sentence."
+    assert article["main_image"] == "https://x/y.png"
+
+    sent.clear()
+    client.publish_markdown("Title", "Body")
+    assert "description" not in sent["json"]["article"]  # type: ignore[index]

@@ -140,8 +140,9 @@ def test_article_slot_hosts_a_dedicated_devto_cover(monkeypatch, tmp_path: Path)
     def fake_cover(_config, _record):
         return "https://i.ibb.co/devto-cover.png"
 
-    def fake_publish(self, title, body, *, tags=(), cover_url=""):
+    def fake_publish(self, title, body, *, tags=(), cover_url="", description=""):
         captured["cover_url"] = cover_url
+        captured["description"] = description
         return {"id": 4995411, "url": "https://dev.to/githubopensource/fixed-1"}
 
     monkeypatch.setattr(pipeline, "_ensure_devto_cover", fake_cover)

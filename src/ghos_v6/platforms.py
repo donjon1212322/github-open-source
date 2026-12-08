@@ -134,6 +134,7 @@ class DevToClient:
         *,
         tags: tuple[str, ...] = (),
         cover_url: str = "",
+        description: str = "",
     ) -> dict[str, Any]:
         """Publish an already-rendered standalone article (owner 2026-11-07).
 
@@ -150,6 +151,10 @@ class DevToClient:
             "published": True,
             "tags": list(tags)[:4],
         }
+        # 08.12: without this dev.to builds the snippet from the first
+        # paragraph, which began with the "> **TL;DR**" label.
+        if description.strip():
+            article["description"] = description.strip()[:160]
         if cover_url.startswith("https://"):
             article["main_image"] = cover_url
         response = self._request(

@@ -128,7 +128,7 @@ def test_a_force_published_late_brief_still_gets_its_article(monkeypatch, tmp_pa
         def __init__(self, key):
             pass
 
-        def publish_markdown(self, title, markdown, *, tags=(), cover_url=""):
+        def publish_markdown(self, title, markdown, *, tags=(), cover_url="", description=""):
             return {"id": 424242, "url": "https://dev.to/githubopensource/the-late-model-watch"}
 
     monkeypatch.setattr(pipeline, "DevToClient", FakeDevTo)
