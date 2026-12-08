@@ -161,3 +161,22 @@ def test_the_dev_to_title_leads_with_names_the_reader_can_find():
     )
     assert title.startswith("DeepSeek V4 Flash + mmBERT:"), title
     assert "Qwen4" not in title
+
+
+def test_the_cover_does_not_list_a_story_under_a_name_it_already_printed():
+    """The cover said "DeepSeek V4 Flash" and then repeated it in the middle."""
+    from ghos_v6.news_cover import also_inside
+
+    topic = {
+        "brief": {
+            "models": ["DeepSeek V4 Flash"],
+            "stories": [
+                {"title": "DeepSeek V4 Flash on 16GB"},
+                {"title": "Magnitude NVMe inference engine"},
+                {"title": "MTS AI encoders"},
+            ],
+        }
+    }
+    line = also_inside(topic)
+    assert "DeepSeek" not in line, line
+    assert "Magnitude NVMe inference engine" in line

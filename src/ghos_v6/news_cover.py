@@ -119,11 +119,18 @@ def headline_lines(draw: ImageDraw.ImageDraw, topic: dict[str, Any], width: int)
 
 
 def also_inside(topic: dict[str, Any], limit: int = 3) -> str:
-    """Up to three other story titles from the brief, for the empty middle."""
+    """Up to three OTHER story titles, for the empty middle.
+
+    08.12: the line repeated a name printed two lines above it ("… · SGLang 1.0
+    Paged Experts for DeepSeek V4 Flash" under "DeepSeek V4 Flash"), so a title
+    that carries a name from the headline is skipped.
+    """
     stories = topic.get("brief", {}).get("stories") or []
+    shown = [name.lower() for name in _model_names(topic)]
     titles = [" ".join(str(item.get("title") or "").split())
               for item in stories if isinstance(item, dict)]
-    titles = [title for title in titles if title][:limit]
+    titles = [title for title in titles
+              if title and not any(name and name in title.lower() for name in shown)][:limit]
     return "Also inside: " + " · ".join(titles) if titles else ""
 
 
