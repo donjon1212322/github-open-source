@@ -125,3 +125,13 @@ def test_a_fact_already_in_the_benefit_line_is_not_repeated_in_the_footer(tmp_pa
     with_second = footer(f"{benefit[:60]}  ·  speeds up to 56 tokens per second", "b.png")
     assert ImageChops.difference(repeated_only, with_second).getbbox() is not None, \
         "the repeated fact survived and pushed the real one out"
+
+
+def test_a_participle_after_a_personal_subject_is_repaired():
+    """Story 5 of brief 3697 reads "They shown FreeHand" in the live post."""
+    from ghos_v6.news import fix_subject_verb_agreement
+
+    assert fix_subject_verb_agreement("They shown FreeHand, a minimal framework.") == \
+        "They showed FreeHand, a minimal framework."
+    assert fix_subject_verb_agreement("It was shown to work.") == "It was shown to work."
+    assert fix_subject_verb_agreement("The paper shown here is old.") == "The paper shown here is old."

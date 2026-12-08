@@ -1059,6 +1059,17 @@ _OFFICIAL_STATUSES = {"official_release"}
 _ANNOUNCED_STATUSES = {"announced_not_shipped"}
 
 
+_AGREEMENT_RE = re.compile(r"\b(They|We|You|He|She|It)\s+shown\b")
+
+
+def fix_subject_verb_agreement(text: str) -> str:
+    """Repair "They shown FreeHand" - the hedge left a participle where a past
+    tense belongs. Only an explicit personal subject is touched, so passive
+    "it was shown" keeps its participle.
+    """
+    return _AGREEMENT_RE.sub(lambda m: f"{m.group(1)} showed", str(text or ""))
+
+
 def _hedge(text: Any, mode: str = "hedge") -> str:
     """Downgrade release verbs on any claim that is not an official release."""
     def replace(match: re.Match[str]) -> str:
@@ -1496,7 +1507,7 @@ def format_ai_brief(brief: dict[str, Any]) -> str:
             '📣 <a href="https://t.me/GitHub_Open_Source"><b>@GitHub_Open_Source</b></a> — daily open-source picks',
             "", CHANNEL_TAG_DIVIDER, "#AINews #OpenSource",
         ]
-        return "\n".join(lines)
+        return fix_subject_verb_agreement("\n".join(lines))
 
     def too_long(text: str) -> bool:
         return utf16_len(text) > RAW_BUDGET or utf16_len(visible_text(text)) > VISIBLE_BUDGET
@@ -1916,7 +1927,7 @@ The article MUST be at least 1000 words and MUST NOT reuse brief_question.
     return {"article_title": title[:120], "article_markdown": markdown[:20_000]}
 
 
-def format_ai_brief_digest(brief: dict[str, Any]) -> str:
+def format_ai_brief_digest(brief: dict[str, Any]) -> str:  # noqa: C901
     """Approved narrative digest. No service labels, no source attribution."""
     names = brief_model_names(brief)
     hook = _clip_preserving(_safe_hook(brief) or brief.get("summary"), 320, names)
@@ -1971,7 +1982,7 @@ def format_ai_brief_digest(brief: dict[str, Any]) -> str:
             '📣 <a href="https://t.me/GitHub_Open_Source"><b>@GitHub_Open_Source</b></a>',
             "", CHANNEL_TAG_DIVIDER, "#AINews #OpenSource",
         ]
-        return "\n".join(lines)
+        return fix_subject_verb_agreement("\n".join(lines))
 
     def too_long(text: str) -> bool:
         return utf16_len(text) > RAW_BUDGET or utf16_len(visible_text(text)) > VISIBLE_BUDGET
