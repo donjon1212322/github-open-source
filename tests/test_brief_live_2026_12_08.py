@@ -104,3 +104,24 @@ def test_a_model_named_in_the_benefit_wins_over_the_story_title():
                      "bullets": ["SGLang 1.0 lets DeepSeek V4 Flash run on 16GB of VRAM."]}],
     }
     assert card_identifier(brief, "DeepSeek V4 Flash runs on 16GB of VRAM") == "DeepSeek V4 Flash"
+
+
+def test_a_fact_already_in_the_benefit_line_is_not_repeated_in_the_footer(tmp_path):
+    """The repainted 3697 card printed one sentence in both places."""
+    from PIL import Image, ImageChops
+
+    from ghos_v6.cards import render_ai_brief_card_v5
+
+    benefit = "A new open-source Rust inference engine named Magnitude allows running 180B parameter models"
+
+    def footer(facts: str, name: str):
+        out = render_ai_brief_card_v5(
+            "", benefit, "Magnitude", tmp_path / name, stories=5,
+            subhead="DeepSeek V4 Flash", facts_line=facts, date_label="08 DEC 2026",
+        )
+        return Image.open(out).convert("RGB").crop((0, 540, 1200, 600))
+
+    repeated_only = footer(benefit[:60], "a.png")
+    with_second = footer(f"{benefit[:60]}  ·  speeds up to 56 tokens per second", "b.png")
+    assert ImageChops.difference(repeated_only, with_second).getbbox() is not None, \
+        "the repeated fact survived and pushed the real one out"

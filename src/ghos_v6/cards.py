@@ -1359,7 +1359,14 @@ def render_ai_brief_card_v5(
     # 4. Footer: the measured facts on the left, what is inside on the right.
     draw.line([(margin, 532), (W - margin, 532)], fill=rule, width=2)
     footer = _font("mono", BRIEF_CARD_MIN_SMALL, True)
-    facts = " ".join(str(facts_line or "").split())
+    # A fact that is already the tail of the benefit line is not a footer fact;
+    # the 3697 card printed the same sentence twice, four lines apart.
+    benefit_lower = " ".join(str(standfirst or "").split()).lower()
+    fact_items = [
+        " ".join(item.split()) for item in str(facts_line or "").split("·") if item.strip()
+    ]
+    kept = [item for item in fact_items if item.lower() not in benefit_lower]
+    facts = "  ·  ".join(kept)
     left = _items_that_fit(draw, facts, footer, int(width * 0.62)) if facts else ""
     # 08.12: the first fact missed the narrow column by 15 px and the whole
     # footer fell back to a story counter - the measured numbers vanished
