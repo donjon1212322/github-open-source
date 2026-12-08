@@ -287,3 +287,60 @@ def test_the_article_before_a_number_follows_how_it_is_spoken():
     assert fix_indefinite_article("we waited an hour") == "we waited an hour"
     code = "```\nan 180B\n```"
     assert fix_indefinite_article(code) == code
+
+
+def test_the_daily_project_article_sends_a_description_without_the_label(monkeypatch):
+    """Article 5214941 was indexed as "TL;DR: Americas Launcher sits on top…".
+
+    The brief article got a description in a31e2066; the project article goes
+    through publish_article() and still let dev.to scrape paragraph one.
+    """
+    from ghos_v6 import platforms
+
+    sent: dict[str, object] = {}
+
+    class _Response:
+        status_code = 201
+
+        def json(self):
+            return {"id": 7, "url": "https://dev.to/x"}
+
+    monkeypatch.setattr(
+        platforms.DevToClient, "_request",
+        lambda self, method, url, **kw: (sent.update(kw), _Response())[1],
+    )
+    monkeypatch.setattr(platforms, "build_devto_body", lambda record, generated: (
+        '> **TL;DR:** Americas Launcher sits on top of your unpacked game files.\n\n'
+        '> **Best for:** Windows developers.\n\n## What it is\n\nDetails.\n'
+    ))
+    record = {"full_name": "isaac-btw/AmericasLauncher", "name": "AmericasLauncher",
+              "url": "https://github.com/isaac-btw/AmericasLauncher", "language": "C#",
+              "stars": 2461, "forks": 188}
+    platforms.DevToClient("key").publish_article(record, {"article_markdown": "x"})
+    description = sent["json"]["article"]["description"]  # type: ignore[index]
+    assert description.startswith("Americas Launcher sits"), description
+    assert "TL;DR" not in description
+
+
+def test_a_rerender_replaces_the_broken_description(monkeypatch):
+    from ghos_v6 import platforms
+
+    sent: dict[str, object] = {}
+
+    class _Response:
+        status_code = 200
+
+        def json(self):
+            return {"id": 7}
+
+    monkeypatch.setattr(
+        platforms.DevToClient, "_request",
+        lambda self, method, url, **kw: (sent.update(kw), _Response())[1],
+    )
+    monkeypatch.setattr(platforms, "build_devto_body", lambda record, generated: (
+        '> **TL;DR:** WSM manages a virtualized macOS runtime.\n\n## What it is\n\nDetails.\n'
+    ))
+    record = {"full_name": "mxhm11cr/wsm", "name": "WSM",
+              "url": "https://github.com/mxhm11cr/wsm", "language": "C#"}
+    platforms.DevToClient("key").update_article(5214941, record, {"article_markdown": "x"})
+    assert sent["json"]["article"]["description"].startswith("WSM manages")  # type: ignore[index]

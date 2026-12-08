@@ -12,7 +12,12 @@ from typing import Any
 
 import requests
 
-from .content_adapters import build_devto_body, build_devto_title, devto_tags
+from .content_adapters import (
+    build_devto_body,
+    build_devto_title,
+    devto_tags,
+    news_article_description,
+)
 from .http import USER_AGENT, sanitize
 
 URL_RE = re.compile(r"https://[^\s<>\"')]+")
@@ -90,6 +95,13 @@ class DevToClient:
             "published": True,
             "tags": self._tags(record, generated),
         }
+        # 08.12: dev.to builds the snippet from paragraph one, which is the
+        # "> **TL;DR:**" line - so every daily article was indexed with the
+        # label and a cut-off sentence. The brief article got its own
+        # description in a31e2066; this path was missed and kept the label.
+        description = news_article_description(markdown)
+        if description:
+            article["description"] = description[:160]
         # Owner decision (2026-11-03): every article is a standalone post.
         # A `series` name would silently group every daily article into one
         # growing "Part N Series" block on dev.to, which the owner rejected.
@@ -258,13 +270,19 @@ class DevToClient:
         """
         if not self.configured:
             raise PlatformError("DEV_API_KEY is not set")
+        body = build_devto_body(record, generated).strip()
         article: dict[str, Any] = {
             "title": build_devto_title(record, generated),
-            "body_markdown": build_devto_body(record, generated).strip(),
+            "body_markdown": body,
             "published": True,
             "tags": self._tags(record, generated),
             "series": None,  # detach any legacy series; standalone post only
         }
+        # A re-render is the only way to fix the snippet of an article that
+        # already went out with "TL;DR:" in front of it.
+        description = news_article_description(body)
+        if description:
+            article["description"] = description[:160]
         cover = self._main_image(record)
         if cover:
             article["main_image"] = cover

@@ -399,6 +399,10 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
     ("src/ghos_v6/platforms.py",
      '            article["description"] = description.strip()[:160]',
      '            pass', "dev.to invents the description from paragraph one (08.12)"),
+    ("src/ghos_v6/platforms.py",
+     '        description = news_article_description(markdown)\n        if description:\n'
+     '            article["description"] = description[:160]',
+     '        pass', "the daily article is indexed as \"TL;DR: ...\" again (08.12)"),
     ("src/ghos_v6/content_adapters.py",
      '            wants_an = first.startswith(("eigh", "eleven"))',
      '            wants_an = True',
