@@ -38,6 +38,7 @@ from .pipeline import (
     quality_fix_command,
     process_crossposts,
     publish_slot,
+    refresh_article_descriptions,
     remove_devto_articles,
     report_command,
     requeue_command,
@@ -79,6 +80,14 @@ def _parser() -> argparse.ArgumentParser:
     remove.add_argument(
         "--ids", default="",
         help="Comma-separated dev.to article ids to delete/unpublish",
+    )
+
+    descriptions = sub.add_parser(
+        "devto-descriptions", help="Repair the meta description of published dev.to articles"
+    )
+    descriptions.add_argument(
+        "--ids", default="",
+        help="Comma-separated dev.to article ids; empty means every published article",
     )
 
     news = sub.add_parser("news", help="Publish the daily AI Brief from Telegram channels")
@@ -467,6 +476,8 @@ def main(argv: list[str] | None = None) -> int:
             result = unseries_articles(config, store, ids=args.ids)
         elif args.command == "devto-remove":
             result = remove_devto_articles(config, store, ids=args.ids)
+        elif args.command == "devto-descriptions":
+            result = refresh_article_descriptions(config, store, ids=args.ids)
         elif args.command == "news-article":
             result = news_article_command(config, store)
         elif args.command == "quality-fix":

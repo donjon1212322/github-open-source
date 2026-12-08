@@ -6,6 +6,7 @@ import logging
 import os
 import re
 import statistics
+import time
 
 import requests
 import tempfile
@@ -1639,6 +1640,52 @@ def update_recent_article(config: Config, store: StateStore) -> dict[str, Any]:
         "created": 1 if action == "created" else 0,
         "action": action, "repo": key, "url": info["url"],
         "owned_articles": len(owned), "id_source": id_source,
+    }
+
+
+def refresh_article_descriptions(
+    config: Config, store: StateStore, ids: str = ""
+) -> dict[str, Any]:
+    """Repair the meta description of already published dev.to articles.
+
+    Until 08.12 the snippet was whatever dev.to scraped from paragraph one, so
+    live articles are indexed as "TL;DR: ...". Only the description field is
+    sent; titles, covers and bodies keep the owner's manual edits.
+    """
+    config.require("DEV_API_KEY")
+    raw = [part.strip() for part in re.split(r"[\s,]+", str(ids or "")) if part.strip()]
+    for value in raw:
+        if not re.fullmatch(r"\d{1,12}", value):
+            raise ValueError(f"invalid dev.to article id: {value!r}")
+    client = DevToClient(config.dev_api_key)
+    articles = [
+        item for item in client.my_articles(per_page=1000)
+        if item.get("id") and (item.get("published") or item.get("published_at"))
+    ]
+    if raw:
+        articles = [item for item in articles if str(item["id"]) in raw]
+    updated: list[int] = []
+    failed: list[dict[str, Any]] = []
+    unchanged = 0
+    for item in articles:
+        article_id = item["id"]
+        current = " ".join(str(item.get("description") or "").split())
+        wanted = news_article_description(str(item.get("body_markdown") or ""))
+        if not wanted or wanted == current:
+            unchanged += 1
+            continue
+        try:
+            client.set_description(article_id, wanted)
+        except PlatformError as exc:
+            failed.append({"id": article_id, "error": sanitize(str(exc))[:200]})
+            continue
+        updated.append(int(article_id))
+        time.sleep(0.4)  # dev.to throttles bursts of writes
+    store.event("devto_descriptions_refreshed", updated=len(updated), failed=len(failed))
+    store.save()
+    return {
+        "ok": not failed, "checked": len(articles), "updated": len(updated),
+        "unchanged": unchanged, "failed": failed, "ids": updated,
     }
 
 

@@ -295,6 +295,26 @@ class DevToClient:
         return dict(response.json() or {})
 
 
+    def set_description(self, article_id: int | str, description: str) -> dict[str, Any]:
+        """Replace ONLY the meta description of a published article.
+
+        Owner edits titles and covers by hand, so a snippet repair must not
+        resend title, body_markdown or main_image: PUT with a single field
+        leaves everything else exactly as the article is now.
+        """
+        if not self.configured:
+            raise PlatformError("DEV_API_KEY is not set")
+        text = " ".join(str(description or "").split())[:160]
+        if not text:
+            raise PlatformError("dev.to description is empty")
+        response = self._request(
+            "PUT", f"https://dev.to/api/articles/{article_id}",
+            json={"article": {"description": text}},
+        )
+        if response.status_code not in {200, 201}:
+            raise _error("dev.to description", response)
+        return dict(response.json() or {})
+
     def clear_series(self, article_id: int | str) -> dict[str, Any]:
         """Detach one already published article from a dev.to series.
 

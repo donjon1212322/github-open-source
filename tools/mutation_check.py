@@ -403,6 +403,13 @@ MUTATIONS: list[tuple[str, str, str, str]] = [
      '        description = news_article_description(markdown)\n        if description:\n'
      '            article["description"] = description[:160]',
      '        pass', "the daily article is indexed as \"TL;DR: ...\" again (08.12)"),
+    ("src/ghos_v6/pipeline.py",
+     'if not wanted or wanted == current:', 'if False:',
+     "a snippet repair rewrites every article on every run (08.12)"),
+    ("src/ghos_v6/platforms.py",
+     'json={"article": {"description": text}},',
+     'json={"article": {"description": text, "title": "Game of the day"}},',
+     "the bulk snippet repair overwrites a hand-edited dev.to title (08.12)"),
     ("src/ghos_v6/content_adapters.py",
      '            wants_an = first.startswith(("eigh", "eleven"))',
      '            wants_an = True',
