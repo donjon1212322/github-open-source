@@ -81,7 +81,18 @@ def check(session: str, channel: str) -> int:
             from telethon.tl.functions.stats import GetBroadcastStatsRequest
 
             stats = client(GetBroadcastStatsRequest(channel=entity, dark=False))
-            print(f"stats access: ok ({len(stats)} periods)", file=sys.stderr)
+            period = getattr(stats, "period", None)
+            followers = getattr(stats, "followers", None)
+            views = getattr(stats, "views_per_post", None)
+            since = getattr(period, "min_date", None)
+            until = getattr(period, "max_date", None)
+            window = f"{since:%d.%m.%Y}..{until:%d.%m.%Y}" if since and until else "unknown period"
+            print(
+                f"stats access: ok - {window}, followers {getattr(followers, 'current', '?')} "
+                f"(prev {getattr(followers, 'previous', '?')}), "
+                f"views/post {getattr(views, 'current', '?')}",
+                file=sys.stderr,
+            )
         except Exception as exc:  # noqa: BLE001
             print(f"stats access: FAILED - {exc}", file=sys.stderr)
             return 2
