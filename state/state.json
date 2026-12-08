@@ -646,12 +646,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-07",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1796656594.0214372,
-      1476
+      1796692429.7172408,
+      4036
+    ],
+    [
+      1796692433.4512377,
+      1561
     ]
   ],
   "last_runs": {
@@ -757,9 +761,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-07T01:14:01.974267Z",
-      "repo": "mxhm11cr/wsm",
-      "telegram_message_id": 3695
+      "finished_at": "2026-12-08T01:13:59.416054Z",
+      "repo": "isaac-btw/americaslauncher",
+      "telegram_message_id": 3698
     },
     "publish:us_midday": {
       "finished_at": "2026-12-07T18:13:52.439086Z",
@@ -8318,6 +8322,123 @@
           "views": 105
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "isaac-btw/americaslauncher": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 24,
+      "created_at": "2026-11-25T11:02:41Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-08T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-08T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "description_fp": "cce57e9a0cfcd7a8",
+      "forks": 188,
+      "full_name": "isaac-btw/AmericasLauncher",
+      "generated": {
+        "article_markdown": "## What it is\n\nAmericas Launcher is a C# application designed for Windows that automates the setup, updating, building, and launching of Xbox Series X|S compatibility layers and community game ports. Rather than forcing you to manually track releases across various repositories, it provides a centralized dashboard to manage runners, view live progress, and configure your environment.\n\n## Why it matters\n\nCommunity ports and compatibility layers frequently update, often requiring manual zip downloads, path configurations, and script executions. Americas Launcher removes this friction by organizing multiple runners—such as Darner, FoxHound, ReVIctory, and CNF models—into dedicated tabs with integrated logging and automated update checks.\n\n## Key features\n\n- Unified sidebar navigation for Home, Launch, Saves, Mods, Port Status, and Settings.\n- Integrated log box displaying runner output directly within the application window.\n- Automated handling of updates that preserves existing save and mod directories.\n- Custom runner support allowing integration of external GitHub repositories.\n- Live progress tracking fetched directly from Portwatch VI.\n\n## Quick start\n\nTo clone and build the launcher locally, use the following command:\n\n```bash\ngit clone https://github.com/isaac-btw/AmericasLauncher\n```\n\n## Who should try it\n\nThis tool fits developers and advanced users working with Windows compatibility layers who want to spend less time managing file structures and script updates.\n\n## Verdict\n\nAmericas Launcher successfully streamlines a messy workflow, though its utility entirely depends on you supplying your own legally owned game files.",
+        "article_title": "Americas Launcher: A Modern Windows Tool for Managing Compatibility Runners",
+        "card_hook": "Manage Xbox Series X|S compatibility layers",
+        "card_subline": "A modern Windows launcher with live port progress tracking built in",
+        "category": "DevTools",
+        "discussion_question": "Which compatibility runner do you use most often for your local builds?",
+        "hook": "C# Windows launcher that sets up, updates, builds, and launches Xbox Series X|S compatibility layers on Windows",
+        "key_features": [
+          "Manage multiple runners including Darner, FoxHound, ReVIctory, and three CNF models from a sidebar",
+          "Track live port progress directly from Portwatch VI inside the interface",
+          "View integrated runner log output directly inside the launcher without opening separate console windows",
+          "Support custom runners by pasting a GitHub repository URL in settings",
+          "Preserve existing save files and mod folders automatically during runner updates"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/isaac-btw/AmericasLauncher",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source launcher utility for managing community-built compatibility layers and game ports.",
+        "scene": "You are knee-deep in managing multiple community compatibility runners for a PC port, manually checking GitHub releases, unpacking zips into separate folders, and trying to keep your save paths straight.",
+        "social_text": "Manage and update your Windows compatibility runners and game ports from a single unified launcher interface.",
+        "summary": "Americas Launcher sits on top of your unpacked game files to automate the management of various compatibility runners and tools. Instead of manually downloading zips, configuring paths, and pulling updates for multiple separate tools, it consolidates installation, settings, and logging into a single sidebar interface. It handles multiple runner ecosystems like Darner, FoxHound, ReVIctory, and CNF models while keeping your existing save data and mods untouched during updates.",
+        "surfaces": {
+          "Facebook_body": "Playing community-made computer ports often means juggling multiple separate compatibility tools, manual script updates, and scattered log files. Managing these pieces by hand quickly becomes a tedious chore.\n\nAmericasLauncher acts as a central hub sitting on top of your unpacked game files. It automatically handles installation, updates, builds, and settings for various compatibility runners through a clean sidebar interface. You can track live progress and view live logs directly inside the program without opening separate windows.\n\nBuilt specifically for Windows gamers and developers who test unofficial PC ports, this tool keeps your existing save data and mod folders safe during updates. If you prefer keeping total control through manual scripts you can skip it, but otherwise it saves considerable time.",
+          "Facebook_headline": "Manage your game compatibility tools easily",
+          "Facebook_lead": "Stop manually downloading and configuring separate updates for community game ports. This simple Windows tool brings installation, settings, and logs into a single sidebar interface while keeping your save data completely untouched.",
+          "bluesky_headline": "Manage game compatibility layers in one place",
+          "bluesky_lead": "A Windows tool that automates setup and updates for community ports without touching your save files.",
+          "devto_body": "## What it is\n\nAmericasLauncher is an open-source C# Windows launcher designed to streamline the setup, updating, building, and launching of Xbox Series X|S compatibility layers and community PC ports. It replaces manual file extraction and path configuration with a unified sidebar interface.\n\n## How it works\n\nThe application sits directly on top of your unpacked game files. Instead of managing separate zip files and update scripts for every individual compatibility tool, you interact with a centralized dashboard that handles runner ecosystems like Darner, FoxHound, ReVIctory, and CNF models.\n\n## Key features\n\n- Manage multiple compatibility runners from a single sidebar\n- Track live port progress directly inside the interface via Portwatch VI\n- View integrated runner log outputs without separate console windows\n- Add custom runners by pasting a GitHub repository URL\n- Automatically preserve existing save files and mod folders during updates\n\n## Getting started\n\nClone the repository from isaac-btw/AmericasLauncher, ensure you have the required C# development and runtime environment set up on Windows, build the solution, and point the launcher to your unpacked game files.\n\n## When not to use it\n\nSkip this tool if you prefer manual script control, custom command-line execution, or do not work with unpacked game files and compatibility runners on Windows.",
+          "devto_requirements": [
+            "Operating System: Windows",
+            "Language: C#"
+          ],
+          "seo_description": "An open-source Windows launcher that automates setup, updates, and logs for community game compatibility layers while keeping saves safe.",
+          "seo_query": "open source windows game compatibility launcher",
+          "seo_title": "Manage Windows Game Compatibility Layers - AmericasLauncher",
+          "telegraph_angle": "Explain the fragmentation problem of managing multiple community compatibility runners for Windows ports and how a unified launcher solves it."
+        },
+        "tension": "Juggling disparate command-line scripts, manual updates, and scattered save directories wastes time and risks breaking your game configuration.",
+        "turn": "Americas Launcher centralizes runner installation, updates, and launching into a single graphical interface, though you still need to supply your own legally owned game files.",
+        "verdict": "Indispensable if you regularly test community compatibility layers on Windows, but skip it if you prefer manual script control.",
+        "who_for": "Windows developers and gamers managing local compatibility layers and unofficial PC ports.",
+        "why_now": "The proliferation of separate compatibility runners and community builds for PC ports has made manual script management tedious, creating a need for a unified launcher interface."
+      },
+      "homepage": "",
+      "id": 1471654666,
+      "image_url": "https://i.ibb.co/rR4kDnRW/isaac-btw-americaslauncher-readme-preview-8e040adc17db.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C#",
+      "languages": {
+        "C#": 1722337,
+        "Python": 3469
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/home-view.png",
+        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/cnf-view.png",
+        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/settings-view.png"
+      ],
+      "name": "AmericasLauncher",
+      "open_issues": 12,
+      "published_at": "2026-12-08T01:13:59.415644Z",
+      "pushed_at": "2026-12-07T23:34:23Z",
+      "readme_fp": "6f2757d122076831",
+      "repo_id": 1471654666,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 62.65,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 2461,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3698",
+      "telegram_message_id": 3698,
+      "telegraph_url": "https://telegra.ph/Americas-Launcher-A-Modern-Windows-Tool-for-Managing-Compatibility-Runners-12-08",
+      "topics": [
+        "launcher",
+        "port",
+        "windows",
+        "xbox"
+      ],
+      "updated_at": "2026-12-08T01:00:53Z",
+      "url": "https://github.com/isaac-btw/AmericasLauncher",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -19751,98 +19872,6 @@
       "topics": [],
       "updated_at": "2026-12-08T00:19:58Z",
       "url": "https://github.com/VoiceStudio-Labs/VoiceStudio"
-    },
-    {
-      "archived": false,
-      "contributors_count": 24,
-      "created_at": "2026-11-25T11:02:41Z",
-      "default_branch": "main",
-      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
-      "disabled": false,
-      "fork": false,
-      "forks": 189,
-      "forks_count": 189,
-      "full_name": "isaac-btw/AmericasLauncher",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1471654666,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C#",
-      "languages": {
-        "C#": 1721391,
-        "Python": 3469
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/home-view.png",
-        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/cnf-view.png",
-        "https://raw.githubusercontent.com/isaac-btw/AmericasLauncher/main/docs/images/settings-view.png"
-      ],
-      "name": "AmericasLauncher",
-      "non_software_reason": "",
-      "open_issues": 13,
-      "open_issues_count": 13,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-07T23:34:23Z",
-      "readme": "",
-      "readme_excerpt": "<h1 align=\"center\">☕ <a href=\"https://buymeacoffee.com/americaslauncher\"><b>BUY ME A COFFEE</b></a></h1>\n<p align=\"center\"><b>You can buy me a coffee to support and develop Americas Launcher. Remember, the Launcher is free and will always remain free!</b></p>\n\n**English** | [Türkçe](readme/README.tr.md) | [Русский](readme/README.ru.md) | [中文](readme/README.zh.md) | [Español](readme/README.es.md) | [Italiano](readme/README.it.md) | [Polski](readme/README.pl.md) | [Português (BR)](readme/README.pt-BR.md) | [हिन्दी](readme/README.hi.md) | [Українська](readme/README.uk.md) | [Français](readme/README.fr.md) | [ไทย](readme/README.th.md)\n\n**Windows Build:** ✅ Working &nbsp;·&nbsp;\n\n**Linux Build:** 🚧 Work in progress &nbsp;·&nbsp; Source: [AmericasLauncher-linux](https://github.com/isaac-btw/AmericasLauncher-linux), open for pull requests &nbsp;·&nbsp;\n\n**Mac Build:** ✅ Supported, maintained by [JzM1ckey](https://github.com/JzM1ckey): [AmericasLauncher-MacOS](https://github.com/JzM1ckey/AmericasLauncher-MacOS)\n\n## Contents\n\n- [Screenshots](#screenshots)\n- [Features](#features)\n- [How to Use](#how-to-use)\n- [The Launch tabs](#the-launch-tabs)\n- [CNF: the three models](#cnf-the-three-models",
-      "readme_len": 11752,
-      "repo_id": 1471654666,
-      "score": 62.65,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 12.6,
-        "appeal": 0.407,
-        "burst": 0.63,
-        "community": 0.667,
-        "content": 0.315,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 31.0,
-        "forks_rate": 0.778,
-        "freshness": 0.815,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.667,
-        "reliability": 0.5,
-        "stars_per_day": 420.4
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-30",
-          356,
-          34
-        ],
-        [
-          "2026-12-05",
-          1689,
-          131
-        ]
-      ],
-      "stargazers_count": 2458,
-      "stars": 2458,
-      "topics": [
-        "launcher",
-        "port",
-        "windows",
-        "xbox"
-      ],
-      "updated_at": "2026-12-08T00:19:44Z",
-      "url": "https://github.com/isaac-btw/AmericasLauncher"
     },
     {
       "archived": false,
@@ -33571,8 +33600,8 @@
     "isaac-btw/americaslauncher": {
       "first_seen_at": "2026-11-30T00:25:43.405533Z",
       "full_name": "isaac-btw/AmericasLauncher",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-08T00:25:50.107327Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-08T01:13:59.416019Z",
       "repo_id": 1471654666,
       "sources": [
         "github_search"
@@ -33590,8 +33619,8 @@
         ],
         [
           "2026-12-08",
-          2458,
-          189
+          2461,
+          188
         ]
       ]
     },
