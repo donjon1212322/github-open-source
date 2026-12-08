@@ -153,9 +153,13 @@ def observed_acceleration(candidate: dict[str, Any], stars: float) -> tuple[floa
     span = (last_day - first_day).total_seconds() / 86400.0
     if span < ACCELERATION_MIN_SPAN_DAYS:
         return 0.0, 0
-    middle = points[0][0] + (points[-1][0] - points[0][0]) / 2
-    older = [p for p in points if p[0] <= middle]
-    newer = [p for p in points if p[0] >= middle]
+    # Split by index, not by the calendar midpoint: with exactly three
+    # snapshots a calendar split leaves one side empty and the signal silently
+    # disappears, although the docstring promises "three snapshots over four
+    # days at least" is enough. The boundary point is shared by both halves.
+    middle_index = len(points) // 2
+    older = points[: middle_index + 1]
+    newer = points[middle_index:]
     if len(older) < 2 or len(newer) < 2:
         return 0.0, 0
     old_days = max(1.0, (older[-1][0] - older[0][0]).total_seconds() / 86400.0)
@@ -292,13 +296,18 @@ def score_components(
     # Acceleration: 1.0 is "same speed", 3.0 is a take-off. Log so that a
     # flattening project is not punished twice as hard as a take-off is
     # rewarded; unknown history scores a neutral 0.5 percentile below.
-    acceleration = 0.0
+    # An unmeasurable signal is silence, not a zero: the pool path
+    # (_percentiles) already treats it as neutral, and a single lookup must
+    # not cost a repository 12 points for our own missing history.
+    acceleration = 0.5
     if star["acceleration_known"]:
         acceleration = _clamp(math.log(max(star["acceleration"], 0.2), 3) / 2.0 + 0.5)
 
     # Forks per day, log-scaled like growth: 0.05/day and 50/day are years
     # apart in reality but should not be on the same point of the scale.
-    forks_rate = _clamp(math.log1p(star["forks_rate"]) / math.log1p(60.0))
+    forks_rate = 0.5
+    if star["forks_known"]:
+        forks_rate = _clamp(math.log1p(star["forks_rate"]) / math.log1p(60.0))
 
     return {
         "growth": growth,
