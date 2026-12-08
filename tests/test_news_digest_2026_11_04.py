@@ -15,7 +15,6 @@ from ghos_v6 import pipeline
 from ghos_v6.formatter import CHANNEL_TAG_DIVIDER
 from ghos_v6.news import (
     NEWS_SCHEMA,
-    brief_model_names,
     brief_stories,
     clean_brief_headline,
     format_ai_brief,
@@ -150,7 +149,12 @@ def test_all_stories_and_all_exact_model_names_are_rendered():
     assert len(brief_stories(brief)) == 5
     for badge in ("1️⃣", "2️⃣", "3️⃣", "4️⃣", "5️⃣"):
         assert badge in rendered
-    for name in set(brief_model_names(brief)):
+    # 08.12: names that no story covers are no longer printed at all (the card
+    # announced Qwen4-35B-A3B while none of the five stories was about it), so
+    # the verbatim guarantee applies to the names the brief actually covers.
+    from ghos_v6.news import brief_covered_names
+
+    for name in set(brief_covered_names(brief)):
         assert name in rendered, f"{name} must stay verbatim"
     assert "not_a_digest" not in rendered
     assert rendered.index("daily open-source picks") < rendered.index(CHANNEL_TAG_DIVIDER) < rendered.index(

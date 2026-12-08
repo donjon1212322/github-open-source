@@ -953,6 +953,14 @@ def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
     return facts
 
 
+def _with_full_stop(sentence: str) -> str:
+    """A hook that stops mid-thought needs a full stop, not an ellipsis."""
+    text = " ".join(str(sentence or "").split()).rstrip(" ,;:-")
+    if not text:
+        return ""
+    return text if text.endswith((".", "!", "?")) else text + "."
+
+
 def _narrative_hook(brief: dict[str, Any]) -> str:
     """A meaningful intrigue line built ONLY from audited story facts.
 
@@ -965,14 +973,38 @@ def _narrative_hook(brief: dict[str, Any]) -> str:
     story = stories[0]
     title = " ".join(str(story.get("title") or "").split()).rstrip(".")
     bullets = [str(x) for x in (story.get("bullets") or story.get("what_happened") or [])]
-    fact = " ".join((bullets[0] if bullets else "").split())
-    fact = fact.rstrip(".")[:150]
+    fact = " ".join((bullets[0] if bullets else "").split()).rstrip(".")
     if not title:
-        return fact
+        return _clip(fact, 110)
     if not fact:
-        return title[:110]
-    line = f"{title} — {fact[:150]}"
-    return " ".join(line.split())[:110].rstrip(" ,;:-")
+        return title
+    # Owner 08.12: the published hook read "…allows running 180B" - a hard
+    # [:110] cut with no ellipsis and no full stop. A complete sentence or the
+    # bare title, never half a thought.
+    sentence = fact.split(". ", 1)[0].rstrip(".")
+    if sentence and _compact(title.split()[0]) and _compact(title.split()[0]) in _compact(sentence):
+        # "Magnitude NVMe inference engine - A new ... named Magnitude ...":
+        # the sentence already carries the name, so the title would say it twice.
+        return _with_full_stop(sentence)
+    # Keep the old 110-character habit when the sentence allows it: the digest
+    # budget drops whole stories, so an extra-long hook costs a story. The
+    # title comes first so the reader still sees WHO the story is about.
+    full = f"{title} — {_with_full_stop(sentence)}"
+    if len(full) <= 110:
+        return full
+    if len(sentence) <= 150:
+        return _with_full_stop(sentence)
+    if len(full) <= 150:
+        return full
+    return title if len(title) <= 150 else _clip(title, 150)
+
+
+def replace_models_line(text_html: str, models_line: str) -> str:
+    """Sync the "In this brief" line with the models the brief covers."""
+    if not models_line:
+        return text_html
+    line = "🧬 <b>In this brief:</b> " + html.escape(_clip(models_line, 420), quote=False)
+    return re.sub(r"🧬 <b>In this brief:</b>[^\n<]*", line, text_html, count=1)
 
 
 def _safe_hook(brief: dict[str, Any]) -> str:
@@ -1034,6 +1066,13 @@ def _hedge(text: Any, mode: str = "hedge") -> str:
         out = _RELEASE_WORDS.get(key, "reported")
         if mode == "announced" and key in {"released", "launched"}:
             out = "announced"
+        if key in {"shipped", "introduced", "added"}:
+            # 08.12: "They introduced FreeHand" reached the channel as "They
+            # shown FreeHand". The replacement was blind to voice: an active
+            # subject needs "showed", only a passive one takes "shown".
+            before = match.string[: match.start()].rstrip().rsplit(" ", 1)[-1]
+            before = before.strip(",.").lower()
+            out = "shown" if before in {"is", "was", "are", "were", "been", "be", "being"} else "showed"
         if word[0].isupper():
             out = out[0].upper() + out[1:]
         return out
@@ -1181,6 +1220,44 @@ def clean_brief_headline(headline: str, *, preserve: Iterable[str] = ()) -> str:
     return _restore_names(protected.strip(), slots)
 
 
+def _compact(value: Any) -> str:
+    return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+
+
+def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
+    """Keep only the names the brief actually covers.
+
+    Owner 08.12: the card announced Qwen4-35B-A3B in 96 px while not one of the
+    five stories was about it - the model came from Gemini's list and never
+    reached the text. A name nobody can find inside the brief is a false label
+    on the card and in the "In this brief" line.
+    """
+    parts: list[str] = [str(brief.get("summary") or "")]
+    for raw_story in brief.get("stories") or []:
+        # A story that declares the model in its own `models` list covers it,
+        # even when the prose never repeats the identifier. brief_stories()
+        # normalises the dict and drops that field, so read the raw list here.
+        if isinstance(raw_story, dict):
+            parts.append(" ".join(str(x) for x in (raw_story.get("models") or [])))
+    for story in brief_stories(brief):
+        parts.append(str(story.get("title") or ""))
+        parts.append(" ".join(str(x) for x in (story.get("bullets") or [])))
+        parts.append(str(story.get("why") or ""))
+    haystack = " ".join(parts)
+    packed = _compact(haystack)
+    if not packed:
+        return names
+    tokens = {tok for tok in re.findall(r"[a-z0-9]{6,}", haystack.lower())}
+    kept = []
+    for name in names:
+        core = _compact(name)
+        if not core:
+            continue
+        if core in packed or any(core.startswith(tok) for tok in tokens):
+            kept.append(name)
+    return kept or names
+
+
 def brief_model_names(brief: dict[str, Any]) -> list[str]:
     """Exact technical identifiers in first-seen order, never rewritten."""
     names: list[str] = []
@@ -1193,6 +1270,16 @@ def brief_model_names(brief: dict[str, Any]) -> list[str]:
         if name and name.lower() not in {known.lower() for known in names}:
             names.append(name)
     return names
+
+
+def brief_covered_names(brief: dict[str, Any]) -> list[str]:
+    """The names a reader can actually find inside the brief.
+
+    Used wherever an identifier is PRINTED for the reader - the card, the
+    cover, the "In this brief" line. Extraction elsewhere keeps the raw list,
+    because protecting a name from cleanup does not require it to be covered.
+    """
+    return _covered_names(brief_model_names(brief), brief)
 
 
 def brief_stories(brief: dict[str, Any]) -> list[dict[str, Any]]:
@@ -1319,7 +1406,7 @@ def format_ai_brief(brief: dict[str, Any]) -> str:
         for item in (brief.get("unconfirmed_claims") or brief.get("video_only_claims") or [])
         if _clean_unconfirmed(item)
     ][:2]
-    models_line = " · ".join(names[:12])
+    models_line = " · ".join(brief_covered_names(brief)[:12])
     divider = "──────────────"
 
     def receipt_tally() -> str:

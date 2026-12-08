@@ -1,0 +1,65 @@
+{
+ "models": [
+  "Qwen4-35B-A3B",
+  "DeepSeek V4 Flash",
+  "MiniMax-M4",
+  "RuModernBertSmall",
+  "mmBERT"
+ ],
+ "stories": [
+  {
+   "basis": "the repository and documentation are live",
+   "bullets": [
+    "A new open-source Rust inference engine named Magnitude allows running 180B parameter models using NVMe SSDs instead of expensive VRAM.",
+    "It supports Apple Silicon, NVIDIA, AMD, and CPU-only setups with speeds up to 56 tokens per second."
+   ],
+   "status": "official_release",
+   "title": "Magnitude NVMe inference engine",
+   "why": "It drastically lowers the financial barrier of entry for experimenting with large sparse mixture-of-experts models locally."
+  },
+  {
+   "basis": "the release tag is public",
+   "bullets": [
+    "SGLang 1.0 introduced Paged Experts, allowing DeepSeek V4 Flash to run on just 16GB of VRAM and 62GB of RAM.",
+    "Expert weights are dynamically swapped from system memory as needed rather than being held entirely in VRAM."
+   ],
+   "status": "official_release",
+   "title": "SGLang 1.0 Paged Experts for DeepSeek V4 Flash",
+   "why": "It makes running large MoE models feasible on standard consumer machines by decoupling VRAM capacity from total model size."
+  },
+  {
+   "basis": "the source code repository is available",
+   "bullets": [
+    "MiniMax released MFlashKV under the MIT license, a high-performance engine for offloading long-session KV-caches to SSDs.",
+    "Direct GPU-to-SSD block transfers bypass the CPU and match the median latency of HBM-only configurations."
+   ],
+   "status": "official_release",
+   "title": "MiniMax MFlashKV open source engine",
+   "why": "It offers a massive cost reduction for memory-heavy agentic tasks where KV-cache consumes the majority of expensive HBM."
+  },
+  {
+   "basis": "the model weights are published on Hugging Face",
+   "bullets": [
+    "MTS AI released a 34M parameter encoder trained from scratch and a 149M parameter multilingual mmBERT encoder.",
+    "Both models outperformed comparable open alternatives on RussianSuperGLUE and Encodechka benchmarks."
+   ],
+   "status": "official_release",
+   "title": "MTS AI RuModernBert encoders",
+   "why": "It provides robust, commercially licensed encoders optimized for bilingual English and Russian NLP tasks."
+  },
+  {
+   "basis": "the paper and repository are published",
+   "bullets": [
+    "Microsoft published research arguing that rigid hand-coded agent harnesses act as a cage rather than a help for frontier models.",
+    "They shown FreeHand, a minimal framework where the model manages its own memory and execution path."
+   ],
+   "status": "research_report",
+   "title": "Microsoft FreeHand and agent harnesses research",
+   "why": "It signals a potential paradigm shift away from complex programmatic wrappers toward giving capable models raw autonomy."
+  }
+ ],
+ "summary": "An overview of recent releases in local LLM deployment, including MFlashKV for SSD KV-caching, Magnitude and SGLang 1.0 for running large MoE models on small VRAM, new MTS encoders, and a fresh perspective on agent harnesses from Microsoft.",
+ "headline": "Qwen4-35B-A3B and DeepSeek V4 Flash run on consumer hardware while inference engines rewrite local setups",
+ "hook": "5 exact names, 5 official launches, 0 only announced, 1 unverified claim. Qwen4-35B-A3B leads the watch — what would you actually re-run first?",
+ "discussion_question": "What is the largest model you currently manage to run locally on your primary dev machine, and what speed do you get?"
+}

@@ -50,10 +50,12 @@ from .news import (
     NewsSourceError,
     _clip_preserving,
     brief_card_inside,
+    brief_covered_names,
     brief_model_names,
     brief_stories,
     brief_number_facts,
     card_hook_text,
+    replace_models_line,
     dedupe_claims,
     extract_primary_urls,
     fetch_primary_text,
@@ -3039,6 +3041,7 @@ def brief_preview_fix_command(config: Config, store: StateStore, *,
         return {"ok": False, "reason": "no_brief_payload",
                 "message_id": record.get("telegram_message_id")}
     names = [str(name) for name in (brief.get("models") or record.get("models") or [])]
+    names = [name for name in names if name in brief_covered_names(brief)] or names
     stories = brief.get("stories") or []
     try:
         published = _parse_iso(record.get("published_at")) or datetime.now(timezone.utc)
@@ -3493,7 +3496,7 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     brief["unconfirmed_claims"] = dedupe_claims(brief.get("unconfirmed_claims"))
     config.require("TELEGRAM_BOT_TOKEN", "GEMINI_API_KEY", "DEV_API_KEY")
 
-    names = brief_model_names(brief)
+    names = brief_covered_names(brief)
     stories = brief_stories(brief)
     preview_url = str(topic.get("image_url") or "")
     try:
@@ -3701,6 +3704,11 @@ def brief_dedup_fix_command(config: Config, store: StateStore) -> dict[str, Any]
         )
         hook_repaired = repaired != text
         text = repaired
+    # 08.12: the same repair also drops model names the brief does not cover,
+    # so the "In this brief" line cannot keep a model the card no longer names.
+    synced = replace_models_line(text, " · ".join(brief_covered_names(brief)[:12]))
+    models_repaired = synced != text
+    text = synced
     if post_text and text == post_text:
         return {"ok": True, "reason": "already_clean", "message_id": message_id,
                 "claims": claims}
@@ -3721,8 +3729,9 @@ def brief_dedup_fix_command(config: Config, store: StateStore) -> dict[str, Any]
     prune_rumour_memory(store, claims)
     store.event("brief_rumours_repaired", message_id=message_id,
                 before=len(before), after=len(claims),
-                hook_repaired=hook_repaired)
+                hook_repaired=hook_repaired, models_repaired=models_repaired)
     store.save()
     return {"ok": True, "edited": True, "message_id": message_id,
             "before": len(before), "after": len(claims),
-            "hook_repaired": hook_repaired, "claims": claims}
+            "hook_repaired": hook_repaired,
+            "models_repaired": models_repaired, "claims": claims}

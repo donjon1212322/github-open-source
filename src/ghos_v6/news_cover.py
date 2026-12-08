@@ -49,9 +49,9 @@ def _stamp(topic: dict[str, Any]) -> str:
 
 def _model_names(topic: dict[str, Any]) -> list[str]:
     """Every identifier the brief carries, in its own order."""
-    from .news import brief_model_names  # noqa: PLC0415 - avoids a cycle
+    from .news import brief_covered_names  # noqa: PLC0415 - avoids a cycle
 
-    return [str(name).strip() for name in brief_model_names(topic.get("brief") or {})
+    return [str(name).strip() for name in brief_covered_names(topic.get("brief") or {})
             if str(name).strip()]
 
 

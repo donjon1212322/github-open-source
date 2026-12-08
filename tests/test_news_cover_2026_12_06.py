@@ -18,8 +18,10 @@ TOPIC = {
     "article_title": "Qwen4-35B-A3B + Clipstral: From 24MB Speech Models to Bare-Metal LLMs",
     "brief": {
         "models": ["Qwen4-35B-A3B", "Clipstral", "Wilga"],
-        "stories": [{"title": "Wilga Speech 0.3.0"}, {"title": "bare-metal UEFI loader"},
-                    {"title": "git-backed agent memory"}, {"title": "fourth"}],
+        # Every listed identifier must be findable inside the brief, or the
+        # cover would announce a model the stories never mention (08.12).
+        "stories": [{"title": "Wilga Speech 0.3.0"}, {"title": "Qwen4-35B-A3B bare-metal UEFI loader"},
+                    {"title": "Clipstral voice clone"}, {"title": "git-backed agent memory"}],
     },
 }
 
