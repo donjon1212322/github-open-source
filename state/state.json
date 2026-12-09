@@ -704,17 +704,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-08",
-    "units": 36
+    "day": "2026-12-09",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796778832.8601549,
-      4023
+      1796829238.3781538,
+      3983
     ],
     [
-      1796778837.012723,
-      1504
+      1796829250.5576916,
+      1477
     ]
   ],
   "last_runs": {
@@ -826,9 +826,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-08T15:33:16.473678Z",
-      "repo": "hkuds/game-anything",
-      "telegram_message_id": 3699
+      "finished_at": "2026-12-09T15:14:27.748724Z",
+      "repo": "lumineresearch/lumine2",
+      "telegram_message_id": 3702
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -12396,6 +12396,120 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "lumineresearch/lumine2": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 10,
+      "created_at": "2026-11-30T13:16:58Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-09T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-09T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 228,
+      "full_name": "LumineResearch/Lumine2",
+      "generated": {
+        "article_markdown": "## What it is\nLumine 2 is an open-source generalist agent designed to observe and interact with modern video games. Unlike agents that rely on API hooks or game-state data, Lumine 2 operates purely through visual observation, processing 720p gameplay frames at 5 Hz. It uses a Qwen3.5-9B model base, augmented by a custom architecture called SASH (Two-Timescale Memory). This allows the agent to maintain a buffer of the last 24 seconds of frames while simultaneously accessing reasoning episodes from minutes prior, enabling it to maintain context over long play sessions.\n\n## Why it matters\nThe primary challenge in embodied AI is the trade-off between immediate reaction time and long-term planning. Most agents either react quickly but lack memory, or plan well but suffer from high latency. Lumine 2 manages to run on a single consumer GPU (RTX 5090 D v2) while keeping action latency around 136ms, which is sufficient for real-time gameplay. By releasing 8,788 hours of gameplay data, the project provides a significant dataset for researchers looking to improve agent generalization across diverse game engines and genres.\n\n## Key features\n- **Full-length completion:** Successfully navigates and completes main storylines for titles like Cyberpunk 2077 and Marvel’s Spider-Man 2.\n- **Efficient inference:** Runs on a single consumer GPU with 14.1 GB VRAM usage, allowing the game and the model to coexist on one machine.\n- **Zero-shot generalization:** Capable of playing games it has not seen during training, including titles like Phantom Blade Zero.\n- **Dual-mode operation:** Supports Adaptive Thinking (for complex tasks) and Instant (action-only) modes.\n- **Open data:** Includes model weights and thousands of hours of gameplay data for further research.\n\n## Quick start\nTo get started, clone the repository and set up the environment. The server component requires a Linux environment (or WSL2 on Windows) to handle the inference engine:\n\n```bash\ngit clone https://github.com/LumineResearch/Lumine2.git\ncd Lumine2\n# Follow the installation guide in server/README.md for your specific OS\nbash install.sh\nbash start.sh --idle-reset-secs 3600\n```\n\n## Who should try it\nThis project is intended for AI researchers and developers interested in embodied agents and long-horizon planning. If you are building agents that need to operate in dynamic, visual environments, the SASH memory architecture is worth studying. However, if you are looking for simple automation or botting tools, this is likely more complex than what you need.\n\n## Verdict\nLumine 2 is a impressive piece of engineering that pushes the boundaries of what consumer hardware can achieve in embodied AI. It is a robust tool for testing how models handle long-term state retention in complex environments. While it is not a plug-and-play solution for every use case, it is a valuable reference for anyone working on real-time agentic systems.",
+        "article_title": "Lumine 2: An Open-Source Generalist Agent for Autonomous AAA Gameplay",
+        "card_hook": "AI agents that play AAA games",
+        "card_subline": "An open-source generalist agent that observes gameplay and executes keyboard and mouse actions in real time",
+        "category": "AI",
+        "discussion_question": "If you were training an agent for long-term tasks, would you prioritize visual memory or reasoning depth?",
+        "hook": "Open-source generalist agent for gaming that plays AAA titles autonomously using real-time screen observation.",
+        "key_features": [
+          "Completes full-length AAA storylines like Cyberpunk 2077 and Spider-Man 2 autonomously.",
+          "Runs on a single consumer GPU (RTX 5090 D v2) with 14.1 GB VRAM usage.",
+          "Achieves 136ms average latency per action turn, meeting real-time requirements.",
+          "Supports zero-shot generalization across 35 games, including unseen titles.",
+          "Provides 8,788 hours of gameplay data and model weights for research."
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/LumineResearch/Lumine2.git && cd Lumine2",
+        "safety": "ok",
+        "safety_reason": "This is a research project for autonomous game agents and does not contain malicious code or exploits.",
+        "scene": "You are trying to build an agent that can navigate a complex environment, but it constantly loses track of objectives or fails to adapt when the screen state changes slightly.",
+        "social_text": "Lumine 2 is an open-source agent that plays AAA games autonomously. Built on Qwen3.5-9B, it uses a two-timescale memory system to handle long-horizon tasks on a single consumer GPU.",
+        "summary": "Lumine 2 utilizes a Qwen3.5-9B foundation to process 720p gameplay frames at 5 Hz and output inputs at 30 Hz. It employs a two-timescale memory architecture called SASH, which buffers recent visual frames alongside long-term reasoning episodes to maintain context over minutes of gameplay. The system operates via a dedicated serving engine that handles inference and OS-level input injection.",
+        "surfaces": {
+          "Facebook_body": "Imagine sitting back and watching your computer navigate a complex video game world, making decisions and completing missions without you touching the controller. A new open-source project is making this possible by using visual processing to understand what is happening on your screen in real-time.\n\nInstead of relying on pre-programmed scripts, this system watches the game just like a human would. It processes the visual feed to understand the environment and then sends commands to the game to perform actions. It is designed to handle long, complex tasks, meaning it can play through entire storylines in major titles without needing constant guidance.\n\nThis technology is built for those interested in how computers can learn to navigate complex, unpredictable environments. While it is currently a tool for researchers and developers to study how artificial intelligence can plan and act over long periods, it offers a glimpse into the future of automated gaming assistants. It runs on high-end consumer graphics hardware, making it a practical testbed for anyone looking to experiment with autonomous agents in a gaming context.",
+          "Facebook_headline": "Let an AI play your video games",
+          "Facebook_lead": "A new tool allows your computer to watch and play complex video games on its own, handling everything from navigation to story missions.",
+          "bluesky_headline": "An AI that plays your video games for you",
+          "bluesky_lead": "This open-source agent observes your screen in real-time to complete complex storylines autonomously.",
+          "devto_body": "## What it is\n\nLumine2 is an open-source, embodied AI agent designed to play AAA video games autonomously. Unlike traditional macro-based automation, Lumine2 uses real-time screen observation to perceive the game state and execute actions, enabling it to complete complex, long-horizon tasks across a wide variety of titles.\n\n## How it works\n\nAt its core, Lumine2 utilizes a Qwen3.5-9B foundation model. It processes gameplay frames at 5 Hz and injects inputs at 30 Hz. The system architecture, known as SASH, uses a two-timescale memory approach: it buffers recent visual frames for immediate reaction while simultaneously storing long-term reasoning episodes to maintain context over minutes of gameplay. It operates via a dedicated serving engine that manages inference and OS-level input injection.\n\n## Key features\n\n- **Autonomous Play:** Capable of completing full-length AAA storylines in titles like *Cyberpunk 2077* and *Spider-Man 2*.\n- **Real-time Performance:** Achieves an average latency of 136ms per action turn.\n- **Zero-shot Generalization:** Supports 35 games out of the box, including titles it has never seen during training.\n- **Research Ready:** Includes 8,788 hours of gameplay data and model weights.\n\n## Getting started\n\nLumine2 is written in Python. To run the agent, you will need a system capable of handling the inference load. Clone the repository from the LumineResearch organization on GitHub. Ensure your environment is set up for Python-based AI inference, and configure the serving engine to interface with your OS input drivers. Detailed documentation on model weights and integration is available in the repository.\n\n## When not to use it\n\nLumine2 is an research-focused agent. If you are looking for simple automation or basic key-binding macros, this project is significant overkill. It requires substantial GPU resources and is optimized for embodied AI research rather than casual gameplay assistance.",
+          "devto_requirements": [
+            "Python environment",
+            "NVIDIA GPU with 14.1 GB VRAM usage"
+          ],
+          "seo_description": "Lumine2 is an open-source AI agent that plays AAA video games autonomously using real-time screen observation. Designed for researchers and developers.",
+          "seo_query": "how to make an AI play video games",
+          "seo_title": "Open-source AI gaming agent - Lumine2",
+          "telegraph_angle": "Focus on the technical architecture of the SASH memory system and why this represents a shift from scripted automation to visual-based reasoning."
+        },
+        "tension": "Most agents rely on static, short-term buffers that break the moment a task requires long-term planning or cross-game generalization, wasting hours of compute on models that cannot handle a 20-hour storyline.",
+        "turn": "Lumine 2 introduces a two-timescale memory architecture that bridges the gap between immediate visual reaction and long-term goal retention, allowing it to complete full AAA storylines without retraining.",
+        "verdict": "A significant step for embodied AI research; it is impressive for testing long-horizon planning, though it is likely overkill if you only need simple automation.",
+        "who_for": "AI researchers and developers exploring real-time embodied agents.",
+        "why_now": "The project demonstrates that long-horizon, complex task completion is becoming practical on consumer-grade hardware through optimized memory architectures."
+      },
+      "homepage": "",
+      "id": 1477883191,
+      "image_url": "https://i.ibb.co/qFjvJMfC/lumineresearch-lumine2-readme-preview-3b8576ca1f9d.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "C++": 412,
+        "Cuda": 66651,
+        "PowerShell": 12201,
+        "Python": 1541202,
+        "Shell": 26961
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/LumineResearch/Lumine2/main/docs/teaser.jpg"
+      ],
+      "name": "Lumine2",
+      "open_issues": 28,
+      "published_at": "2026-12-09T15:14:27.748434Z",
+      "pushed_at": "2026-12-09T15:01:40Z",
+      "readme_fp": "e0105e04e7dfc4da",
+      "repo_id": 1477883191,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 66.2,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 1844,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3702",
+      "telegram_message_id": 3702,
+      "telegraph_url": "https://telegra.ph/Lumine-2-An-Open-Source-Generalist-Agent-for-Autonomous-AAA-Gameplay-12-09",
+      "topics": [],
+      "updated_at": "2026-12-09T14:50:40Z",
+      "url": "https://github.com/LumineResearch/Lumine2",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "ly05010419/macnativegames": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -20318,219 +20432,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 34,
-      "created_at": "2026-12-02T18:09:07Z",
-      "default_branch": "main",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "disabled": false,
-      "fork": false,
-      "forks": 1150,
-      "forks_count": 1150,
-      "full_name": "wrong-nebula/sculta",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1481116531,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "Dockerfile": 621,
-        "JavaScript": 101861,
-        "Jupyter Notebook": 23447,
-        "Python": 1174166,
-        "Rust": 2881845
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png",
-        "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_quad_views.png",
-        "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_benchmarks.png"
-      ],
-      "name": "sculta",
-      "non_software_reason": "",
-      "open_issues": 135,
-      "open_issues_count": 135,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-08T22:08:35Z",
-      "readme": "",
-      "readme_excerpt": "# Sculta\n\n**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**\n\n<p align=\"center\">\n  <img src=\"assets/readme_hero.png\" alt=\"Sculta — Pure-Rust Rewrite of Headless Blender for AI Agents\" width=\"100%\" />\n</p>\n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n| **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |\n| **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |\n| **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530",
-      "readme_len": 20946,
-      "repo_id": 1481116531,
-      "score": 71.21,
-      "score_parts": {
-        "acceleration": 0.636,
-        "acceleration_known": 1,
-        "acceleration_ratio": 0.89,
-        "age_days": 6.3,
-        "appeal": 0.815,
-        "burst": 0.63,
-        "community": 0.852,
-        "content": 0.37,
-        "corroboration": 0.407,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 274.5,
-        "forks_rate": 0.981,
-        "freshness": 0.741,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 1.0,
-        "reliability": 0.5,
-        "stars_per_day": 3313.0
-      },
-      "source_name": "telegram:open_source_friend",
-      "sources": [
-        "telegram:open_source_friend"
-      ],
-      "star_history": [
-        [
-          "2026-12-03",
-          715,
-          52
-        ],
-        [
-          "2026-12-04",
-          5044,
-          403
-        ],
-        [
-          "2026-12-05",
-          7722,
-          629
-        ],
-        [
-          "2026-12-06",
-          9750,
-          777
-        ],
-        [
-          "2026-12-07",
-          11207,
-          902
-        ]
-      ],
-      "stargazers_count": 13967,
-      "stars": 13967,
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "updated_at": "2026-12-09T00:24:59Z",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
-    {
-      "archived": false,
-      "contributors_count": 10,
-      "created_at": "2026-11-30T13:16:58Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 214,
-      "forks_count": 214,
-      "full_name": "LumineResearch/Lumine2",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1477883191,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "C++": 412,
-        "Cuda": 66651,
-        "PowerShell": 12201,
-        "Python": 1541202,
-        "Shell": 26822
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/LumineResearch/Lumine2/main/docs/teaser.jpg"
-      ],
-      "name": "Lumine2",
-      "non_software_reason": "",
-      "open_issues": 27,
-      "open_issues_count": 27,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-08T20:40:53Z",
-      "readme": "",
-      "readme_excerpt": "<h1 align=\"center\">Lumine 2: The First Generalist Agent that Completes Full-Length AAA Games</h1>\n\n<p align=\"center\">\n  <a href=\"https://www.lumine2-ai.org/\"><img src=\"https://img.shields.io/badge/Project_Page-0077ff?style=for-the-badge&logo=googlechrome&logoColor=white\" alt=\"Project Page\"></a>\n  <a href=\"https://huggingface.co/LumineResearch/Lumine2\"><img src=\"https://img.shields.io/badge/Model-ffd21e?style=for-the-badge&logo=huggingface&logoColor=white\" alt=\"Model Weights\"></a>\n  <a href=\"https://huggingface.co/datasets/LumineResearch/Lumine2-data\"><img src=\"https://img.shields.io/badge/Dataset-ffd21e?style=for-the-badge&logo=huggingface&logoColor=white\" alt=\"Dataset\"></a>\n  <a href=\"https://arxiv.org/abs/2612.02332\"><img src=\"https://img.shields.io/badge/Technical_Report-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white\" alt=\"Technical Report\"></a>\n</p>\n\n<p align=\"center\"><strong>English</strong> · <a href=\"README.zh-CN.md\">简体中文</a></p>\n\n<p align=\"center\">\n  <a href=\"docs/teaser.jpg\"><img src=\"docs/teaser.jpg\" width=\"100%\" alt=\"Lumine 2: real-time generalist agent completing full-length AAA games\"></a>\n</p>\n\n**Lumine 2** is an open-source generalist game agent that watches t",
-      "readme_len": 26877,
-      "repo_id": 1477883191,
-      "score": 66.2,
-      "score_parts": {
-        "acceleration": 1.0,
-        "acceleration_known": 1,
-        "acceleration_ratio": 5.32,
-        "age_days": 8.5,
-        "appeal": 0.204,
-        "burst": 0.63,
-        "community": 0.593,
-        "content": 0.148,
-        "corroboration": 0.907,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 39.75,
-        "forks_rate": 0.815,
-        "freshness": 0.667,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 0.481,
-        "reliability": 0.5,
-        "stars_per_day": 285.5
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-04",
-          522,
-          55
-        ],
-        [
-          "2026-12-06",
-          659,
-          70
-        ],
-        [
-          "2026-12-07",
-          934,
-          99
-        ],
-        [
-          "2026-12-08",
-          1350,
-          167
-        ]
-      ],
-      "stargazers_count": 1664,
-      "stars": 1664,
-      "topics": [],
-      "updated_at": "2026-12-09T00:15:02Z",
-      "url": "https://github.com/LumineResearch/Lumine2"
-    },
     {
       "archived": false,
       "contributors_count": 17,
@@ -38740,8 +38641,8 @@
     "lumineresearch/lumine2": {
       "first_seen_at": "2026-12-04T00:25:48.825878Z",
       "full_name": "LumineResearch/Lumine2",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-09T00:25:55.490078Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-09T15:14:27.748695Z",
       "repo_id": 1477883191,
       "sources": [
         "github_search",
@@ -38770,8 +38671,8 @@
         ],
         [
           "2026-12-09",
-          1664,
-          214
+          1844,
+          228
         ]
       ]
     },
@@ -51658,8 +51559,8 @@
     "wrong-nebula/sculta": {
       "first_seen_at": "2026-12-07T19:42:13.790401Z",
       "full_name": "wrong-nebula/sculta",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-09T00:25:55.509143Z",
+      "last_decision": "rejected:velocity_too_high",
+      "last_seen_at": "2026-12-09T15:13:57.243468Z",
       "repo_id": 1481116531,
       "sources": [
         "github_search",
@@ -51679,8 +51580,8 @@
         ],
         [
           "2026-12-09",
-          13967,
-          1150
+          15026,
+          1233
         ]
       ]
     },
