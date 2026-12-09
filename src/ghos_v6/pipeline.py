@@ -2108,6 +2108,11 @@ def news_command(
                 "brief": {
                     "headline": brief.get("headline") or "",
                     "hook": brief.get("hook") or "",
+                    # 09.12: the card line the model wrote was never stored, so
+                    # its quality could not be reviewed after publication.
+                    "card_hook": brief.get("card_hook") or "",
+                    "card_hook_raw": brief.get("card_hook_raw") or "",
+                    "narrative_hook": brief.get("narrative_hook") or "",
                     "summary": brief.get("summary") or "",
                     "why_devs": brief.get("why_devs") or "",
                     "discussion_question": brief.get("discussion_question") or "",

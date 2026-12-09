@@ -1022,6 +1022,65 @@ def replace_models_line(text_html: str, models_line: str) -> str:
     return re.sub(r"🧬 <b>In this brief:</b>[^\n<]*", line, text_html, count=1)
 
 
+#: A number written as a word still anchors a hook: on 08.12 the model's own
+#: "Five model releases and one math verification framework hit developer
+#: feeds this week..." was thrown away for lacking a digit, and the post opened
+#: with a dry bullet instead (owner question 09.12: "может заголовок пусть
+#: пишет гемини?"). The model's line is kept; only empty copy is replaced.
+_NUMBER_WORDS = frozenset({
+    "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+    "ten", "eleven", "twelve", "dozen", "twenty", "fifty", "hundred",
+    "thousand", "million", "billion", "trillion", "half", "double", "triple",
+    "quadruple", "twice", "thrice", "couple", "single",
+})
+
+#: Capitalised words that start a sentence or name a generic thing; a hook that
+#: only shares one of these with a story title is still a slogan, not news.
+_GENERIC_CAPS = frozenset({
+    "the", "a", "an", "new", "open", "how", "why", "what", "when", "who",
+    "this", "that", "these", "those", "from", "after", "before", "inside",
+    "and", "but", "for", "with", "its", "it", "is", "are", "was", "were",
+    "first", "second", "third", "next", "one", "two", "three", "release",
+    "released", "update", "model", "models", "tool", "tools", "open-source",
+})
+
+
+def _story_proper_nouns(brief: dict[str, Any]) -> list[str]:
+    """Distinctive capitalised words from the audited story titles.
+
+    "Five model releases..." carries no digit and no entry from the ``models``
+    array, but a hook that names Wilga, SGLang or Nano Banana is concrete
+    news, so those names count as anchors too.
+    """
+    found: list[str] = []
+    for story in brief_stories(brief):
+        for index, token in enumerate(
+            re.findall(r"[A-Za-z][A-Za-z0-9.+-]*", str(story.get("title") or ""))
+        ):
+            lowered = token.lower()
+            if not token[0].isupper() or lowered in _GENERIC_CAPS:
+                continue
+            if index == 0 and len(token) <= 2:
+                continue
+            if lowered not in found:
+                found.append(lowered)
+    return found
+
+
+def _hook_has_anchor(text: str, brief: dict[str, Any]) -> bool:
+    """Does this line carry a concrete thing - a number or a real name?"""
+    low = " ".join(str(text or "").split()).lower()
+    if not low:
+        return False
+    if any(ch.isdigit() for ch in low):
+        return True
+    if any(name and name.lower() in low for name in brief_model_names(brief)):
+        return True
+    if _NUMBER_WORDS & set(re.findall(r"[a-z]+", low)):
+        return True
+    return any(item and item in low for item in _story_proper_nouns(brief))
+
+
 def _safe_hook(brief: dict[str, Any]) -> str:
     """Trusted narrative hook for the approved Telegram digest.
 
@@ -1032,7 +1091,7 @@ def _safe_hook(brief: dict[str, Any]) -> str:
     raw = " ".join(str(brief.get("narrative_hook") or brief.get("hook") or "").split())
     names = [str(n).lower() for n in brief_model_names(brief)]
     if raw and not _looks_like_service_copy(raw):
-        if any(ch.isdigit() for ch in raw) or any(n and n in raw.lower() for n in names):
+        if _hook_has_anchor(raw, brief):
             # Owner 09.11: raw[:150] cut post 3579 mid-word
             # ("...how fast the benchmarks are mo"). Clip on a word boundary;
             # the caller (320 chars) does the real length limit.
@@ -1422,7 +1481,13 @@ def card_hook_text(brief: dict[str, Any]) -> str:
     """
     raw = brief.get("card_hook_raw") or brief.get("card_hook")
     if not raw or _looks_like_service_copy(raw) or raw == brief.get("hook"):
-        raw = _safe_hook(brief) or _narrative_hook(brief)
+        # 09.12: the card keeps a CONCRETE fact when the model wrote no
+        # dedicated card line. It used to fall through _safe_hook, which was
+        # the fact too - until the wider anchor rule let the model's opening
+        # teaser through. "Three local optimization tricks showed up in four
+        # channels" is a fine post opening, a weak card line, and it would
+        # only repeat the post right above the same image.
+        raw = _narrative_hook(brief) or _safe_hook(brief)
     text = " ".join(str(raw or brief.get("summary") or "").split())
     if _looks_like_service_copy(text):
         text = _narrative_hook(brief)
