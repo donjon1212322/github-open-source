@@ -840,13 +840,13 @@
       "telegram_message_id": 3703
     },
     "news-article": {
-      "devto_id": 5217805,
-      "finished_at": "2026-12-08T22:23:50.966768Z",
+      "devto_id": 5226335,
+      "finished_at": "2026-12-09T22:23:52.820540Z",
       "published": true,
-      "title": "VisionPsy2 + Claude: Navigating New Image Models and Local Vision Systems in Production",
-      "topic_key": "ai-model-releases",
-      "url": "https://dev.to/githubopensource/visionpsy2-claude-navigating-new-image-models-and-local-vision-systems-in-production-21ap",
-      "words": 1134
+      "title": "Claude + BerryLM OS: AI Brief Companion: Dwarf Planets, Open MoEs, and Agent Token Dominance",
+      "topic_key": "ai-dev-digest-2026",
+      "url": "https://dev.to/githubopensource/claude-berrylm-os-ai-brief-companion-dwarf-planets-open-moes-and-agent-token-dominance-1j1k",
+      "words": 1100
     },
     "poll-close": {
       "finished_at": "2026-12-03T18:53:51.638962Z",
@@ -4552,6 +4552,7 @@
         "Claude Opus 5.5"
       ],
       "narrative_hook": "The thing I can't stop thinking about is an astronomy student who fed archival telescope shots to Claude and found a new dwarf planet in five hours.",
+      "news_cover_url": "https://i.ibb.co/SD1Hykr0/project-news-cover-d8b586fe99df.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>The thing I can't stop thinking about is an astronomy student who fed archival telescope shots to Claude and found a new dwarf planet in five hours.</b>\n\n🧬 <b>In this brief:</b> Claude · BerryLM OS · Copilot Fusion Max · GPT-6 Astra Max · Transcribe 2 · Nano · DeepSeek V4.1 Flash 1017 · Claude Opus 5.5\n\n<b>1/ Claude discovers a potential dwarf planet in public survey data</b>\nA student fed archival survey shots from TESS, Pan-STARRS, ZTF, and Isaac Newton Telescope to Claude.\nClaude wrote search code to shift images and subtract starlight across 25k trajectories.\nThe resulting candidate TESS TNO-2 is estimated at 700 to 900 km in size.\nIt demonstrates how general models can drive complex empirical research tasks without specialized pipelines.\n<i>the research post is up</i>\n\n<b>2/ BerryLM OS open-sourced with MoE architecture</b>\nRWB published BerryLM OS under Apache 2.0 with 18 billion total and 3 billion active parameters.\nThe model targets agentic planning and local inference without heavy infrastructure.\nIt scores competitively on the MERA benchmark for Russian language tasks.\nLocal MoE options with strong reasoning help teams deploy smaller agent loops efficiently.\n<i>the weights are on Hugging Face</i>\n\n<b>3/ GitHub Copilot Fusion Max tops Terminal-Bench-Science 0.1</b>\nCopilot Fusion Max scored 78.1% on the Terminal-Bench-Science 0.1 benchmark.\nIt outperformed GPT-6 Astra Max by 10 percentage points.\nTask execution costs were reported as 74% lower.\nScientific programming benchmarks are shifting quickly toward specialized agent runtimes.\n<i>the documentation is updated</i>\n\n<b>4/ Cohere releases open-weight Transcribe 2 and Nano audio models</b>\nCohere released Transcribe 2 at 2B parameters and Nano at 450M parameters under Apache 2.0.\nBoth models support language identification and word-level timestamps.\nAn H100 server processes thousands of seconds of audio per second under load.\nHigh-throughput local transcription models simplify self-hosted meeting search pipelines.\n<i>the models are on Hugging Face</i>\n\n<b>5/ OpenRouter reports agent token share jumped to 79%</b>\nOpenRouter published a report analyzing 3.13 quadrillion tokens.\nAgent traffic grew from 19% to 79% over the year, driven by caching and open models.\nClosed models captured three-quarters of spending despite open models handling most tokens.\nDevelopers continue to route heavy coding tasks to premium closed models while automating routine loops with cheap tokens.\n<i>the annual report is published</i>\n\n<b>6/ Harness updates for Codex, Claude Code, and OpenCode</b>\nCodex CLI 0.174 and 0.175 added cloud task execution from scripts.\nClaude Code 2.1.340 tightened edit confirmations, and OpenCode introduced a native Rust client preview.\nAntigravity CLI and Kimi Code updated their workspace and hook behaviors.\nCLI harness updates directly impact how tightly we can wire background loops into git worktrees.\n<i>the release tags are public</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Google launching Minis personalized agents for Workspace</i>\n◻️ <i>Gemini Notebook added comic book generation powered by Nano Banana 3</i>\n\n<i>Are you shifting more of your daily coding tasks to autonomous CLI agents, or keeping them strictly on review loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-09T21:49:22.799259Z",
