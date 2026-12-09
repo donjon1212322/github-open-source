@@ -2112,6 +2112,8 @@ def news_command(
                     # its quality could not be reviewed after publication.
                     "card_hook": brief.get("card_hook") or "",
                     "card_hook_raw": brief.get("card_hook_raw") or "",
+                    "card_hook_alt": brief.get("card_hook_alt") or "",
+                    "card_hook_alt_raw": brief.get("card_hook_alt_raw") or "",
                     "narrative_hook": brief.get("narrative_hook") or "",
                     "summary": brief.get("summary") or "",
                     "why_devs": brief.get("why_devs") or "",

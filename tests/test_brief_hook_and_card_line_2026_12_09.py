@@ -106,3 +106,61 @@ def test_the_card_line_is_stored_for_review_after_publication():
     assert '"card_hook_raw": brief.get("card_hook_raw") or "",' in source, \
         "without it the model's card line cannot be reviewed after the fact"
     assert '"narrative_hook": brief.get("narrative_hook") or "",' in source
+
+
+# ---------------------------------------------------------------------------
+# Two candidates for the card line (owner request 09.12)
+# ---------------------------------------------------------------------------
+
+from ghos_v6.news import (  # noqa: E402
+    NEWS_SCHEMA,
+    card_hook_alternatives,
+    enforce_claim_status,
+)
+
+
+def test_the_schema_and_the_prompt_ask_for_a_second_card_line():
+    assert "card_hook_alt" in NEWS_SCHEMA["properties"], \
+        "the model cannot return a field the schema does not allow"
+    source = (REPO / "src" / "ghos_v6" / "news.py").read_text(encoding="utf-8")
+    assert "`card_hook_alt` is a SECOND candidate" in source
+    assert "Differ from `card_hook`\n  and from `hook`." in source
+
+
+def test_a_usable_second_line_is_kept_verbatim():
+    brief = _brief(MODEL_HOOK_08_12)
+    brief["card_hook"] = "Layered PNGs straight out of the model"
+    brief["card_hook_alt"] = "Transparent PNGs without a second tool"
+    out = enforce_claim_status(brief)
+    assert out["card_hook_raw"] == "Layered PNGs straight out of the model"
+    assert out["card_hook_alt_raw"] == "Transparent PNGs without a second tool"
+    assert out["card_hook_alt"] == "Transparent PNGs without a second tool"
+
+
+def test_a_counter_or_a_copy_of_the_hook_is_dropped_not_replaced():
+    brief = _brief(MODEL_HOOK_08_12)
+    brief["card_hook"] = "Layered PNGs straight out of the model"
+    brief["card_hook_alt"] = "7 exact names, 3 official launches, 0 only announced"
+    out = enforce_claim_status(brief)
+    assert out["card_hook_alt"] == "", \
+        "an unusable alternative must not be filled with our own copy"
+    assert out["card_hook"] == "Layered PNGs straight out of the model"
+
+
+def test_the_second_line_is_stored_for_review_after_publication():
+    source = (REPO / "src" / "ghos_v6" / "pipeline.py").read_text(encoding="utf-8")
+    assert '"card_hook_alt_raw": brief.get("card_hook_alt_raw") or "",' in source
+    assert '"card_hook_alt": brief.get("card_hook_alt") or "",' in source
+
+
+def test_both_candidates_are_clipped_the_same_way():
+    long_line = (
+        "Transparent PNGs, multi-layer separation and SVG exports all arrive "
+        "in one model, which is why local design tools suddenly look viable"
+    )
+    brief = _brief(MODEL_HOOK_08_12)
+    brief["card_hook_alt"] = long_line
+    out = enforce_claim_status(brief)
+    assert len(out["card_hook_alt"]) <= 110
+    assert not out["card_hook_alt"].endswith(("...", "…"))
+    assert card_hook_alternatives(out) == [out["card_hook_alt"]]

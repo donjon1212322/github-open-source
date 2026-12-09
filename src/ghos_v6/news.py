@@ -170,6 +170,10 @@ NEWS_SCHEMA: dict[str, Any] = {
         "headline": {"type": "STRING"},
         "hook": {"type": "STRING"},
         "card_hook": {"type": "STRING"},
+        # 09.12: a second, independent candidate for the same line. Two
+        # samples per brief let the owner judge the model's card copy instead
+        # of guessing from one line a day.
+        "card_hook_alt": {"type": "STRING"},
         "summary": {"type": "STRING"},
         "stories": {"type": "ARRAY", "items": NEWS_STORY_SCHEMA},
         "models": {"type": "ARRAY", "items": {"type": "STRING"}},
@@ -1202,8 +1206,11 @@ def enforce_claim_status(brief: dict[str, Any]) -> dict[str, Any]:
     # card read ``narrative_hook``; editorial_hook stays for rollback only.
     out["narrative_hook"] = " ".join(str(brief.get("hook") or "").split())
     out["card_hook_raw"] = " ".join(str(brief.get("card_hook") or "").split())
+    out["card_hook_alt_raw"] = " ".join(str(brief.get("card_hook_alt") or "").split())
     out["hook"] = editorial_hook(out)
     out["card_hook"] = card_hook_text(out)
+    alternatives = card_hook_alternatives(out)
+    out["card_hook_alt"] = alternatives[0] if alternatives else ""
     out["confirmed"] = [_hedge(line) for line in (brief.get("confirmed") or [])]
     out["unconfirmed_claims"] = dedupe_claims(
         _clean_unconfirmed(line)
@@ -1491,6 +1498,12 @@ def card_hook_text(brief: dict[str, Any]) -> str:
     text = " ".join(str(raw or brief.get("summary") or "").split())
     if _looks_like_service_copy(text):
         text = _narrative_hook(brief)
+    return clip_card_line(text)
+
+
+def clip_card_line(text: str) -> str:
+    """Cut a card line at 110 characters on a clause, never with an ellipsis."""
+    text = " ".join(str(text or "").split())
     if len(text) <= 110:
         return text
     cut = text[:110].rsplit(" ", 1)[0].rstrip(" ,;:.——-")
@@ -1501,6 +1514,26 @@ def card_hook_text(brief: dict[str, Any]) -> str:
             break
     # No trailing ellipsis: the card renders a COMPLETE phrase.
     return cut.rstrip(" ,;:.")
+
+
+def card_hook_alternatives(brief: dict[str, Any]) -> list[str]:
+    """The model's second card line, kept only if it is usable as one.
+
+    Unlike the primary line there is no fallback: a weak alternative is
+    dropped rather than replaced with our own copy, otherwise the samples
+    would stop showing what the model can actually write.
+    """
+    lines: list[str] = []
+    for key in ("card_hook_alt_raw", "card_hook_alt"):
+        raw = " ".join(str(brief.get(key) or "").split())
+        if not raw or _looks_like_service_copy(raw):
+            continue
+        if raw == " ".join(str(brief.get("hook") or "").split()):
+            continue
+        clipped = clip_card_line(raw)
+        if clipped and clipped not in lines:
+            lines.append(clipped)
+    return lines
 
 
 def format_ai_brief(brief: dict[str, Any]) -> str:
@@ -1710,6 +1743,11 @@ FACT RULES (owner corrections 04-07.11.2026):
   "0 only announced", "unverified claims", "stories / rumours kept".
   NEVER end on "..." or cut the phrase mid-clause. At most 100 characters.
   It must be DIFFERENT from `hook`.
+- `card_hook_alt` is a SECOND candidate for that same card line: another
+  angle on the SAME lead story (a different consequence, not a rephrase with
+  one word changed). Same limits: at most 70 characters, one complete
+  thought, no counters, no press-release verbs. Differ from `card_hook`
+  and from `hook`.
 - `why_devs` is ONE plain sentence woven into the voice, not a heading.
 - `topic_key` is a lowercase slug of the main theme.
 
