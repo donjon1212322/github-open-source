@@ -154,15 +154,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-12",
-      "fingerprint": "2026-11-12|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-13",
       "fingerprint": "2026-11-13|True|published|0|0.0000|5",
       "kept": 5,
@@ -422,12 +413,22 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-09",
+      "fingerprint": "2026-12-09|True|published|0|0.0000|6",
+      "kept": 6,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://arxiv.org/abs/2611.39374": "2026-12-06",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "2026-12-08",
+      "https://docs.github.com/en/copilot/concepts/agents/copilot-fusion": "2026-12-09",
       "https://github.com/alesha-pro/llm.asm/tree/main/00-engine": "2026-12-05",
       "https://github.com/anthropics/skills/tree/main/skills/claude-api": "2026-12-08",
       "https://github.com/awesomeguy2323/magepunk-city-walk": "2026-12-08",
@@ -438,28 +439,27 @@
       "https://github.com/magnitudedev/magnitude": "2026-12-07",
       "https://github.com/microsoft/freehand": "2026-12-07",
       "https://github.com/minimax-ai/mflashkv": "2026-12-07",
-      "https://github.com/minimax-ai/minimax-m4": "2026-12-04",
-      "https://github.com/minimax-ai/minimax-m4/blob/main/docs/minimax_m4_technical_report.pdf": "2026-12-04",
+      "https://github.com/openai/codex/releases/tag/rust-v0.174.0": "2026-12-09",
       "https://github.com/packtpublishing/agentic-ai-for-offensive-cybersecurity": "2026-12-06",
-      "https://github.com/paoloanzn/ane-native": "2026-12-04",
       "https://github.com/sgl-project/sglang/releases/tag/v1.0.0": "2026-12-07",
       "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks": "2026-12-07",
       "https://github.com/xikhar/papercraft": "2026-12-06",
-      "https://huggingface.co/atomicchat/qwen4-35b-a3b-uncensored-gguf": "2026-12-04",
       "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-08",
+      "https://huggingface.co/coherelabs/cohere-transcribe-2.0": "2026-12-09",
       "https://huggingface.co/collections/0xbakeer/loop4-hc-v30-qwen4-35b-a3b": "2026-12-06",
-      "https://huggingface.co/fishaudio/drama-3": "2026-12-04",
       "https://huggingface.co/lion-ai/wilga": "2026-12-05",
       "https://huggingface.co/mtsair/rumodernbertsmal": "2026-12-07",
-      "https://huggingface.co/qwen/qwen4-35b-a3b": "2026-12-04",
+      "https://huggingface.co/rwb-ai": "2026-12-09",
+      "https://openai.com/safety-alignment/update-aware-reasoning": "2026-12-09",
+      "https://openrouter.ai/state-of-ai/2026": "2026-12-09",
       "https://www.anthropic.com/news/joint-statement-cryptography": "2026-12-05",
       "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier": "2026-12-05",
-      "story:metr-rnd": "2026-12-04",
+      "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": "2026-12-09",
       "text:anthropic-tests-auto-router-for-claude-enterprise": "2026-12-07",
       "text:anthropic-tests-new-opus-next-and-sonnet": "2026-12-05",
       "text:anthropic-опережает-openai-на-два-месяца-в": "2026-12-05",
-      "text:glm54-max-от-zai-вошла-в-рейтинг": "2026-12-04",
       "text:google-antigravity-usage-quota-has-been-reset": "2026-12-07",
+      "text:google-brings-gemini-agent-and-minis-to": "2026-12-09",
       "text:grok-48-teaser-hints-at-december-9": "2026-12-06",
       "text:nyt-чтото-раскопали-про-взлом-шифрования-напоминаем": "2026-12-08",
       "text:openai-routes-some-codex-users-to-gpt": "2026-12-07",
@@ -473,16 +473,19 @@
       "text:интерполяция-лагранжа-один-полином-для-ста-точек": "2026-12-06",
       "text:кажется-мы-нашли-имбового-персонажа-ceo-с": "2026-12-08",
       "text:мой-стандартный-тест-на-svg-контроллера-xbox": "2026-12-06",
-      "text:один-из-пользователей-x-собрал-68-постов": "2026-12-04",
-      "text:решил-сравнить-fable-52-и-opus-55": "2026-12-04",
+      "text:тут-всплыло-что-19-из-23-сенаторов": "2026-12-09",
+      "text:эммм-а-в-gemini-notebook-завезли-генерацию": "2026-12-09",
       "text:юру-борисова-номинировали-на-золотой-глобус-в": "2026-12-08"
     },
     "stories": {
-      "35b a3b qwen4": "2026-12-04",
-      "ane library native": "2026-12-04",
       "anti claude harness patterns": "2026-12-08",
+      "architecture berrylm moe open sourced": "2026-12-09",
+      "audio cohere nano open releases transcribe weight": "2026-12-09",
       "banana nano": "2026-12-08",
       "bare execution metal qwen4": "2026-12-05",
+      "bench copilot fusion github max science terminal tops": "2026-12-09",
+      "claude code codex harness opencode updates": "2026-12-09",
+      "claude data discovers dwarf planet potential public survey": "2026-12-09",
       "deepmind exam first google humanity": "2026-12-06",
       "deepseek experts flash paged sglang": "2026-12-07",
       "encoders mts rumodernbert": "2026-12-07",
@@ -491,6 +494,7 @@
       "exotic four openai paper spheres": "2026-12-06",
       "formal papers": "2026-12-08",
       "freehand harnesses microsoft research": "2026-12-07",
+      "jumped openrouter reports share token": "2026-12-09",
       "llm scratch teenager trains": "2026-12-05",
       "memory teambrain": "2026-12-05",
       "speech wilga": "2026-12-05",
@@ -756,7 +760,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-09",
-    "units": 6
+    "units": 15
   },
   "gemini_window": [
     [
@@ -831,9 +835,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-08T21:49:27.196820Z",
+      "finished_at": "2026-12-09T21:49:22.799424Z",
       "reason": "published",
-      "telegram_message_id": 3700
+      "telegram_message_id": 3703
     },
     "news-article": {
       "devto_id": 5217805,
@@ -4436,6 +4440,134 @@
           "views": 60
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Claude assisted in identifying a potential dwarf planet in public survey data using custom search code. Meanwhile, open-weight MoE models like BerryLM OS and Cohere's Transcribe 2 expand local inference capabilities, and OpenRouter data shows agent traffic hitting 79% of total token volume.\n\n## What actually moved today\n\nAgent harnesses and CLI tools have seen rapid iteration this week, fundamentally altering how we interact with git worktrees and background execution scripts. Codex CLI versions 0.174 and 0.175 rolled out with new support for cloud task execution directly from local scripts, reducing friction when scaling up parallel builds. At the same time, Claude Code 2.1.340 tightened its edit confirmations to prevent unexpected file overwrites during large-scale refactoring tasks. OpenCode has also introduced a native Rust client preview, offering a lightweight alternative for performance-sensitive terminal environments. Antigravity CLI and Kimi Code updated their workspace and hook behaviors, giving developers tighter control over pre-commit hooks and automated test runners. These harness updates matter because they directly impact how tightly we can wire background AI loops into our daily version control workflows without losing deterministic control over what gets committed to the repository.\n\n## The model watch\n\n### Claude\n\nClaude was recently used by a student to feed archival survey shots from TESS, Pan-STARRS, ZTF, and the Isaac Newton Telescope into the model. Claude then wrote custom search code to shift images and subtract starlight across 25,000 individual trajectories. The resulting candidate, designated TESS TNO-2, is currently estimated to be between 700 and 900 kilometers in size. This demonstrates how general models can drive complex empirical research tasks without requiring highly specialized pipelines. Developers might want to re-run similar experimental scripts on their own archival datasets to see how well general code generation handles coordinate transformations and background noise subtraction.\n\n### BerryLM OS\n\nRWB published BerryLM OS under the Apache 2.0 license, featuring a mixture-of-experts architecture with 18 billion total parameters and 3 billion active parameters. The model is specifically designed for agentic planning and local inference without requiring heavy cluster infrastructure. It also scores competitively on the MERA benchmark for Russian language tasks. Local MoE options with strong reasoning capabilities help engineering teams deploy smaller, specialized agent loops efficiently on modest hardware. Developers evaluating local models for automated code generation or text processing should benchmark BerryLM OS against existing 3B to 7B dense alternatives to measure throughput and memory overhead.\n\n### Copilot Fusion Max and GPT-6 Astra Max\n\nGitHub Copilot Fusion Max recently scored 78.1% on the Terminal-Bench-Science 0.1 benchmark, outperforming GPT-6 Astra Max by 10 percentage points. Alongside this performance increase, task execution costs were reported as 74% lower. Scientific programming benchmarks are shifting quickly toward specialized agent runtimes that can handle multi-file context and iterative testing. Developers should re-run their internal evaluation harnesses using Copilot Fusion Max to see if the cost reductions hold up under domain-specific refactoring tasks and complex debugging scenarios.\n\n### Transcribe 2 and Nano\n\nCohere released Transcribe 2 at 2 billion parameters and Nano at 450 million parameters under the Apache 2.0 license. Both models support advanced language identification and word-level timestamps out of the box. Under load, a single H100 server is capable of processing thousands of seconds of audio per second. High-throughput local transcription models significantly simplify self-hosted meeting search pipelines and video indexing workflows. Developers building voice-enabled applications or automated accessibility tools should test these weights locally to measure transcription accuracy against larger commercial endpoints.\n\n| Item | Status | Basis |\n| --- | --- | --- |\n| Claude dwarf planet detection | Confirmed | Research post published |\n| BerryLM OS | Confirmed | Weights on Hugging Face |\n| Copilot Fusion Max benchmark | Confirmed | Documentation updated |\n| Transcribe 2 and Nano | Confirmed | Models on Hugging Face |\n| Google Minis for Workspace | Unclaimed / Rumour | No official release |\n| Gemini Notebook comic generation | Unclaimed / Rumour | No official release |\n\n## Rumours, clearly labelled\n\nUnconfirmed reports circulating this week suggest that Google may be launching Minis personalized agents for Workspace integration. Additionally, unverified claims indicate that Gemini Notebook might soon add comic book generation features powered by an unreleased model variant called Nano Banana 3. These items remain strictly in the rumour category as there has been no official documentation, public repository update, or verified API endpoint released to substantiate them. Developers should treat these claims with skepticism until concrete release notes or developer previews become available.\n\n## Odd finds and small tools\n\nBeyond the headline releases, several smaller tools and collections surfaced that deserve attention from developers working on peripheral automation tasks. Lightweight CLI utilities for managing local vector databases and scraping documentation pages into structured Markdown have improved significantly. These utilities often solve niche problems faster than adopting a massive framework, making them ideal additions to local dotfiles and custom shell scripts. Exploring these smaller projects frequently uncovers clever approaches to token management and caching that can be adapted into larger production architectures.\n\n## What I would try this weekend\n\nIf I had free time this weekend, I would spin up a local instance of Cohere's Transcribe 2 to build a self-hosted audio search pipeline for local voice memos and meeting recordings. I would combine this with BerryLM OS running locally to test how well a small mixture-of-experts model handles summarization and keyword extraction without hitting external APIs. This combination keeps data entirely on local hardware while providing enough throughput to process hours of media in minutes. Afterward, I would check out the latest Codex CLI updates to see how smoothly cloud-executed tasks integrate with local git worktrees during experimental feature development.\n\n## Where this leaves us\n\nOpenRouter data shows that agent traffic has grown from 19% to 79% of total token volume over the year, driven largely by aggressive caching strategies and the availability of cheap, high-performance open models. However, closed models continue to capture the vast majority of developer spending, indicating a clear bifurcation in how we use AI. We route heavy, complex reasoning tasks to premium closed endpoints while automating routine loops and high-volume parsing with cheaper open alternatives. The exact limits of how far small MoEs can scale in autonomous agent loops remain unknown, but the rapid expansion of local weights and specialized runtimes gives us plenty of practical tooling to test in production right now.\n\nWhich background automation task are you most comfortable handing off to an autonomous CLI agent today?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "AI Brief Companion: Dwarf Planets, Open MoEs, and Agent Token Dominance",
+      "brief": {
+        "card_hook": "An astronomy student used Claude to find a new dwarf planet in five hours.",
+        "card_hook_alt": "Open-source MoE models and new terminal harnesses lead the week's dev releases.",
+        "card_hook_alt_raw": "Open-source MoE models and new terminal harnesses lead the week's dev releases.",
+        "card_hook_raw": "An astronomy student used Claude to find a new dwarf planet in five hours.",
+        "discussion_question": "Are you shifting more of your daily coding tasks to autonomous CLI agents, or keeping them strictly on review loops?",
+        "headline": "A new dwarf planet found by Claude and fresh MoE releases lead the week",
+        "hook": "8 exact names, 5 official launches, 1 only announced, 1 unverified claim. Claude leads the watch — what would you actually re-run first?",
+        "models": [
+          "Claude",
+          "BerryLM OS",
+          "Copilot Fusion Max",
+          "GPT-6 Astra Max",
+          "Transcribe 2",
+          "Nano",
+          "DeepSeek V4.1 Flash 1017",
+          "Claude Opus 5.5"
+        ],
+        "narrative_hook": "The thing I can't stop thinking about is an astronomy student who fed archival telescope shots to Claude and found a new dwarf planet in five hours.",
+        "stories": [
+          {
+            "basis": "the research post is up",
+            "bullets": [
+              "A student fed archival survey shots from TESS, Pan-STARRS, ZTF, and Isaac Newton Telescope to Claude.",
+              "Claude wrote search code to shift images and subtract starlight across 25k trajectories.",
+              "The resulting candidate TESS TNO-2 is estimated at 700 to 900 km in size."
+            ],
+            "status": "research_report",
+            "title": "Claude discovers a potential dwarf planet in public survey data",
+            "why": "It demonstrates how general models can drive complex empirical research tasks without specialized pipelines."
+          },
+          {
+            "basis": "the weights are on Hugging Face",
+            "bullets": [
+              "RWB published BerryLM OS under Apache 2.0 with 18 billion total and 3 billion active parameters.",
+              "The model targets agentic planning and local inference without heavy infrastructure.",
+              "It scores competitively on the MERA benchmark for Russian language tasks."
+            ],
+            "status": "official_release",
+            "title": "BerryLM OS open-sourced with MoE architecture",
+            "why": "Local MoE options with strong reasoning help teams deploy smaller agent loops efficiently."
+          },
+          {
+            "basis": "the documentation is updated",
+            "bullets": [
+              "Copilot Fusion Max scored 78.1% on the Terminal-Bench-Science 0.1 benchmark.",
+              "It outperformed GPT-6 Astra Max by 10 percentage points.",
+              "Task execution costs were reported as 74% lower."
+            ],
+            "status": "official_release",
+            "title": "GitHub Copilot Fusion Max tops Terminal-Bench-Science 0.1",
+            "why": "Scientific programming benchmarks are shifting quickly toward specialized agent runtimes."
+          },
+          {
+            "basis": "the models are on Hugging Face",
+            "bullets": [
+              "Cohere released Transcribe 2 at 2B parameters and Nano at 450M parameters under Apache 2.0.",
+              "Both models support language identification and word-level timestamps.",
+              "An H100 server processes thousands of seconds of audio per second under load."
+            ],
+            "status": "official_release",
+            "title": "Cohere releases open-weight Transcribe 2 and Nano audio models",
+            "why": "High-throughput local transcription models simplify self-hosted meeting search pipelines."
+          },
+          {
+            "basis": "the annual report is published",
+            "bullets": [
+              "OpenRouter published a report analyzing 3.13 quadrillion tokens.",
+              "Agent traffic grew from 19% to 79% over the year, driven by caching and open models.",
+              "Closed models captured three-quarters of spending despite open models handling most tokens."
+            ],
+            "status": "official_release",
+            "title": "OpenRouter reports agent token share jumped to 79%",
+            "why": "Developers continue to route heavy coding tasks to premium closed models while automating routine loops with cheap tokens."
+          },
+          {
+            "basis": "the release tags are public",
+            "bullets": [
+              "Codex CLI 0.174 and 0.175 added cloud task execution from scripts.",
+              "Claude Code 2.1.340 tightened edit confirmations, and OpenCode introduced a native Rust client preview.",
+              "Antigravity CLI and Kimi Code updated their workspace and hook behaviors."
+            ],
+            "status": "official_release",
+            "title": "Harness updates for Codex, Claude Code, and OpenCode",
+            "why": "CLI harness updates directly impact how tightly we can wire background loops into git worktrees."
+          }
+        ],
+        "summary": "This week's engineering digests highlight autonomous coding benchmarks, open source MoE models, speech transcription releases, and agent economic shifts.",
+        "unconfirmed_claims": [
+          "Google launching Minis personalized agents for Workspace",
+          "Gemini Notebook added comic book generation powered by Nano Banana 3"
+        ],
+        "why_devs": "These releases directly expand what you can run locally and automate in your terminal."
+      },
+      "headline": "A new dwarf planet found by Claude and fresh MoE releases lead the week",
+      "image_url": "https://i.ibb.co/whtSMyrJ/ai-brief-1b8a39e887d2.png",
+      "models": [
+        "Claude",
+        "BerryLM OS",
+        "Copilot Fusion Max",
+        "GPT-6 Astra Max",
+        "Transcribe 2",
+        "Nano",
+        "DeepSeek V4.1 Flash 1017",
+        "Claude Opus 5.5"
+      ],
+      "narrative_hook": "The thing I can't stop thinking about is an astronomy student who fed archival telescope shots to Claude and found a new dwarf planet in five hours.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>The thing I can't stop thinking about is an astronomy student who fed archival telescope shots to Claude and found a new dwarf planet in five hours.</b>\n\n🧬 <b>In this brief:</b> Claude · BerryLM OS · Copilot Fusion Max · GPT-6 Astra Max · Transcribe 2 · Nano · DeepSeek V4.1 Flash 1017 · Claude Opus 5.5\n\n<b>1/ Claude discovers a potential dwarf planet in public survey data</b>\nA student fed archival survey shots from TESS, Pan-STARRS, ZTF, and Isaac Newton Telescope to Claude.\nClaude wrote search code to shift images and subtract starlight across 25k trajectories.\nThe resulting candidate TESS TNO-2 is estimated at 700 to 900 km in size.\nIt demonstrates how general models can drive complex empirical research tasks without specialized pipelines.\n<i>the research post is up</i>\n\n<b>2/ BerryLM OS open-sourced with MoE architecture</b>\nRWB published BerryLM OS under Apache 2.0 with 18 billion total and 3 billion active parameters.\nThe model targets agentic planning and local inference without heavy infrastructure.\nIt scores competitively on the MERA benchmark for Russian language tasks.\nLocal MoE options with strong reasoning help teams deploy smaller agent loops efficiently.\n<i>the weights are on Hugging Face</i>\n\n<b>3/ GitHub Copilot Fusion Max tops Terminal-Bench-Science 0.1</b>\nCopilot Fusion Max scored 78.1% on the Terminal-Bench-Science 0.1 benchmark.\nIt outperformed GPT-6 Astra Max by 10 percentage points.\nTask execution costs were reported as 74% lower.\nScientific programming benchmarks are shifting quickly toward specialized agent runtimes.\n<i>the documentation is updated</i>\n\n<b>4/ Cohere releases open-weight Transcribe 2 and Nano audio models</b>\nCohere released Transcribe 2 at 2B parameters and Nano at 450M parameters under Apache 2.0.\nBoth models support language identification and word-level timestamps.\nAn H100 server processes thousands of seconds of audio per second under load.\nHigh-throughput local transcription models simplify self-hosted meeting search pipelines.\n<i>the models are on Hugging Face</i>\n\n<b>5/ OpenRouter reports agent token share jumped to 79%</b>\nOpenRouter published a report analyzing 3.13 quadrillion tokens.\nAgent traffic grew from 19% to 79% over the year, driven by caching and open models.\nClosed models captured three-quarters of spending despite open models handling most tokens.\nDevelopers continue to route heavy coding tasks to premium closed models while automating routine loops with cheap tokens.\n<i>the annual report is published</i>\n\n<b>6/ Harness updates for Codex, Claude Code, and OpenCode</b>\nCodex CLI 0.174 and 0.175 added cloud task execution from scripts.\nClaude Code 2.1.340 tightened edit confirmations, and OpenCode introduced a native Rust client preview.\nAntigravity CLI and Kimi Code updated their workspace and hook behaviors.\nCLI harness updates directly impact how tightly we can wire background loops into git worktrees.\n<i>the release tags are public</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Google launching Minis personalized agents for Workspace</i>\n◻️ <i>Gemini Notebook added comic book generation powered by Nano Banana 3</i>\n\n<i>Are you shifting more of your daily coding tasks to autonomous CLI agents, or keeping them strictly on review loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-09T21:49:22.799259Z",
+      "statuses": [
+        "research_report",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 6,
+      "telegram_message_id": 3703,
+      "topic_key": "ai-dev-digest-2026",
+      "video_id": "tg-20261209-2a34eeec40",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -23226,11 +23358,10 @@
   "rumour_memory": {
     "access api availability impact model multi pricing relay": "2026-12-06",
     "active antigravity google hitting million quota reset usage users weekly": "2026-12-07",
+    "added banana book comic gemini generation nano notebook powered": "2026-12-09",
     "agents ceo industrial profile using": "2026-12-08",
+    "agents google launching minis personalized workspace": "2026-12-09",
     "anthropic auto beta claude enterprise private router testing": "2026-12-07",
-    "anthropic checkpoints coding during efficiency gains next opus report show sonnet stealth tasks testers tests token trials visual": "2026-12-05",
-    "anthropic development leading months openai": "2026-12-05",
-    "anthropic gains next opus performance sonnet stealth trial": "2026-12-05",
     "astra codex completion dubbed faster model next openai percent routes task unannounced users": "2026-12-07",
     "checkpoint next routing sonnet unannounced": "2026-12-08",
     "claims controller performance sonnet svg test": "2026-12-06",
