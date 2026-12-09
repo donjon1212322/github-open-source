@@ -705,12 +705,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-08",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1796743974.9452164,
-      1492
+      1796778832.8601549,
+      4023
+    ],
+    [
+      1796778837.012723,
+      1504
     ]
   ],
   "last_runs": {
@@ -810,9 +814,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-08T01:13:59.416054Z",
-      "repo": "isaac-btw/americaslauncher",
-      "telegram_message_id": 3698
+      "finished_at": "2026-12-09T01:14:02.801711Z",
+      "repo": "google-deepmind/formal-papers",
+      "telegram_message_id": 3701
     },
     "publish:us_midday": {
       "finished_at": "2026-12-08T18:13:49.331902Z",
@@ -7459,6 +7463,114 @@
       ],
       "views_measured_24h": 90,
       "views_measured_24h_age": 25.2,
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
+    "google-deepmind/formal-papers": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Data",
+      "contributors_count": 7,
+      "created_at": "2026-12-04T17:14:54Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-09T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-09T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "description_fp": "677e130369581839",
+      "forks": 164,
+      "full_name": "google-deepmind/formal-papers",
+      "generated": {
+        "article_markdown": "## What it is\n\nFormal Papers is an open collection of machine-checked mathematical and computer science formalizations written in Lean 4. Built around a shared library called PaperLib, it aggregates definitions, structures, and theorems to support the formalization of research papers. Because formalizing a paper often requires extensive background theory not yet present in Mathlib, PaperLib acts as a broader, less curated repository of shared components.\n\n## Why it matters\n\nTranslating complex academic literature into machine-checked proofs is notoriously labor-intensive. This project explores how AI-generated formalizations can accelerate the process, providing a massive corpus of structured Lean code. To handle missing background theory without getting blocked, it uses megatheorems—tagged declarations backed by private axioms that let proofs proceed while explicitly tracking dependencies.\n\n## Key features\n\n- Shared PaperLib library built on top of Mathlib, TauCeti, and cslib.\n- Megatheorem tagging system to handle unproved literature results safely.\n- Period-sharded downstream repositories allowing sparse checkouts for specific papers.\n- Built-in Python search scripts for querying PaperLib by carriers and topics.\n- Integration with Lake for fetching prebuilt dependency caches.\n\n## Quick start\n\nYou can sparse-checkout a single formalized paper without cloning the entire collection using elan and git:\n\n```bash\ncurl https://elan.lean-lang.org/elan-init.sh -sSf | sh\ngit clone --filter=blob:none --sparse https://github.com/google-deepmind/formal-papers-2024\ncd formal-papers-2024\ngit sparse-checkout set arxiv/2407.14091\ncd arxiv/2407.14091\nlake exe cache get\nlake build\n```\n\n## Who should try it\n\nThis project is intended for mathematicians, computer scientists, and Lean developers who want to inspect existing formalizations, reuse PaperLib definitions, or study how complex research papers translate into formal proof assistants.\n\n## Verdict\n\nFormal Papers is an ambitious, experimental resource for the Lean community. While you should expect some translation mistakes and unproved megatheorems given its automated generation, it offers an unprecedented corpus of formalized research to build upon.",
+        "article_title": "google-deepmind/formal-papers: Machine-Checked Math in Lean 4",
+        "card_hook": "Machine-checked math in Lean 4",
+        "card_subline": "An open collection of AI-generated formalizations and reusable definitions",
+        "category": "Data",
+        "discussion_question": "Which research paper would you want to see formalized in Lean 4 next?",
+        "hook": "Lean 4 library that provides machine-checked formalizations for research papers",
+        "key_features": [
+          "Provides PaperLib as a shared library of reusable definitions, structures, and theorems",
+          "Uses megatheorems to stand in for unproved literature results via private Lean axioms",
+          "Shards formalized papers into period-based downstream repositories with sparse checkout support",
+          "Includes Python scripts to search PaperLib by carriers and topics",
+          "Supports prebuilt cache downloads for Mathlib, TauCeti, and PaperLib via Lake"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone --filter=blob:none --sparse https://github.com/google-deepmind/formal-papers-2024",
+        "safety": "ok",
+        "safety_reason": "Collection of mathematical formalizations and research artifacts.",
+        "scene": "You are trying to formalize a recent research paper in Lean 4, but you keep hitting missing background theory that Mathlib does not cover yet.",
+        "social_text": "Explore an open collection of machine-checked mathematical and computer science formalizations in Lean 4.",
+        "summary": "This repository supplies a shared Lean 4 library called PaperLib, built on top of Mathlib and other community packages to house definitions and structures for formalizing research. It introduces megatheorems to bridge gaps where background theory is missing, tracking axiom dependencies through tags. Downstream repositories store individual formalized works sharded by publication period.",
+        "surfaces": {
+          "Facebook_body": "Checking complex research papers by hand takes countless hours and leaves room for human error. A new open-source library helps researchers and developers formalize mathematics and computer science papers using machine-checked proofs in Lean 4. This project provides a shared library called PaperLib, built on community packages, to house verified definitions and structures. It introduces megatheorems to bridge gaps where background theory is missing and tracks axiom dependencies through tags. Downstream repositories store individual formalized works sharded by publication period with sparse checkout support. Python scripts make it easy to search the library by carriers and topics, while prebuilt cache downloads speed up setup. It is especially useful for researchers and developers exploring large-scale formalizations and reusing shared theories. Treat everything as an experimental research artifact requiring careful verification.",
+          "Facebook_headline": "Verify research papers with math tools",
+          "Facebook_lead": "Researchers and developers can now use a shared library of machine-checked definitions and structures to formalize mathematics and computer science papers in Lean 4.",
+          "bluesky_headline": "Machine-checked proofs for research papers",
+          "bluesky_lead": "A shared Lean 4 library providing verified definitions and structures for mathematics and computer science.",
+          "devto_body": "## What it is\n\nformal-papers is an open-source Lean 4 library designed to house machine-checked formalizations for research papers. It centers around PaperLib, a shared repository of reusable definitions, structures, and theorems built on top of Mathlib and other community packages. It is aimed at researchers and developers formalizing mathematics and computer science papers.\n\n## How it works\n\nThe library introduces megatheorems to stand in for unproved literature results via private Lean axioms, tracking axiom dependencies through tags. Downstream repositories store individual formalized works sharded by publication period, supporting sparse checkout so you only download what you need. Python scripts are included to help you search PaperLib by carriers and topics.\n\n## Key features\n\n- PaperLib shared library for reusable definitions, structures, and theorems\n- Megatheorems for unproved literature results using private Lean axioms\n- Period-based sharded downstream repositories with sparse checkout support\n- Python search scripts for carriers and topics\n- Prebuilt cache downloads for Mathlib, TauCeti, and PaperLib via Lake\n\n## Getting started\n\nTo get started with formal-papers, clone the repository and use Lake to manage dependencies and download prebuilt cache files for Mathlib, TauCeti, and PaperLib. Ensure you have the Lean 4 toolchain installed.\n\n## When not to use it\n\nThis library is an experimental research artifact. Do not rely on it for production systems without careful verification of all dependencies and unproved literature results standing in via private Lean axioms.",
+          "seo_description": "Explore an open collection of machine-checked mathematical and computer science formalizations in Lean 4 for researchers and developers.",
+          "seo_query": "Lean 4 formal papers library",
+          "seo_title": "Lean 4 Formal Papers Library - google-deepmind/formal-papers",
+          "telegraph_angle": "Explain the structure of PaperLib and how megatheorems bridge theoretical gaps in automated paper formalization."
+        },
+        "tension": "Writing the missing definitions and foundational theorems from scratch eats up days of work before you can even start on the paper's main contribution.",
+        "turn": "This collection provides pre-formalized papers and the PaperLib shared library, though you still have to contend with AI-generated mistakes and unproved megatheorems.",
+        "verdict": "Useful for exploring large-scale formalizations and reusing shared theories, but treat everything as an experimental research artifact requiring careful verification.",
+        "who_for": "Researchers and developers formalizing mathematics and computer science papers in Lean 4.",
+        "why_now": "The availability of advanced AI tooling makes large-scale automated paper formalization practical for building reusable theorem libraries."
+      },
+      "hn_points": 18,
+      "homepage": "https://google-deepmind.github.io/formal-papers/",
+      "id": 1483794163,
+      "image_url": "https://i.ibb.co/848dqb9c/google-deepmind-formal-papers-preview-e7f2f7069c3c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Lean",
+      "languages": {
+        "Lean": 2194590910,
+        "Python": 1223467,
+        "Shell": 7297
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [],
+      "name": "formal-papers",
+      "open_issues": 19,
+      "published_at": "2026-12-09T01:14:02.801298Z",
+      "pushed_at": "2026-12-09T01:11:51Z",
+      "readme_fp": "9a7fdcfd124dfb2f",
+      "repo_id": 1483794163,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 62.81,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 1408,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3701",
+      "telegram_message_id": 3701,
+      "telegraph_url": "https://telegra.ph/google-deepmindformal-papers-Machine-Checked-Math-in-Lean-4-12-09",
+      "topics": [],
+      "updated_at": "2026-12-09T01:13:16Z",
+      "url": "https://github.com/google-deepmind/formal-papers",
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -20436,88 +20548,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 7,
-      "created_at": "2026-12-04T17:14:54Z",
-      "default_branch": "main",
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "disabled": false,
-      "fork": false,
-      "forks": 164,
-      "forks_count": 164,
-      "full_name": "google-deepmind/formal-papers",
-      "has_readme": true,
-      "hn_points": 18,
-      "homepage": "https://google-deepmind.github.io/formal-papers/",
-      "id": 1483794163,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Lean",
-      "languages": {
-        "Lean": 2194590910,
-        "Python": 1223467,
-        "Shell": 7297
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [],
-      "name": "formal-papers",
-      "non_software_reason": "",
-      "open_issues": 20,
-      "open_issues_count": 20,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-08T22:59:16Z",
-      "readme": "",
-      "readme_excerpt": "# Formal Papers & PaperLib\n\n**Formal Papers** is an open collection of machine-checked mathematical and computer science formalizations in **Lean 4**, built on **PaperLib**, a shared library of reusable definitions, structures, and theorems.\n\nFormalizing a research paper often requires developing background theory not yet available in Mathlib or other shared libraries. We are sharing these AI-generated formalizations and **PaperLib** to reduce that burden. PaperLib builds on [Mathlib](https://github.com/leanprover-community/mathlib4), [TauCeti](https://github.com/TauCetiProject/TauCeti), [cslib](https://github.com/leanprover/cslib), and [cslib-frontier](https://github.com/cslib-community/cslib-frontier): it is broader and less curated. Over time, we will remove material from PaperLib as the upstream libraries expand to cover it.\n\nWhen a paper invokes a well-known theorem whose proof would require substantial missing theory, PaperLib states it as a **megatheorem**: a tagged declaration backed by a private Lean axiom (`@[megatheorem]`, with transitive PaperLib dependents tagged `@[megatheorem_corollary]`). A released paper's `formalization.yaml` records the union of axiom dependencie",
-      "readme_len": 12918,
-      "repo_id": 1483794163,
-      "score": 62.81,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.3,
-        "appeal": 0.204,
-        "burst": 0.63,
-        "community": 0.444,
-        "content": 0.222,
-        "corroboration": 1.0,
-        "external": 0.926,
-        "forks_measured": 1,
-        "forks_per_day": 38.15,
-        "forks_rate": 0.778,
-        "freshness": 0.778,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.148,
-        "reliability": 0.5,
-        "stars_per_day": 326.56
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-09",
-          1404,
-          164
-        ]
-      ],
-      "stargazers_count": 1404,
-      "stars": 1404,
-      "topics": [],
-      "updated_at": "2026-12-09T00:21:35Z",
-      "url": "https://github.com/google-deepmind/formal-papers"
-    },
-    {
-      "archived": false,
       "contributors_count": 27,
       "created_at": "2026-11-21T14:40:27Z",
       "default_branch": "main",
@@ -32528,8 +32558,8 @@
     "google-deepmind/formal-papers": {
       "first_seen_at": "2026-12-09T00:25:55.489907Z",
       "full_name": "google-deepmind/formal-papers",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-09T00:25:55.489919Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-09T01:14:02.801674Z",
       "repo_id": 1483794163,
       "sources": [
         "github_search",
@@ -32539,7 +32569,7 @@
       "star_history": [
         [
           "2026-12-09",
-          1404,
+          1408,
           164
         ]
       ]
