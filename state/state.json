@@ -760,16 +760,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-09",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1796829238.3781538,
-      3983
+      1796865231.1521306,
+      4089
     ],
     [
-      1796829250.5576916,
-      1477
+      1796865234.385516,
+      1486
     ]
   ],
   "last_runs": {
@@ -874,9 +874,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-09T01:14:02.801711Z",
-      "repo": "google-deepmind/formal-papers",
-      "telegram_message_id": 3701
+      "finished_at": "2026-12-10T01:14:01.950568Z",
+      "repo": "microsoft/freehand",
+      "telegram_message_id": 3704
     },
     "publish:us_midday": {
       "finished_at": "2026-12-09T18:14:01.171242Z",
@@ -13068,6 +13068,129 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "microsoft/freehand": {
+      "articles": {},
+      "card_style": "neon_terminal",
+      "category": "AI",
+      "contributors_count": 20,
+      "created_at": "2026-11-17T09:07:41Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-10T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-10T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+      "description_fp": "b1c5bf80928a4f79",
+      "forks": 671,
+      "full_name": "microsoft/FreeHand",
+      "generated": {
+        "article_markdown": "## What it is\n\nFreehand is an agent harness developed by Microsoft that strips away the traditional heavy suite of preset tools and rigid prompts. Instead of prescribing how an agent should approach a task, Freehand provides a runtime description of about 200 words, a single `bash` tool, and a meter tracking context, cost, and time. It leaves decisions entirely to the model.\n\n## Why it matters\n\nTraditional harnesses rely on extensive system prompts, dozens of preset tools, and automatic compaction thresholds. While these presets can help weaker models, they often act as a cage for frontier models. By letting the model handle strategy, command timeouts, and context pruning itself, Freehand achieves higher scores and lower costs on benchmarks.\n\n## Key features\n\n- Single bash tool architecture that lets the model build what it needs.\n- Runtime context management handled directly by the model.\n- Model-set timeouts and the ability to run jobs detached.\n- Multi-interface support including terminal, web browser, and desktop app.\n- ACP v1 exposure via `freehand acp` for local editors.\n\n## Quick start\n\nInstall Freehand via PyPI:\n\n```bash\npip install freehand-ai\n```\n\n## Who should try it\n\nDevelopers working with frontier AI models who want to bypass rigid agent workflows and experiment with a leaner, model-driven runtime.\n\n## Verdict\n\nFreehand is a powerful step forward for agent efficiency with frontier models, but keep in mind it runs without a built-in sandbox by default.",
+        "article_title": "Microsoft FreeHand: A Minimal Agent Harness for Frontier Models",
+        "card_hook": "An agent harness with no preset workflows",
+        "card_subline": "Give frontier models a single bash tool and let them manage their own context",
+        "category": "AI",
+        "discussion_question": "Which one would you drop first: preset workflows or automated context compaction?",
+        "hook": "Python CLI that leaves agent decisions to the model with a 200-word prompt and single bash tool",
+        "key_features": [
+          "Single bash tool design instead of dozens of pre-designed tools",
+          "Model-managed context and memory pruning at runtime",
+          "Model-set timeouts for individual shell commands",
+          "Supports terminal, web browser, and desktop app interfaces",
+          "Includes freehand acp for exposing the agent over ACP v1"
+        ],
+        "llm_used": true,
+        "quick_start": "pip install freehand-ai",
+        "safety": "ok",
+        "safety_reason": "The repository is a legitimate open-source AI agent harness and developer tool published by Microsoft.",
+        "scene": "You are fighting an over-engineered agent harness that forces complex workflows and rigid step limits onto a frontier model.",
+        "social_text": "A minimal agent harness that drops rigid prompts and preset tools in favor of letting frontier models manage their own context.",
+        "summary": "Freehand replaces complex multi-tool suites and rigid system prompts with a minimalist agent runtime. It provides only a bash tool and a brief descriptive prompt, allowing frontier models to handle strategy, tool execution, timeouts, and context pruning themselves.",
+        "surfaces": {
+          "Facebook_body": "Building automated software workflows no longer requires complex multi-tool suites and rigid system prompts that often slow advanced models down. Traditional setups can act more like a cage than a helpful crutch when working with capable artificial intelligence.\n\nFreeHand is a minimalist agent runtime written in Python that strips away unnecessary complexity. Instead of providing dozens of pre-designed tools, it gives the model just a single bash tool and a brief descriptive prompt. The model itself takes full charge of strategy, tool execution, timeouts, and context pruning at runtime.\n\nThis approach makes the entire process faster, cheaper, and often more effective than mainstream alternatives because the AI is not boxed in by rigid rules. It supports terminal, web browser, and desktop app interfaces, and even includes a way to expose the agent over network protocols.\n\nIt is built specifically for software developers and hobbyists using frontier AI models who want a lightweight agent harness without the overhead of heavy frameworks. However, if you rely on weaker models or require built-in sandboxing out of the box, you will want to skip this one.",
+          "Facebook_headline": "Build AI agents without complex multi-tool suites",
+          "Facebook_lead": "Instead of rigid preset workflows, this lightweight tool lets advanced AI models handle strategy, tools, and memory themselves using just a single command line interface.",
+          "bluesky_headline": "Build AI agents with just a bash tool and a prompt",
+          "bluesky_lead": "A minimalist Python harness that lets frontier models manage their own context, tools, and timeouts.",
+          "devto_body": "## What it is\n\nFreeHand is a minimalist AI agent runtime written in Python that replaces complex multi-tool suites with a single bash tool and a concise prompt. Developed as an open-source project by Microsoft, it has gained over 9,200 stars on GitHub under its open-source license. Rather than constraining capable models with rigid workflows, it gives frontier models the autonomy to handle strategy, tool execution, timeouts, and context pruning themselves.\n\n## How it works\n\nTraditional agent harnesses provide dozens of specific tools and heavily scripted decision trees. FreeHand takes the opposite approach by trusting the model's native capabilities. It relies on a roughly 200-word system prompt and exposes only a bash command line interface. The model decides when to run commands, how to manage its own memory context, and when to time out individual operations. It also includes freehand acp for exposing the agent over ACP v1.\n\n## Key features\n\n- Single bash tool design instead of dozens of pre-designed tools\n- Model-managed context and memory pruning at runtime\n- Model-set timeouts for individual shell commands\n- Supports terminal, web browser, and desktop app interfaces\n- Includes freehand acp for exposing the agent over ACP v1\n\n## Getting started\n\nTo run FreeHand, ensure you have Python installed along with access to a frontier AI model. Clone the repository from GitHub and configure your environment variables for your chosen model provider. Because the runtime is extremely lightweight, you can spin it up quickly from your terminal to begin experimenting with autonomous bash execution.\n\n## When not to use it\n\nWhile FreeHand is an exceptional minimalist harness for capable models, it is not suitable for every use case. Skip this project if you rely on weaker models that require structured hand-holding, or if your deployment strictly requires built-in sandboxing for untrusted code execution.",
+          "devto_requirements": [
+            "Python"
+          ],
+          "seo_description": "Discover FreeHand, an open-source Python CLI that lets frontier AI models manage their own tools and context using a single bash command.",
+          "seo_query": "minimalist python ai agent harness",
+          "seo_title": "FreeHand - Minimalist Python AI Agent Harness",
+          "telegraph_angle": "Explain why minimalist agent runtimes outperform rigid multi-tool suites for frontier models, and detail the trade-offs of giving an AI direct bash access."
+        },
+        "tension": "Pre-designed tool suites and fixed compaction thresholds constrain capable models, slowing down tasks and inflating costs.",
+        "turn": "Freehand strips away the preset rules and hands full runtime control over to the model, though it requires a container for safety.",
+        "verdict": "An exceptional minimalist harness for frontier models, but skip it if you rely on weaker models or need built-in sandboxing.",
+        "who_for": "Developers using frontier models who want a lightweight agent harness without rigid prompt workflows.",
+        "why_now": "As frontier models grow more capable, traditional multi-tool preset workflows increasingly act as a cage rather than a crutch."
+      },
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "id": 1461163610,
+      "image_url": "https://i.ibb.co/VpCST04b/microsoft-Free-Hand-preview-08269c92a5b6.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "CSS": 170634,
+        "HTML": 15904,
+        "JavaScript": 876718,
+        "Python": 2868094,
+        "Shell": 2833
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/desktop-demo.webp",
+        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-light.svg?v=bold-2",
+        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-benchmarks.png",
+        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/harness-overview.png"
+      ],
+      "name": "FreeHand",
+      "open_issues": 270,
+      "published_at": "2026-12-10T01:14:01.950227Z",
+      "pushed_at": "2026-12-09T21:30:23Z",
+      "readme_fp": "492cdd9c15248e17",
+      "repo_id": 1461163610,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.04,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 9290,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3704",
+      "telegram_message_id": 3704,
+      "telegraph_url": "https://telegra.ph/Microsoft-FreeHand-A-Minimal-Agent-Harness-for-Frontier-Models-12-10",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "updated_at": "2026-12-10T01:12:24Z",
+      "url": "https://github.com/microsoft/FreeHand",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "microsoft/tokeneconomizer": {
       "articles": {
         "devto": {
@@ -20701,115 +20824,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 20,
-      "created_at": "2026-11-17T09:07:41Z",
-      "default_branch": "main",
-      "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
-      "disabled": false,
-      "fork": false,
-      "forks": 668,
-      "forks_count": 668,
-      "full_name": "microsoft/FreeHand",
-      "has_readme": true,
-      "homepage": "https://microsoft.github.io/FreeHand/",
-      "id": 1461163610,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "CSS": 170634,
-        "HTML": 15904,
-        "JavaScript": 876718,
-        "Python": 2868094,
-        "Shell": 2833
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/desktop-demo.webp",
-        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-light.svg?v=bold-2",
-        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/readme-header-benchmarks.png",
-        "https://raw.githubusercontent.com/microsoft/FreeHand/main/docs/assets/harness-overview.png"
-      ],
-      "name": "FreeHand",
-      "non_software_reason": "",
-      "open_issues": 262,
-      "open_issues_count": 262,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-09T21:30:23Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/readme-header-dark.svg?v=bold-2\">\n    <img src=\"docs/assets/readme-header-light.svg?v=bold-2\" alt=\"Freehand. Give the model a freehand!\" width=\"640\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://microsoft.github.io/FreeHand/\"><img alt=\"Project Page\" src=\"https://img.shields.io/badge/project_page-FreeHand-FF8A2A?style=for-the-badge&labelColor=0B0B0C\"></a>\n  <a href=\"https://arxiv.org/abs/2612.02442\"><img alt=\"arXiv\" src=\"https://img.shields.io/badge/arXiv-2612.02442-FF4A4A?style=for-the-badge&logo=arxiv&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"https://pypi.org/project/freehand-ai/\"><img alt=\"PyPI\" src=\"https://img.shields.io/pypi/v/freehand-ai?style=for-the-badge&logo=pypi&logoColor=white&labelColor=0B0B0C&color=0E9FD8\"></a>\n  <a href=\"pyproject.toml\"><img alt=\"Python 3.10+\" src=\"https://img.shields.io/badge/python-3.10+-D43DD0?style=for-the-badge&logo=python&logoColor=white&labelColor=0B0B0C\"></a>\n  <a href=\"LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/license-MIT-3A78FF?style=for-the-badge&labelColor=0B0B0C\"></a>\n</p>\n\n<p align=\"center\"><b",
-      "readme_len": 17654,
-      "repo_id": 1461163610,
-      "score": 64.04,
-      "score_parts": {
-        "acceleration": 0.917,
-        "acceleration_known": 1,
-        "acceleration_ratio": 3.21,
-        "age_days": 22.6,
-        "appeal": 0.167,
-        "burst": 0.611,
-        "community": 0.741,
-        "content": 0.722,
-        "corroboration": 0.37,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 131.5,
-        "forks_rate": 0.889,
-        "freshness": 0.704,
-        "growth": 0.593,
-        "growth_measured": 1,
-        "popularity": 0.815,
-        "reliability": 0.519,
-        "stars_per_day": 1887.25
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-05",
-          1725,
-          142
-        ],
-        [
-          "2026-12-06",
-          2528,
-          192
-        ],
-        [
-          "2026-12-07",
-          3518,
-          259
-        ],
-        [
-          "2026-12-09",
-          8193,
-          563
-        ]
-      ],
-      "stargazers_count": 9274,
-      "stars": 9274,
-      "topics": [
-        "agent-harness",
-        "agentopt",
-        "ai-agents",
-        "cli",
-        "coding-agent",
-        "llm-agents",
-        "terminal-agent"
-      ],
-      "updated_at": "2026-12-10T00:20:52Z",
-      "url": "https://github.com/microsoft/FreeHand"
-    },
     {
       "archived": false,
       "contributors_count": 34,
@@ -40610,8 +40624,8 @@
     "microsoft/freehand": {
       "first_seen_at": "2026-12-05T00:25:28.651011Z",
       "full_name": "microsoft/FreeHand",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-10T00:25:57.077253Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-10T01:14:01.950540Z",
       "repo_id": 1461163610,
       "sources": [
         "github_search"
@@ -40639,8 +40653,8 @@
         ],
         [
           "2026-12-10",
-          9274,
-          668
+          9290,
+          671
         ]
       ]
     },
