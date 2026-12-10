@@ -759,17 +759,13 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-09",
-    "units": 21
+    "day": "2026-12-10",
+    "units": 12
   },
   "gemini_window": [
     [
-      1796865231.1521306,
-      4089
-    ],
-    [
-      1796865234.385516,
-      1486
+      1796915772.8001862,
+      1509
     ]
   ],
   "last_runs": {
@@ -886,9 +882,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-09T15:14:27.748724Z",
-      "repo": "lumineresearch/lumine2",
-      "telegram_message_id": 3702
+      "finished_at": "2026-12-10T15:16:17.613288Z",
+      "repo": "minimax-ai/mflashkv",
+      "telegram_message_id": 3705
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -13573,6 +13569,104 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "minimax-ai/mflashkv": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Data",
+      "contributors_count": 5,
+      "created_at": "2026-12-05T06:13:39Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-10T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-10T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 283,
+      "full_name": "MiniMax-AI/MFlashKV",
+      "generated": {
+        "article_markdown": "## What it is\n\nMFlashKV is a C++ library and Linux kernel module combination that allows accelerator kernels to read and write 4 KiB blocks directly on an NVMe SSD. Instead of relying on the traditional Linux block device layer and standard system calls, it empowers GPU warps or Ascend AIV processors to manage NVMe queue pairs, doorbells, and data slots directly.\n\n## Why it matters\n\nHigh-performance accelerator pipelines often hit bottlenecks when moving massive datasets from storage into accelerator memory. By cutting out the operating system storage stack entirely, MFlashKV lets applications issue block requests straight from accelerator streams. This approach eliminates unnecessary CPU overhead and reduces latency for workloads that require direct hardware interaction with storage media.\n\n## Key features\n\n- Drives local NVMe queues or RoCEv2 RC queue pairs using NVIDIA CUDA warps via DOCA GPUNetIO.\n- Drives dedicated UDMA queues on Ascend 950 AIV processors using local CPU URMA endpoints.\n- Supports configurable queue depths ranging from 256 up to 2048 requests.\n- Executes read and write workflows inside native CUDA Graphs or ACLSHMEM ranks.\n- Preserves existing SSD data across module load and unload cycles without reformatting.\n\n## Quick start\n\nTo build the local CUDA examples with a queue depth of 256, run:\n\n```sh\nmake -j cuda-local DEPTH=256\n```\n\n## Who should try it\n\nThis project is built for systems engineers, infrastructure developers, and machine learning researchers working with specialized hardware who need to bypass the standard operating system storage stack to maximize throughput.\n\n## Verdict\n\nMFlashKV provides a remarkably direct path from storage to accelerators, but its requirement for exclusive controller unbinding and specialized hardware limits its use to dedicated environments. It is a powerful tool if you are pushing raw storage limits on Hopper GPUs or Ascend processors, but skip it if you need standard file system abstractions.",
+        "article_title": "MFlashKV: Direct NVMe SSD Access for CUDA and Ascend Accelerators",
+        "card_hook": "Direct NVMe access for GPU and Ascend kernels",
+        "card_subline": "Bypasses the OS storage stack to read and write SSD blocks directly from accelerator streams",
+        "category": "Data",
+        "discussion_question": "Are you running your high-throughput pipelines on NVIDIA or Ascend hardware?",
+        "hook": "C++ library that lets accelerator kernels read and write 4 KiB blocks directly on an NVMe SSD over CUDA or Ascend UDMA queues",
+        "key_features": [
+          "Drives local NVMe queues or RoCEv2 RC queue pairs using NVIDIA CUDA warps via DOCA GPUNetIO",
+          "Drives dedicated UDMA queues on Ascend 950 AIV processors using local CPU URMA endpoints",
+          "Supports configurable queue depths ranging from 256 up to 2048 requests",
+          "Executes read and write workflows inside native CUDA Graphs or ACLSHMEM ranks",
+          "Preserves existing SSD data across module load and unload cycles without reformatting"
+        ],
+        "llm_used": true,
+        "quick_start": "make -j cuda-local DEPTH=256",
+        "safety": "ok",
+        "safety_reason": "Low-level driver and storage access library for accelerators; legitimate high-performance computing project.",
+        "scene": "You are trying to squeeze every last gigabyte per second out of local NVMe storage for an accelerator workload, but the traditional Linux block layer and file system overhead keep capping your IOPS.",
+        "social_text": "C++ library enabling accelerator kernels to read and write 4 KiB blocks directly on NVMe SSDs via CUDA and Ascend UDMA.",
+        "summary": "MFlashKV bypasses the Linux storage stack by letting GPU warps or Ascend AIVs directly manage NVMe queue pairs and doorbells. A dedicated kernel module takes exclusive control of the NVMe controller while preserving data on the underlying media. Applications bundle block operations into batch descriptors, submitting them directly via native streams and handling data transfers through GPUDirect RDMA or local memory mappings.",
+        "surfaces": {},
+        "tension": "Every read and write request bounces through the operating system kernel, burning CPU cycles and adding latency right where your pipeline needs raw throughput.",
+        "turn": "MFlashKV hands direct NVMe control over to your GPU or Ascend accelerator kernels, though you still have to manually unbind native drivers and manage exclusive controller ownership.",
+        "verdict": "An impressive low-level transport layer for specialized high-performance clusters, but too invasive for standard application architectures.",
+        "who_for": "Systems and machine learning engineers optimizing high-throughput data loading pipelines on NVIDIA or Ascend hardware",
+        "why_now": "Direct memory access capabilities like DOCA GPUNetIO and URMA now make it practical to bridge NVMe controllers and accelerator hardware without routing through CPU block layers."
+      },
+      "hn_points": 36,
+      "homepage": "",
+      "id": 1484365786,
+      "image_url": "https://i.ibb.co/N6DB8chb/Mini-Max-AI-MFlash-KV-preview-4346b5c64915.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C": 71675,
+        "C++": 83388,
+        "Cuda": 34688,
+        "Makefile": 6787
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "MFlashKV",
+      "open_issues": 18,
+      "published_at": "2026-12-10T15:16:17.612944Z",
+      "pushed_at": "2026-12-10T13:56:49Z",
+      "readme_fp": "35b2840c44e4c852",
+      "repo_id": 1484365786,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 55.48,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 2814,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3705",
+      "telegram_message_id": 3705,
+      "telegraph_url": "https://telegra.ph/MFlashKV-Direct-NVMe-SSD-Access-for-CUDA-and-Ascend-Accelerators-12-10",
+      "topics": [],
+      "updated_at": "2026-12-10T15:10:58Z",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "modelflare-ai/anymodelbot": {
       "articles": {
         "devto": {
@@ -21385,89 +21479,6 @@
       ],
       "updated_at": "2026-12-10T00:03:59Z",
       "url": "https://github.com/google/elephant-goldfish-model"
-    },
-    {
-      "archived": false,
-      "contributors_count": 3,
-      "created_at": "2026-12-05T06:13:39Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 258,
-      "forks_count": 258,
-      "full_name": "MiniMax-AI/MFlashKV",
-      "has_readme": true,
-      "hn_points": 36,
-      "homepage": "",
-      "id": 1484365786,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C": 71651,
-        "C++": 83388,
-        "Cuda": 34655,
-        "Makefile": 6787
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "MFlashKV",
-      "non_software_reason": "",
-      "open_issues": 15,
-      "open_issues_count": 15,
-      "owner_repo_count": 2,
-      "pushed_at": "2026-12-09T20:12:35Z",
-      "readme": "",
-      "readme_excerpt": "# MFlashKV\n\n[![License: MIT](https://img.shields.io/badge/License-MIT-007EC6.svg)](LICENSE)\n[![Paper: PDF](https://img.shields.io/badge/Paper-PDF-B45309.svg)](docs/MFlashKV-MiniMax.pdf)\n[![C++17](https://img.shields.io/badge/C%2B%2B-17-00599C.svg?logo=cplusplus&logoColor=white)](Makefile)\n[![CUDA: SM90+](https://img.shields.io/badge/CUDA-SM90%2B-4C7100.svg?logo=nvidia&logoColor=76B900)](#build)\n[![Ascend: 950 AIV](https://img.shields.io/badge/Ascend-950_AIV-CF0A2C.svg?logo=huawei&logoColor=white)](#ascend)\n[![NVMe: 4 KiB](https://img.shields.io/badge/NVMe-4_KiB-6F42C1.svg)](API_IOLINK.md)\n\n[Read the paper (PDF)](docs/MFlashKV-MiniMax.pdf)\n\nMFlashKV lets accelerator kernels read and write 4 KiB blocks on an NVMe SSD. Each IoLink owns one NVMe I/O queue pair. Applications group requests by link and enqueue two stages on a native stream. The accelerator issues the first wave during submit and drains the batch during finish. The Linux target owns the controller and exports its queues, data slots and doorbells.\n\n| Initiator | Data path | Public headers |\n|---|---|---|\n| [NVIDIA CUDA](#cuda) | A GPU warp drives a local NVMe queue or a RoCEv2 RC queue pair through DOCA GPUNetIO. | [Batch ",
-      "readme_len": 12011,
-      "repo_id": 1484365786,
-      "score": 55.48,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.8,
-        "appeal": 0.167,
-        "burst": 0.611,
-        "community": 0.519,
-        "content": 0.056,
-        "corroboration": 0.981,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 54.22,
-        "forks_rate": 0.741,
-        "freshness": 0.556,
-        "growth": 0.593,
-        "growth_measured": 0,
-        "popularity": 0.556,
-        "reliability": 0.519,
-        "stars_per_day": 556.89
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-09",
-          2364,
-          202
-        ]
-      ],
-      "stargazers_count": 2650,
-      "stars": 2650,
-      "topics": [],
-      "updated_at": "2026-12-10T00:17:00Z",
-      "url": "https://github.com/MiniMax-AI/MFlashKV"
     },
     {
       "archived": false,
@@ -40907,8 +40918,8 @@
     "minimax-ai/mflashkv": {
       "first_seen_at": "2026-12-09T00:25:55.514470Z",
       "full_name": "MiniMax-AI/MFlashKV",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-10T00:25:57.081796Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-10T15:16:17.613253Z",
       "repo_id": 1484365786,
       "sources": [
         "github_search",
@@ -40923,8 +40934,8 @@
         ],
         [
           "2026-12-10",
-          2650,
-          258
+          2814,
+          283
         ]
       ]
     },
