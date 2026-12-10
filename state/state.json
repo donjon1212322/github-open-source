@@ -1,29 +1,28 @@
 {
-  "active_poll": {
-    "axis": "direction",
-    "chat_id": "@GitHub_Open_Source",
-    "clusters": [
-      "ai-agents",
-      "3d",
-      "archive-manager",
-      "rust"
-    ],
-    "gemini_fallback": false,
-    "message_id": 3692,
-    "opened_at": "2026-12-06T18:14:39.214751Z",
-    "option_keys": [
-      "direction_ai-agents_1",
-      "direction_3d_2",
-      "direction_archive-manager_3",
-      "direction_rust_4"
-    ],
-    "option_map": {
-      "direction_3d_2": "qianyiai/KuroCat",
-      "direction_ai-agents_1": "BaaRai/ARTEX",
-      "direction_archive-manager_3": "gelenmedya/rustyfiles",
-      "direction_rust_4": "storytold/craft-anything"
+  "active_poll": {},
+  "audience_profile": {
+    "axes": {
+      "direction": {
+        "direction_3d_2": 0.4344,
+        "direction_ai-agents_1": 0.4781,
+        "direction_archive-manager_3": 0.4125,
+        "direction_rust_4": 0.5
+      },
+      "job": {
+        "job_3d_3": 0.4344,
+        "job_agent-skills_2": 0.4125,
+        "job_ai-video_2": 0.4781,
+        "job_avatar_4": 0.4344,
+        "job_d3d12_1": 0.4562,
+        "job_rust_1": 0.4781,
+        "job_rust_3": 0.5
+      }
     },
-    "option_topics": {
+    "confidence": {
+      "direction": 0.25,
+      "job": 0.625
+    },
+    "key_topics": {
       "direction_3d_2": [
         "3d",
         "ai-companion",
@@ -48,35 +47,7 @@
         "file-browser",
         "file-explorer"
       ],
-      "direction_rust_4": []
-    },
-    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3669\">f-ck_data_brokers</a></b>\n   ⭐ 3 317 — A single Python script automatically sends legally compliant opt-out and deletion requests to hundreds of data brokers.\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3664\">VIctory-NVIDIA</a></b>\n   ⭐ 9 440 — Run Xbox Series games on NVIDIA RTX hardware with DLSS frame generation and custom compatibility layers.\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3666\">opengame</a></b>\n   ⭐ 4 019 — Turn Claude Code or DeepSeek into a 3D game studio with 25 built-in templates and 8-platform publishing.\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3681\">clipy</a></b>\n   ⭐ 1 914 — Record your screen and feed the transcript, clicks, and screenshots directly into Claude Code or Cursor.\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3687\">Wireless-Device-Battery-Monitor</a></b>\n   ⭐ 1 495 — Open-source Windows battery monitor for wireless mice, headsets, keyboards, and controllers that displays levels in under 1 MB of RAM\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ Which kind of tools we look for — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #rust #python #weekly",
-    "question": "Which kind of tool should we dig into next week?",
-    "repos": {
-      "direction_3d_2": "qianyiai/KuroCat",
-      "direction_ai-agents_1": "BaaRai/ARTEX",
-      "direction_archive-manager_3": "gelenmedya/rustyfiles",
-      "direction_rust_4": "storytold/craft-anything"
-    },
-    "simplified": false,
-    "type": "direction"
-  },
-  "audience_profile": {
-    "axes": {
-      "job": {
-        "job_3d_3": 0.4344,
-        "job_agent-skills_2": 0.4125,
-        "job_ai-video_2": 0.4781,
-        "job_avatar_4": 0.4344,
-        "job_d3d12_1": 0.4562,
-        "job_rust_1": 0.4781,
-        "job_rust_3": 0.5
-      }
-    },
-    "confidence": {
-      "job": 0.625
-    },
-    "key_topics": {
+      "direction_rust_4": [],
       "job_3d_3": [
         "3d",
         "blender",
@@ -118,9 +89,9 @@
       "job_rust_1": [],
       "job_rust_3": []
     },
-    "last_result": "Last week: 12 votes picked “an open-source, clean-room word processor in pure Rust”. We are leaning into that this week.",
+    "last_result": "Last week: 8 votes picked “Analyze how software works to build custom tools”. We are leaning into that this week.",
     "type_history": [],
-    "updated_at": "2026-12-03T18:53:51.638720Z",
+    "updated_at": "2026-12-10T18:54:00.422545Z",
     "version": 1,
     "weeks": [
       {
@@ -149,6 +120,15 @@
         "votes": 12,
         "week": "2026-W49",
         "winner_key": "job_rust_3"
+      },
+      {
+        "axis": "direction",
+        "gemini_fallback": false,
+        "low_confidence": false,
+        "type": "direction",
+        "votes": 8,
+        "week": "2026-W50",
+        "winner_key": "direction_rust_4"
       }
     ]
   },
@@ -850,9 +830,9 @@
       "words": 1100
     },
     "poll-close": {
-      "finished_at": "2026-12-03T18:53:51.638962Z",
-      "total_voters": 12,
-      "week": "2026-W49"
+      "finished_at": "2026-12-10T18:54:00.422789Z",
+      "total_voters": 8,
+      "week": "2026-W50"
     },
     "publish:europe_midday": {
       "finished_at": "2026-11-11T12:43:59.103591Z",
@@ -4738,30 +4718,68 @@
       "question": "Which of these would save you time this week? We will cover the winning job with a real open-source tool next week.",
       "total_voters": 12,
       "type": "job"
+    },
+    {
+      "axis": "direction",
+      "closed_at": "2026-12-10T18:54:00.422560Z",
+      "low_confidence": false,
+      "options": [
+        {
+          "key": "direction_ai-agents_1",
+          "label": "Run automated AI penetration tests and generate evidence",
+          "repo": "",
+          "share": 0.375,
+          "votes": 3
+        },
+        {
+          "key": "direction_3d_2",
+          "label": "Display an interactive desktop typing cat with AI chat",
+          "repo": "",
+          "share": 0.125,
+          "votes": 1
+        },
+        {
+          "key": "direction_archive-manager_3",
+          "label": "Browse files using a fast dual pane system",
+          "repo": "",
+          "share": 0.0,
+          "votes": 0
+        },
+        {
+          "key": "direction_rust_4",
+          "label": "Analyze how software works to build custom tools",
+          "repo": "",
+          "share": 0.5,
+          "votes": 4
+        }
+      ],
+      "profile_result": "Last week: 8 votes picked “Analyze how software works to build custom tools”. We are leaning into that this week.",
+      "question": "Which kind of tool should we dig into next week?",
+      "total_voters": 8,
+      "type": "direction"
     }
   ],
   "poll_obligation": {
-    "created_at": "2026-12-03T18:53:51.638751Z",
-    "due_at": "2026-12-10T18:53:51.638751Z",
-    "fulfilled_at": "2026-12-04T01:22:32.356780Z",
-    "fulfilled_repo": "clipy-recorder/clipy",
+    "created_at": "2026-12-10T18:54:00.422579Z",
+    "due_at": "2026-12-17T18:54:00.422579Z",
+    "fulfilled_at": "",
+    "fulfilled_repo": "",
     "keywords": [
-      "clean",
-      "room",
-      "word",
-      "processor",
-      "pure",
-      "rust"
+      "analyze",
+      "software",
+      "works",
+      "build",
+      "custom"
     ],
     "kind": "cover_topic",
-    "poll_type": "job",
-    "question": "Which of these would save you time this week? We will cover the winning job with a real open-source tool next week.",
-    "status": "fulfilled",
+    "poll_type": "direction",
+    "question": "Which kind of tool should we dig into next week?",
+    "status": "open",
     "tied": false,
     "topics": [],
-    "votes": 6,
-    "winner_key": "job_rust_3",
-    "winner_label": "an open-source, clean-room word processor in pure Rust"
+    "votes": 4,
+    "winner_key": "direction_rust_4",
+    "winner_label": "Analyze how software works to build custom tools"
   },
   "publish_failures": {},
   "published": {
