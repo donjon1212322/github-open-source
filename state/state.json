@@ -774,11 +774,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-09T13:33:54.415172Z",
+      "finished_at": "2026-12-10T13:33:54.133968Z",
       "published": true,
       "reason": "published",
-      "repo": "google-deepmind/formal-papers",
-      "url": "https://dev.to/githubopensource/lean-4-formal-papers-library-google-deepmindformal-papers-open-source-1jho"
+      "repo": "microsoft/freehand",
+      "url": "https://dev.to/githubopensource/freehand-minimalist-python-ai-agent-harness-open-source-10jh"
     },
     "collect": {
       "discovered": 397,
@@ -13124,7 +13124,13 @@
       "visual_kind": "card"
     },
     "microsoft/freehand": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5231864,
+          "published_at": "2026-12-10T13:33:54.133807Z",
+          "url": "https://dev.to/githubopensource/freehand-minimalist-python-ai-agent-harness-open-source-10jh"
+        }
+      },
       "card_style": "neon_terminal",
       "category": "AI",
       "contributors_count": 20,
@@ -13143,6 +13149,7 @@
       },
       "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
       "description_fp": "b1c5bf80928a4f79",
+      "devto_cover_url": "https://i.ibb.co/kVK2GYH3/microsoft-freehand-devto-cover-55bacf2a4849.png",
       "forks": 671,
       "full_name": "microsoft/FreeHand",
       "generated": {
