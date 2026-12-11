@@ -79,6 +79,11 @@ PYTHONPATH=src python3 -m ghos_v6.cli news --force
 **Кросс-посты не уходят.**
 Проверить `FEATURE_BLUESKY` и — для Mastodon — `FEATURE_MASTODON` вместе с
 `MASTODON_INSTANCE`/`MASTODON_TOKEN`: без обоих флаг остаётся выключенным, и
+`MASTODON_BOT_TAG` / `MASTODON_VISIBILITY`: метка бота и видимость постов.
+Пустая метка — выбор по инстансу (`#hachybots` на Hachyderm, `#bot` на
+остальных). Видимость по умолчанию `public`; на инстансах с «silent mode»
+(techhub.social, c.im) ставится `unlisted`.
+
 это ожидаемое состояние, пока инстанс не одобрит аккаунт. Для Facebook —
 `FEATURE_SHEETS_HANDOFF` и наличие `GOOGLE_SERVICE_ACCOUNT_JSON`; Page-токен
 не нужен и в v6 не читается.

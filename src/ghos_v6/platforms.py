@@ -556,14 +556,30 @@ class MastodonClient:
 
     #: hachyderm.io documents 500 characters for a status. Instances may
     #: raise it, none lower it, so the composer budgets for the floor.
+    #: (Kept as the documented floor; it is not instance-specific.)
     LIMIT = 500
 
-    def __init__(self, instance: str, token: str):
+    #: Visibility the instance expects from a bot. Some instances require
+    #: "silent mode" (techhub.social, c.im), others allow public as long as
+    #: the account posts less than once an hour (mas.to) - we post 1-2 a day.
+    VISIBILITIES = ("public", "unlisted", "private", "direct")
+
+    def __init__(
+        self, instance: str, token: str, *, bot_tag: str = "", visibility: str = "public"
+    ):
         raw = instance.strip().rstrip("/")
         if raw and not raw.startswith("http"):
             raw = "https://" + raw
         self.instance = raw
         self.token = token.strip()
+        # Hachyderm asks for #hachybots; other instances only need the profile
+        # flag, so a generic #bot is added instead of their specific tag.
+        host = raw.split("//")[-1].split("/")[0].lower()
+        self.bot_tag = (bot_tag or "").strip() or (
+            "#hachybots" if "hachyderm" in host else "#bot"
+        )
+        wanted = visibility.strip().lower()
+        self.visibility = wanted if wanted in self.VISIBILITIES else "public"
         self._account: dict[str, Any] | None = None
 
     @property
@@ -625,13 +641,15 @@ class MastodonClient:
         body = self._clip(body, self.LIMIT)
         payload: dict[str, Any] = {
             "status": body,
-            "visibility": "public",
+            "visibility": self.visibility,
             "language": "en",
             "sensitive": False,
         }
-        if "#hachybots" not in body.lower():
-            # The server asks bots to say so in the profile *and* in posts.
-            payload["status"] = self._clip(body, self.LIMIT - 12) + " #hachybots"
+        if self.bot_tag.lower() not in body.lower():
+            # Instances that allow bots ask them to say so in the profile *and*
+            # in the posts; the tag itself is instance-specific.
+            tag = " " + self.bot_tag
+            payload["status"] = self._clip(body, self.LIMIT - len(tag)) + tag
         if image_data:
             payload["media_ids"] = [self._upload_media(image_data, content_type, image_alt)]
         headers = self._headers()

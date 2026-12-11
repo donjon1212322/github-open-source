@@ -44,6 +44,8 @@
 | `GEMINI_MODEL` | `gemini-3.5-flash-lite` | До миграции модели |
 | `BLUESKY_HANDLE` | `name.bsky.social` | Тот же аккаунт, что app password |
 | `MASTODON_INSTANCE` | `hachyderm.io` | Только домен, без `https://` |
+| `MASTODON_BOT_TAG` (var) | пусто | Пусто = по инстансу: `#hachybots` на Hachyderm, `#bot` в остальных местах |
+| `MASTODON_VISIBILITY` (var) | `public` | `unlisted` на инстансах, требующих «silent mode» от ботов |
 | `FACEBOOK_SHEETS_ID` | ID между `/d/` и `/edit` | Из URL таблицы |
 | `FACEBOOK_SHEETS_RANGE` | `facebook!A1` | Имя вкладки + `!A1`; дефолт уже в коде |
 | `FEATURE_TELEGRAPH` | `true` | Полный разбор на Telegraph |

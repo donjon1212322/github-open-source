@@ -58,6 +58,12 @@ class Config:
     bluesky_app_password: str = ""
     mastodon_instance: str = ""
     mastodon_token: str = ""
+    #: Appended to every status so bots are visible where the instance asks
+    #: for a marker. Empty means "pick by instance": #hachybots on Hachyderm,
+    #: #bot elsewhere.
+    mastodon_bot_tag: str = ""
+    #: Instances that require "silent mode" set this to unlisted.
+    mastodon_visibility: str = "public"
     # Facebook is published by make.com from a sheet row: v6 never calls the
     # Graph API and therefore needs no Page id or Page token.
     sheets_spreadsheet_id: str = ""
@@ -100,6 +106,8 @@ class Config:
             bluesky_app_password=(os.getenv("BLUESKY_APP_PASSWORD") or "").strip(),
             mastodon_instance=(os.getenv("MASTODON_INSTANCE") or "").strip(),
             mastodon_token=(os.getenv("MASTODON_TOKEN") or "").strip(),
+            mastodon_bot_tag=(os.getenv("MASTODON_BOT_TAG") or "").strip(),
+            mastodon_visibility=(os.getenv("MASTODON_VISIBILITY") or "public").strip().lower(),
             sheets_spreadsheet_id=(os.getenv("FACEBOOK_SHEETS_ID") or "").strip(),
             sheets_credentials_json=(os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON") or "").strip(),
             sheets_range=(os.getenv("FACEBOOK_SHEETS_RANGE") or "facebook!A1").strip(),

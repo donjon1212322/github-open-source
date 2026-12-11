@@ -1279,7 +1279,12 @@ def process_crossposts(config: Config, store: StateStore) -> dict[str, Any]:
             if platform == "bluesky":
                 clients[platform] = BlueskyClient(config.bluesky_handle, config.bluesky_app_password)
             elif platform == "mastodon":
-                clients[platform] = MastodonClient(config.mastodon_instance, config.mastodon_token)
+                clients[platform] = MastodonClient(
+                    config.mastodon_instance,
+                    config.mastodon_token,
+                    bot_tag=getattr(config, "mastodon_bot_tag", ""),
+                    visibility=getattr(config, "mastodon_visibility", "public"),
+                )
         return clients.get(platform)
 
     enabled = {
