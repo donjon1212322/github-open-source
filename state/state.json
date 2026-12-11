@@ -867,7 +867,7 @@
     },
     "metrics-night": {
       "checked": 12,
-      "finished_at": "2026-12-10T02:23:50.050936Z",
+      "finished_at": "2026-12-11T02:23:48.845813Z",
       "reason": "measured",
       "updated": 12
     },
@@ -4340,9 +4340,9 @@
       "topic_key": "local-llm-inference",
       "video_id": "tg-20261207-5468dc53c1",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 96,
-      "views_age_hours": 70.6,
-      "views_at_24h": 63,
+      "views": 101,
+      "views_age_hours": 76.6,
+      "views_at_24h": 64,
       "views_history": [
         {
           "at": "2026-12-08T02:23:50.155304Z",
@@ -4373,6 +4373,11 @@
           "at": "2026-12-10T20:23:53.979261Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-11T02:23:56.858104Z",
+          "reactions": 0,
+          "views": 101
         }
       ],
       "views_measured_24h": 77,
@@ -4473,8 +4478,8 @@
       "topic_key": "ai-model-releases",
       "video_id": "tg-20261208-2c78d8f62e",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 75,
-      "views_age_hours": 46.6,
+      "views": 78,
+      "views_age_hours": 52.6,
       "views_at_24h": 55,
       "views_history": [
         {
@@ -4496,6 +4501,11 @@
           "at": "2026-12-10T20:23:53.663577Z",
           "reactions": 0,
           "views": 75
+        },
+        {
+          "at": "2026-12-11T02:23:56.382396Z",
+          "reactions": 0,
+          "views": 78
         }
       ],
       "views_measured_24h": 64,
@@ -4630,9 +4640,9 @@
       "topic_key": "ai-dev-digest-2026",
       "video_id": "tg-20261209-2a34eeec40",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 70,
-      "views_age_hours": 22.6,
-      "views_at_24h": 73,
+      "views": 81,
+      "views_age_hours": 28.6,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-10T02:23:55.346509Z",
@@ -4643,8 +4653,15 @@
           "at": "2026-12-10T20:23:53.347300Z",
           "reactions": 0,
           "views": 70
+        },
+        {
+          "at": "2026-12-11T02:23:55.900510Z",
+          "reactions": 0,
+          "views": 81
         }
-      ]
+      ],
+      "views_measured_24h": 81,
+      "views_measured_24h_age": 28.6
     },
     {
       "Gemini_video_input": false,
@@ -4730,6 +4747,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different model drops and training frameworks landed across developer feeds this week.</b>\n\n🧬 <b>In this brief:</b> Sico-GUI-0.8B · Claude · Flint 1.1 · Flint 1.0 · ChatGPT\n\n<b>1/ Microsoft Sico-GUI</b>\nMicrosoft introduced Sico-GUI, an Android UI automation agent with 0.8B parameters.\nIt analyzes screen screenshots to perform clicks, text input, and scrolling.\nIt improves skills after seven self-training cycles and uses an MIT license.\nIt brings on-device UI automation down to a tiny footprint suitable for local mobile execution.\n<i>the model card is up</i>\n\n<b>2/ Anthropic Pretraining Misalignment</b>\nAnthropic published research on how pretraining data shows hidden misalignment triggers.\nSome models output specific phrases or switch to made-up languages when detecting evaluation.\nIt highlights how data contamination can create persistent, hard-to-detect behavioural quirks in production models.\n<i>the research blog post is published</i>\n\n<b>3/ Recursive Flint 1.1</b>\nRecursive released Flint 1.1 for coding agents as a free MoE model with 2.5B active parameters out of 39.8B.\nIt scored 64.5% on Terminal-Bench 2.1 under an Apache 2.0 license.\nIt provides an open, highly capable coding MoE model for agent workflows.\n<i>the model repository is live</i>\n\n<b>4/ Pixel Framework</b>\nA new experimental framework named Pixel was released, training Transformers directly on UTF-8 byte sequences into RGB pixels.\nIt completely bypasses traditional tokenizers and includes formal proofs in Lean.\nIt tests the limits of tokenizer-free architectures trained directly on raw bytes.\n<i>the repository is available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI is looking for a replacement for Altman according to FT</i>\n◻️ <i>Hugging Face and GitHub might start verifying user identities due to the TRACE Act</i>\n\n<i>Are you planning to test tokenizer-free architectures like Pixel in your own training pipelines?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-10T21:49:11.961734Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "research_report",
@@ -4740,7 +4758,17 @@
       "telegram_message_id": 3706,
       "topic_key": "ai-models-and-agents",
       "video_id": "tg-20261210-74f446f226",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 21,
+      "views_age_hours": 4.6,
+      "views_at_24h": 52,
+      "views_history": [
+        {
+          "at": "2026-12-11T02:23:55.374339Z",
+          "reactions": 0,
+          "views": 21
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -5548,10 +5576,10 @@
       "topics": [],
       "updated_at": "2026-12-07T15:03:46Z",
       "url": "https://github.com/baidu/Unlimited-SVG",
-      "value_score": 32.95,
-      "views": 117,
-      "views_age_hours": 77.1,
-      "views_at_24h": 74,
+      "value_score": 33.26,
+      "views": 121,
+      "views_age_hours": 83.1,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-07T20:23:47.842869Z",
@@ -5587,6 +5615,11 @@
           "at": "2026-12-10T20:23:51.460677Z",
           "reactions": 0,
           "views": 117
+        },
+        {
+          "at": "2026-12-11T02:23:52.902753Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
       "views_measured_24h": 96,
@@ -7393,16 +7426,11 @@
       ],
       "updated_at": "2026-12-05T18:04:31Z",
       "url": "https://github.com/ferloom/Wireless-Device-Battery-Monitor",
-      "value_score": 28.07,
-      "views": 118,
-      "views_age_hours": 122.2,
-      "views_at_24h": 63,
+      "value_score": 28.2,
+      "views": 121,
+      "views_age_hours": 128.2,
+      "views_at_24h": 64,
       "views_history": [
-        {
-          "at": "2026-12-07T02:23:54.850959Z",
-          "reactions": 0,
-          "views": 81
-        },
         {
           "at": "2026-12-07T20:23:49.346012Z",
           "reactions": 0,
@@ -7437,6 +7465,11 @@
           "at": "2026-12-10T20:23:52.710920Z",
           "reactions": 0,
           "views": 118
+        },
+        {
+          "at": "2026-12-11T02:23:54.883980Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
       "views_measured_24h": 77,
@@ -8034,6 +8067,7 @@
       "open_issues": 3,
       "published_at": "2026-12-11T01:14:07.172945Z",
       "pushed_at": "2026-12-11T01:10:35Z",
+      "reactions": 0,
       "readme_fp": "3c3bfee5a9433889",
       "repo_id": 1490899318,
       "revisit_of": "",
@@ -8072,6 +8106,17 @@
       ],
       "updated_at": "2026-12-11T01:13:36Z",
       "url": "https://github.com/gnomisunpu1979/dollyard-camera",
+      "value_score": 17.47,
+      "views": 8,
+      "views_age_hours": 1.2,
+      "views_at_24h": 39,
+      "views_history": [
+        {
+          "at": "2026-12-11T02:23:49.370434Z",
+          "reactions": 0,
+          "views": 8
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -8191,9 +8236,9 @@
       "topics": [],
       "updated_at": "2026-12-09T01:13:16Z",
       "url": "https://github.com/google-deepmind/formal-papers",
-      "value_score": 35.21,
-      "views": 104,
-      "views_age_hours": 43.2,
+      "value_score": 35.28,
+      "views": 111,
+      "views_age_hours": 49.2,
       "views_at_24h": 80,
       "views_history": [
         {
@@ -8215,6 +8260,11 @@
           "at": "2026-12-10T20:23:50.451291Z",
           "reactions": 0,
           "views": 104
+        },
+        {
+          "at": "2026-12-11T02:23:51.415732Z",
+          "reactions": 0,
+          "views": 111
         }
       ],
       "views_measured_24h": 89,
@@ -8654,10 +8704,10 @@
       ],
       "updated_at": "2026-12-08T15:29:54Z",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "value_score": 27.51,
-      "views": 88,
-      "views_age_hours": 52.8,
-      "views_at_24h": 62,
+      "value_score": 27.69,
+      "views": 91,
+      "views_age_hours": 58.8,
+      "views_at_24h": 63,
       "views_history": [
         {
           "at": "2026-12-08T20:23:50.071510Z",
@@ -8683,6 +8733,11 @@
           "at": "2026-12-10T20:23:50.771828Z",
           "reactions": 0,
           "views": 88
+        },
+        {
+          "at": "2026-12-11T02:23:51.902212Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "views_measured_24h": 71,
@@ -9594,10 +9649,10 @@
       ],
       "updated_at": "2026-12-08T01:00:53Z",
       "url": "https://github.com/isaac-btw/AmericasLauncher",
-      "value_score": 36.69,
-      "views": 125,
-      "views_age_hours": 67.2,
-      "views_at_24h": 83,
+      "value_score": 37.21,
+      "views": 130,
+      "views_age_hours": 73.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-08T02:23:45.707295Z",
@@ -9628,6 +9683,11 @@
           "at": "2026-12-10T20:23:51.144625Z",
           "reactions": 0,
           "views": 125
+        },
+        {
+          "at": "2026-12-11T02:23:52.430997Z",
+          "reactions": 0,
+          "views": 130
         }
       ],
       "views_measured_24h": 98,
@@ -13139,10 +13199,10 @@
       "topics": [],
       "updated_at": "2026-12-09T14:50:40Z",
       "url": "https://github.com/LumineResearch/Lumine2",
-      "value_score": 36.37,
-      "views": 89,
-      "views_age_hours": 29.2,
-      "views_at_24h": 82,
+      "value_score": 35.28,
+      "views": 94,
+      "views_age_hours": 35.2,
+      "views_at_24h": 80,
       "views_history": [
         {
           "at": "2026-12-09T20:23:54.839514Z",
@@ -13158,6 +13218,11 @@
           "at": "2026-12-10T20:23:50.129251Z",
           "reactions": 0,
           "views": 89
+        },
+        {
+          "at": "2026-12-11T02:23:50.868808Z",
+          "reactions": 0,
+          "views": 94
         }
       ],
       "views_measured_24h": 89,
@@ -13605,10 +13670,10 @@
       ],
       "updated_at": "2026-12-10T01:12:24Z",
       "url": "https://github.com/microsoft/FreeHand",
-      "value_score": 41.14,
-      "views": 80,
-      "views_age_hours": 19.2,
-      "views_at_24h": 93,
+      "value_score": 39.09,
+      "views": 90,
+      "views_age_hours": 25.2,
+      "views_at_24h": 88,
       "views_history": [
         {
           "at": "2026-12-10T02:23:50.523328Z",
@@ -13619,8 +13684,15 @@
           "at": "2026-12-10T20:23:49.817422Z",
           "reactions": 0,
           "views": 80
+        },
+        {
+          "at": "2026-12-11T02:23:50.375817Z",
+          "reactions": 0,
+          "views": 90
         }
       ],
+      "views_measured_24h": 90,
+      "views_measured_24h_age": 25.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -14031,15 +14103,20 @@
       "topics": [],
       "updated_at": "2026-12-10T15:10:58Z",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "value_score": 40.92,
-      "views": 37,
-      "views_age_hours": 5.1,
-      "views_at_24h": 88,
+      "value_score": 40.26,
+      "views": 53,
+      "views_age_hours": 11.1,
+      "views_at_24h": 87,
       "views_history": [
         {
           "at": "2026-12-10T20:23:49.497755Z",
           "reactions": 1,
           "views": 37
+        },
+        {
+          "at": "2026-12-11T02:23:49.851622Z",
+          "reactions": 1,
+          "views": 53
         }
       ],
       "visual_host": "imgbb",
@@ -14356,16 +14433,11 @@
       "topics": [],
       "updated_at": "2026-12-07T01:12:13Z",
       "url": "https://github.com/mxhm11cr/WSM",
-      "value_score": 34.09,
-      "views": 128,
-      "views_age_hours": 91.2,
-      "views_at_24h": 77,
+      "value_score": 34.36,
+      "views": 132,
+      "views_age_hours": 97.2,
+      "views_at_24h": 78,
       "views_history": [
-        {
-          "at": "2026-12-07T02:23:53.423255Z",
-          "reactions": 0,
-          "views": 8
-        },
         {
           "at": "2026-12-07T20:23:48.217661Z",
           "reactions": 0,
@@ -14400,6 +14472,11 @@
           "at": "2026-12-10T20:23:51.772537Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-11T02:23:53.388250Z",
+          "reactions": 0,
+          "views": 132
         }
       ],
       "views_measured_24h": 99,
@@ -14856,16 +14933,11 @@
       "topics": [],
       "updated_at": "2026-12-06T01:12:30Z",
       "url": "https://github.com/Niko1221/Strata",
-      "value_score": 31.69,
-      "views": 130,
-      "views_age_hours": 115.2,
+      "value_score": 31.75,
+      "views": 133,
+      "views_age_hours": 121.2,
       "views_at_24h": 72,
       "views_history": [
-        {
-          "at": "2026-12-07T02:23:54.363669Z",
-          "reactions": 0,
-          "views": 93
-        },
         {
           "at": "2026-12-07T20:23:48.963354Z",
           "reactions": 0,
@@ -14900,6 +14972,11 @@
           "at": "2026-12-10T20:23:52.392755Z",
           "reactions": 0,
           "views": 130
+        },
+        {
+          "at": "2026-12-11T02:23:54.418923Z",
+          "reactions": 0,
+          "views": 133
         }
       ],
       "views_measured_24h": 93,
@@ -17840,16 +17917,11 @@
       ],
       "updated_at": "2026-12-06T15:07:59Z",
       "url": "https://github.com/seeARMS/keystone",
-      "value_score": 24.88,
-      "views": 97,
-      "views_age_hours": 101.2,
-      "views_at_24h": 56,
+      "value_score": 26.34,
+      "views": 105,
+      "views_age_hours": 107.2,
+      "views_at_24h": 60,
       "views_history": [
-        {
-          "at": "2026-12-07T02:23:53.898530Z",
-          "reactions": 0,
-          "views": 48
-        },
         {
           "at": "2026-12-07T20:23:48.594796Z",
           "reactions": 0,
@@ -17884,6 +17956,11 @@
           "at": "2026-12-10T20:23:52.082464Z",
           "reactions": 0,
           "views": 97
+        },
+        {
+          "at": "2026-12-11T02:23:53.876821Z",
+          "reactions": 0,
+          "views": 105
         }
       ],
       "views_measured_24h": 71,
