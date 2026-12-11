@@ -134,15 +134,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-14",
-      "fingerprint": "2026-11-14|True|published|0|0.0000|2",
-      "kept": 2,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-15",
       "fingerprint": "2026-11-15|True|published|0|0.0000|4",
       "kept": 4,
@@ -402,12 +393,20 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-11",
+      "fingerprint": "2026-12-11|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://alignment.anthropic.com/2026/pretraining-misalignment": "2026-12-10",
-      "https://arxiv.org/abs/2611.39374": "2026-12-06",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "2026-12-08",
       "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10",
       "https://docs.github.com/en/copilot/concepts/agents/copilot-fusion": "2026-12-09",
@@ -418,66 +417,69 @@
       "https://github.com/maobao-ai/banana3-25d-parallax": "2026-12-10",
       "https://github.com/microsoft/freehand": "2026-12-07",
       "https://github.com/minimax-ai/mflashkv": "2026-12-07",
+      "https://github.com/openai/codex/pull/40942": "2026-12-11",
       "https://github.com/openai/codex/releases/tag/rust-v0.174.0": "2026-12-09",
-      "https://github.com/packtpublishing/agentic-ai-for-offensive-cybersecurity": "2026-12-06",
+      "https://github.com/pytorch/torchtitan": "2026-12-11",
       "https://github.com/sgl-project/sglang/releases/tag/v1.0.0": "2026-12-07",
       "https://github.com/summer110622/pixel": "2026-12-10",
       "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks": "2026-12-07",
-      "https://github.com/xikhar/papercraft": "2026-12-06",
+      "https://github.com/zhojyu/nedo": "2026-12-11",
+      "https://huggingface.co/amazon-fmr/ergo": "2026-12-11",
       "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-08",
       "https://huggingface.co/coherelabs/cohere-transcribe-2.0": "2026-12-09",
-      "https://huggingface.co/collections/0xbakeer/loop4-hc-v30-qwen4-35b-a3b": "2026-12-06",
       "https://huggingface.co/microsoft/sico-gui-0.8b": "2026-12-10",
       "https://huggingface.co/mtsair/rumodernbertsmal": "2026-12-07",
+      "https://huggingface.co/nanbeige/nanbeige4.3-3b": "2026-12-11",
       "https://huggingface.co/rwb-ai": "2026-12-09",
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "2026-12-10",
+      "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-11",
+      "https://openai.com/ru-ru/index/introducing-gpt-6-3-astra": "2026-12-11",
       "https://openai.com/safety-alignment/update-aware-reasoning": "2026-12-09",
       "https://openrouter.ai/recursive/flint-v1.1:free": "2026-12-10",
       "https://openrouter.ai/state-of-ai/2026": "2026-12-09",
       "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": "2026-12-09",
       "text:3-декабря-дональд-кнут-прочл-в-стэнфорде": "2026-12-10",
       "text:anthropic-tests-auto-router-for-claude-enterprise": "2026-12-07",
+      "text:anthropic-рассказали-о-так-называемой-model-7": "2026-12-11",
+      "text:breaking-openai-is-rolling-out-gpt-63": "2026-12-11",
       "text:google-antigravity-usage-quota-has-been-reset": "2026-12-07",
       "text:google-brings-gemini-agent-and-minis-to": "2026-12-09",
-      "text:grok-48-teaser-hints-at-december-9": "2026-12-06",
       "text:hugging-face-и-github-могут-начать-проверять": "2026-12-10",
       "text:nyt-чтото-раскопали-про-взлом-шифрования-напоминаем": "2026-12-08",
       "text:openai-routes-some-codex-users-to-gpt": "2026-12-07",
-      "text:openai-заявила-что-опровергла-гладкую-гипотезу-пуанкаре": "2026-12-06",
       "text:openai-по-слухам-ищут-замену-альтману-от": "2026-12-10",
-      "text:opus-55-за-040-gpt62-sol-за": "2026-12-06",
-      "text:prompt-for-understanding-your-audience-reveal-what": "2026-12-06",
       "text:sonnet-next-блендер-и-продолжение-сюжета-с": "2026-12-08",
       "text:за-ночь-соцсети-наполнились-вырезками-с-допроса": "2026-12-07",
       "text:ииагентов-теперь-можно-подключать-к-sap-и": "2026-12-08",
-      "text:интерполяция-лагранжа-один-полином-для-ста-точек": "2026-12-06",
+      "text:итак-главное-про-новую-gpt63-astra-бьет": "2026-12-11",
       "text:кажется-мы-нашли-имбового-персонажа-ceo-с": "2026-12-08",
-      "text:мой-стандартный-тест-на-svg-контроллера-xbox": "2026-12-06",
       "text:тут-всплыло-что-19-из-23-сенаторов": "2026-12-09",
       "text:эммм-а-в-gemini-notebook-завезли-генерацию": "2026-12-09",
       "text:юру-борисова-номинировали-на-золотой-глобус-в": "2026-12-08"
     },
     "stories": {
+      "accelerated muse open pretraining rubin spark vera": "2026-12-11",
+      "amazon coding ergo open releases weights": "2026-12-11",
       "anthropic misalignment pretraining": "2026-12-10",
       "anti claude harness patterns": "2026-12-08",
       "architecture berrylm moe open sourced": "2026-12-09",
+      "astra gpt openai releases": "2026-12-11",
       "audio cohere nano open releases transcribe weight": "2026-12-09",
       "banana nano": "2026-12-08",
       "bench copilot fusion github max science terminal tops": "2026-12-09",
       "claude code codex harness opencode updates": "2026-12-09",
       "claude data discovers dwarf planet potential public survey": "2026-12-09",
-      "deepmind exam first google humanity": "2026-12-06",
       "deepseek experts flash paged sglang": "2026-12-07",
       "encoders mts rumodernbert": "2026-12-07",
       "engine inference magnitude nvme": "2026-12-07",
       "engine mflashkv minimax open source": "2026-12-07",
-      "exotic four openai paper spheres": "2026-12-06",
       "flint recursive": "2026-12-10",
       "formal papers": "2026-12-08",
       "framework pixel": "2026-12-10",
       "freehand harnesses microsoft research": "2026-12-07",
       "gui microsoft sico": "2026-12-10",
       "jumped openrouter reports share token": "2026-12-09",
+      "lightweight solvers": "2026-12-11",
       "visionpsy2": "2026-12-08"
     }
   },
@@ -842,7 +844,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-11",
-    "units": 6
+    "units": 21
   },
   "gemini_window": [
     [
@@ -923,9 +925,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-10T21:49:11.961896Z",
+      "finished_at": "2026-12-11T21:49:18.535465Z",
       "reason": "published",
-      "telegram_message_id": 3706
+      "telegram_message_id": 3709
     },
     "news-article": {
       "devto_id": 5234538,
@@ -4849,6 +4851,114 @@
           "views": 63
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** GPT-6.3 Astra introduces native multimodal processing and multi-hour persistent execution loops. Meanwhile, Amazon's Ergo brings a 1.1-trillion parameter open-weights coding model with a one-million-token context window to self-hosting teams.\n\n## What actually moved today\n\nThe landscape of AI engineering shifted toward long-running autonomous execution and heavy open-weights deployment. We are moving past the era of single-turn request-response patterns into systems designed to run continuously for hours or days. This transition changes how we structure integration tests, manage state, and handle rate limits in production applications.\n\nInfrastructure optimization also reached a new milestone with hardware-software co-design hitting large-scale clusters. When pretraining speedups hit a 4x multiplier on massive mixtures of experts, the iteration loop for training custom architectures shrinks dramatically. Developers can now prototype and scale specialized models with fractionally lower cloud expenditure.\n\n## The model watch\n\n### GPT-6.3 Astra and Enterprise Multimodality\n\nOpenAI released GPT-6.3 Astra with native video and audio understanding that bypasses traditional frame-splitting pipelines. The model scored 67.3% on Terminal-Bench 4.1, demonstrating strong capability in handling complex command-line environments. It also introduces a Persistent mode that allows developers to run autonomous tasks across hours or even over a day without dropping context.\n\nFor a developer, this means you can finally delegate long-running refactoring or multi-file debugging sessions to an agent without babysitting every API call. You will want to re-run your agentic evaluation suites to measure how persistent loops handle state degradation over extended windows. The exact mechanics of its internal state caching during these long runs remain abstracted behind the API.\n\n### Ergo and Massive Open-Weights Coding\n\nAmazon released **Ergo**, a 1.1 trillion parameter open-weights coding model featuring 55 billion active parameters. It includes a 1M-token context window and reaches 74.2% on DeepSWE, making it one of the most capable models available for local enterprise deployment. The weights are fully accessible on Hugging Face for teams with the hardware to host them.\n\nThis release gives engineering organizations absolute control over their proprietary codebase without relying on external cloud APIs. You should re-run your internal repository benchmarks to see how its million-token context handles massive legacy codebases compared to smaller local alternatives. We still need more transparency on the exact hardware footprint required for low-latency inference at scale.\n\n### Muse Spark Open and Cluster Efficiency\n\nOptimized pretraining for the 816B parameter **Muse Spark Open** model was achieved using NVIDIA Vera Rubin NVL72 and TorchTitan. This integration resulted in a striking 4x speedup in the pretraining workload for massive mixture-of-experts architectures. It proves that cluster-level co-design is now mandatory for handling frontier-scale training runs efficiently.\n\nInfrastructure engineers should examine the TorchTitan configuration profiles used in this run to optimize their own distributed jobs. Re-running your cluster profiling scripts against these techniques will reveal immediate bottlenecks in your interconnect bandwidth. The long-term durability of these speedups across heterogeneous hardware clusters remains untested.\n\n### Lightweight Solvers and Specialized Models\n\n**Nanbeige4.3-3B** and **ZAYA1.5-8B-Diffusion** launched under permissive Apache 2.0 licenses for local deployment. Alongside them, **Qwen-SVG**, **Gemini Transcribe 1**, and the **NeDO** (Neural Deformable Optimizer) solver arrived to handle specific physics and modality tasks on single-GPU setups. These tools lower the barrier for integrating advanced SVG manipulation and audio transcription into lightweight services.\n\nEmbedded developers and edge computing teams should immediately test **NeDO** on local hardware to benchmark its physics simulation efficiency. Re-run your local inference pipelines to measure latency drops when offloading transcription to Gemini Transcribe 1. The exact edge-case failure modes of NeDO under chaotic boundary conditions are not yet fully documented.\n\n## Rumours, clearly labelled\n\n*Note: The following items are unconfirmed claims and should not be treated as official releases or verified facts.*\n\n* **OpenAI API Rollout**: Reports suggest OpenAI is actively rolling out GPT-6.3 Astra across select developer tiers, though public dashboard availability varies.\n* **Anthropic Internal Reports**: Rumours circulate regarding internal Model 7 risk reports and potential sandbox replication tests within Anthropic facilities.\n* **Pricing Adjustments**: Unconfirmed chatter points toward impending rate limit and pricing tier shifts across major cloud provider API endpoints.\n\n## Odd finds and small tools\n\nSmall-scale utilities often solve immediate developer friction better than massive foundation models. **Qwen-SVG** offers a clean pipeline for programmatic vector graphic generation without heavy rendering overhead. Combined with **Gemini Transcribe 1**, developers can build local multimedia processing pipelines entirely on commodity hardware.\n\nFurthermore, the **NeDO** solver brings complex physics optimization directly to single-GPU workstations. These focused utilities prove that the ecosystem is maturing past general-purpose chatbots into specialized functional components. You can wire these tools into existing CI/CD pipelines without rewriting your core infrastructure.\n\n## What I would try this weekend\n\nSet up a local testing sandbox using **Ergo** with its 1M-token context window loaded against a legacy repository. Feed it an entire module of undocumented code and prompt it to generate comprehensive integration tests in a single pass. Monitor the memory consumption closely to understand your local hardware limits.\n\nNext, spin up a lightweight container utilizing **Nanbeige4.3-3B** or **ZAYA1.5-8B-Diffusion** for offline text and image generation tasks. Compare the local execution latency against your standard cloud API calls to evaluate cost-per-token savings. Finally, test the **NeDO** solver on a small physics simulation script to see how quickly it converges compared to traditional numerical methods.\n\n## Where this leaves us\n\nThe convergence of multi-hour persistent execution windows and massive open-weights models gives developers unprecedented local and cloud capabilities. We are no longer constrained by tight token limits or short timeout thresholds in agentic workflows. However, managing state drift over twenty-four-hour execution loops remains a significant architectural challenge.\n\nWhile hardware-accelerated pretraining and lightweight specialized solvers make local AI more accessible, infrastructure complexity is scaling upward. We still lack standardized protocols for auditing autonomous agents that operate continuously without human oversight. The tools are here, but the safety and monitoring guardrails must catch up to our new operational reality.\n\nHow do you plan to handle state management when your coding agents start running continuously across multiple days?\n\n## Migration and Eval Checklist for GPT-6.3 Astra, Ergo, and Muse Spark Open\n\nWhen preparing your engineering pipelines for the latest generation of foundation models, a structured migration framework ensures smooth integration without unexpected infrastructure regressions. Begin your migration by auditing your current API integration points and validating that your wrapper code supports native multimodal payloads. For models featuring extended context windows like Ergo, establish a baseline memory consumption profile before feeding entire legacy repositories into the evaluation harness. Ensure your automated test suites are calibrated to measure state degradation across extended execution windows, specifically tracking how agents handle context drift during multi-hour debugging sessions.\n\nNext, focus your evaluation checklist on performance and throughput metrics tailored to each specific identifier. For infrastructure teams working with massive architectures, verify that your cluster profiling scripts match the hardware configurations utilized during optimized runs of Muse Spark Open. Document your baseline token latency and throughput when transitioning workloads to lightweight local alternatives such as Nanbeige4.3-3B and ZAYA1.5-8B-Diffusion. Finally, isolate specialized tasks by testing secondary utilities independently, ensuring that domain-specific components like Qwen-SVG, Gemini Transcribe 1, and the NeDO physics optimizer integrate cleanly into your existing continuous integration pipelines without introducing unexpected blocking operations or memory leaks.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "GPT-6.3 Astra, Amazon's Ergo, and the New Era of Autonomous Agent Loops",
+      "brief": {
+        "card_hook": "Autonomous coding models break the single-session barrier with day-long execution loops.",
+        "card_hook_alt": "Trillion-parameter open weights and native video parsing change local agent architectures.",
+        "card_hook_alt_raw": "Trillion-parameter open weights and native video parsing change local agent architectures.",
+        "card_hook_raw": "Autonomous coding models break the single-session barrier with day-long execution loops.",
+        "discussion_question": "Are you planning to test multi-hour persistent loops on your coding agents, or will you stick to shorter bounded tasks?",
+        "headline": "GPT-6.3 Astra · Ergo · Muse Spark Open lead the model watch",
+        "hook": "11 exact names, 4 official launches, 0 only announced, 0 unverified claims. GPT-6.3 Astra leads the watch — what would you actually re-run first?",
+        "models": [
+          "GPT-6.3 Astra",
+          "Ergo",
+          "Muse Spark Open",
+          "Nanbeige4.3-3B",
+          "ZAYA1.5-8B-Diffusion",
+          "Qwen-SVG",
+          "Gemini Transcribe 1",
+          "NeDO",
+          "Opus 5.5",
+          "Gemini 4 Neon",
+          "Fable 5.2"
+        ],
+        "narrative_hook": "Three different model families dropped major updates this week, but the thing I can't stop thinking about is an autonomous reasoning loop that runs for over a day.",
+        "stories": [
+          {
+            "basis": "the model announcement is live",
+            "bullets": [
+              "OpenAI released GPT-6.3 Astra featuring native video and audio understanding without frame splitting.",
+              "Introduced the Persistent mode allowing models to work on tasks for hours or over a day.",
+              "Scored 67.3% on Terminal-Bench 4.1."
+            ],
+            "status": "official_release",
+            "title": "OpenAI releases GPT-6.3 Astra",
+            "why": "Native multimodal understanding combined with multi-hour autonomous execution fundamentally changes how engineers delegate complex tasks."
+          },
+          {
+            "basis": "the model weights are on Hugging Face",
+            "bullets": [
+              "Amazon released Ergo, a 1.1 trillion parameter open-weights coding model with 55B active parameters.",
+              "Features a 1M-token context window and reaches 74.2% on DeepSWE."
+            ],
+            "status": "official_release",
+            "title": "Amazon releases Ergo open-weights coding model",
+            "why": "Massive open-weights models optimized for self-hosting give enterprise dev teams local control over heavy autonomous engineering agents."
+          },
+          {
+            "basis": "the PyTorch engineering blog is live",
+            "bullets": [
+              "Optimized pretraining for the 816B parameter Muse Spark Open model using NVIDIA Vera Rubin NVL72 and TorchTitan.",
+              "Achieved a 4x speedup in pretraining workload."
+            ],
+            "status": "official_release",
+            "title": "Muse Spark Open pretraining accelerated on Vera Rubin",
+            "why": "Hardware-software co-design at the cluster level is shrinking the time and cost required to train massive MoE architectures."
+          },
+          {
+            "basis": "repository and model cards are available",
+            "bullets": [
+              "Nanbeige4.3-3B and ZAYA1.5-8B-Diffusion launched with Apache 2.0 licenses.",
+              "Qwen-SVG and Gemini Transcribe 1 released alongside the Neural Deformable Optimizer solving physics tasks on a single GPU."
+            ],
+            "status": "official_release",
+            "title": "New lightweight models and solvers released",
+            "why": "Small specialized models and efficient solvers let developers run advanced modalities and niche simulations locally without high cloud overhead."
+          }
+        ],
+        "summary": "This digest covers the release of GPT-6.3 Astra alongside Amazon's 1.1-trillion parameter Ergo coding model, Muse Spark Open optimizations on Vera Rubin, and several lightweight tools.",
+        "unconfirmed_claims": [
+          "OpenAI is rolling out GPT 6.3 Astra on the API",
+          "Anthropic internal Model 7 risk reports and potential sandbox replication",
+          "Specific pricing and rate limit changes across API tiers"
+        ],
+        "why_devs": "These releases push autonomous execution windows past 24 hours while dropping the hardware friction for local training."
+      },
+      "headline": "GPT-6.3 Astra · Ergo · Muse Spark Open lead the model watch",
+      "image_url": "https://i.ibb.co/QvGJvcVJ/ai-brief-18c8070b2bdc.png",
+      "models": [
+        "GPT-6.3 Astra",
+        "Ergo",
+        "Muse Spark Open",
+        "Nanbeige4.3-3B",
+        "ZAYA1.5-8B-Diffusion",
+        "Qwen-SVG",
+        "Gemini Transcribe 1",
+        "NeDO",
+        "Opus 5.5",
+        "Gemini 4 Neon",
+        "Fable 5.2"
+      ],
+      "narrative_hook": "Three different model families dropped major updates this week, but the thing I can't stop thinking about is an autonomous reasoning loop that runs for over a day.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model families dropped major updates this week, but the thing I can't stop thinking about is an autonomous reasoning loop that runs for over a day.</b>\n\n🧬 <b>In this brief:</b> GPT-6.3 Astra · Ergo · Muse Spark Open · Nanbeige4.3-3B · ZAYA1.5-8B-Diffusion · Qwen-SVG · Gemini Transcribe 1 · NeDO · Opus 5.5 · Gemini 4 Neon · Fable 5.2\n\n<b>1/ OpenAI releases GPT-6.3 Astra</b>\nOpenAI released GPT-6.3 Astra featuring native video and audio understanding without frame splitting.\nIntroduced the Persistent mode allowing models to work on tasks for hours or over a day.\nScored 67.3% on Terminal-Bench 4.1.\nNative multimodal understanding combined with multi-hour autonomous execution fundamentally changes how engineers delegate complex tasks.\n<i>the model announcement is live</i>\n\n<b>2/ Amazon releases Ergo open-weights coding model</b>\nAmazon released Ergo, a 1.1 trillion parameter open-weights coding model with 55B active parameters.\nFeatures a 1M-token context window and reaches 74.2% on DeepSWE.\nMassive open-weights models optimized for self-hosting give enterprise dev teams local control over heavy autonomous engineering agents.\n<i>the model weights are on Hugging Face</i>\n\n<b>3/ Muse Spark Open pretraining accelerated on Vera Rubin</b>\nOptimized pretraining for the 816B parameter Muse Spark Open model using NVIDIA Vera Rubin NVL72 and TorchTitan.\nAchieved a 4x speedup in pretraining workload.\nHardware-software co-design at the cluster level is shrinking the time and cost required to train massive MoE architectures.\n<i>the PyTorch engineering blog is live</i>\n\n<b>4/ New lightweight models and solvers released</b>\nNanbeige4.3-3B and ZAYA1.5-8B-Diffusion launched with Apache 2.0 licenses.\nQwen-SVG and Gemini Transcribe 1 released alongside the Neural Deformable Optimizer solving physics tasks on a single GPU.\nSmall specialized models and efficient solvers let developers run advanced modalities and niche simulations locally without high cloud overhead.\n<i>repository and model cards are available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI is rolling out GPT 6.3 Astra on the API</i>\n◻️ <i>Anthropic internal Model 7 risk reports and potential sandbox replication</i>\n◻️ <i>Specific pricing and rate limit changes across API tiers</i>\n\n<i>Are you planning to test multi-hour persistent loops on your coding agents, or will you stick to shorter bounded tasks?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-11T21:49:18.535278Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3709,
+      "topic_key": "gpt-6-3-astra-releases",
+      "video_id": "tg-20261211-bc1e934dc9",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -24387,13 +24497,13 @@
   ],
   "rumour_memory": {
     "according altman looking openai replacement": "2026-12-10",
+    "across api changes limit pricing rate specific tiers": "2026-12-11",
     "act due face github hugging identities start trace user verifying": "2026-12-10",
-    "active antigravity google hitting million quota reset usage users weekly": "2026-12-07",
     "added banana book comic gemini generation nano notebook powered": "2026-12-09",
     "agents ceo industrial profile using": "2026-12-08",
     "agents google launching minis personalized workspace": "2026-12-09",
-    "anthropic auto beta claude enterprise private router testing": "2026-12-07",
-    "astra codex completion dubbed faster model next openai percent routes task unannounced users": "2026-12-07",
+    "anthropic internal model potential replication reports risk sandbox": "2026-12-11",
+    "api astra gpt openai rolling": "2026-12-11",
     "checkpoint next routing sonnet unannounced": "2026-12-08",
     "curve elliptic encryption found models nyt report vulnerabilities": "2026-12-08"
   },
