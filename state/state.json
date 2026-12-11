@@ -790,17 +790,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-10",
-    "units": 24
+    "day": "2026-12-11",
+    "units": 6
   },
   "gemini_window": [
     [
-      1796951631.3235824,
-      4123
+      1797002029.090487,
+      4034
     ],
     [
-      1796951635.1430874,
-      1536
+      1797002036.6812415,
+      1568
     ]
   ],
   "last_runs": {
@@ -918,9 +918,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-10T15:16:17.613288Z",
-      "repo": "minimax-ai/mflashkv",
-      "telegram_message_id": 3705
+      "finished_at": "2026-12-11T15:14:05.658245Z",
+      "repo": "wrong-nebula/sculta",
+      "telegram_message_id": 3708
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -20849,6 +20849,129 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "wrong-nebula/sculta": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 34,
+      "created_at": "2026-12-02T18:09:07Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-11T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-11T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "description_fp": "7b40a134de008ea7",
+      "forks": 1444,
+      "full_name": "wrong-nebula/sculta",
+      "generated": {
+        "article_markdown": "## What it is\n\nSculta is a specialized 3D modeling engine written in pure Rust, designed to be the headless backend for AI agents. Unlike traditional 3D software that requires a full desktop environment, Sculta is a compact binary (approx. 1.2 MB) that provides a declarative pipe-based language for geometric operations. It handles CSG booleans, mesh decimation, and rendering without ever needing a GPU or a heavy runtime.\n\n## Why it matters\n\nFor developers building agents that interact with physical parts or CAD files, the status quo is often brittle. Attempting to script headless Blender via `bpy` is notoriously slow, memory-intensive, and prone to crashes. Sculta changes this by providing a deterministic, lightweight alternative that fits into containerized environments and edge runtimes. It treats 3D geometry as data that can be piped, linted, and exported, rather than a visual scene to be manipulated.\n\n## Key features\n\n- **Declarative Sculta-Pipe:** Chain operations like `box`, `bevel`, and `cut` using a clean syntax that avoids fragile vertex index manipulation.\n- **Agent-First Design:** Includes native MCP server support, allowing agents to inspect parts, lint geometry, and generate blueprints directly.\n- **Zero-GPU Rendering:** Generate studio-quality PNG previews and dimensioned SVG engineering blueprints in milliseconds.\n- **Geometric Analysis:** Built-in tools for checking clearance, wall thickness, and assembly contact graphs (e.g., detecting intersections or gaps).\n- **Format Flexibility:** Imports and exports standard formats like GLB, STL, and STEP, making it compatible with existing CAD and 3D printing workflows.\n\n## Quick start\n\nYou can run Sculta immediately via npm without a full installation:\n\n```bash\nnpx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n  | mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)\n  | cut(cyl(0.5, 1))\n  | cut(cyl(0.25, 1), at=[(-1.4,-0.5,0), (-1.4,0.5,0), (1.4,-0.5,0), (1.4,0.5,0)])\nsection(flange, 0.0)\nEOF\n```\n\n## Who should try it\n\nSculta is built for developers who need to automate 3D generation. If you are building a coding agent that needs to output 3D models, verify part clearances, or generate manufacturing blueprints, this is the right tool. If you are looking for a visual 3D modeling tool to design assets manually, you should stick with Blender or CAD software.\n\n## Verdict\n\nSculta is a highly focused tool that solves the specific problem of \"headless 3D\" for agents. It is fast, efficient, and surprisingly capable for its size. While it lacks the interactive features of a full DCC suite, it is arguably the best choice for automated, programmatic 3D workflows.",
+        "article_title": "Sculta: A Lightweight Rust 3D Modeling Engine for AI Agents",
+        "card_hook": "3D modeling for AI agents without the bloat",
+        "card_subline": "A pure-Rust headless engine that replaces heavy Blender stacks with a 1.2 MB binary and declarative pipe syntax",
+        "category": "DevTools",
+        "discussion_question": "Would you prefer a pipe-based language like Sculta or a Python-based API for your agent's 3D tasks?",
+        "hook": "Open-source 3D modeling engine for AI agents that replaces headless Blender with a 1.2 MB Rust binary.",
+        "key_features": [
+          "Declarative Sculta-Pipe language for chaining operations like box, bevel, shell, and cut without vertex indices.",
+          "Zero-GPU studio rendering that generates PNG previews and dimensioned SVG blueprints in milliseconds.",
+          "Built-in geometric linting and craftsmanship checks to detect intersecting parts or near-gaps in assemblies.",
+          "Native MCP server support for direct integration with LLM agents, including schema-budget-friendly tool definitions.",
+          "Multi-format support including GLB, STL, OBJ, 3MF, and analytic STEP export with watertight planar-facet fallback."
+        ],
+        "llm_used": true,
+        "quick_start": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4) | cut(cyl(0.5, 1))\nsection(flange, 0.0)\nEOF",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate 3D modeling engine for automation and AI agents.",
+        "scene": "You are trying to get an LLM agent to generate a 3D part, but the agent keeps failing because it's trying to script a 900 MB headless Blender instance that crashes on every second execution.",
+        "social_text": "Stop running headless Blender for your AI agents. Sculta is a 1.2 MB pure-Rust 3D engine that handles modeling, rendering, and CAD export via a simple pipe language.",
+        "summary": "Sculta is a headless, pure-Rust 3D modeling engine designed specifically for AI agents to generate and manipulate geometry. It uses a declarative pipe-based language to chain primitives and operations, bypassing the need for heavy desktop software like Blender. The engine operates as a CLI tool, WASM module, or MCP server, providing geometric analysis, rendering, and export capabilities without requiring a GPU.",
+        "surfaces": {
+          "Facebook_body": "Building automated workflows for 3D shapes usually requires running heavy desktop applications that slow down systems and break easily. A new open-source engine changes this by letting automated agents create, inspect, and modify geometry without any visual interface or heavy installation.\n\nThe tool operates through a simple command-line interface or server setup, running entirely on CPU to generate previews, blueprints, and standard export files in milliseconds. It processes shapes using a declarative pipeline that chains basic operations like beveling and cutting without dealing with complex vertex indices.\n\nThis utility is built for developers creating automated agents that need to produce 3D parts, check for design errors, or export standard geometric formats programmatically. It is not meant for artists who need a visual canvas for manual sculpting, but it provides a fast and reliable pipeline for automated production.",
+          "Facebook_headline": "Create 3D models without heavy software",
+          "Facebook_lead": "An open-source tool lets automated agents generate and inspect 3D geometry instantly, replacing heavy desktop applications with a tiny file.",
+          "bluesky_headline": "Generate 3D models with a lightweight engine",
+          "bluesky_lead": "A 1.2 MB Rust tool built for AI agents to create and modify geometry without heavy software.",
+          "devto_body": "## What it is\n\nSculta is an open-source, pure-Rust 3D modeling engine engineered specifically for programmatic use by AI agents. Weighing in at a 1.2 MB binary, it provides a lightweight alternative to running headless Blender instances for automated geometry generation.\n\n## How it works\n\nThe engine uses a declarative pipeline language called Sculta-Pipe. Instead of manipulating individual vertex indices, developers and agents chain geometric primitives and operations like box, bevel, shell, and cut. It runs as a CLI tool, WASM module, or MCP server, operating entirely on CPU without requiring a GPU.\n\n## Key features\n\n- Declarative operations for chaining shape modifiers.\n- Zero-GPU studio rendering for PNG previews and SVG blueprints.\n- Built-in geometric linting to detect intersecting parts and gaps.\n- Native MCP server support for direct integration with LLM agents.\n- Multi-format export including GLB, STL, OBJ, 3MF, and STEP.\n\n## Getting started\n\nTo use Sculta in your project, clone the repository from wrong-nebula/sculta and compile the Rust binary. Integrate it into your agent workflow via the CLI or spin up the MCP server for LLM integration.\n\n## When not to use it\n\nSkip Sculta if you require a graphical user interface for manual modeling, artistic sculpting, or visual tweaking. It is strictly designed for automated, programmatic pipelines.",
+          "devto_requirements": [
+            "Rust toolchain"
+          ],
+          "seo_description": "Discover Sculta, a 1.2 MB Rust 3D modeling engine for AI agents to generate geometry without Blender. Ideal for developers building automated CAD pipelines.",
+          "seo_query": "open source 3d modeling engine for AI",
+          "seo_title": "Open-source 3D modeling engine for AI - Sculta",
+          "telegraph_angle": "Explore how replacing heavy desktop modeling software with a tiny Rust binary changes the economics of automated 3D generation for AI agents."
+        },
+        "tension": "The overhead of a full desktop 3D suite consumes gigabytes of RAM and seconds of cold-start time, making it impossible to run reliable, high-throughput geometric generation in a containerized agent environment.",
+        "turn": "Sculta strips the stack down to a 1.2 MB binary that handles CSG booleans, mesh decimation, and rendering in milliseconds, though it lacks the interactive GUI and complex animation features of a full DCC tool.",
+        "verdict": "An essential utility for agent-driven CAD; skip it if you need a visual interface for manual modeling, but use it if you need to automate 3D production pipelines.",
+        "who_for": "Developers building AI agents that need to generate, inspect, or modify 3D geometry programmatically.",
+        "why_now": "Standard 3D modeling stacks like Blender are too heavy and brittle for automated agent workflows, creating a need for lightweight, deterministic geometric kernels."
+      },
+      "homepage": "",
+      "id": 1481116531,
+      "image_url": "https://i.ibb.co/fdc8RHpR/wrong-nebula-sculta-readme-preview-017508f29a09.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "Dockerfile": 621,
+        "JavaScript": 101861,
+        "Jupyter Notebook": 23447,
+        "Python": 1215284,
+        "Rust": 3209128
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png",
+        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_quad_views.png",
+        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_benchmarks.png"
+      ],
+      "name": "sculta",
+      "open_issues": 248,
+      "published_at": "2026-12-11T15:14:05.657768Z",
+      "pushed_at": "2026-12-10T19:12:43Z",
+      "readme_fp": "93a291ff8c615eb8",
+      "repo_id": 1481116531,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 61.56,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 18163,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3708",
+      "telegram_message_id": 3708,
+      "telegraph_url": "https://telegra.ph/Sculta-A-Lightweight-Rust-3D-Modeling-Engine-for-AI-Agents-12-11",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "updated_at": "2026-12-11T15:12:58Z",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "xevrion/hatchzip": {
       "articles": {},
       "card_style": "",
@@ -21469,115 +21592,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 34,
-      "created_at": "2026-12-02T18:09:07Z",
-      "default_branch": "main",
-      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-      "disabled": false,
-      "fork": false,
-      "forks": 1400,
-      "forks_count": 1400,
-      "full_name": "wrong-nebula/sculta",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1481116531,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "Dockerfile": 621,
-        "JavaScript": 101861,
-        "Jupyter Notebook": 23447,
-        "Python": 1215284,
-        "Rust": 3209128
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png",
-        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_quad_views.png",
-        "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_benchmarks.png"
-      ],
-      "name": "sculta",
-      "non_software_reason": "",
-      "open_issues": 221,
-      "open_issues_count": 221,
-      "owner_repo_count": 2,
-      "pushed_at": "2026-12-10T19:12:43Z",
-      "readme": "",
-      "readme_excerpt": "# Sculta\n\n**A ~1.7 MB native / ~0.8 MB WASM pure-Rust headless 3D polyhedral modeling engine built for AI agents — CLI, WASM, and MCP server.**\n\n<p align=\"center\">\n  <img src=\"assets/readme_hero.png\" alt=\"Sculta — Pure-Rust Rewrite of Headless Blender for AI Agents\" width=\"100%\" />\n</p>\n\nSculta replaces headless Blender's 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle `bpy` scripting for a compact declarative pipe language (`Sculta-Pipe`), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots, and a built-in zero-GPU studio renderer.\n\n| Metric | Stock Headless Blender 5.3 (`bpy`) | **Sculta** | Improvement |\n|---|---:|---:|---:|\n| **Cold-Start Eval + GLB Export** | 1,306.8 ms | **15.3 ms** 8-model suite (`3.9 ms` batch flange) | **~77×–89× faster** |\n| **Completion Tokens (12-model avg)** | 294,661 total | **84,551 total** | **3.49× fewer** (up to **15.5×**) |\n| **Pass Rate (12 models / 9 labs)** | 79.1% (`bpy`) | **95.5% – 100%** | **+16.4 pp** |\n| **Binary / Install Footprint** | 953 MB | **~1.7–1.8 MB** native (**~0.8–0.99 MB** WASM) | **~530",
-      "readme_len": 20946,
-      "repo_id": 1481116531,
-      "score": 61.56,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 8.3,
-        "appeal": 0.815,
-        "burst": 0.574,
-        "community": 0.815,
-        "content": 0.574,
-        "corroboration": 0.463,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 132.67,
-        "forks_rate": 0.926,
-        "freshness": 0.333,
-        "growth": 0.611,
-        "growth_measured": 1,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 1645.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-07",
-          12524,
-          1002
-        ],
-        [
-          "2026-12-08",
-          12702,
-          1020
-        ],
-        [
-          "2026-12-09",
-          15026,
-          1233
-        ],
-        [
-          "2026-12-10",
-          15899,
-          1286
-        ]
-      ],
-      "stargazers_count": 17459,
-      "stars": 17459,
-      "topics": [
-        "3d",
-        "3mf",
-        "ai-agents",
-        "cad",
-        "gltf",
-        "mcp",
-        "rust",
-        "step"
-      ],
-      "updated_at": "2026-12-11T00:24:02Z",
-      "url": "https://github.com/wrong-nebula/sculta"
-    },
     {
       "archived": false,
       "contributors_count": 2,
@@ -54442,8 +54456,8 @@
     "wrong-nebula/sculta": {
       "first_seen_at": "2026-12-07T19:42:13.790401Z",
       "full_name": "wrong-nebula/sculta",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-11T00:26:06.775243Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-11T15:14:05.658202Z",
       "repo_id": 1481116531,
       "sources": [
         "github_search",
@@ -54473,8 +54487,8 @@
         ],
         [
           "2026-12-11",
-          17459,
-          1400
+          18163,
+          1444
         ]
       ]
     },
