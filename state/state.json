@@ -791,12 +791,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-10",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1796915772.8001862,
-      1509
+      1796951631.3235824,
+      4123
+    ],
+    [
+      1796951635.1430874,
+      1536
     ]
   ],
   "last_runs": {
@@ -902,9 +906,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-10T01:14:01.950568Z",
-      "repo": "microsoft/freehand",
-      "telegram_message_id": 3704
+      "finished_at": "2026-12-11T01:14:07.173488Z",
+      "repo": "gnomisunpu1979/dollyard-camera",
+      "telegram_message_id": 3707
     },
     "publish:us_midday": {
       "finished_at": "2026-12-10T18:13:49.060284Z",
@@ -4920,10 +4924,11 @@
     }
   ],
   "poll_obligation": {
+    "card_url": "https://i.ibb.co/yF8FKWZR/poll-winner-27c8c6f3e21f.png",
     "created_at": "2026-12-10T18:54:00.422579Z",
     "due_at": "2026-12-17T18:54:00.422579Z",
-    "fulfilled_at": "",
-    "fulfilled_repo": "",
+    "fulfilled_at": "2026-12-11T01:14:07.173430Z",
+    "fulfilled_repo": "gnomisunpu1979/dollyard-camera",
     "keywords": [
       "analyze",
       "software",
@@ -4934,7 +4939,7 @@
     "kind": "cover_topic",
     "poll_type": "direction",
     "question": "Which kind of tool should we dig into next week?",
-    "status": "open",
+    "status": "fulfilled",
     "tied": false,
     "topics": [],
     "votes": 4,
@@ -7937,6 +7942,138 @@
       "views_measured_24h_age": 25.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
+    },
+    "gnomisunpu1979/dollyard-camera": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-12-10T06:29:33Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-11T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-11T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered shots with camera switching, animate rack focus and calculate depth of field from one sidebar tab.",
+      "description_fp": "d5ca679b1edb7f28",
+      "forks": 6,
+      "full_name": "gnomisunpu1979/dollyard-camera",
+      "generated": {
+        "article_markdown": "## What it is\n\nDollyard is a camera rig add-on and cinematography toolkit for Blender. Moving a camera well in 3D often means placing keyframes by hand, fighting easing curves, adding noise to fake a handheld feel, and losing track of which camera belongs to which shot. Dollyard turns each of those chores into a small, readable control group inside the Blender sidebar.\n\n## Why it matters\n\nSetting up professional camera movement in 3D usually requires tedious manual constraint networks and custom drivers. This add-on provides pre-built parametric rigs for dolly tracks, crane arms, and orbit moves while keeping the resulting animation completely editable as standard keyframes.\n\n## Key features\n\n- Build dolly track rigs with configurable rail gauge, camera height, and path length.\n- Preview crane swing arcs and arm lengths with automatic horizon and tilt compensation.\n- Apply handheld camera shake presets built from editable noise modifiers on F-curves.\n- Manage numbered shots with per-shot camera bindings, frame ranges, and timeline markers.\n- Calculate depth of field limits, hyperfocal distance, and apply focus pulls with viewport focus planes.\n- Export a CSV shot list and render shots with slate overlays and lens metadata burn-in.\n\n## Quick start\n\n1. Download `dollyard-camera.zip` from releases.\n2. In Blender, open Edit -> Preferences -> Get Extensions -> menu -> Install from Disk.\n3. Select the ZIP, enable Dollyard, and open 3D Viewport -> N -> Dollyard.\n\n## Who should try it\n\nAnimators, previs artists, motion designers, and archviz studios who spend too much time wiring up camera constraints and tracking empties manually.\n\n## Verdict\n\nA solid addition to any Blender artist's pipeline who needs fast previz and clean camera animation without manual driver wrangling.",
+        "article_title": "Dollyard Camera Toolkit for Blender: Rig Builder and Shot Manager",
+        "card_hook": "Cinematic camera rigs for Blender",
+        "card_subline": "Build dolly tracks, crane arms, and manage shots without manual constraints",
+        "category": "DevTools",
+        "discussion_question": "Which camera move do you end up rebuilding the most in Blender?",
+        "hook": "Open-source blender extension that builds dolly tracks, crane rigs, and handheld shake from one sidebar tab",
+        "key_features": [
+          "Build dolly track rigs with configurable rail gauge, camera height, and path length",
+          "Preview crane swing arcs and arm lengths with automatic horizon and tilt compensation",
+          "Apply handheld camera shake presets built from editable noise modifiers on F-curves",
+          "Manage numbered shots with per-shot camera bindings, frame ranges, and timeline markers",
+          "Calculate depth of field limits, hyperfocal distance, and apply focus pulls with viewport focus planes",
+          "Export a CSV shot list and render shots with slate overlays and lens metadata burn-in"
+        ],
+        "llm_used": true,
+        "quick_start": "Edit -> Preferences -> Get Extensions -> Install from Disk -> dollyard-camera.zip",
+        "safety": "ok",
+        "safety_reason": "Legitimate Blender add-on for 3D cinematography and camera animation.",
+        "scene": "You spend twenty minutes positioning empty objects, setting up track-to constraints, and hand-tweaking F-curve noise modifiers just to get a realistic handheld push-in.",
+        "social_text": "Build dolly tracks, crane arms, and manage numbered shots in Blender with a single sidebar tab.",
+        "summary": "Dollyard replaces manual keyframing and driver setup with dedicated control panels that sit inside the Blender sidebar. It generates visible path objects, constraint rigs, and F-curve noise modifiers directly in your workspace. When you are ready to export, it converts the parametric controls into standard keyframes so the scene opens anywhere without requiring the add-on.",
+        "surfaces": {
+          "Facebook_body": "Creating realistic camera movements in 3D scenes usually requires tedious manual keyframing and complex setup work. This tool lets you build professional camera movements directly from a sidebar tab. You can set up custom dolly tracks, preview crane swings, and add realistic handheld camera shake without starting from scratch every time.\n\nThe system automatically generates the necessary paths and animation curves inside your workspace. When you are ready to share your work, it converts everything into standard keyframes so the scene opens anywhere without needing the add-on installed.\n\nIt is designed for animators, motion designers, and anyone working on architectural walkthroughs or preview scenes who wants to speed up their camera setup process.",
+          "Facebook_headline": "Add professional camera moves to 3D scenes easily",
+          "Facebook_lead": "Save time on 3D animations by generating tracks, crane swings, and camera shake automatically inside your workspace.",
+          "bluesky_headline": "Build camera rigs in Blender without manual keyframes",
+          "bluesky_lead": "Generate dolly tracks, crane swings, and handheld shake from a single sidebar tab.",
+          "devto_body": "## What it is\n\nDollyard is an open-source Blender extension that adds a dedicated sidebar control panel for building complex camera movements. Instead of manually setting up constraints, drivers, and noise modifiers, you can generate dolly tracks, crane rigs, and camera shake presets directly in your workspace.\n\n## How it works\n\nThe extension provides parametric controls that generate visible path objects and constraint rigs in your scene. It applies editable noise modifiers directly to F-curves for procedural handheld shake. Once your camera animation is complete, you can convert the parametric controls into standard keyframes, ensuring the exported scene requires no additional add-ons to render properly.\n\n## Key features\n\n- Build dolly track rigs with configurable rail gauge, camera height, and path length.\n- Preview crane swing arcs and arm lengths with automatic horizon and tilt compensation.\n- Apply handheld camera shake presets built from editable noise modifiers on F-curves.\n- Manage numbered shots with per-shot camera bindings, frame ranges, and timeline markers.\n- Calculate depth of field limits, hyperfocal distance, and apply focus pulls with viewport focus planes.\n\n## Getting started\n\nTo use the extension, download the repository from gnomisunpu1979/dollyard-camera and install it through Blender's extension preferences. Open the sidebar tab in your 3D viewport to access the camera control panels.\n\n## When not to use it\n\nSkip this tool if your projects only ever use locked static shots, as the overhead of setting up tracks and rigs will provide no benefit to your workflow.",
+          "seo_description": "An open-source Blender extension to build dolly tracks, crane rigs, and handheld camera shake from the sidebar. Ideal for animators and motion designers.",
+          "seo_query": "blender camera rig extension",
+          "seo_title": "Blender Camera Rigging Extension - Dollyard Camera",
+          "telegraph_angle": "Explain how the extension automates camera rigging in Blender and why it improves previz workflows."
+        },
+        "tension": "Every small change to the framing breaks your hand-keyed easing curves and forces you to rebuild the entire rig from scratch.",
+        "turn": "This add-on automates the rig construction and shot management through a dedicated sidebar panel, baking everything down to clean keyframes when you need to share the file.",
+        "verdict": "An essential timesaver for Blender users doing frequent previz or architectural walkthroughs, though skip it if you only ever use locked static shots.",
+        "who_for": "Blender animators, previs artists, and motion designers setting up complex camera moves.",
+        "why_now": "Blender's extension ecosystem and updated UI make it easier to package multi-tool cinematics suites into a single sidebar tab."
+      },
+      "homepage": "",
+      "id": 1490899318,
+      "image_url": "https://i.ibb.co/DfxzdLqn/gnomisunpu1979-dollyard-camera-readme-preview-ff0e6d4fbf38.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "",
+      "languages": {},
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/banner.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/01-camera-rigs.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/02-crane-and-jib.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/03-handheld-shake.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/04-shot-manager.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/05-focus-pull.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/06-dof-lens-kit.png",
+        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/07-shot-render-and-export.png"
+      ],
+      "name": "dollyard-camera",
+      "open_issues": 3,
+      "published_at": "2026-12-11T01:14:07.172945Z",
+      "pushed_at": "2026-12-11T01:10:35Z",
+      "readme_fp": "3c3bfee5a9433889",
+      "repo_id": 1490899318,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 48.31,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 474,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3707",
+      "telegram_message_id": 3707,
+      "telegraph_url": "https://telegra.ph/Dollyard-Camera-Toolkit-for-Blender-Rig-Builder-and-Shot-Manager-12-11",
+      "topics": [
+        "blender",
+        "blender-addon",
+        "blender-camera",
+        "blender-extension",
+        "camera",
+        "camera-animation",
+        "camera-crane",
+        "camera-rig",
+        "camera-shake",
+        "camera-switching",
+        "camera-tools",
+        "cinematography",
+        "depth-of-field",
+        "dof",
+        "dolly",
+        "filmmaking",
+        "handheld-camera",
+        "previs",
+        "rack-focus",
+        "shot-manager"
+      ],
+      "updated_at": "2026-12-11T01:13:36Z",
+      "url": "https://github.com/gnomisunpu1979/dollyard-camera",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
     },
     "google-deepmind/formal-papers": {
       "articles": {
@@ -23145,111 +23282,6 @@
     {
       "archived": false,
       "contributors_count": 1,
-      "created_at": "2026-12-10T06:29:33Z",
-      "default_branch": "main",
-      "description": "Camera toolkit for Blender: build dolly track and crane rigs, add handheld camera shake, manage numbered shots with camera switching, animate rack focus and calculate depth of field from one sidebar tab.",
-      "disabled": false,
-      "fork": false,
-      "forks": 5,
-      "forks_count": 5,
-      "full_name": "gnomisunpu1979/dollyard-camera",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1490899318,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "",
-      "languages": {},
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/banner.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/01-camera-rigs.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/02-crane-and-jib.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/03-handheld-shake.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/04-shot-manager.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/05-focus-pull.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/06-dof-lens-kit.png",
-        "https://raw.githubusercontent.com/gnomisunpu1979/dollyard-camera/main/docs/07-shot-render-and-export.png"
-      ],
-      "name": "dollyard-camera",
-      "non_software_reason": "",
-      "open_issues": 3,
-      "open_issues_count": 3,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-11T00:19:33Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/banner.png\" alt=\"Dollyard banner\" width=\"100%\"></p>\n\n<h1 align=\"center\">Dollyard</h1>\n\n<p align=\"center\"><b>Dollyard Camera: a camera rig, shake, shot manager and focus toolkit for Blender.</b><br>\nA Blender camera add-on that builds dolly track and crane rigs, adds natural handheld camera shake, organizes your scene into numbered shots, and handles rack focus and depth of field from one sidebar tab. Plan a cinematic camera move in minutes, bake it to clean keyframes and render every shot with a proper shot list.</p>\n\n<p align=\"center\">\n<img src=\"docs/badges/blender.svg\" alt=\"Blender 4.2+\">\n<img src=\"docs/badges/platform.svg\" alt=\"Windows x64\">\n<img src=\"docs/badges/license.svg\" alt=\"License\">\n<img src=\"docs/badges/built-by.svg\" alt=\"Built by Dollyard\">\n<img src=\"docs/badges/rigs.svg\" alt=\"Camera rigs\">\n<img src=\"docs/badges/dof.svg\" alt=\"Rack focus and DOF\">\n</p>\n\n<p align=\"center\"><a href=\"../../releases/latest\"><img src=\"docs/badges/download.svg\" alt=\"Download\" height=\"56\"></a></p>\n\n<p align=\"center\">\n<a href=\"#install-and-create\">Install</a> ·\n<a href=\"#what-dollyard-does\">What it does</a> ·\n<a href=\"#features\">Features</a> ·\n<a href=\"#screensho",
-      "readme_len": 11225,
-      "repo_id": 1490899318,
-      "score": 48.31,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 0.7,
-        "appeal": 0.537,
-        "burst": 0.574,
-        "community": 0.074,
-        "content": 0.574,
-        "corroboration": 0.463,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 5.0,
-        "forks_rate": 0.074,
-        "freshness": 0.815,
-        "growth": 0.611,
-        "growth_measured": 0,
-        "popularity": 0.037,
-        "reliability": 0.5,
-        "stars_per_day": 420.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-11",
-          420,
-          5
-        ]
-      ],
-      "stargazers_count": 420,
-      "stars": 420,
-      "topics": [
-        "blender",
-        "blender-addon",
-        "blender-camera",
-        "blender-extension",
-        "camera",
-        "camera-animation",
-        "camera-crane",
-        "camera-rig",
-        "camera-shake",
-        "camera-switching",
-        "camera-tools",
-        "cinematography",
-        "depth-of-field",
-        "dof",
-        "dolly",
-        "filmmaking",
-        "handheld-camera",
-        "previs",
-        "rack-focus",
-        "shot-manager"
-      ],
-      "updated_at": "2026-12-11T00:24:15Z",
-      "url": "https://github.com/gnomisunpu1979/dollyard-camera"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
       "created_at": "2026-12-08T20:33:54Z",
       "default_branch": "main",
       "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
@@ -33999,8 +34031,8 @@
     "gnomisunpu1979/dollyard-camera": {
       "first_seen_at": "2026-12-11T00:26:06.778174Z",
       "full_name": "gnomisunpu1979/dollyard-camera",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-11T00:26:06.778175Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-11T01:14:07.173379Z",
       "repo_id": 1490899318,
       "sources": [
         "github_search"
@@ -34008,8 +34040,8 @@
       "star_history": [
         [
           "2026-12-11",
-          420,
-          5
+          474,
+          6
         ]
       ]
     },
