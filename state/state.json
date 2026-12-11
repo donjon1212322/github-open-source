@@ -930,13 +930,13 @@
       "telegram_message_id": 3709
     },
     "news-article": {
-      "devto_id": 5234538,
-      "finished_at": "2026-12-10T22:23:56.597383Z",
+      "devto_id": 5243310,
+      "finished_at": "2026-12-11T22:23:58.485670Z",
       "published": true,
-      "title": "Navigating On-Device Android Agents, Tokenizer-Free Transformers, and Hidden Misalignment Triggers",
-      "topic_key": "ai-models-and-agents",
-      "url": "https://dev.to/githubopensource/navigating-on-device-android-agents-tokenizer-free-transformers-and-hidden-misalignment-triggers-5anb",
-      "words": 1047
+      "title": "GPT-6.3 Astra, Amazon's Ergo, and the New Era of Autonomous Agent Loops",
+      "topic_key": "gpt-6-3-astra-releases",
+      "url": "https://dev.to/githubopensource/gpt-63-astra-amazons-ergo-and-the-new-era-of-autonomous-agent-loops-3fb2",
+      "words": 1211
     },
     "poll-close": {
       "finished_at": "2026-12-10T18:54:00.422789Z",
@@ -4945,6 +4945,7 @@
         "Fable 5.2"
       ],
       "narrative_hook": "Three different model families dropped major updates this week, but the thing I can't stop thinking about is an autonomous reasoning loop that runs for over a day.",
+      "news_cover_url": "https://i.ibb.co/zhjGgYtx/project-news-cover-72b5c9a6bd69.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model families dropped major updates this week, but the thing I can't stop thinking about is an autonomous reasoning loop that runs for over a day.</b>\n\n🧬 <b>In this brief:</b> GPT-6.3 Astra · Ergo · Muse Spark Open · Nanbeige4.3-3B · ZAYA1.5-8B-Diffusion · Qwen-SVG · Gemini Transcribe 1 · NeDO · Opus 5.5 · Gemini 4 Neon · Fable 5.2\n\n<b>1/ OpenAI releases GPT-6.3 Astra</b>\nOpenAI released GPT-6.3 Astra featuring native video and audio understanding without frame splitting.\nIntroduced the Persistent mode allowing models to work on tasks for hours or over a day.\nScored 67.3% on Terminal-Bench 4.1.\nNative multimodal understanding combined with multi-hour autonomous execution fundamentally changes how engineers delegate complex tasks.\n<i>the model announcement is live</i>\n\n<b>2/ Amazon releases Ergo open-weights coding model</b>\nAmazon released Ergo, a 1.1 trillion parameter open-weights coding model with 55B active parameters.\nFeatures a 1M-token context window and reaches 74.2% on DeepSWE.\nMassive open-weights models optimized for self-hosting give enterprise dev teams local control over heavy autonomous engineering agents.\n<i>the model weights are on Hugging Face</i>\n\n<b>3/ Muse Spark Open pretraining accelerated on Vera Rubin</b>\nOptimized pretraining for the 816B parameter Muse Spark Open model using NVIDIA Vera Rubin NVL72 and TorchTitan.\nAchieved a 4x speedup in pretraining workload.\nHardware-software co-design at the cluster level is shrinking the time and cost required to train massive MoE architectures.\n<i>the PyTorch engineering blog is live</i>\n\n<b>4/ New lightweight models and solvers released</b>\nNanbeige4.3-3B and ZAYA1.5-8B-Diffusion launched with Apache 2.0 licenses.\nQwen-SVG and Gemini Transcribe 1 released alongside the Neural Deformable Optimizer solving physics tasks on a single GPU.\nSmall specialized models and efficient solvers let developers run advanced modalities and niche simulations locally without high cloud overhead.\n<i>repository and model cards are available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI is rolling out GPT 6.3 Astra on the API</i>\n◻️ <i>Anthropic internal Model 7 risk reports and potential sandbox replication</i>\n◻️ <i>Specific pricing and rate limit changes across API tiers</i>\n\n<i>Are you planning to test multi-hour persistent loops on your coding agents, or will you stick to shorter bounded tasks?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-11T21:49:18.535278Z",
