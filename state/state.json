@@ -844,16 +844,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-11",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1797002029.090487,
-      4034
+      1797038031.8566718,
+      4040
     ],
     [
-      1797002036.6812415,
-      1568
+      1797038035.4517329,
+      1481
     ]
   ],
   "last_runs": {
@@ -956,9 +956,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-11T01:14:07.173488Z",
-      "repo": "gnomisunpu1979/dollyard-camera",
-      "telegram_message_id": 3707
+      "finished_at": "2026-12-12T01:14:01.752790Z",
+      "repo": "koimsurai/arke",
+      "telegram_message_id": 3710
     },
     "publish:us_midday": {
       "finished_at": "2026-12-11T18:13:50.289296Z",
@@ -11474,6 +11474,135 @@
           "views": 113
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "koimsurai/arke": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 2,
+      "created_at": "2026-11-08T17:57:47Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-12T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-12T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "description_fp": "34a79afbeab1bda9",
+      "forks": 419,
+      "full_name": "Koimsurai/Arke",
+      "generated": {
+        "article_markdown": "## What it is\n\nArke is a GPU-rendered file explorer for Windows written in Rust and built on GPUI. Designed to eliminate the frustrating lags and freezes common in traditional file managers, it handles heavy tasks like folder indexing, searching, and file deletions completely off the main UI thread.\n\n## Why it matters\n\nDefault file managers often struggle with network shares, deep directory trees, or folders containing tens of thousands of files. Arke shifts these operations to background threads and an optimized local file index. This structural separation means you can continue typing, scrolling, or switching tabs even when processing massive disk operations or querying offline shares.\n\n## Key features\n\n- Whole-disk index for 4 million files built from scratch in about 10 seconds.\n- Instant file search across local drives as you type.\n- Isolated handling of third-party shell extensions to prevent rogue plugins from crashing the app.\n- Quick Look preview support for images, Markdown, code, PDFs, and archives using the Space bar.\n- Customizable layout editor allowing you to rearrange toolbar buttons and sidebar sections.\n\n## Quick start\n\nYou can install Arke using Scoop to keep it automatically updated:\n\n```bash\nscoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke\n```\n\nAlternatively, standalone portable executables and installers are available directly from the project's GitHub releases.\n\n## Who should try it\n\nWindows developers, system administrators, and power users who frequently navigate massive codebases, archives, or media directories and want a completely responsive interface.\n\n## Verdict\n\nArke delivers impressive performance gains over native tools on Windows. If you spend your day wrestling with sluggish directory listings or locked UI threads, it is a straightforward upgrade.",
+        "article_title": "Arke: A Fast Rust and GPUI File Explorer for Windows",
+        "card_hook": "A file explorer for Windows that never freezes",
+        "card_subline": "GPU-rendered, written in Rust, and packed into one small executable",
+        "category": "DevTools",
+        "discussion_question": "Which folder on your machine causes your current file manager to freeze first?",
+        "hook": "Rust file explorer for Windows that indexes 4 million files in 10 seconds without freezing",
+        "key_features": [
+          "Indexes a whole disk of 4 million files in about 10 seconds using 130 MB of memory",
+          "Sends 20,000 files (2.48 GB) to the Recycle Bin in 0.2 seconds",
+          "Runs third-party shell extensions in isolated processes to prevent crashes",
+          "Provides split views, vertical sidebar tabs, and a customizable layout editor",
+          "Previews images, PDFs, archives, and code files via Quick Look with the Space key"
+        ],
+        "llm_used": true,
+        "quick_start": "scoop bucket add arke https://github.com/Koimsurai/scoop-bucket\nscoop install arke/arke",
+        "safety": "ok",
+        "safety_reason": "",
+        "scene": "You open a directory with 100,000 files in Windows File Explorer, and the window locks up completely while it tries to generate thumbnails and count items.",
+        "social_text": "A fast GPU-rendered file explorer for Windows written in Rust that indexes millions of files instantly without freezing.",
+        "summary": "Arke offloads listing, sorting, and search operations away from the main UI thread using Rust and GPUI. It maintains a real-time local file name index and isolates third-party shell extensions into separate processes to prevent application crashes. The application operates without telemetry, user accounts, or advertisements.",
+        "surfaces": {
+          "Facebook_body": "Waiting for your computer to find a folder or sort through thousands of files can grind your workflow to a halt. A new open-source file explorer for Windows solves this by moving heavy tasks away from the screen display, keeping your interface completely smooth even when searching through millions of items at once.\n\nBy building the software in Rust and utilizing modern hardware acceleration, the application indexes four million files in about ten seconds while using minimal memory. It also isolates third-party add-ons into separate processes so that a crashing extension will never take down your main window. Split views, vertical tabs, and instant spacebar previews round out the interface.\n\nThis tool is designed specifically for Windows developers and power users who handle large code repositories, massive media libraries, or crowded directories every day and need reliable, lag-free performance.",
+          "Facebook_headline": "Browse millions of files without your computer freezing",
+          "Facebook_lead": "Manage massive folders instantly with a fast file manager built to never make you wait.",
+          "bluesky_headline": "A file explorer for Windows that indexes 4 million files",
+          "bluesky_lead": "Built for developers and power users tired of UI freezes on large directories and slow default file managers.",
+          "devto_body": "## What it is\n\nArke is an open-source, hardware-accelerated file explorer for Windows built using Rust and the GPUI framework. It is designed to replace the default Windows file manager for developers and power users who deal with massive directories and suffer from constant UI freezes during heavy disk operations.\n\n## How it works\n\nUnlike traditional file managers that struggle under heavy disk I/O, Arke offloads listing, sorting, and search operations away from the main UI thread. It maintains a real-time local file name index and runs third-party shell extensions in isolated worker processes. This architecture ensures that a misbehaving shell extension cannot crash the main application window.\n\n## Key features\n\n- Indexes 4 million files in approximately 10 seconds using about 130 MB of memory.\n- Deletes 20,000 files totaling 2.48 GB to the Recycle Bin in 0.2 seconds.\n- Isolated process handling for third-party shell extensions.\n- Split views, vertical sidebar tabs, and a customizable layout editor.\n- Quick Look file previews for images, PDFs, archives, and code files using the Space key.\n- Completely free of telemetry, user accounts, and advertisements.\n\n## Getting started\n\nClone the repository from GitHub to get started with the source code. Ensure you have the required Rust toolchain installed on your Windows machine to compile the project locally.\n\n## When not to use it\n\nArke is built exclusively for Windows. If you work primarily on macOS or Linux, this file manager will not be suitable for your daily workflow. It is also tailored for power users and developers rather than casual users who do not require advanced directory indexing performance.",
+          "devto_requirements": [
+            "Operating System: Windows",
+            "Language: Rust"
+          ],
+          "seo_description": "Discover a fast open-source file explorer for Windows built with Rust that indexes millions of files instantly without freezing. Best for developers.",
+          "seo_query": "fast windows file manager open source",
+          "seo_title": "Fast file manager for Windows - open-source Rust explorer",
+          "telegraph_angle": "Explain how offloading indexing and isolating shell extensions in Rust eliminates UI freezes on large Windows directories."
+        },
+        "tension": "Waiting multiple seconds just to browse a local folder or seconds to delete items wastes precious focus during active development workflows.",
+        "turn": "Arke keeps every heavy operation off the UI thread so scrolling and typing never stall, though it remains specific to Windows 10 and 11.",
+        "verdict": "An exceptionally fast replacement for the default Windows file manager, best suited for developers tired of UI freezes on large repositories.",
+        "who_for": "Windows developers and power users dealing with large directories and slow default file managers.",
+        "why_now": "GPUI and modern Rust tooling now make it possible to build hardware-accelerated desktop interfaces that maintain sub-second responsiveness even under heavy disk I/O."
+      },
+      "homepage": "",
+      "id": 1450525814,
+      "image_url": "https://i.ibb.co/trXCrjD/koimsurai-arke-readme-preview-c91629114d41.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "Handlebars": 651,
+        "Inno Setup": 10253,
+        "PowerShell": 25868,
+        "Rust": 16203375,
+        "Shell": 25791
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/responsive.gif",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/search-compare.gif",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/delete-compare.gif",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/crates/app/assets/brand/arke.svg",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/layout-editor.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/photos.webp",
+        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/split-view.webp"
+      ],
+      "name": "Arke",
+      "open_issues": 439,
+      "published_at": "2026-12-12T01:14:01.752420Z",
+      "pushed_at": "2026-12-12T00:14:53Z",
+      "readme_fp": "8c6ee9b5abcc4620",
+      "repo_id": 1450525814,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.84,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:open_source_friend",
+        "telegram:gitbless"
+      ],
+      "stars": 9930,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3710",
+      "telegram_message_id": 3710,
+      "telegraph_url": "https://telegra.ph/Arke-A-Fast-Rust-and-GPUI-File-Explorer-for-Windows-12-12",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "updated_at": "2026-12-12T01:10:50Z",
+      "url": "https://github.com/Koimsurai/Arke",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -22042,120 +22171,6 @@
       ],
       "updated_at": "2026-12-12T00:23:48Z",
       "url": "https://github.com/anshpay/simbox"
-    },
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-11-08T17:57:47Z",
-      "default_branch": "main",
-      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
-      "disabled": false,
-      "fork": false,
-      "forks": 418,
-      "forks_count": 418,
-      "full_name": "Koimsurai/Arke",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1450525814,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "Handlebars": 651,
-        "Inno Setup": 10253,
-        "PowerShell": 25868,
-        "Rust": 14608631,
-        "Shell": 985
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/responsive.gif",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/search-compare.gif",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/delete-compare.gif",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/hero.webp",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/crates/app/assets/brand/arke.svg",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/layout-editor.webp",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/photos.webp",
-        "https://raw.githubusercontent.com/Koimsurai/Arke/main/.github/assets/split-view.webp"
-      ],
-      "name": "Arke",
-      "non_software_reason": "",
-      "open_issues": 438,
-      "open_issues_count": 438,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-12T00:14:53Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"crates/app/assets/brand/arke.svg\" width=\"96\" alt=\"Arke logo\"></p>\n\n<h1 align=\"center\">Arke</h1>\n\n<p align=\"center\"><b>A file explorer for Windows that never freezes.</b><br>\nGPU-rendered, written in Rust, one small exe.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/Koimsurai/Arke/releases\"><img src=\"https://img.shields.io/github/v/release/Koimsurai/Arke?label=version&color=c2410c\" alt=\"Latest release\"></a>\n  <a href=\"https://github.com/Koimsurai/Arke/stargazers\"><img src=\"https://img.shields.io/github/stars/Koimsurai/Arke?style=flat&label=stars&color=c2410c\" alt=\"GitHub stars\"></a>\n  <img src=\"https://img.shields.io/badge/Windows-10%20%7C%2011-c2410c\" alt=\"Windows 10 and 11\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-AGPL--3.0-c2410c\" alt=\"AGPL-3.0\"></a>\n</p>\n\n<p align=\"center\"><b>English</b> · <a href=\"README.zh-CN.md\">简体中文</a> · <a href=\"README.zh-TW.md\">繁體中文</a> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.de.md\">Deutsch</a> · <a href=\"README.es.md\">Español</a> · <a href=\"README.pt-BR.md\">Português (Brasil)</a> · <a href=\"README.ru.md\">Русский</a> · <a href=\"README.fr.md\">Français</a> · <a href=\"README.ko.md\">한국어",
-      "readme_len": 14025,
-      "repo_id": 1450525814,
-      "score": 64.84,
-      "score_parts": {
-        "acceleration": 0.938,
-        "acceleration_known": 1,
-        "acceleration_ratio": 3.71,
-        "age_days": 33.3,
-        "appeal": 0.463,
-        "burst": 0.093,
-        "community": 0.074,
-        "content": 0.333,
-        "corroboration": 1.0,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 31.75,
-        "forks_rate": 0.667,
-        "freshness": 0.852,
-        "growth": 0.796,
-        "growth_measured": 1,
-        "popularity": 0.889,
-        "reliability": 0.537,
-        "stars_per_day": 837.38
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:open_source_friend",
-        "telegram:gitbless"
-      ],
-      "star_history": [
-        [
-          "2026-12-03",
-          3196,
-          164
-        ],
-        [
-          "2026-12-06",
-          4095,
-          206
-        ],
-        [
-          "2026-12-07",
-          4619,
-          222
-        ],
-        [
-          "2026-12-11",
-          8165,
-          358
-        ]
-      ],
-      "stargazers_count": 9895,
-      "stars": 9895,
-      "topics": [
-        "file-explorer",
-        "file-manager",
-        "gpui",
-        "rust",
-        "windows",
-        "windows-11"
-      ],
-      "updated_at": "2026-12-12T00:23:32Z",
-      "url": "https://github.com/Koimsurai/Arke"
     },
     {
       "archived": false,
@@ -39766,8 +39781,8 @@
     "koimsurai/arke": {
       "first_seen_at": "2026-12-03T00:25:41.443874Z",
       "full_name": "Koimsurai/Arke",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-12T00:25:53.299841Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-12T01:14:01.752761Z",
       "repo_id": 1450525814,
       "sources": [
         "github_search",
@@ -39797,8 +39812,8 @@
         ],
         [
           "2026-12-12",
-          9895,
-          418
+          9930,
+          419
         ]
       ]
     },
