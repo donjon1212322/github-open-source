@@ -978,13 +978,13 @@
       "telegram_message_id": 3712
     },
     "news-article": {
-      "devto_id": 5243310,
-      "finished_at": "2026-12-11T22:23:58.485670Z",
+      "devto_id": 5250610,
+      "finished_at": "2026-12-12T22:23:49.700806Z",
       "published": true,
-      "title": "GPT-6.3 Astra, Amazon's Ergo, and the New Era of Autonomous Agent Loops",
-      "topic_key": "gpt-6-3-astra-releases",
-      "url": "https://dev.to/githubopensource/gpt-63-astra-amazons-ergo-and-the-new-era-of-autonomous-agent-loops-3fb2",
-      "words": 1211
+      "title": "Audio Generation Acceleration, Terminal Coding Agents, and Multimodal Embeddings",
+      "topic_key": "audio-embedding-tools",
+      "url": "https://dev.to/githubopensource/audio-generation-acceleration-terminal-coding-agents-and-multimodal-embeddings-3mbe",
+      "words": 1157
     },
     "poll-close": {
       "finished_at": "2026-12-10T18:54:00.422789Z",
@@ -5150,6 +5150,7 @@
         "Nano Banana 3"
       ],
       "narrative_hook": "Three different audio and code tooling drops hit independent channels this week, but the one I can't stop testing is a Rust-powered file manager opening 100,000 files in 0.7 seconds.",
+      "news_cover_url": "https://i.ibb.co/DPQH7cHV/project-news-cover-8ccb885c6bc4.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different audio and code tooling drops hit independent channels this week, but the one I can't stop testing is a Rust-powered file manager opening 100,000 files in 0.7 seconds.</b>\n\n🧬 <b>In this brief:</b> LongCat-AudioDiT2-AR-2.5B · LongCat-AudioDiT2-NAR-3.5B · GLM-5.4 · GLM-5.3 Flash · WeMM-Embedding-Omni · GPT Image 2 · Nano Banana 3\n\n<b>1/ LongCat-AudioDiT2</b>\nMeituan released LongCat-AudioDiT2 operating up to 33.6 times faster than real-time.\nThe model reduces diffusion denoising steps from 16 to 2 using reinforcement learning and distillation.\nEnables real-time voice AI agents and multilingual dubbing without requiring paired speech data for training.\n<i>the model repository and weights are published on Hugging Face</i>\n\n<b>2/ Crush 1.0</b>\nCharm released Crush 1.0, a terminal coding agent featuring an integrated terminal and context compaction.\nAdded ctrl+t command toggling between the agent and user input.\nProvides a robust CLI workflow for developers using GLM models directly inside the terminal.\n<i>the GitHub release tag v1.0.0 is live</i>\n\n<b>3/ WeMM-Embedding-Omni</b>\nTencent released a 900M to 35B parameter multimodal embedding model supporting text, images, audio, and video.\nThe largest model scores 65.4 on the MMEB-v3 benchmark.\nUnified embedding spaces allow cross-format information retrieval across massive video, audio, and text archives.\n<i>the official GitHub repository is available</i>\n\n<b>4/ Code-as-Pixels</b>\nResearchers showed Code-as-Pixels, using LLMs to write Python code for image editing instead of retraining diffusion models.\nThe method surpasses GPT Image 2 and Nano Banana 2 in editing benchmarks.\nLeverages pure LLM coding capabilities to improve image manipulation tasks without fine-tuning.\n<i>the arXiv paper and GitHub demo are published</i>\n\n<b>5/ Arke File Manager</b>\nAn open-source file manager built with Rust and GPU rendering called Arke was released for Windows.\nThe tool claims to open folders with 100,000 files in 0.7 seconds.\nOffers a high-performance alternative to Windows File Explorer for heavy local directories.\n<i>the open-source repository is available on GitHub</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra has native audio and video understanding.</i>\n◻️ <i>A video was generated entirely from code using GPT-6.3 Astra.</i>\n\n<i>What is your preferred terminal setup when working with coding agents like Crush?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-12T21:49:21.576022Z",
