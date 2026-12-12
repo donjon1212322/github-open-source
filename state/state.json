@@ -843,17 +843,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-11",
-    "units": 27
+    "day": "2026-12-12",
+    "units": 6
   },
   "gemini_window": [
     [
-      1797038031.8566718,
-      4040
+      1797088428.3760922,
+      4054
     ],
     [
-      1797038035.4517329,
-      1481
+      1797088433.2803621,
+      1490
     ]
   ],
   "last_runs": {
@@ -968,9 +968,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-11T15:14:05.658245Z",
-      "repo": "wrong-nebula/sculta",
-      "telegram_message_id": 3708
+      "finished_at": "2026-12-12T15:14:00.875818Z",
+      "repo": "anshpay/simbox",
+      "telegram_message_id": 3711
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -5517,6 +5517,139 @@
           "views": 102
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "anshpay/simbox": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 2,
+      "created_at": "2026-12-08T11:49:20Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-12T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-12T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "description_fp": "4bdc2747bda87e69",
+      "forks": 240,
+      "full_name": "anshpay/simbox",
+      "generated": {
+        "article_markdown": "## What it is\n\nsimbox is an all-in-one Linux orchestrator and performance layer designed to run Apple's ecosystem targets directly on non-Apple hardware. Built on top of specialized virtualization and compatibility layers, it unifies unmodified ARM64 mobile simulators with full macOS guest environments behind a single Python command-line interface.\n\n## Why it matters\n\nCross-platform development often forces developers to maintain dedicated Apple hardware solely for testing user interfaces and running test suites. Traditional approaches rely on nested virtual machines or massive IDE installations that consume substantial resources and slow down the iteration loop. By executing simulators directly on Linux kernels and leveraging efficient graphics translation, this project removes the hardware barrier for developers who prefer Linux workstations.\n\n## Key features\n\n- Run unmodified ARM64 iOS, iPadOS, watchOS, tvOS, and visionOS simulators on x86_64 Linux without a macOS VM.\n- Execute incremental SwiftUI rebuilds rapidly without maintaining a full 40+ GiB Xcode environment.\n- Achieve a 316 ms median instant wake for macOS Tahoe KVM instances with zero CPU standby overhead.\n- Provide a rootless macOS CLI userland for standard compilation and utility tasks.\n- Support hardware-accelerated graphics using Vulkan-based rendering layers.\n\n## Quick start\n\nTo install the command-line tool, use the standard Python package manager:\n\n```bash\npip install simbox\n```\n\n## Who should try it\n\nThis project fits Linux-centric developers and teams who need to compile, test, and preview mobile applications targeting Apple platforms without maintaining physical Mac hardware on their desks.\n\n## Verdict\n\nIt is a remarkable technical achievement that delivers near-native performance for mobile simulations on Linux. However, developers must review Apple's licensing agreements and terms regarding hardware restrictions before adopting it in production workflows.",
+        "article_title": "simbox: Run Apple Ecosystem Simulators and macOS KVM on Linux",
+        "card_hook": "Apple simulators on Linux without a Mac",
+        "card_subline": "Run zero-VM iOS, watchOS, and tvOS simulators and instant-wake macOS KVM directly on Linux hardware",
+        "category": "DevTools",
+        "discussion_question": "Would you run Apple simulators on Linux if it meant ditching your MacBook?",
+        "hook": "Python CLI that runs Apple ecosystem simulators on Linux at near-native speed without a macOS VM",
+        "key_features": [
+          "Run unmodified ARM64 iOS, iPadOS, watchOS, tvOS, and visionOS 27.2 simulators on x86_64 Linux",
+          "Execute incremental SwiftUI rebuilds in 1.16 seconds without an Xcode installation",
+          "Achieve a 316 ms median instant wake for macOS 26 Tahoe KVM instances",
+          "Provide a 66 ms warm macOS CLI userland using rootless Darling without sudo",
+          "Support hardware-accelerated Metal-over-Vulkan graphics across various GPU vendors"
+        ],
+        "llm_used": true,
+        "quick_start": "pip install simbox",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate developer tooling orchestrator for running mobile simulators and virtual machines.",
+        "scene": "You are sitting at your Linux workstation, staring at a terminal while a nested macOS virtual machine takes three minutes to boot just to test an iOS UI tweak.",
+        "social_text": "Run Apple ecosystem simulators and instant-wake macOS KVM directly on Linux with this Python CLI tool.",
+        "summary": "The tool bridges Linux hardware and Apple's development targets by pairing a zero-VM simulator engine with a rootless userland compatibility layer. It bypasses traditional nested virtualization for mobile runtimes while using QEMU and GPU pass-through for full macOS guest environments.",
+        "surfaces": {
+          "Facebook_body": "Building mobile applications for Apple devices traditionally required owning dedicated Apple hardware. For developers who prefer working on Linux, this has meant maintaining separate machines or dealing with slow, complicated setups.\n\nA new tool allows Linux computers to run mobile application simulators and testing environments directly. Instead of using heavy virtual machines, it connects the Linux hardware straight to the mobile testing software, making everything run much faster.\n\nRebuilds happen in just over a second, and entire system environments wake up in milliseconds. Graphics translation also ensures that visual interfaces render smoothly across different types of graphics cards.\n\nThis is designed specifically for software developers and hobbyists who use Linux as their primary operating system but need to build applications for the Apple ecosystem without buying a physical Mac.",
+          "Facebook_headline": "Test iPhone apps on your Linux computer",
+          "Facebook_lead": "Developers using Linux can now build and test iPhone, iPad, and Mac applications directly on their machines without needing Apple hardware.",
+          "bluesky_headline": "Build Apple apps on Linux without a Mac",
+          "bluesky_lead": "Run iOS, iPadOS, and macOS simulators at near-native speed on Linux hardware.",
+          "devto_body": "## What it is\n\nsimbox is an open-source Python command-line tool that lets Linux developers run Apple ecosystem simulators and virtual environments at near-native speed. Released under an open-source licence, it bridges Linux hardware and Apple development targets without requiring a traditional macOS virtual machine for mobile runtimes.\n\n## How it works\n\nThe tool pairs a zero-virtual-machine simulator engine with a rootless userland compatibility layer. For mobile runtimes, it bypasses nested virtualization entirely. For full macOS guest environments, it leverages QEMU alongside GPU pass-through to deliver hardware-accelerated performance.\n\n## Key features\n\n- Run unmodified ARM64 iOS, iPadOS, watchOS, tvOS, and visionOS simulators on x86_64 Linux\n- Execute incremental SwiftUI rebuilds in 1.16 seconds without an Xcode installation\n- Achieve a 316 millisecond median instant wake for macOS KVM instances\n- Provide a 66 millisecond warm macOS command-line userland using rootless Darling without sudo\n- Support hardware-accelerated graphics translation across various GPU vendors\n\n## Getting started\n\nEnsure you have Python installed on your x86_64 Linux system. Clone the repository from anshpay/simbox, install the necessary dependencies, and use the command-line interface to initialize your desired mobile simulator environment.\n\n## When not to use it\n\nSkip this tool if your organization strictly enforces Apple hardware policies or if you cannot accept the potential compliance risks associated with running Apple software outside of authorized hardware.",
+          "devto_requirements": [
+            "x86_64 Linux operating system",
+            "Python runtime"
+          ],
+          "seo_description": "Run unmodified Apple mobile simulators and macOS environments at near-native speed on Linux without a Mac. Built for Linux developers.",
+          "seo_query": "run apple simulators on linux",
+          "seo_title": "Run Apple Simulators on Linux - simbox",
+          "telegraph_angle": "Explain the engineering trade-offs of running Apple software on Linux without a Mac, including compliance risks and hardware acceleration details."
+        },
+        "tension": "You lose hours waiting on bloated Xcode installations and heavy hypervisors that consume gigabytes of RAM for simple mobile previews.",
+        "turn": "This tool executes unmodified Apple mobile simulators directly on your Linux kernel and drops cold boot times for full desktop environments to milliseconds, though Apple's legal terms regarding non-Apple hardware still apply.",
+        "verdict": "An engineering feat for Linux-based Apple developers who accept the compliance risks, but skip it if your organization strictly enforces Apple hardware policies.",
+        "who_for": "Linux developers building Apple ecosystem apps without physical Mac hardware.",
+        "why_now": "Advances in zero-VM simulation runtimes and Vulkan-based graphics translation finally make running heavy mobile SDKs on Linux practical."
+      },
+      "hn_points": 5,
+      "homepage": "",
+      "id": 1488390077,
+      "image_url": "https://i.ibb.co/932y3Pbv/anshpay-simbox-readme-preview-36342a8d41f8.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "Dockerfile": 2685,
+        "Python": 3513770,
+        "Shell": 83127
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/iphone-duo.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/ios-iphone18max.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/ipados-ipad-pro-m5.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/watchos-watch-ultra-4.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/tvos-apple-tv-4k.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/macos-26-kvm.gif",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/boot-collapse.png",
+        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/benchmark-matrix.png"
+      ],
+      "name": "simbox",
+      "open_issues": 13,
+      "published_at": "2026-12-12T15:14:00.875456Z",
+      "pushed_at": "2026-12-12T12:16:39Z",
+      "readme_fp": "d838692fbd1fa673",
+      "repo_id": 1488390077,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 65.8,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 2664,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3711",
+      "telegram_message_id": 3711,
+      "telegraph_url": "https://telegra.ph/simbox-Run-Apple-Ecosystem-Simulators-and-macOS-KVM-on-Linux-12-12",
+      "topics": [
+        "apple",
+        "devtools",
+        "ios-simulator",
+        "kvm",
+        "linux",
+        "macos",
+        "qemu",
+        "swift",
+        "swiftui",
+        "vulkan",
+        "x86sim",
+        "xcode"
+      ],
+      "updated_at": "2026-12-12T15:12:02Z",
+      "url": "https://github.com/anshpay/simbox",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -22156,108 +22289,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-12-08T11:49:20Z",
-      "default_branch": "main",
-      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "disabled": false,
-      "fork": false,
-      "forks": 169,
-      "forks_count": 169,
-      "full_name": "anshpay/simbox",
-      "has_readme": true,
-      "hn_points": 5,
-      "homepage": "",
-      "id": 1488390077,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "Python": 3231114,
-        "Shell": 83127
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/iphone-duo.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/ios-iphone18max.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/ipados-ipad-pro-m5.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/watchos-watch-ultra-4.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/tvos-apple-tv-4k.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/demos/macos-26-kvm.gif",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/boot-collapse.png",
-        "https://raw.githubusercontent.com/anshpay/simbox/main/docs/assets/benchmark-matrix.png"
-      ],
-      "name": "simbox",
-      "non_software_reason": "",
-      "open_issues": 11,
-      "open_issues_count": 11,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-11T19:43:03Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n# simbox\n\n**The all-in-one Linux orchestrator & performance layer for Apple’s ecosystem.**\nBuilt on top of [`x86sim`](https://github.com/x86sim/x86sim), [`reims-vgpu`](https://github.com/steelbrain/reims-vgpu), and [`xtool`](https://github.com/xtool-org/xtool) — unifying unmodified ARM64 **iOS, iPadOS, watchOS, tvOS & visionOS 27.2** simulators (zero macOS VM), full **Mac-free SwiftUI / XCTest / React Native / Flutter** builds, and **instant-wake macOS 26 & 27 KVM** behind one open-source CLI.\n\n[![CI](https://github.com/anshpay/simbox/actions/workflows/ci.yml/badge.svg)](https://github.com/anshpay/simbox/actions/workflows/ci.yml)\n[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-18181b?style=flat)](https://www.python.org/downloads/)\n[![License: MIT](https://img.shields.io/badge/license-MIT-2952ff?style=flat)](https://github.com/anshpay/simbox/blob/main/LICENSE)\n[![Linux](https://img.shields.io/badge/platform-Linux%20x86__64%20%7C%20ARM64-2c2c2e?style=flat)](#hardware-portability)\n\n<p>\n  <a href=\"#live-demos\">Live Demos</a> ·\n  <a href=\"#benchmarks\">Benchmarks</a> ·\n  <a href=\"#quickstart\">Quickstart</a> ·\n  <a href=\"#architecture\">Architecture</a> ·",
-      "readme_len": 17913,
-      "repo_id": 1488390077,
-      "score": 65.8,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.5,
-        "appeal": 0.463,
-        "burst": 0.63,
-        "community": 0.296,
-        "content": 0.593,
-        "corroboration": 0.87,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 47.94,
-        "forks_rate": 0.815,
-        "freshness": 0.63,
-        "growth": 0.796,
-        "growth_measured": 0,
-        "popularity": 0.37,
-        "reliability": 0.537,
-        "stars_per_day": 561.36
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-12",
-          1979,
-          169
-        ]
-      ],
-      "stargazers_count": 1979,
-      "stars": 1979,
-      "topics": [
-        "apple",
-        "devtools",
-        "ios-simulator",
-        "kvm",
-        "linux",
-        "macos",
-        "qemu",
-        "swift",
-        "swiftui",
-        "vulkan",
-        "x86sim",
-        "xcode"
-      ],
-      "updated_at": "2026-12-12T00:23:48Z",
-      "url": "https://github.com/anshpay/simbox"
-    },
-    {
-      "archived": false,
       "contributors_count": 24,
       "created_at": "2026-12-05T14:06:06Z",
       "default_branch": "main",
@@ -26844,8 +26875,8 @@
     "anshpay/simbox": {
       "first_seen_at": "2026-12-12T00:25:53.299035Z",
       "full_name": "anshpay/simbox",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-12T00:25:53.299039Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-12T15:14:00.875789Z",
       "repo_id": 1488390077,
       "sources": [
         "github_search",
@@ -26854,8 +26885,8 @@
       "star_history": [
         [
           "2026-12-12",
-          1979,
-          169
+          2664,
+          240
         ]
       ]
     },
