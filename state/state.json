@@ -134,15 +134,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-15",
-      "fingerprint": "2026-11-15|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-16",
       "fingerprint": "2026-11-16|True|published|0|0.0000|4",
       "kept": 4,
@@ -402,33 +393,42 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-12",
+      "fingerprint": "2026-12-12|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://alignment.anthropic.com/2026/pretraining-misalignment": "2026-12-10",
+      "https://arxiv.org/abs/2612.17346": "2026-12-12",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3": "2026-12-08",
       "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10",
       "https://docs.github.com/en/copilot/concepts/agents/copilot-fusion": "2026-12-09",
       "https://github.com/anthropics/skills/tree/main/skills/claude-api": "2026-12-08",
       "https://github.com/awesomeguy2323/magepunk-city-walk": "2026-12-08",
+      "https://github.com/byrohan/vetamore": "2026-12-12",
+      "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "2026-12-12",
       "https://github.com/google-deepmind/formal-papers": "2026-12-08",
-      "https://github.com/magnitudedev/magnitude": "2026-12-07",
+      "https://github.com/koimsurai/arke": "2026-12-12",
       "https://github.com/maobao-ai/banana3-25d-parallax": "2026-12-10",
-      "https://github.com/microsoft/freehand": "2026-12-07",
-      "https://github.com/minimax-ai/mflashkv": "2026-12-07",
       "https://github.com/openai/codex/pull/40942": "2026-12-11",
       "https://github.com/openai/codex/releases/tag/rust-v0.174.0": "2026-12-09",
       "https://github.com/pytorch/torchtitan": "2026-12-11",
-      "https://github.com/sgl-project/sglang/releases/tag/v1.0.0": "2026-12-07",
       "https://github.com/summer110622/pixel": "2026-12-10",
-      "https://github.com/wiseaser/qwen4-35b-on-8gb-vram-80toks": "2026-12-07",
+      "https://github.com/tencent/wemm-embedding": "2026-12-12",
       "https://github.com/zhojyu/nedo": "2026-12-11",
       "https://huggingface.co/amazon-fmr/ergo": "2026-12-11",
       "https://huggingface.co/blog/qvac/visionpsy2-blog": "2026-12-08",
       "https://huggingface.co/coherelabs/cohere-transcribe-2.0": "2026-12-09",
+      "https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b": "2026-12-12",
       "https://huggingface.co/microsoft/sico-gui-0.8b": "2026-12-10",
-      "https://huggingface.co/mtsair/rumodernbertsmal": "2026-12-07",
       "https://huggingface.co/nanbeige/nanbeige4.3-3b": "2026-12-11",
       "https://huggingface.co/rwb-ai": "2026-12-09",
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "2026-12-10",
@@ -439,22 +439,22 @@
       "https://openrouter.ai/state-of-ai/2026": "2026-12-09",
       "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": "2026-12-09",
       "text:3-декабря-дональд-кнут-прочл-в-стэнфорде": "2026-12-10",
-      "text:anthropic-tests-auto-router-for-claude-enterprise": "2026-12-07",
       "text:anthropic-рассказали-о-так-называемой-model-7": "2026-12-11",
       "text:breaking-openai-is-rolling-out-gpt-63": "2026-12-11",
-      "text:google-antigravity-usage-quota-has-been-reset": "2026-12-07",
       "text:google-brings-gemini-agent-and-minis-to": "2026-12-09",
+      "text:gpt63-astra-научилась-нативно-понимать-видео-и": "2026-12-12",
       "text:hugging-face-и-github-могут-начать-проверять": "2026-12-10",
       "text:nyt-чтото-раскопали-про-взлом-шифрования-напоминаем": "2026-12-08",
-      "text:openai-routes-some-codex-users-to-gpt": "2026-12-07",
       "text:openai-по-слухам-ищут-замену-альтману-от": "2026-12-10",
       "text:sonnet-next-блендер-и-продолжение-сюжета-с": "2026-12-08",
-      "text:за-ночь-соцсети-наполнились-вырезками-с-допроса": "2026-12-07",
+      "text:да-это-astra-63-в-3д-сложно": "2026-12-12",
+      "text:дарио-амодеи-заявил-что-хуанг-и-люди": "2026-12-12",
       "text:ииагентов-теперь-можно-подключать-к-sap-и": "2026-12-08",
       "text:итак-главное-про-новую-gpt63-astra-бьет": "2026-12-11",
       "text:кажется-мы-нашли-имбового-персонажа-ceo-с": "2026-12-08",
       "text:тут-всплыло-что-19-из-23-сенаторов": "2026-12-09",
       "text:эммм-а-в-gemini-notebook-завезли-генерацию": "2026-12-09",
+      "text:этот-ролик-от-начала-до-конца-сделала": "2026-12-12",
       "text:юру-борисова-номинировали-на-золотой-глобус-в": "2026-12-08"
     },
     "stories": {
@@ -463,20 +463,20 @@
       "anthropic misalignment pretraining": "2026-12-10",
       "anti claude harness patterns": "2026-12-08",
       "architecture berrylm moe open sourced": "2026-12-09",
+      "arke file manager": "2026-12-12",
       "astra gpt openai releases": "2026-12-11",
       "audio cohere nano open releases transcribe weight": "2026-12-09",
+      "audiodit2 longcat": "2026-12-12",
       "banana nano": "2026-12-08",
       "bench copilot fusion github max science terminal tops": "2026-12-09",
       "claude code codex harness opencode updates": "2026-12-09",
       "claude data discovers dwarf planet potential public survey": "2026-12-09",
-      "deepseek experts flash paged sglang": "2026-12-07",
-      "encoders mts rumodernbert": "2026-12-07",
-      "engine inference magnitude nvme": "2026-12-07",
-      "engine mflashkv minimax open source": "2026-12-07",
+      "code pixels": "2026-12-12",
+      "crush": "2026-12-12",
+      "embedding omni wemm": "2026-12-12",
       "flint recursive": "2026-12-10",
       "formal papers": "2026-12-08",
       "framework pixel": "2026-12-10",
-      "freehand harnesses microsoft research": "2026-12-07",
       "gui microsoft sico": "2026-12-10",
       "jumped openrouter reports share token": "2026-12-09",
       "lightweight solvers": "2026-12-11",
@@ -895,7 +895,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-12",
-    "units": 6
+    "units": 21
   },
   "gemini_window": [
     [
@@ -973,9 +973,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-11T21:49:18.535465Z",
+      "finished_at": "2026-12-12T21:49:21.576215Z",
       "reason": "published",
-      "telegram_message_id": 3709
+      "telegram_message_id": 3712
     },
     "news-article": {
       "devto_id": 5243310,
@@ -5056,6 +5056,115 @@
           "views": 74
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Meituan released LongCat-AudioDiT2 to accelerate speech generation via reinforcement learning and distillation. Charm shipped Crush 1.0 with integrated terminal context compaction, and Tencent published WeMM-Embedding-Omni for unified cross-format retrieval.\n\n## What actually moved today\n\nAudio generation speeds, developer CLI tools, and cross-modal embedding architectures all received concrete updates. Meituan pushed out the LongCat-AudioDiT2 weights on Hugging Face, bringing significant speedups to speech synthesis. At the same time, Charm published version 1.0 of their terminal coding agent, integrating new context compaction logic. Tencent also dropped their unified embedding architecture, giving infrastructure engineers a native tool for handling multiple data modalities within a single vector space.\n\nBeyond multimodal embeddings and voice synthesis, recent research demonstrated that code-written image manipulation can outperform traditional fine-tuning approaches. Meanwhile, low-level tooling saw a Rust-based entry aimed at resolving heavy directory loading bottlenecks on Windows systems. These releases point directly to lower latency in audio pipelines and tighter local loops for developers.\n\n## The model watch\n\n### LongCat-AudioDiT2-AR-2.5B and LongCat-AudioDiT2-NAR-3.5B\n\nMeituan published the LongCat-AudioDiT2 models on Hugging Face, bringing notable architectural changes to audio generation. The core mechanism drops the traditional diffusion denoising steps down from 16 to just 2 by applying reinforcement learning and distillation. This allows the autoregressive 2.5B variant and the non-autoregressive 3.5B variant to operate up to 33.6 times faster than real-time. For developers, this means real-time voice AI agents and multilingual dubbing pipelines can run locally without needing paired speech data during training. You would re-run your latency evals to measure if the 2-step denoising preserves audio fidelity in noisy environments.\n\n### Crush 1.0 with GLM-5.4 and GLM-5.3 Flash\n\nCharm released Crush 1.0 on GitHub, introducing a terminal coding agent built around GLM-5.4 and GLM-5.3 Flash. The tool features an integrated terminal and context compaction, along with a new ctrl+t command that lets developers toggle instantly between the agent and user input. This setup gives developers a streamlined CLI workflow without leaving the shell interface. It bridges the gap between text-based chat windows and active terminal execution, making local refactoring loops much faster. You would test how cleanly the context compaction handles large, multi-file codebases during extended refactoring sessions.\n\n### WeMM-Embedding-Omni\n\nTencent released WeMM-Embedding-Omni, a multimodal embedding model scaling from 900M to 35B parameters. The architecture natively supports text, images, audio, and video within a single vector space, with the largest variant scoring 65.4 on the MMEB-v3 benchmark. This unified approach removes the overhead of maintaining separate embedding models for different data types. Infrastructure engineers can now build cross-format information retrieval systems across massive video and audio archives using a single pipeline. You would re-run retrieval benchmarks to check how well the audio and video modalities align with text queries in your specific domain.\n\n### GPT Image 2 and Nano Banana 3\n\nResearchers demonstrated a Code-as-Pixels approach, using LLMs to write Python code for image editing instead of retraining diffusion models. The method surpasses GPT Image 2 and Nano Banana 2 on standard editing benchmarks by leveraging pure LLM coding capabilities. This technique bypasses the heavy compute requirements of fine-tuning diffusion weights for every minor image manipulation task. Developers can inspect the generated Python code to understand exactly what transformations are applied to the pixels. You would test this approach if you need programmatic, reproducible image edits without managing large diffusion weights.\n\n| Item | Status | Basis |\n| :--- | :--- | :--- |\n| LongCat-AudioDiT2 | Official Release | Hugging Face repository and weights |\n| Crush 1.0 | Official Release | GitHub release tag v1.0.0 |\n| WeMM-Embedding-Omni | Official Release | Official GitHub repository |\n| Code-as-Pixels | Research Report | arXiv paper and GitHub demo |\n| Arke File Manager | Official Release | Open-source GitHub repository |\n| GPT-6.3 Astra Audio/Video | Unconfirmed | Rumoured leaks and partner screenshots |\n\n## Rumours, clearly labelled\n\nConversations across developer forums and private chat channels pointed to unconfirmed claims regarding future model capabilities. Specifically, rumours suggested that GPT-6.3 Astra features native audio and video understanding built directly into its core weights. Another unconfirmed report claimed a complete video was generated entirely from code using this unreleased version of Astra. None of these claims have official verification, source code, or published weights. They remain entirely speculative and should be treated with caution until official documentation or repository tags are made available by the maintainers.\n\n## Odd finds and small tools\n\nAn open-source file manager called Arke was released for Windows, built entirely in Rust with GPU rendering. The primary claim behind Arke is its ability to open local directories containing 100,000 files in just 0.7 seconds. For developers dealing with massive node_modules folders or deeply nested build outputs, this provides a noticeable performance bump over traditional file explorers. It highlights how low-level systems programming in Rust continues to solve everyday desktop latency issues.\n\n## What I would try this weekend\n\nIf you want to spend a couple of hours testing these updates, start by pulling the Crush 1.0 release from GitHub and wiring it up with GLM-5.3 Flash. Use the ctrl+t shortcut during a local refactoring task to evaluate how well the context compaction holds up when you switch rapidly between manual typing and agent execution. Next, clone the Arke file manager repository and point it at your heaviest local directory to see if the GPU rendering actually delivers on that 0.7-second folder load time for large file counts.\n\n## Where this leaves us\n\nToday's updates show a clear push toward operational efficiency, from Meituan's 2-step audio denoising to Tencent's unified multimodal embeddings. Developers gain faster local feedback loops and more flexible embedding spaces without needing massive compute clusters for fine-tuning. However, questions remain around how well these distilled audio models perform under extreme acoustic variations and whether unified embeddings can scale cost-effectively in production search infrastructure. Until those production benchmarks are published, treat these releases as powerful local primitives ready for careful evaluation.\n\nWhat terminal theme are you currently using when running CLI coding agents?\n\n## Migration and eval checklist for exact identifiers\n\nWhen planning your rollout across these releases, establishing a strict verification path for each identifier is critical. For the audio domain, start by testing LongCat-AudioDiT2-AR-2.5B and LongCat-AudioDiT2-NAR-3.5B against your baseline latency requirements, ensuring the reduced step count maintains fidelity. Next, when integrating the terminal coding agent, evaluate how effectively GLM-5.4 and GLM-5.3 Flash handle your local context windows during complex refactoring tasks. For multimodal ingestion, run targeted query tests using WeMM-Embedding-Omni to confirm that cross-format retrieval behaves consistently across video, audio, and text archives. Finally, if you are moving away from traditional diffusion weights for visual tasks, benchmark your custom pipelines against GPT Image 2 and Nano Banana 3 to verify that code-driven pixel manipulation meets your production accuracy standards.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Audio Generation Acceleration, Terminal Coding Agents, and Multimodal Embeddings",
+      "brief": {
+        "card_hook": "Real-time speech generation hits 33x faster than real-time speeds",
+        "card_hook_alt": "Multimodal embedding models unify text, audio, and video search",
+        "card_hook_alt_raw": "Multimodal embedding models unify text, audio, and video search",
+        "card_hook_raw": "Real-time speech generation hits 33x faster than real-time speeds",
+        "discussion_question": "What is your preferred terminal setup when working with coding agents like Crush?",
+        "headline": "LongCat-AudioDiT2 and Crush 1.0 land alongside new multi-modal embedding models and image generation via code",
+        "hook": "7 exact names, 4 official launches, 0 only announced, 1 unverified claim. LongCat-AudioDiT2-AR-2.5B leads the watch — what would you actually re-run first?",
+        "models": [
+          "LongCat-AudioDiT2-AR-2.5B",
+          "LongCat-AudioDiT2-NAR-3.5B",
+          "GLM-5.4",
+          "GLM-5.3 Flash",
+          "WeMM-Embedding-Omni",
+          "GPT Image 2",
+          "Nano Banana 3"
+        ],
+        "narrative_hook": "Three different audio and code tooling drops hit independent channels this week, but the one I can't stop testing is a Rust-powered file manager opening 100,000 files in 0.7 seconds.",
+        "stories": [
+          {
+            "basis": "the model repository and weights are published on Hugging Face",
+            "bullets": [
+              "Meituan released LongCat-AudioDiT2 operating up to 33.6 times faster than real-time.",
+              "The model reduces diffusion denoising steps from 16 to 2 using reinforcement learning and distillation."
+            ],
+            "status": "official_release",
+            "title": "LongCat-AudioDiT2",
+            "why": "Enables real-time voice AI agents and multilingual dubbing without requiring paired speech data for training."
+          },
+          {
+            "basis": "the GitHub release tag v1.0.0 is live",
+            "bullets": [
+              "Charm released Crush 1.0, a terminal coding agent featuring an integrated terminal and context compaction.",
+              "Added ctrl+t command toggling between the agent and user input."
+            ],
+            "status": "official_release",
+            "title": "Crush 1.0",
+            "why": "Provides a robust CLI workflow for developers using GLM models directly inside the terminal."
+          },
+          {
+            "basis": "the official GitHub repository is available",
+            "bullets": [
+              "Tencent released a 900M to 35B parameter multimodal embedding model supporting text, images, audio, and video.",
+              "The largest model scores 65.4 on the MMEB-v3 benchmark."
+            ],
+            "status": "official_release",
+            "title": "WeMM-Embedding-Omni",
+            "why": "Unified embedding spaces allow cross-format information retrieval across massive video, audio, and text archives."
+          },
+          {
+            "basis": "the arXiv paper and GitHub demo are published",
+            "bullets": [
+              "Researchers showed Code-as-Pixels, using LLMs to write Python code for image editing instead of retraining diffusion models.",
+              "The method surpasses GPT Image 2 and Nano Banana 2 in editing benchmarks."
+            ],
+            "status": "research_report",
+            "title": "Code-as-Pixels",
+            "why": "Leverages pure LLM coding capabilities to improve image manipulation tasks without fine-tuning."
+          },
+          {
+            "basis": "the open-source repository is available on GitHub",
+            "bullets": [
+              "An open-source file manager built with Rust and GPU rendering called Arke was released for Windows.",
+              "The tool claims to open folders with 100,000 files in 0.7 seconds."
+            ],
+            "status": "official_release",
+            "title": "Arke File Manager",
+            "why": "Offers a high-performance alternative to Windows File Explorer for heavy local directories."
+          }
+        ],
+        "summary": "A collection of releases covering audio generation, terminal coding agents, embedding models, and code-based image editing.",
+        "unconfirmed_claims": [
+          "GPT-6.3 Astra has native audio and video understanding.",
+          "A video was generated entirely from code using GPT-6.3 Astra."
+        ],
+        "why_devs": "These updates give developers faster speech generation, native multimodal embeddings, and improved terminal tools to speed up local workflows."
+      },
+      "headline": "LongCat-AudioDiT2 and Crush 1.0 land alongside new multi-modal embedding models and image generation via code",
+      "image_url": "https://i.ibb.co/YFyy2gwP/ai-brief-69179d9b2943.png",
+      "models": [
+        "LongCat-AudioDiT2-AR-2.5B",
+        "LongCat-AudioDiT2-NAR-3.5B",
+        "GLM-5.4",
+        "GLM-5.3 Flash",
+        "WeMM-Embedding-Omni",
+        "GPT Image 2",
+        "Nano Banana 3"
+      ],
+      "narrative_hook": "Three different audio and code tooling drops hit independent channels this week, but the one I can't stop testing is a Rust-powered file manager opening 100,000 files in 0.7 seconds.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different audio and code tooling drops hit independent channels this week, but the one I can't stop testing is a Rust-powered file manager opening 100,000 files in 0.7 seconds.</b>\n\n🧬 <b>In this brief:</b> LongCat-AudioDiT2-AR-2.5B · LongCat-AudioDiT2-NAR-3.5B · GLM-5.4 · GLM-5.3 Flash · WeMM-Embedding-Omni · GPT Image 2 · Nano Banana 3\n\n<b>1/ LongCat-AudioDiT2</b>\nMeituan released LongCat-AudioDiT2 operating up to 33.6 times faster than real-time.\nThe model reduces diffusion denoising steps from 16 to 2 using reinforcement learning and distillation.\nEnables real-time voice AI agents and multilingual dubbing without requiring paired speech data for training.\n<i>the model repository and weights are published on Hugging Face</i>\n\n<b>2/ Crush 1.0</b>\nCharm released Crush 1.0, a terminal coding agent featuring an integrated terminal and context compaction.\nAdded ctrl+t command toggling between the agent and user input.\nProvides a robust CLI workflow for developers using GLM models directly inside the terminal.\n<i>the GitHub release tag v1.0.0 is live</i>\n\n<b>3/ WeMM-Embedding-Omni</b>\nTencent released a 900M to 35B parameter multimodal embedding model supporting text, images, audio, and video.\nThe largest model scores 65.4 on the MMEB-v3 benchmark.\nUnified embedding spaces allow cross-format information retrieval across massive video, audio, and text archives.\n<i>the official GitHub repository is available</i>\n\n<b>4/ Code-as-Pixels</b>\nResearchers showed Code-as-Pixels, using LLMs to write Python code for image editing instead of retraining diffusion models.\nThe method surpasses GPT Image 2 and Nano Banana 2 in editing benchmarks.\nLeverages pure LLM coding capabilities to improve image manipulation tasks without fine-tuning.\n<i>the arXiv paper and GitHub demo are published</i>\n\n<b>5/ Arke File Manager</b>\nAn open-source file manager built with Rust and GPU rendering called Arke was released for Windows.\nThe tool claims to open folders with 100,000 files in 0.7 seconds.\nOffers a high-performance alternative to Windows File Explorer for heavy local directories.\n<i>the open-source repository is available on GitHub</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra has native audio and video understanding.</i>\n◻️ <i>A video was generated entirely from code using GPT-6.3 Astra.</i>\n\n<i>What is your preferred terminal setup when working with coding agents like Crush?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-12T21:49:21.576022Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "research_report",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3712,
+      "topic_key": "audio-embedding-tools",
+      "video_id": "tg-20261212-16e53dcff7",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -24860,12 +24969,11 @@
     "across api changes limit pricing rate specific tiers": "2026-12-11",
     "act due face github hugging identities start trace user verifying": "2026-12-10",
     "added banana book comic gemini generation nano notebook powered": "2026-12-09",
-    "agents ceo industrial profile using": "2026-12-08",
     "agents google launching minis personalized workspace": "2026-12-09",
     "anthropic internal model potential replication reports risk sandbox": "2026-12-11",
     "api astra gpt openai rolling": "2026-12-11",
-    "checkpoint next routing sonnet unannounced": "2026-12-08",
-    "curve elliptic encryption found models nyt report vulnerabilities": "2026-12-08"
+    "astra audio gpt native understanding video": "2026-12-12",
+    "astra code entirely generated gpt using video": "2026-12-12"
   },
   "schedule_health": {
     "2026-11-28": {
