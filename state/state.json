@@ -895,16 +895,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-12",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1797088428.3760922,
-      4054
+      1797124435.8894331,
+      4075
     ],
     [
-      1797088433.2803621,
-      1490
+      1797124439.3145971,
+      1525
     ]
   ],
   "last_runs": {
@@ -1004,9 +1004,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-12T01:14:01.752790Z",
-      "repo": "koimsurai/arke",
-      "telegram_message_id": 3710
+      "finished_at": "2026-12-13T01:14:05.957291Z",
+      "repo": "aditya1404sal/wasmdroid",
+      "telegram_message_id": 3713
     },
     "publish:us_midday": {
       "finished_at": "2026-12-12T18:13:49.768010Z",
@@ -5361,6 +5361,135 @@
   },
   "publish_failures": {},
   "published": {
+    "aditya1404sal/wasmdroid": {
+      "articles": {},
+      "card_style": "",
+      "category": "Web",
+      "contributors_count": 1,
+      "created_at": "2026-12-06T06:16:11Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-13T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-13T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "description_fp": "92e2806e964bd5e2",
+      "forks": 160,
+      "full_name": "Aditya1404Sal/wasmdroid",
+      "generated": {
+        "article_markdown": "## What it is\n\nwasmdroid is an independent open-source project that runs Android 17 (LineageOS 24) entirely within a browser tab. Instead of relying on cloud phone infrastructure or heavy local virtual machines, it executes a real Linux kernel compiled to WebAssembly using unkernel. The system uses an arm64 emulator with JIT translation to run mobile code directly on client hardware.\n\n## Why it matters\n\nTesting mobile applications typically demands heavy desktop SDK installations and resource-heavy emulators. By leveraging WebAssembly and browser-based file systems, wasmdroid lowers the barrier to running and testing Android environments. It turns any modern browser into a functional mobile testing stage that starts in seconds.\n\n## Key features\n\n- Boots Android 17 in a browser tab in approximately 2.6 seconds from a restored snapshot.\n- Provides a root terminal alongside the phone interface for direct shell access.\n- Supports drag-and-drop APK and application bundle installations including .apks and .xapk.\n- Allows sharing phone instances directly between browsers over encrypted WebRTC data channels.\n- Routes internet traffic through a Wisp protocol relay or a self-hosted private relay.\n\n## Quick start\n\nTo run wasmdroid locally on your own computer, use the following commands:\n\n```\ngit clone https://github.com/Aditya1404Sal/wasmdroid\ncd wasmdroid\nnode local/run.mjs\n```\n\n## Who should try it\n\nDevelopers and QA engineers who frequently test APKs and want an instant, isolated Android environment without configuring full local SDKs will find this useful.\n\n## Verdict\n\nwasmdroid is a remarkable technical achievement that brings client-side virtualization to the browser. While limited to arm64 applications and browser constraints, it excels at providing fast, throwaway mobile environments.",
+        "article_title": "wasmdroid: Run Android 17 in Your Browser with WebAssembly",
+        "card_hook": "Android 17 in your browser",
+        "card_subline": "Run LineageOS 24 inside a browser tab via WebAssembly with zero installation",
+        "category": "Web",
+        "discussion_question": "Have you ever tried running heavy software inside WebAssembly, and how did the performance hold up?",
+        "hook": "Open-source Android 17 emulator for the browser that runs LineageOS 24 on a real Linux kernel compiled to WebAssembly.",
+        "key_features": [
+          "Boots Android 17 in a browser tab in approximately 2.6 seconds from a restored snapshot",
+          "Provides a root terminal alongside the phone interface for direct shell access",
+          "Supports drag-and-drop APK and application bundle installations including .apks and .xapk",
+          "Allows sharing phone instances directly between browsers over encrypted WebRTC data channels",
+          "Routes internet traffic through a Wisp protocol relay or a self-hosted private relay"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/Aditya1404Sal/wasmdroid\ncd wasmdroid\nnode local/run.mjs",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source browser-based Android emulator project.",
+        "scene": "You need to test an APK quickly, but firing up Android Studio triggers a five-minute emulator cold boot that consumes half your RAM.",
+        "social_text": "Run Android 17 entirely inside a browser tab with WebAssembly and LineageOS 24, with no cloud phone or installation required.",
+        "summary": "wasmdroid runs an entire Android 17 system inside a browser tab by executing a real Linux kernel compiled to WebAssembly via unkernel. It utilizes an arm64 emulator with JIT translation and Mesa virglrenderer over WebGL2 to render graphics. System snapshots and disk images are cached locally using the browser's Origin Private File System.",
+        "surfaces": {
+          "Facebook_body": "Testing mobile software usually requires heavy installations or cloud tools, but now you can run a full mobile operating system directly inside a regular web page. This project brings a complete phone environment to your screen, letting you drag and drop application packages to test them instantly without configuring complex desktop tools.\n\nUnder the hood, the system compiles a real kernel to run client-side, using modern browser storage to cache disk images and graphics acceleration for smooth rendering. You get a fully interactive phone interface alongside a direct shell terminal for advanced control, plus the ability to share instances with others using peer-to-peer data channels.\n\nIt is built for developers and testers who need a quick, isolated environment for lightweight debugging. While it is not meant for heavy 3D gaming, it provides an impressive way to launch a mobile system in seconds straight from your web browser.",
+          "Facebook_headline": "Test Android apps right inside your web browser",
+          "Facebook_lead": "Run a full mobile operating system inside any browser tab without installing heavy software or setting up cloud emulators.",
+          "bluesky_headline": "Run Android in your browser tab",
+          "bluesky_lead": "Boot LineageOS instantly without installs or cloud emulators.",
+          "devto_body": "## What it is\nwasmdroid is an open-source Android 17 emulator that runs entirely inside a browser tab. Built using JavaScript, it executes a real Linux kernel compiled to WebAssembly via unkernel, bringing a full LineageOS 24 instance directly to the client side without requiring local SDK installations or cloud infrastructure.\n\n## How it works\nThe project relies on an arm64 emulator featuring JIT translation combined with Mesa virglrenderer over WebGL2 to handle graphics rendering in the browser. System snapshots and disk images are cached locally using the browser Origin Private File System, allowing cached boots in approximately 2.6 seconds.\n\n## Key features\n- Boots Android 17 in a browser tab quickly from a restored snapshot\n- Provides a root terminal alongside the phone interface for direct shell access\n- Supports drag-and-drop APK and application bundle installations including .apks and .xapk\n- Shares phone instances directly between browsers over encrypted WebRTC data channels\n- Routes internet traffic through a Wisp protocol relay or a self-hosted private relay\n\n## Getting started\nClone the repository from Aditya1404Sal/wasmdroid to inspect the source code and run the project locally for browser-based testing.\n\n## When not to use it\nThis tool is best used for lightweight debugging and quick testing. It is not built for heavy graphics applications or resource-intensive 3D mobile gaming.",
+          "seo_description": "Run Android 17 inside a browser tab with this open-source WebAssembly emulator. Ideal for developers needing quick, isolated testing environments.",
+          "seo_query": "run android in browser",
+          "seo_title": "Android emulator in browser - open source WebAssembly tool",
+          "telegraph_angle": "Explain the technical architecture behind running a full operating system and Linux kernel inside a web browser using WebAssembly and local storage APIs."
+        },
+        "tension": "Heavy virtualization tools slow down your machine, require cumbersome SDK setups, and make quick mobile verification a chore.",
+        "turn": "wasmdroid boots a full Android 17 instance inside a browser tab in seconds using WebAssembly, though it remains limited to arm64 apps.",
+        "verdict": "An impressive engineering feat for instant browser-based testing, best used for lightweight debugging rather than heavy graphics apps.",
+        "who_for": "Developers and testers who need a quick, isolated Android environment without cloud emulators or local SDK installations.",
+        "why_now": "WebAssembly performance and browser storage APIs like OPFS finally make running full operating systems client-side practical."
+      },
+      "homepage": "https://wasmdroid.dev",
+      "id": 1485453993,
+      "image_url": "https://i.ibb.co/gbzDf9YQ/aditya1404sal-wasmdroid-readme-preview-3d3e8c06a981.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "Go": 62794,
+        "JavaScript": 190087,
+        "PowerShell": 5687,
+        "Shell": 20883
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/page-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/phone-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/apps-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/aurora-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/fennec-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/files-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/terminal-light.png",
+        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/relay-guide-light.png"
+      ],
+      "name": "wasmdroid",
+      "open_issues": 4,
+      "published_at": "2026-12-13T01:14:05.956939Z",
+      "pushed_at": "2026-12-12T19:26:46Z",
+      "readme_fp": "eb39fb2c917e9d2f",
+      "repo_id": 1485453993,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 68.15,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 1462,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3713",
+      "telegram_message_id": 3713,
+      "telegraph_url": "https://telegra.ph/wasmdroid-Run-Android-17-in-Your-Browser-with-WebAssembly-12-13",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel",
+        "unkernel",
+        "wasm",
+        "webassembly",
+        "webgl2"
+      ],
+      "updated_at": "2026-12-13T01:04:42Z",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "alesha-pro/llm.asm": {
       "articles": {
         "devto": {
@@ -22552,114 +22681,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-06T06:16:11Z",
-      "default_branch": "main",
-      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-      "disabled": false,
-      "fork": false,
-      "forks": 160,
-      "forks_count": 160,
-      "full_name": "Aditya1404Sal/wasmdroid",
-      "has_readme": true,
-      "homepage": "https://wasmdroid.dev",
-      "id": 1485453993,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "Go": 62794,
-        "JavaScript": 190087,
-        "PowerShell": 5687,
-        "Shell": 20883
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/page-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/phone-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/apps-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/aurora-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/fennec-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/files-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/terminal-light.png",
-        "https://raw.githubusercontent.com/Aditya1404Sal/wasmdroid/main/docs/screenshots/relay-guide-light.png"
-      ],
-      "name": "wasmdroid",
-      "non_software_reason": "",
-      "open_issues": 4,
-      "open_issues_count": 4,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-12T19:26:46Z",
-      "readme": "",
-      "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/wasmdroid-header-dark.svg\">\n    <img src=\"docs/wasmdroid-header-light.svg\" width=\"549\" alt=\"wasmdroid\">\n  </picture>\n</h1>\n\nwasmdroid is an independent open-source project. It is not affiliated with, endorsed or sponsored by Google LLC, the LineageOS project or microG. Android and Google Play are trademarks of Google LLC. See [Legal](https://wasmdroid.dev/legal).\n\nFor the wasmdroid mascot, where it is modelled on the Android robot: The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the [Creative Commons 3.0 Attribution License](https://creativecommons.org/licenses/by/3.0/).\n\nAndroid 17 (LineageOS 24) running entirely in a browser tab: https://wasmdroid.dev\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/screenshots/page-dark.png\">\n    <img src=\"docs/screenshots/page-light.png\" width=\"74%\" alt=\"wasmdroid.dev on a computer: Android's home screen on the stage, with the controls and the settings beside it\">\n  </picture>\n  <picture>\n    <source media=\"(prefers-color-scheme: dar",
-      "readme_len": 17792,
-      "repo_id": 1485453993,
-      "score": 68.15,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.8,
-        "appeal": 0.944,
-        "burst": 0.648,
-        "community": 0.37,
-        "content": 0.815,
-        "corroboration": 0.963,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 67.0,
-        "forks_rate": 0.963,
-        "freshness": 0.593,
-        "growth": 0.778,
-        "growth_measured": 1,
-        "popularity": 0.296,
-        "reliability": 0.5,
-        "stars_per_day": 600.5
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-08",
-          258,
-          26
-        ],
-        [
-          "2026-12-10",
-          898,
-          95
-        ]
-      ],
-      "stargazers_count": 1459,
-      "stars": 1459,
-      "topics": [
-        "android",
-        "android-emulator",
-        "apk",
-        "arm64",
-        "browser",
-        "jit",
-        "lineageos",
-        "linux-kernel",
-        "unkernel",
-        "wasm",
-        "webassembly",
-        "webgl2"
-      ],
-      "updated_at": "2026-12-13T00:03:54Z",
-      "url": "https://github.com/Aditya1404Sal/wasmdroid"
-    },
-    {
-      "archived": false,
       "contributors_count": 40,
       "created_at": "2026-09-03T00:12:32Z",
       "default_branch": "main",
@@ -26190,8 +26211,8 @@
     "aditya1404sal/wasmdroid": {
       "first_seen_at": "2026-12-08T00:25:50.105901Z",
       "full_name": "Aditya1404Sal/wasmdroid",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-13T00:25:38.695314Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-13T01:14:05.957259Z",
       "repo_id": 1485453993,
       "sources": [
         "github_search",
@@ -26210,7 +26231,7 @@
         ],
         [
           "2026-12-13",
-          1459,
+          1462,
           160
         ]
       ]
