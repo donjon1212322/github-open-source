@@ -1,5 +1,25 @@
 {
-  "active_poll": {},
+  "active_poll": {
+    "axis": "depth",
+    "chat_id": "@GitHub_Open_Source",
+    "clusters": [],
+    "gemini_fallback": true,
+    "message_id": 3716,
+    "opened_at": "2026-12-13T18:14:26.296656Z",
+    "option_keys": [
+      "runnable",
+      "benchmarks",
+      "selfhost",
+      "setup"
+    ],
+    "option_map": {},
+    "option_topics": {},
+    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3713\">wasmdroid</a></b>\n   ⭐ 1 462 — Open-source Android 17 emulator for the browser that runs LineageOS 24 on a real Linux kernel compiled to WebAssembly.\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3714\">mail</a></b>\n   ⭐ 4 290 — Rust mail client that uses about 20 MB of private memory at idle\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3699\">Game-Anything</a></b>\n   ⭐ 3 373 — Open-source platform for turning any subject into an interactive browser game using AI.\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3702\">Lumine2</a></b>\n   ⭐ 1 844 — Open-source generalist agent for gaming that plays AAA titles autonomously using real-time screen observation.\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3711\">simbox</a></b>\n   ⭐ 2 664 — Python CLI that runs Apple ecosystem simulators on Linux at near-native speed without a macOS VM\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ What we add to every write-up — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #javascript #python #weekly",
+    "question": "What is missing from our write-ups?",
+    "repos": {},
+    "simplified": false,
+    "type": "depth"
+  },
   "audience_profile": {
     "axes": {
       "direction": {
@@ -940,12 +960,12 @@
       "started_at": "2026-12-13T00:23:48.636999Z"
     },
     "digest": {
-      "finished_at": "2026-12-06T18:14:39.384924Z",
-      "gemini_fallback": false,
-      "poll_message_id": 3692,
-      "poll_type": "direction",
-      "telegram_message_id": 3691,
-      "week": "2026-W49"
+      "finished_at": "2026-12-13T18:14:26.540851Z",
+      "gemini_fallback": true,
+      "poll_message_id": 3716,
+      "poll_type": "depth",
+      "telegram_message_id": 3715,
+      "week": "2026-W50"
     },
     "facebook-handoff": {
       "finished_at": "2026-12-12T18:31:08.853886Z",
