@@ -25447,12 +25447,6 @@
     "astra code entirely generated gpt using video": "2026-12-12"
   },
   "schedule_health": {
-    "2026-11-28": {
-      "last_schedule": "23 18 * * *",
-      "late_ignored": 16,
-      "notified": true,
-      "skipped_brief": ""
-    },
     "2026-11-29": {
       "last_schedule": "43 16 * * 0",
       "late_ignored": 13,
@@ -25534,6 +25528,12 @@
     "2026-12-12": {
       "last_schedule": "47 */3 * * *",
       "late_ignored": 13,
+      "notified": true,
+      "skipped_brief": ""
+    },
+    "2026-12-13": {
+      "last_schedule": "33 13 * * *",
+      "late_ignored": 1,
       "notified": true,
       "skipped_brief": ""
     }
