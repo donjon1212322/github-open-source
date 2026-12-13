@@ -909,11 +909,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-12T13:33:54.898807Z",
+      "finished_at": "2026-12-13T13:34:18.523913Z",
       "published": true,
       "reason": "published",
-      "repo": "koimsurai/arke",
-      "url": "https://dev.to/githubopensource/arke-fast-file-manager-for-windows-open-source-rust-explorer-12c9"
+      "repo": "aditya1404sal/wasmdroid",
+      "url": "https://dev.to/githubopensource/wasmdroid-android-emulator-in-browser-open-source-webassembly-tool-4lpc"
     },
     "collect": {
       "discovered": 438,
@@ -5390,7 +5390,13 @@
   "publish_failures": {},
   "published": {
     "aditya1404sal/wasmdroid": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5254893,
+          "published_at": "2026-12-13T13:34:18.523760Z",
+          "url": "https://dev.to/githubopensource/wasmdroid-android-emulator-in-browser-open-source-webassembly-tool-4lpc"
+        }
+      },
       "card_style": "",
       "category": "Web",
       "contributors_count": 1,
@@ -5409,6 +5415,7 @@
       },
       "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
       "description_fp": "92e2806e964bd5e2",
+      "devto_cover_url": "https://i.ibb.co/gZwhHpVX/aditya1404sal-wasmdroid-devto-cover-5ae5fb827ae5.png",
       "forks": 160,
       "full_name": "Aditya1404Sal/wasmdroid",
       "generated": {
