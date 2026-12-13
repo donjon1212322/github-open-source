@@ -1046,13 +1046,13 @@
       "telegram_message_id": 3717
     },
     "news-article": {
-      "devto_id": 5250610,
-      "finished_at": "2026-12-12T22:23:49.700806Z",
+      "devto_id": 5257138,
+      "finished_at": "2026-12-13T22:23:48.308776Z",
       "published": true,
-      "title": "Audio Generation Acceleration, Terminal Coding Agents, and Multimodal Embeddings",
-      "topic_key": "audio-embedding-tools",
-      "url": "https://dev.to/githubopensource/audio-generation-acceleration-terminal-coding-agents-and-multimodal-embeddings-3mbe",
-      "words": 1157
+      "title": "Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge",
+      "topic_key": "inference-and-reasoning",
+      "url": "https://dev.to/githubopensource/qwen35-9b-and-deepseek-v41-flash-lead-the-local-and-inference-performance-charge-jnh",
+      "words": 1152
     },
     "poll-close": {
       "finished_at": "2026-12-10T18:54:00.422789Z",
@@ -5356,6 +5356,7 @@
         "DeepSeek-V4.1-Flash"
       ],
       "narrative_hook": "Six mathematical proofs dropped into an open repository on Tuesday, and the thing I can't stop thinking about is whether an LLM actually solved the Riemann hypothesis.",
+      "news_cover_url": "https://i.ibb.co/nM7XbZkh/project-news-cover-36d53805addf.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six mathematical proofs dropped into an open repository on Tuesday, and the thing I can't stop thinking about is whether an LLM actually solved the Riemann hypothesis.</b>\n\n🧬 <b>In this brief:</b> Qwen3.5-9B · DeepSeek-V4.1-Flash\n\n<b>1/ OpenAI Math Repository Update</b>\nOpenAI updated its math repository with 12 new papers.\nResults cover number theory, algebraic geometry, and transcendental number theory.\nIt pushes the boundary of what automated reasoning can claim in pure mathematics.\n<i>the GitHub repository and history are updated</i>\n\n<b>2/ MLX-LM Prefix Caching Speedup</b>\nMLX-LM improved prefix caching for hybrid models on Apple Silicon.\nTime to first token dropped from 9650 to 152 ms using an M5 Pro.\nLocal generation workflows become drastically more responsive when working with large cached documents.\n<i>the pull request and benchmark numbers are public</i>\n\n<b>3/ WeaveLayer Inference Framework</b>\nAn NVIDIA engineer used AI agents to build WeaveLayer, an inference framework.\nIt achieved 144 percent higher GPU throughput compared to vLLM.\nDemonstrates that single engineers augmented by agent teams can build competitive infrastructure.\n<i>the arXiv preprint is available</i>\n\n<b>4/ CausalViT Visual Encoder</b>\nKling AI showed CausalViT with a recurrent memory for video tokens.\nIt reduces visual tokens by up to 75 percent while accelerating LLM context processing.\nEnables efficient handling of long video streams and multi-hour footage for multimodal agents.\n<i>the arXiv paper and project page are up</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra and Gemini 4 Carbon code generation comparison</i>\n◻️ <i>Claude Opus Next performance tests versus Astra 6.3</i>\n\n<i>Are you noticing any real reduction in local latency with the latest Apple Silicon caching updates?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-13T21:49:14.858116Z",
