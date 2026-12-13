@@ -894,17 +894,17 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-12",
-    "units": 27
+    "day": "2026-12-13",
+    "units": 6
   },
   "gemini_window": [
     [
-      1797124435.8894331,
-      4075
+      1797174841.6383984,
+      4093
     ],
     [
-      1797124439.3145971,
-      1525
+      1797174845.1900797,
+      1472
     ]
   ],
   "last_runs": {
@@ -1016,9 +1016,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-12T15:14:00.875818Z",
-      "repo": "anshpay/simbox",
-      "telegram_message_id": 3711
+      "finished_at": "2026-12-13T15:14:12.481368Z",
+      "repo": "flectar/mail",
+      "telegram_message_id": 3714
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -8195,6 +8195,147 @@
       "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
+    },
+    "flectar/mail": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 40,
+      "created_at": "2026-09-03T00:12:32Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-13T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-13T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "description_fp": "e8df5074a477b97a",
+      "forks": 316,
+      "full_name": "flectar/mail",
+      "generated": {
+        "article_markdown": "## What it is\n\nFlectar Mail is a lightweight, native email, calendar, and contacts client built from the ground up in Rust. Designed to bypass the resource footprint of typical web-based or Electron mail apps, it delivers instant startup and an efficient local-first data path. Instead of embedding a heavy browser engine like Chromium or WebKit to display messages, it uses an experimental Rust HTML and CSS renderer called Blitz.\n\n## Why it matters\n\nMost modern email clients are essentially bundled web browsers, leading to massive RAM usage and sluggish response times. Flectar Mail changes this equation by providing a native graphical interface that sits at around 20 MB of private memory at idle on Linux. By avoiding a browser runtime for rendering, it shrinks the attack surface while dramatically reducing resource overhead on laptops and workstations.\n\n## Key features\n\n- Uses about 20 MB of private memory at idle.\n- Renders email HTML and CSS natively in Rust via Blitz.\n- Operates completely offline with local-first storage.\n- Connects to Gmail, Outlook, Microsoft 365, IMAP, POP3, SMTP, JMAP, CalDAV, and CardDAV.\n- Blocks remote tracking pixels by default.\n- Supports OpenPGP/MIME encryption via GnuPG on desktop.\n\n## Quick start\n\nTo get started with the source code, clone the repository:\n\n```bash\ngit clone https://github.com/flectar/mail.git\n```\n\n## Who should try it\n\nThis client is a strong fit for developers, system administrators, and Linux or desktop power users who want a snappy, privacy-conscious mail reader that will not starve their machine of memory.\n\n## Verdict\n\nFlectar Mail delivers on its promise of speed and low resource usage, though its experimental Rust-native renderer means some complex HTML emails might not display perfectly yet. If you value a lean desktop experience over heavy web apps, it is well worth a look.",
+        "article_title": "Flectar Mail: A Fast Native Rust Email Client",
+        "card_hook": "A native email client written in Rust",
+        "card_subline": "Fast startup, low memory usage, and no embedded browser engine",
+        "category": "DevTools",
+        "discussion_question": "How much RAM does your current email client consume at idle?",
+        "hook": "Rust mail client that uses about 20 MB of private memory at idle",
+        "key_features": [
+          "Uses about 20 MB of private memory at idle with local mailbox storage",
+          "Renders email HTML in Rust via Blitz without a WebView or browser engine",
+          "Supports IMAP, POP3, SMTP, JMAP, CalDAV, and CardDAV accounts",
+          "Blocks remote tracking images by default to prevent read-receipt tracking",
+          "Provides OpenPGP/MIME signing and encryption via GnuPG on desktop"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/flectar/mail.git",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source email client.",
+        "scene": "You open your standard mail client and watch system memory climb past half a gigabyte just to display a text-heavy inbox.",
+        "social_text": "Flectar Mail is a native, lightweight Rust email client that uses about 20 MB of memory at idle and renders mail without a WebView.",
+        "summary": "Flectar Mail replaces electron and browser-heavy mail apps with a native Rust client built for performance and low resource consumption. It relies on a custom Rust HTML and CSS renderer called Blitz instead of running an embedded web view. Local-first storage keeps mail and calendar data accessible offline.",
+        "surfaces": {
+          "Facebook_body": "If your current email app feels sluggish and consumes gigabytes of memory just to show your inbox, there is a lighter way to manage your messages.\n\nThis open-source mail client is built specifically to run fast and stay out of your way. Instead of running a hidden web browser in the background, it uses a lightweight native display engine to render your messages instantly while using only about 20 megabytes of memory at idle.\n\nYour data stays stored locally on your device, meaning you can read your mail and check your calendar even when you do not have an internet connection. It also blocks tracking images by default to protect your privacy and supports standard encryption for sensitive messages.\n\nIt is designed for developers, minimalists, and power users who are tired of heavy software slowing down their machines and want a fast, local-first alternative for handling daily correspondence.",
+          "Facebook_headline": "An email app that does not slow down your computer",
+          "Facebook_lead": "Stop wasting gigabytes of memory on browser-based mail apps. This native alternative uses just 20 megabytes of RAM and works completely offline.",
+          "bluesky_headline": "A mail client that uses only 20 megabytes of RAM",
+          "bluesky_lead": "Replace your heavy browser-based email app with a fast, native tool built in Rust.",
+          "devto_body": "## What it is\n\nFlectar Mail is an open-source, native email and calendar client written in Rust. It is designed to replace resource-heavy, browser-based mail applications with a high-performance alternative that consumes around 20 MB of private memory at idle.\n\n## How it works\n\nUnlike traditional desktop mail apps that bundle an embedded browser engine, Flectar Mail uses a custom Rust HTML and CSS layout engine called Blitz. This approach allows it to render complex email markup natively without the overhead of a full browser runtime.\n\n## Key features\n\n- Extremely low memory footprint, idling around 20 MB\n- Native HTML and CSS rendering via Blitz without embedded web views\n- Full support for IMAP, POP3, SMTP, JMAP, CalDAV, and CardDAV\n- Built-in privacy protection by blocking remote tracking images by default\n- OpenPGP and MIME signing and encryption integration via GnuPG\n\n## Getting started\n\nClone the repository from GitHub and ensure you have the Rust toolchain installed. Build the project using Cargo:\n\n```bash\ngit clone https://github.com/flectar/mail\ncd mail\ncargo build --release\n```\n\n## When not to use it\n\nBecause the layout engine is still relatively young, expect occasional rendering quirks with complex HTML emails. If you rely on advanced web-mail extensions or flawless layout rendering for complex marketing emails, this early-stage client might not meet your daily needs yet.",
+          "devto_requirements": [
+            "Rust toolchain",
+            "GnuPG for OpenPGP features"
+          ],
+          "seo_description": "Discover Flectar Mail, an open-source Rust email client that uses just 20 MB of RAM and renders messages natively without a browser engine.",
+          "seo_query": "lightweight open source mail client rust",
+          "seo_title": "Lightweight Rust Mail Client - Flectar Mail",
+          "telegraph_angle": "Explain the architectural shift away from embedded web views to native Rust rendering, and discuss the trade-offs of using an early-stage layout engine for email."
+        },
+        "tension": "Electron and browser-based mail apps waste gigabytes of RAM and drain laptop batteries while forcing you to run bloated web engines for simple messages.",
+        "turn": "Flectar Mail cuts idle memory down to roughly 20 MB using a native Rust stack, though its experimental HTML renderer may still struggle with complex messages.",
+        "verdict": "An impressive alternative for minimalists who want a native, low-RAM mail client, provided you can tolerate early-stage HTML rendering quirks.",
+        "who_for": "Developers and power users tired of heavy electron-based or browser-bound mail clients.",
+        "why_now": "The maturity of Rust GUI frameworks and HTML/CSS layout engines like Blitz makes it practical to render complex mail interfaces natively without packing a full browser runtime."
+      },
+      "homepage": "http://flectar.com/mail/",
+      "id": 1355349898,
+      "image_url": "https://i.ibb.co/HpCTyT16/flectar-mail-readme-preview-885989648a66.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "Java": 109139,
+        "Python": 527809,
+        "Rust": 18200487,
+        "Shell": 161202,
+        "Slint": 2734836
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-dark.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-minimal-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-thread-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-profiles-light.png",
+        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-teal-light.png"
+      ],
+      "name": "mail",
+      "open_issues": 102,
+      "published_at": "2026-12-13T15:14:12.481017Z",
+      "pushed_at": "2026-12-13T14:41:47Z",
+      "readme_fp": "59ccc37708b8c4fd",
+      "repo_id": 1355349898,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 67.69,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 4290,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3714",
+      "telegram_message_id": 3714,
+      "telegraph_url": "https://telegra.ph/Flectar-Mail-A-Fast-Native-Rust-Email-Client-12-13",
+      "topics": [
+        "android",
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
+      ],
+      "updated_at": "2026-12-13T15:09:05Z",
+      "url": "https://github.com/flectar/mail",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
     },
     "frigadehq/yogurt": {
       "articles": {
@@ -22630,257 +22771,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 85,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 460,
-      "forks_count": 460,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "HLSL": 33261,
-        "PowerShell": 25659,
-        "Python": 43143,
-        "Rust": 19975849,
-        "Swift": 1190976
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/compare-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/copy-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 505,
-      "open_issues_count": 505,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-12T22:42:51Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" width=\"25%\"><h3>0.1 s</h3>to open a folder of 100,000 files<br><sub>File Explorer: 1.15 s</sub></td>\n    <td align=\"center\" width=\"25%\"><h3>17×</h3>faster copying of 10,000 small files<br><sub>1.0 s, File Explorer: 17 s</sub></td>\n    <td align=\"center\" width=\"25%\"><h3>0.02 s</h3>to send 20,000",
-      "readme_len": 37239,
-      "repo_id": 1449695486,
-      "score": 71.18,
-      "score_parts": {
-        "acceleration": 0.938,
-        "acceleration_known": 1,
-        "acceleration_ratio": 4.37,
-        "age_days": 35.2,
-        "appeal": 0.944,
-        "burst": 0.13,
-        "community": 0.667,
-        "content": 0.815,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 51.75,
-        "forks_rate": 0.778,
-        "freshness": 0.704,
-        "growth": 0.778,
-        "growth_measured": 1,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 838.88
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          871,
-          46
-        ],
-        [
-          "2026-12-01",
-          2024,
-          98
-        ],
-        [
-          "2026-12-03",
-          3063,
-          182
-        ],
-        [
-          "2026-12-05",
-          3602,
-          228
-        ],
-        [
-          "2026-12-06",
-          3778,
-          241
-        ],
-        [
-          "2026-12-07",
-          4298,
-          268
-        ]
-      ],
-      "stargazers_count": 7582,
-      "stars": 7582,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-13T00:15:13Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
-      "contributors_count": 40,
-      "created_at": "2026-09-03T00:12:32Z",
-      "default_branch": "main",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "disabled": false,
-      "fork": false,
-      "forks": 342,
-      "forks_count": 342,
-      "full_name": "flectar/mail",
-      "has_readme": true,
-      "homepage": "http://flectar.com/mail/",
-      "id": 1355349898,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "Java": 109139,
-        "Python": 527809,
-        "Rust": 17948644,
-        "Shell": 161202,
-        "Slint": 2727782
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/mobile-dark.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-minimal-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-tabs-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-thread-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-profiles-light.png",
-        "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-teal-light.png"
-      ],
-      "name": "mail",
-      "non_software_reason": "",
-      "open_issues": 95,
-      "open_issues_count": 95,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-13T00:02:48Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <img src=\"resources/app-icon/flectar-mail-masked.png\" width=\"88\" alt=\"Flectar Mail logo\">\n  <h1 align=\"center\">\n    Flectar Mail\n  </h1>\n  <p>\n    <strong>English</strong> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.de.md\">Deutsch</a> ·\n    <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt_BR.md\">Português (Brasil)</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> ·\n    <a href=\"docs/readme/README.hi.md\">हिन्दी</a> · <a href=\"docs/readme/README.ar.md\">العربية</a> · <a href=\"docs/readme/README.zh_Hans.md\">简体中文</a>\n  </p>\n  <div align=\"center\">\n    <h3>Email, made fast again</h3>\n    <p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>\n  </div>\n  <p>\n    <a href=\"https://flectar.com\">Website</a> ·\n    <a href=\"#-get-flectar-mail\">Download</a> ·\n    <a href=\"https://github.com/flectar/mail/issues\">Report an issue</a> ·\n    <a href=\"CONTRIBUTING.md\">Contribute</a>\n  </p>\n  <p>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/github/license/flectar/mail?style=flat&label=license&color=2563eb\" alt=\"Lic",
-      "readme_len": 20995,
-      "repo_id": 1355349898,
-      "score": 67.69,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 101.0,
-        "appeal": 0.778,
-        "burst": 0.13,
-        "community": 0.889,
-        "content": 0.815,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 129.0,
-        "forks_rate": 0.963,
-        "freshness": 0.815,
-        "growth": 0.778,
-        "growth_measured": 1,
-        "popularity": 0.704,
-        "reliability": 0.5,
-        "stars_per_day": 1312.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-07",
-          2827,
-          213
-        ],
-        [
-          "2026-12-08",
-          2983,
-          241
-        ]
-      ],
-      "stargazers_count": 4139,
-      "stars": 4139,
-      "topics": [
-        "android",
-        "caldav",
-        "calendar",
-        "contacts",
-        "cross-platform",
-        "desktop-app",
-        "email",
-        "email-client",
-        "groupware",
-        "imap",
-        "ios",
-        "jmap",
-        "lightweight",
-        "linux",
-        "macos",
-        "mail-client",
-        "rust",
-        "slint",
-        "smtp",
-        "windows"
-      ],
-      "updated_at": "2026-12-12T23:51:58Z",
-      "url": "https://github.com/flectar/mail"
-    },
-    {
-      "archived": false,
       "contributors_count": 28,
       "created_at": "2026-11-21T14:40:27Z",
       "default_branch": "main",
@@ -34988,8 +34878,8 @@
     "flectar/mail": {
       "first_seen_at": "2026-11-09T13:11:10.850146Z",
       "full_name": "flectar/mail",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-13T00:25:38.697557Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-13T15:14:12.481340Z",
       "repo_id": 1355349898,
       "sources": [
         "github_search"
@@ -35007,8 +34897,8 @@
         ],
         [
           "2026-12-13",
-          4139,
-          342
+          4290,
+          316
         ]
       ]
     },
@@ -35628,8 +35518,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-13T00:25:38.695876Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-13T15:14:00.680344Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -35667,8 +35557,8 @@
         ],
         [
           "2026-12-13",
-          7582,
-          460
+          8363,
+          507
         ]
       ]
     },
