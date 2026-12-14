@@ -960,6 +960,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-14T20:24:00.430272+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 9,
+        "likes": 78,
+        "missing": 0,
+        "ok": true,
+        "posts": 55,
+        "replies": 3,
+        "reposts": 1
+      },
+      "date": "2026-12-14",
+      "devto": {
+        "articles": 59,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 6,
+        "top_articles": [
+          {
+            "reactions": 6,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 959
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 83
+          },
+          {
+            "reactions": 0,
+            "title": "Four Model Releases and New Context Controls Hit the Wire This Week",
+            "views": 80
+          }
+        ],
+        "views": 2003,
+        "views_available": true,
+        "views_per_article": 33.9,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1040,7 +1091,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-13T20:23:49.151486Z",
+      "finished_at": "2026-12-14T20:24:00.430272Z",
       "reason": "measured",
       "updated": 12
     },
@@ -5142,9 +5193,9 @@
       "topic_key": "gpt-6-3-astra-releases",
       "video_id": "tg-20261211-bc1e934dc9",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 108,
-      "views_age_hours": 52.6,
-      "views_at_24h": 76,
+      "views": 118,
+      "views_age_hours": 70.6,
+      "views_at_24h": 77,
       "views_history": [
         {
           "at": "2026-12-12T02:23:52.239437Z",
@@ -5170,6 +5221,11 @@
           "at": "2026-12-14T02:23:57.063995Z",
           "reactions": 0,
           "views": 108
+        },
+        {
+          "at": "2026-12-14T20:24:08.871344Z",
+          "reactions": 0,
+          "views": 118
         }
       ],
       "views_measured_24h": 88,
@@ -5285,9 +5341,9 @@
       "topic_key": "audio-embedding-tools",
       "video_id": "tg-20261212-16e53dcff7",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 94,
-      "views_age_hours": 28.6,
-      "views_at_24h": 88,
+      "views": 110,
+      "views_age_hours": 46.6,
+      "views_at_24h": 81,
       "views_history": [
         {
           "at": "2026-12-13T02:23:52.761889Z",
@@ -5303,6 +5359,11 @@
           "at": "2026-12-14T02:23:56.672244Z",
           "reactions": 0,
           "views": 94
+        },
+        {
+          "at": "2026-12-14T20:24:08.342937Z",
+          "reactions": 0,
+          "views": 110
         }
       ],
       "views_measured_24h": 94,
@@ -5397,14 +5458,19 @@
       "topic_key": "inference-and-reasoning",
       "video_id": "tg-20261213-53ad758355",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 22,
-      "views_age_hours": 4.6,
-      "views_at_24h": 54,
+      "views": 65,
+      "views_age_hours": 22.6,
+      "views_at_24h": 68,
       "views_history": [
         {
           "at": "2026-12-14T02:23:56.281008Z",
           "reactions": 0,
           "views": 22
+        },
+        {
+          "at": "2026-12-14T20:24:07.821608Z",
+          "reactions": 0,
+          "views": 65
         }
       ]
     },
@@ -5493,6 +5559,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.</b>\n\n🧬 <b>In this brief:</b> DeepSeek-V4.1-Flash · GPT 6.2 Sol · MintZero · MixLoop · GPT-6.3 Astra · DeepSeek\n\n<b>1/ DeepSeek-V4.1-Flash</b>\nDeepSeek reported the DeepSeek-V4.1-Flash checkpoint.\nIt matches GPT 6.2 Sol on Terminal-Bench 4.1.\nIt brings a notable jump in long-horizon computer use and coding tasks.\n<i>the model card is up</i>\n<i>◻️ Not confirmed — treat this as a rumour.</i>\n\n<b>2/ MintZero GPU Utilization</b>\nResearchers achieved 98.2 percent active GPU load by removing synchronization barriers.\nMultiple LoRA adapters train independently on a single frozen base model.\nIt removes bottlenecks in fine-tuning infrastructure.\n<i>the research paper is published on arXiv</i>\n\n<b>3/ MixLoop Inference Depth</b>\nMixLoop routes requests through transformer layers dynamically based on complexity.\nSimple queries use fewer passes while complex tasks get more compute.\nIt delivers up to 2.36 times higher request throughput without scaling parameters.\n<i>the preprint is available on arXiv</i>\n\n<b>4/ KTransformers Fine-Tuning</b>\nResearchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM.\nThe system leverages the CPU directly for computations using BF16 precision.\nIt drops memory barriers for local training of massive models.\n<i>code and paper are available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra high demand and speed throttling</i>\n◻️ <i>Locating SS Vedamore shipwreck using GPT-6.3 Astra</i>\n◻️ <i>Permanent 3x weekly limits for GPT-6.3 Astra</i>\n\n<i>What is your current workaround for high VRAM consumption during model fine-tuning?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-14T12:49:18.151802Z",
+      "reactions": 0,
       "statuses": [
         "leaked_checkpoint",
         "research_report",
@@ -5503,7 +5570,17 @@
       "telegram_message_id": 3719,
       "topic_key": "model-optimization-and-inference",
       "video_id": "tg-20261214-eda04ea44d",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 46,
+      "views_age_hours": 7.6,
+      "views_at_24h": 92,
+      "views_history": [
+        {
+          "at": "2026-12-14T20:24:07.293445Z",
+          "reactions": 0,
+          "views": 46
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -5853,10 +5930,10 @@
       ],
       "updated_at": "2026-12-13T01:04:42Z",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
-      "value_score": 38.75,
-      "views": 90,
-      "views_age_hours": 25.2,
-      "views_at_24h": 88,
+      "value_score": 36.4,
+      "views": 108,
+      "views_age_hours": 43.2,
+      "views_at_24h": 83,
       "views_history": [
         {
           "at": "2026-12-13T02:23:46.924286Z",
@@ -5872,6 +5949,11 @@
           "at": "2026-12-14T02:23:52.186187Z",
           "reactions": 0,
           "views": 90
+        },
+        {
+          "at": "2026-12-14T20:24:03.070025Z",
+          "reactions": 0,
+          "views": 108
         }
       ],
       "views_measured_24h": 90,
@@ -6355,10 +6437,10 @@
       ],
       "updated_at": "2026-12-12T15:12:02Z",
       "url": "https://github.com/anshpay/simbox",
-      "value_score": 35.72,
-      "views": 96,
-      "views_age_hours": 35.2,
-      "views_at_24h": 81,
+      "value_score": 33.87,
+      "views": 109,
+      "views_age_hours": 53.2,
+      "views_at_24h": 77,
       "views_history": [
         {
           "at": "2026-12-12T20:23:49.602980Z",
@@ -6379,6 +6461,11 @@
           "at": "2026-12-14T02:23:52.595295Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-14T20:24:03.590918Z",
+          "reactions": 0,
+          "views": 109
         }
       ],
       "views_measured_24h": 91,
@@ -6660,6 +6747,7 @@
       "open_issues": 165,
       "published_at": "2026-12-14T18:13:59.211999Z",
       "pushed_at": "2026-12-14T18:13:37Z",
+      "reactions": 0,
       "readme_fp": "58d0828544bb5a37",
       "repo_id": 1410961834,
       "revisit_of": "",
@@ -6699,6 +6787,17 @@
       ],
       "updated_at": "2026-12-14T18:13:19Z",
       "url": "https://github.com/BaaRai/ARTEX",
+      "value_score": 37.76,
+      "views": 23,
+      "views_age_hours": 2.2,
+      "views_at_24h": 85,
+      "views_history": [
+        {
+          "at": "2026-12-14T20:24:00.962153Z",
+          "reactions": 0,
+          "views": 23
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -8844,10 +8943,10 @@
       ],
       "updated_at": "2026-12-13T15:09:05Z",
       "url": "https://github.com/flectar/mail",
-      "value_score": 57.56,
-      "views": 75,
-      "views_age_hours": 11.2,
-      "views_at_24h": 122,
+      "value_score": 45.5,
+      "views": 102,
+      "views_age_hours": 29.2,
+      "views_at_24h": 94,
       "views_history": [
         {
           "at": "2026-12-13T20:23:49.574891Z",
@@ -8858,8 +8957,15 @@
           "at": "2026-12-14T02:23:51.777254Z",
           "reactions": 2,
           "views": 75
+        },
+        {
+          "at": "2026-12-14T20:24:02.543555Z",
+          "reactions": 2,
+          "views": 102
         }
       ],
+      "views_measured_24h": 102,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -9502,10 +9608,10 @@
       ],
       "updated_at": "2026-12-11T01:13:36Z",
       "url": "https://github.com/gnomisunpu1979/dollyard-camera",
-      "value_score": 32.06,
-      "views": 113,
-      "views_age_hours": 73.2,
-      "views_at_24h": 73,
+      "value_score": 32.59,
+      "views": 124,
+      "views_age_hours": 91.2,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-11T02:23:49.370434Z",
@@ -9541,6 +9647,11 @@
           "at": "2026-12-14T02:23:53.822799Z",
           "reactions": 0,
           "views": 113
+        },
+        {
+          "at": "2026-12-14T20:24:05.182633Z",
+          "reactions": 0,
+          "views": 124
         }
       ],
       "views_measured_24h": 78,
@@ -12863,10 +12974,10 @@
       ],
       "updated_at": "2026-12-12T01:10:50Z",
       "url": "https://github.com/Koimsurai/Arke",
-      "value_score": 44.12,
-      "views": 121,
-      "views_age_hours": 49.2,
-      "views_at_24h": 87,
+      "value_score": 44.57,
+      "views": 132,
+      "views_age_hours": 67.2,
+      "views_at_24h": 88,
       "views_history": [
         {
           "at": "2026-12-12T02:23:48.479570Z",
@@ -12892,6 +13003,11 @@
           "at": "2026-12-14T02:23:53.004564Z",
           "reactions": 3,
           "views": 121
+        },
+        {
+          "at": "2026-12-14T20:24:04.126869Z",
+          "reactions": 3,
+          "views": 132
         }
       ],
       "views_measured_24h": 96,
@@ -13310,15 +13426,20 @@
       "topics": [],
       "updated_at": "2026-12-14T01:11:52Z",
       "url": "https://github.com/larpcity/larp",
-      "value_score": 10.81,
-      "views": 5,
-      "views_age_hours": 1.2,
-      "views_at_24h": 24,
+      "value_score": 41.97,
+      "views": 82,
+      "views_age_hours": 19.2,
+      "views_at_24h": 95,
       "views_history": [
         {
           "at": "2026-12-14T02:23:51.376203Z",
           "reactions": 0,
           "views": 5
+        },
+        {
+          "at": "2026-12-14T20:24:02.014951Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
       "visual_host": "imgbb",
@@ -14963,16 +15084,11 @@
       "topics": [],
       "updated_at": "2026-12-09T14:50:40Z",
       "url": "https://github.com/LumineResearch/Lumine2",
-      "value_score": 31.83,
-      "views": 128,
-      "views_age_hours": 107.2,
-      "views_at_24h": 73,
+      "value_score": 30.87,
+      "views": 134,
+      "views_age_hours": 125.2,
+      "views_at_24h": 71,
       "views_history": [
-        {
-          "at": "2026-12-10T20:23:50.129251Z",
-          "reactions": 0,
-          "views": 89
-        },
         {
           "at": "2026-12-11T02:23:50.868808Z",
           "reactions": 0,
@@ -15007,6 +15123,11 @@
           "at": "2026-12-14T02:23:55.030188Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-14T20:24:06.756814Z",
+          "reactions": 0,
+          "views": 134
         }
       ],
       "views_measured_24h": 89,
@@ -15454,16 +15575,11 @@
       ],
       "updated_at": "2026-12-10T01:12:24Z",
       "url": "https://github.com/microsoft/FreeHand",
-      "value_score": 36.12,
-      "views": 140,
-      "views_age_hours": 97.2,
+      "value_score": 35.53,
+      "views": 149,
+      "views_age_hours": 115.2,
       "views_at_24h": 82,
       "views_history": [
-        {
-          "at": "2026-12-10T20:23:49.817422Z",
-          "reactions": 0,
-          "views": 80
-        },
         {
           "at": "2026-12-11T02:23:50.375817Z",
           "reactions": 0,
@@ -15498,6 +15614,11 @@
           "at": "2026-12-14T02:23:54.616928Z",
           "reactions": 0,
           "views": 140
+        },
+        {
+          "at": "2026-12-14T20:24:06.219734Z",
+          "reactions": 0,
+          "views": 149
         }
       ],
       "views_measured_24h": 90,
@@ -15912,16 +16033,11 @@
       "topics": [],
       "updated_at": "2026-12-10T15:10:58Z",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "value_score": 32.52,
-      "views": 112,
-      "views_age_hours": 83.1,
-      "views_at_24h": 70,
+      "value_score": 33.12,
+      "views": 124,
+      "views_age_hours": 101.1,
+      "views_at_24h": 72,
       "views_history": [
-        {
-          "at": "2026-12-10T20:23:49.497755Z",
-          "reactions": 1,
-          "views": 37
-        },
         {
           "at": "2026-12-11T02:23:49.851622Z",
           "reactions": 1,
@@ -15956,6 +16072,11 @@
           "at": "2026-12-14T02:23:54.220708Z",
           "reactions": 1,
           "views": 112
+        },
+        {
+          "at": "2026-12-14T20:24:05.701421Z",
+          "reactions": 1,
+          "views": 124
         }
       ],
       "views_measured_24h": 78,
@@ -19601,6 +19722,7 @@
       "open_issues": 210,
       "published_at": "2026-12-14T15:15:22.936156Z",
       "pushed_at": "2026-12-14T15:03:49Z",
+      "reactions": 0,
       "readme_fp": "80c4b6024c2ff42d",
       "repo_id": 1471593203,
       "revisit_of": "",
@@ -19619,6 +19741,17 @@
       "topics": [],
       "updated_at": "2026-12-14T15:13:34Z",
       "url": "https://github.com/rokartur/rscode",
+      "value_score": 40.78,
+      "views": 39,
+      "views_age_hours": 5.1,
+      "views_at_24h": 93,
+      "views_history": [
+        {
+          "at": "2026-12-14T20:24:01.489459Z",
+          "reactions": 0,
+          "views": 39
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -22930,10 +23063,10 @@
       ],
       "updated_at": "2026-12-11T15:12:58Z",
       "url": "https://github.com/wrong-nebula/sculta",
-      "value_score": 33.73,
-      "views": 112,
-      "views_age_hours": 59.2,
-      "views_at_24h": 77,
+      "value_score": 34.33,
+      "views": 123,
+      "views_age_hours": 77.2,
+      "views_at_24h": 78,
       "views_history": [
         {
           "at": "2026-12-11T20:23:52.015999Z",
@@ -22964,6 +23097,11 @@
           "at": "2026-12-14T02:23:53.406038Z",
           "reactions": 0,
           "views": 112
+        },
+        {
+          "at": "2026-12-14T20:24:04.648740Z",
+          "reactions": 0,
+          "views": 123
         }
       ],
       "views_measured_24h": 83,
