@@ -1106,13 +1106,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5257138,
-      "finished_at": "2026-12-13T22:23:48.308776Z",
+      "devto_id": 5266427,
+      "finished_at": "2026-12-14T22:23:49.085137Z",
       "published": true,
-      "title": "Qwen3.5-9B and DeepSeek-V4.1-Flash Lead the Local and Inference Performance Charge",
-      "topic_key": "inference-and-reasoning",
-      "url": "https://dev.to/githubopensource/qwen35-9b-and-deepseek-v41-flash-lead-the-local-and-inference-performance-charge-jnh",
-      "words": 1152
+      "title": "DeepSeek-V4.1-Flash Lands Alongside 98.2 Percent GPU Utilization Tricks",
+      "topic_key": "model-optimization-and-inference",
+      "url": "https://dev.to/githubopensource/deepseek-v41-flash-lands-alongside-982-percent-gpu-utilization-tricks-140k",
+      "words": 1043
     },
     "poll-close": {
       "finished_at": "2026-12-10T18:54:00.422789Z",
@@ -5555,6 +5555,7 @@
         "DeepSeek"
       ],
       "narrative_hook": "Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.",
+      "news_cover_url": "https://i.ibb.co/HRRgVdZ/project-news-cover-ea40a08e03b4.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.</b>\n\n🧬 <b>In this brief:</b> DeepSeek-V4.1-Flash · GPT 6.2 Sol · MintZero · MixLoop · GPT-6.3 Astra · DeepSeek\n\n<b>1/ DeepSeek-V4.1-Flash</b>\nDeepSeek reported the DeepSeek-V4.1-Flash checkpoint.\nIt matches GPT 6.2 Sol on Terminal-Bench 4.1.\nIt brings a notable jump in long-horizon computer use and coding tasks.\n<i>the model card is up</i>\n<i>◻️ Not confirmed — treat this as a rumour.</i>\n\n<b>2/ MintZero GPU Utilization</b>\nResearchers achieved 98.2 percent active GPU load by removing synchronization barriers.\nMultiple LoRA adapters train independently on a single frozen base model.\nIt removes bottlenecks in fine-tuning infrastructure.\n<i>the research paper is published on arXiv</i>\n\n<b>3/ MixLoop Inference Depth</b>\nMixLoop routes requests through transformer layers dynamically based on complexity.\nSimple queries use fewer passes while complex tasks get more compute.\nIt delivers up to 2.36 times higher request throughput without scaling parameters.\n<i>the preprint is available on arXiv</i>\n\n<b>4/ KTransformers Fine-Tuning</b>\nResearchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM.\nThe system leverages the CPU directly for computations using BF16 precision.\nIt drops memory barriers for local training of massive models.\n<i>code and paper are available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra high demand and speed throttling</i>\n◻️ <i>Locating SS Vedamore shipwreck using GPT-6.3 Astra</i>\n◻️ <i>Permanent 3x weekly limits for GPT-6.3 Astra</i>\n\n<i>What is your current workaround for high VRAM consumption during model fine-tuning?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-14T12:49:18.151802Z",
