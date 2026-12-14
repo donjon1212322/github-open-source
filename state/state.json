@@ -964,16 +964,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-14",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1797261298.3597908,
-      3990
+      1797272028.3860948,
+      4101
     ],
     [
-      1797261309.7028902,
-      1458
+      1797272032.0874038,
+      1473
     ]
   ],
   "last_runs": {
@@ -1090,11 +1090,9 @@
       "telegram_message_id": 3718
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-13T18:13:52.611518Z",
-      "published": false,
-      "published_today": "",
-      "reason": "two_post_experiment",
-      "repo": ""
+      "finished_at": "2026-12-14T18:13:59.212351Z",
+      "repo": "baarai/artex",
+      "telegram_message_id": 3721
     },
     "publish:us_morning": {
       "finished_at": "2026-12-14T15:15:22.936514Z",
@@ -6542,6 +6540,150 @@
       "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "baarai/artex": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Security",
+      "contributors_count": 167,
+      "created_at": "2026-10-08T21:14:39Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:43:59.211971+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:43:59.211971+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "description_fp": "63354445d2fada99",
+      "forks": 15003,
+      "full_name": "BaaRai/ARTEX",
+      "generated": {
+        "article_markdown": "## What it is\n\nARTEX is a self-hosted, LLM-driven penetration testing platform designed to run multi-agent offensive security tasks. Rather than acting as a simple chat wrapper around a traditional scanner, it uses a planner to split goals into intents while workers execute real tools. The system records everything into two linked graphs: a shared asset graph and a per-task exploration graph.\n\n## Why it matters\n\nSecurity assessments often generate isolated alerts without clear reproducibility. ARTEX solves this by anchoring every finding to the exact request and response captured through its recording MITM proxy and browser extension, giving developers and testers verifiable evidence instead of chat logs.\n\n## Key features\n\n- Maintain two linked graphs for shared assets and task exploration\n- Record every HTTP and tool call through a local MITM proxy\n- Rotate between multiple LLM provider profiles for worker tasks\n- Enforce human-in-the-loop approval gates and scope rules\n- Bundle a Next.js UI inside a single Go binary with PostgreSQL\n\n## Quick start\n\n```bash\ngit clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env\ndocker compose build artex artex-runner\n```\n\n## Who should try it\n\nSecurity professionals and red teams who want a self-hosted platform to automate penetration testing tasks with strict scope controls and verifiable evidence trails.\n\n## Verdict\n\nARTEX brings structured multi-agent automation to offensive security with strong auditing capabilities, though it requires careful configuration of container isolation and scopes.",
+        "article_title": "BaaRai/ARTEX: Self-Hosted Autonomous Penetration Testing Platform",
+        "card_hook": "Autonomous penetration testing with evidence",
+        "card_subline": "Self-hosted multi-agent security platform that keeps an audit trail for findings",
+        "category": "Security",
+        "discussion_question": "Which LLM provider do you use for running autonomous security agents?",
+        "hook": "Go penetration testing CLI and platform that automates multi-agent offensive security and evidence gathering",
+        "key_features": [
+          "Maintain two linked graphs for shared assets and task exploration",
+          "Record every HTTP and tool call through a local MITM proxy",
+          "Rotate between multiple LLM provider profiles for worker tasks",
+          "Enforce human-in-the-loop approval gates and scope rules",
+          "Bundle a Next.js UI inside a single Go binary with PostgreSQL"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/BaaRai/ARTEX.git && cd ARTEX && cp .env.example .env && docker compose build artex artex-runner",
+        "safety": "dual_use",
+        "safety_reason": "ARTEX is an autonomous penetration testing and offensive security platform which can be used for legitimate security assessments as well as potential abuse.",
+        "scene": "You are trying to map a complex web app, stringing together half-baked scanner outputs and manual curl requests while losing track of what you actually tested.",
+        "social_text": "Self-hosted autonomous penetration testing platform with dual-graph asset tracking and request recording.",
+        "summary": "ARTEX splits penetration testing tasks between a planner and executing workers using dual underlying graphs. It separates shared asset tracking from per-task exploration history to log every finding with its exact network traffic. The platform supports multi-provider LLM worker rotation and human-in-the-loop approvals for safe execution.",
+        "surfaces": {
+          "Facebook_body": "Security teams can now automate routine testing and evidence gathering using a self-hosted platform that runs locally. The system organizes tasks by separating shared asset tracking from individual exploration history, recording every network call for a complete audit trail. It is designed for engineers who want automated workflows without giving up control over scope rules and execution.\n\nThe platform relies on multiple worker profiles to handle tasks while keeping human approval gates in place for critical steps. Everything is bundled into a single binary with a web interface and database support, making deployment straightforward for teams that manage their own infrastructure.\n\nThis tool is built specifically for security engineers and red teams who need local control over automated testing workflows. If your team is prepared to manage scope rules and container isolation, it provides a practical way to run closed-loop security checks.",
+          "Facebook_headline": "Automated security testing for teams",
+          "Facebook_lead": "Run automated security checks and gather evidence locally with a self-hosted assistant that keeps you in control.",
+          "bluesky_headline": "Automate security testing with local AI",
+          "bluesky_lead": "An open-source command line tool that splits security tasks between a planner and executing workers.",
+          "devto_body": "## What it is\n\nARTEX is an open-source Go penetration testing CLI and platform (AGPL-3.0) that automates multi-agent offensive security and evidence gathering. It is designed for security engineers and red teams looking to run closed-loop offensive security workflows locally with full visibility.\n\n## How it works\n\nThe platform splits penetration testing tasks between a planner and executing workers using dual underlying graphs. It separates shared asset tracking from per-task exploration history to log every finding alongside its exact network traffic. A local MITM proxy records every HTTP and tool call, and the system supports multi-provider LLM worker rotation alongside human-in-the-loop approval gates.\n\n## Key features\n\n- Maintains two linked graphs for shared assets and task exploration\n- Records every HTTP and tool call through a local MITM proxy\n- Rotates between multiple LLM provider profiles for worker tasks\n- Enforces human-in-the-loop approval gates and scope rules\n- Bundles a Next.js UI inside a single Go binary with PostgreSQL\n\n## Getting started\n\nClone the repository from BaaRai/ARTEX, ensure you have Go and PostgreSQL available, and build the single binary containing the Next.js UI.\n\n## When not to use it\n\nSkip it if you are not prepared to manage scope rules and container isolation.",
+          "devto_requirements": [
+            "Go runtime",
+            "PostgreSQL database",
+            "Container isolation environment"
+          ],
+          "seo_description": "Automate penetration testing and evidence gathering locally with ARTEX, an open-source platform built for security teams and red teams.",
+          "seo_query": "open source AI penetration testing platform",
+          "seo_title": "Open-Source AI Penetration Testing Platform - ARTEX",
+          "telegraph_angle": "Explain the architecture of dual-graph penetration testing and how human-in-the-loop controls keep autonomous red teaming safe."
+        },
+        "tension": "Scanners flood you with unverified alerts while manual checks leave no clean audit trail of the exact requests that triggered a vulnerability.",
+        "turn": "ARTEX replaces chat-based wrappers with a closed-loop planner and worker model that ties every finding directly to captured HTTP traffic.",
+        "verdict": "Essential for security teams wanting local control over autonomous red teaming, but skip it if you are not prepared to manage scope rules and container isolation.",
+        "who_for": "Security engineers and red teams building automated testing workflows.",
+        "why_now": "Multi-agent planning and model-agnostic execution make it practical to run closed-loop offensive security workflows locally."
+      },
+      "hn_points": 212,
+      "homepage": "",
+      "id": 1410961834,
+      "image_url": "https://i.ibb.co/b8GjMPM/Baa-Rai-ARTEX-preview-a45e89d23c13.jpg",
+      "is_dual_use": true,
+      "is_hidden_gem": false,
+      "language": "Go",
+      "languages": {
+        "Go": 11885761,
+        "JavaScript": 298873,
+        "Python": 281168,
+        "Shell": 160091,
+        "TypeScript": 2840594
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/tasks.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/findings.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/sessions.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/graph.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/assets_test.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/traffic.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/chat.png",
+        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/intercept.png"
+      ],
+      "name": "ARTEX",
+      "open_issues": 165,
+      "published_at": "2026-12-14T18:13:59.211999Z",
+      "pushed_at": "2026-12-14T18:13:37Z",
+      "readme_fp": "58d0828544bb5a37",
+      "repo_id": 1410961834,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 65.8,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 41332,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3721",
+      "telegram_message_id": 3721,
+      "telegraph_url": "https://telegra.ph/BaaRaiARTEX-Self-Hosted-Autonomous-Penetration-Testing-Platform-12-14",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "updated_at": "2026-12-14T18:13:19Z",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "baidu/unlimited-svg": {
       "articles": {},
@@ -23428,134 +23570,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 154,
-      "created_at": "2026-10-08T21:14:39Z",
-      "default_branch": "main",
-      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "disabled": false,
-      "fork": false,
-      "forks": 14693,
-      "forks_count": 14693,
-      "full_name": "BaaRai/ARTEX",
-      "has_readme": true,
-      "hn_points": 212,
-      "homepage": "",
-      "id": 1410961834,
-      "is_dual_use": true,
-      "is_hidden_gem": false,
-      "language": "Go",
-      "languages": {
-        "Go": 11507272,
-        "JavaScript": 295542,
-        "Python": 281168,
-        "Shell": 137598,
-        "TypeScript": 2833331
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/tasks.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/findings.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/sessions.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/graph.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/assets_test.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/traffic.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/chat.png",
-        "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/intercept.png"
-      ],
-      "name": "ARTEX",
-      "non_software_reason": "",
-      "open_issues": 188,
-      "open_issues_count": 188,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-13T15:00:20Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"web/public/logo.svg\" width=\"84\" alt=\"ARTEX logo\" />\n\n# ARTEX\n\n**Autonomous penetration testing that keeps its receipts.**\n\n\nSelf-hosted multi-agent offensive security. A planner explores, workers run real tools,\nand every finding stays bound to the assets and HTTP traffic that prove it.\n\n[![Release](https://badgen.net/github/release/BaaRai/ARTEX?label=release&color=6b34db)](https://github.com/BaaRai/ARTEX/releases)\n[![License](https://img.shields.io/github/license/BaaRai/ARTEX?color=6b34db)](LICENSE)\n[![X](web/public/x-badge.svg)](https://x.com/racem_m3lm)\n[![CI](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/BaaRai/ARTEX/actions/workflows/ci.yml)\n[![Go](https://img.shields.io/github/go-mod/go-version/BaaRai/ARTEX?color=6b34db)](go.mod)\n[![Discord](https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white)](https://discord.gg/VKyvMTcgXh)\n\n[Quick start](#quick-start) · [Install guide](INSTALL.md) · [Screenshots](#screenshots) · [How it works](#how-it-works) · [Installation](#installation) · [Configuration](#configuration) · [Security](SECURITY.md)\n\n[![Join us on Di",
-      "readme_len": 65974,
-      "repo_id": 1410961834,
-      "score": 65.8,
-      "score_parts": {
-        "acceleration": 0.778,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.59,
-        "age_days": 66.1,
-        "appeal": 0.796,
-        "burst": 0.074,
-        "community": 0.907,
-        "content": 0.519,
-        "corroboration": 0.741,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 496.5,
-        "forks_rate": 0.87,
-        "freshness": 0.296,
-        "growth": 0.611,
-        "growth_measured": 1,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 1395.83
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          23549,
-          8735
-        ],
-        [
-          "2026-12-02",
-          28544,
-          10291
-        ],
-        [
-          "2026-12-06",
-          32867,
-          11791
-        ],
-        [
-          "2026-12-10",
-          35711,
-          12903
-        ]
-      ],
-      "stargazers_count": 40299,
-      "stars": 40299,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "artex",
-        "autonomous-agents",
-        "bug-bounty",
-        "docker",
-        "golang",
-        "linux",
-        "llm",
-        "mcp",
-        "nextjs",
-        "penetration-testing",
-        "pentest",
-        "postgresql",
-        "rea",
-        "red-team",
-        "security",
-        "security-automation",
-        "sqlite",
-        "typescript"
-      ],
-      "updated_at": "2026-12-14T00:23:43Z",
-      "url": "https://github.com/BaaRai/ARTEX"
-    },
-    {
-      "archived": false,
       "contributors_count": 11,
       "created_at": "2026-12-11T04:21:45Z",
       "default_branch": "main",
@@ -29298,8 +29312,8 @@
     "baarai/artex": {
       "first_seen_at": "2026-11-21T00:25:24.779753Z",
       "full_name": "BaaRai/ARTEX",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-14T00:25:35.993608Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-14T18:13:59.212322Z",
       "repo_id": 1410961834,
       "sources": [
         "github_search",
@@ -29328,8 +29342,8 @@
         ],
         [
           "2026-12-14",
-          40299,
-          14693
+          41332,
+          15003
         ]
       ]
     },
