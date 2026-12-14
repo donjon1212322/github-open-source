@@ -1029,7 +1029,7 @@
       "week": "2026-W50"
     },
     "facebook-handoff": {
-      "finished_at": "2026-12-13T18:31:12.040545Z",
+      "finished_at": "2026-12-14T18:31:15.126530Z",
       "queued": 1,
       "reason": "queued"
     },
@@ -6560,6 +6560,11 @@
           "attempts": 0,
           "due_at": "2026-12-14T18:43:59.211971+00:00",
           "status": "pending"
+        },
+        "facebook_sheet": {
+          "at": "2026-12-14T18:31:16.460289Z",
+          "status": "queued",
+          "via": "make.com"
         },
         "mastodon": {
           "attempts": 0,
