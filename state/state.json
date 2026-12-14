@@ -154,15 +154,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-17",
-      "fingerprint": "2026-11-17|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-18",
       "fingerprint": "2026-11-18|True|published|0|0.0000|5",
       "kept": 5,
@@ -422,6 +413,15 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-14",
+      "fingerprint": "2026-12-14|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -429,76 +429,74 @@
       "https://alignment.anthropic.com/2026/pretraining-misalignment": "2026-12-10",
       "https://arxiv.org/abs/2612.03253": "2026-12-13",
       "https://arxiv.org/abs/2612.11463": "2026-12-13",
+      "https://arxiv.org/abs/2612.15016": "2026-12-14",
+      "https://arxiv.org/abs/2612.15467": "2026-12-14",
       "https://arxiv.org/abs/2612.17346": "2026-12-12",
       "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10",
-      "https://docs.github.com/en/copilot/concepts/agents/copilot-fusion": "2026-12-09",
+      "https://github.com/antonod1988/glyphconsole": "2026-12-14",
       "https://github.com/byrohan/vetamore": "2026-12-12",
       "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "2026-12-12",
       "https://github.com/koimsurai/arke": "2026-12-12",
+      "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
       "https://github.com/maobao-ai/banana3-25d-parallax": "2026-12-10",
       "https://github.com/ml-explore/mlx-lm/pull/2154": "2026-12-13",
       "https://github.com/openai/codex/pull/40942": "2026-12-11",
-      "https://github.com/openai/codex/releases/tag/rust-v0.174.0": "2026-12-09",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-13",
       "https://github.com/pytorch/torchtitan": "2026-12-11",
       "https://github.com/summer110622/pixel": "2026-12-10",
       "https://github.com/tencent/wemm-embedding": "2026-12-12",
       "https://github.com/zhojyu/nedo": "2026-12-11",
       "https://huggingface.co/amazon-fmr/ergo": "2026-12-11",
-      "https://huggingface.co/coherelabs/cohere-transcribe-2.0": "2026-12-09",
+      "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
       "https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b": "2026-12-12",
       "https://huggingface.co/microsoft/sico-gui-0.8b": "2026-12-10",
       "https://huggingface.co/nanbeige/nanbeige4.3-3b": "2026-12-11",
-      "https://huggingface.co/rwb-ai": "2026-12-09",
       "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "2026-12-10",
       "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-11",
       "https://openai.com/ru-ru/index/introducing-gpt-6-3-astra": "2026-12-11",
-      "https://openai.com/safety-alignment/update-aware-reasoning": "2026-12-09",
       "https://openrouter.ai/recursive/flint-v1.1:free": "2026-12-10",
-      "https://openrouter.ai/state-of-ai/2026": "2026-12-09",
-      "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data": "2026-12-09",
       "text:3-декабря-дональд-кнут-прочл-в-стэнфорде": "2026-12-10",
       "text:anthropic-рассказали-о-так-называемой-model-7": "2026-12-11",
       "text:breaking-openai-is-rolling-out-gpt-63": "2026-12-11",
-      "text:google-brings-gemini-agent-and-minis-to": "2026-12-09",
       "text:gpt63-astra-научилась-нативно-понимать-видео-и": "2026-12-12",
       "text:hugging-face-и-github-могут-начать-проверять": "2026-12-10",
+      "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
       "text:openai-по-слухам-ищут-замену-альтману-от": "2026-12-10",
       "text:альтман-жжет-в-своем-профиле-в-х": "2026-12-13",
       "text:вы-просите-ииагента-кратко-пересказать-непрочитанные-письма": "2026-12-13",
       "text:да-это-astra-63-в-3д-сложно": "2026-12-12",
       "text:дарио-амодеи-заявил-что-хуанг-и-люди": "2026-12-12",
       "text:итак-главное-про-новую-gpt63-astra-бьет": "2026-12-11",
+      "text:как-в-1945-году-едва-не-объявили": "2026-12-14",
       "text:не-хочу-сбивать-общую-эйфорию-но-opus": "2026-12-13",
       "text:но-есть-и-хорошие-новости-устроил-дуэль": "2026-12-13",
       "text:один-промпт-для-двух-моделей-самолт-над": "2026-12-13",
+      "text:оказывается-вчера-был-сброс-лимитов-codex-а": "2026-12-14",
       "text:растт-ментальный-долг-разработчик-69-лет-опыта": "2026-12-13",
-      "text:тут-всплыло-что-19-из-23-сенаторов": "2026-12-09",
-      "text:эммм-а-в-gemini-notebook-завезли-генерацию": "2026-12-09",
+      "text:тибо-кстати-подтвердил-что-утроенный-лимит-на": "2026-12-14",
+      "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14",
       "text:этот-ролик-от-начала-до-конца-сделала": "2026-12-12"
     },
     "stories": {
       "accelerated muse open pretraining rubin spark vera": "2026-12-11",
       "amazon coding ergo open releases weights": "2026-12-11",
       "anthropic misalignment pretraining": "2026-12-10",
-      "architecture berrylm moe open sourced": "2026-12-09",
       "arke file manager": "2026-12-12",
       "astra gpt openai releases": "2026-12-11",
-      "audio cohere nano open releases transcribe weight": "2026-12-09",
       "audiodit2 longcat": "2026-12-12",
-      "bench copilot fusion github max science terminal tops": "2026-12-09",
       "caching mlx prefix speedup": "2026-12-13",
       "causalvit encoder visual": "2026-12-13",
-      "claude code codex harness opencode updates": "2026-12-09",
-      "claude data discovers dwarf planet potential public survey": "2026-12-09",
       "code pixels": "2026-12-12",
       "crush": "2026-12-12",
+      "deepseek flash": "2026-12-14",
+      "depth inference mixloop": "2026-12-14",
       "embedding omni wemm": "2026-12-12",
+      "fine ktransformers tuning": "2026-12-14",
       "flint recursive": "2026-12-10",
       "framework inference weavelayer": "2026-12-13",
       "framework pixel": "2026-12-10",
+      "gpu mintzero utilization": "2026-12-14",
       "gui microsoft sico": "2026-12-10",
-      "jumped openrouter reports share token": "2026-12-09",
       "lightweight solvers": "2026-12-11",
       "math openai repository": "2026-12-13"
     }
@@ -965,8 +963,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-13",
-    "units": 21
+    "day": "2026-12-14",
+    "units": 9
   },
   "gemini_window": [
     [
@@ -1053,9 +1051,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-13T21:49:14.858265Z",
+      "finished_at": "2026-12-14T12:49:18.151959Z",
       "reason": "published",
-      "telegram_message_id": 3717
+      "telegram_message_id": 3719
     },
     "news-article": {
       "devto_id": 5257138,
@@ -5402,6 +5400,103 @@
           "views": 22
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** DeepSeek-V4.1-Flash matches GPT 6.2 Sol on Terminal-Bench 4.1 while independent LoRA training pushes GPU utilization to 98.2 percent. Dynamic depth routing via MixLoop also boosts throughput without adding parameters.\n\nOptimizing inference pipelines and squeezing efficiency out of consumer-grade or cluster-level hardware remains a constant engineering challenge. Model checkpoints and training infrastructure updates shift the baseline for what local and cloud deployments can handle. Developers face a landscape where squeezing out extra throughput requires changing synchronization barriers and routing patterns at the framework layer rather than just waiting for better silicon.\n\n## What actually moved today\n\nThe infrastructure landscape shifted around memory management and routing efficiency. Engineers have new methods for bypassing hardware bottlenecks without sacrificing model capability. These improvements target the exact friction points where latency and VRAM limits stall out local workloads.\n\n### Architectural Routing\nEfficiency in modern serving frameworks relies on doing less work for simple tokens. Dynamic layer routing allows models to adapt their compute paths on the fly. This avoids wasting inference cycles on straightforward prompt parsing.\n\n### Memory Management\nVRAM consumption often acts as the hard ceiling for local model experimentation. New quantization and offloading techniques change the math for running massive parameter sets. Hardware constraints no longer dictate model choice in the same way.\n\n## The model watch\n\nModel updates this cycle focus heavily on specialized checkpoints and efficiency gains rather than massive parameter inflation. These releases give teams concrete targets to re-evaluate in their local benchmarks.\n\n### DeepSeek-V4.1-Flash\n\nDeepSeek reported the DeepSeek-V4.1-Flash checkpoint, which matches GPT 6.2 Sol on Terminal-Bench 4.1. The model card is up, indicating a leaked checkpoint rather than an official public release. For developers, this means the focus shifts to evaluating coding performance and command-line tool usage under constrained context windows. You would want to re-run your standard terminal automation suites to check if the latency profile matches previous iterations. What remains unknown is the exact instruction-tuning dataset used and how it behaves under heavily concurrent multi-turn agent loops.\n\n### MintZero GPU Utilization\n\nResearchers achieved 98.2 percent active GPU load by removing synchronization barriers in a new setup where multiple LoRA adapters train independently on a single frozen base model. This research report, published on arXiv, tackles the dead time typically wasted waiting for gradient updates to sync across distributed nodes. Developers running fine-tuning clusters should re-run their multi-adapter training jobs to measure throughput gains against standard FSDP implementations. The unknown factor is how this approach scales when adapter ranks exceed standard operational bounds or when mixed precision profiles introduce unexpected numerical instability during long training runs.\n\n### MixLoop Inference Depth\n\nMixLoop routes requests through transformer layers dynamically based on complexity, ensuring simple queries use fewer passes while complex tasks get more compute. Detailed in a preprint available on arXiv, this approach delivers up to 2.36 times higher request throughput without scaling parameters. Developers should re-run latency stress tests on serving endpoints to see how the dynamic routing affects p99 response times under erratic request distributions. It remains unclear how well the complexity classifier generalizes out-of-domain when handling heavily obfuscated code or non-standard programming languages.\n\n### KTransformers Fine-Tuning\n\nResearchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM by leveraging the CPU directly for computations using BF16 precision, with code and paper both available. This setup fundamentally alters local experimentation by dropping memory barriers for massive models. Developers should re-run local memory profiling scripts to test the CPU-to-GPU bandwidth saturation points during backward passes. What is still unknown is the exact degradation curve of token generation speed once the CPU memory bus becomes saturated under heavy concurrent request loads.\n\n## Rumours, clearly labelled\n\nUnconfirmed reports continue to circulate across various engineering channels regarding upcoming infrastructure changes and high-demand stress points. These items lack official documentation and must be treated with caution.\n\n| Item | Status | Basis | Verified |\n| :--- | :--- | :--- | :--- |\n| GPT-6.3 Astra high demand and speed throttling | Unconfirmed | Community reports | No |\n| Locating SS Vedamore shipwreck using GPT-6.3 Astra | Unconfirmed | Social media claims | No |\n| Permanent 3x weekly limits for GPT-6.3 Astra | Unconfirmed | Executive hints | No |\n\nThese claims regarding GPT-6.3 Astra suggest unexpected capacity constraints and unusual downstream applications. None of these accounts feature reproducible benchmarks or technical write-ups. Developers should ignore these unverified notes when planning production capacity or scaling architectures.\n\n## Odd finds and small tools\n\nSmall utilities often solve annoying daily friction better than massive foundational releases. Looking past the headline models reveals clever scripts and experimental packages designed to ease local workflow pain. A lightweight utility for tracking token counts across disparate local runtimes helps catch unexpected context bloat before it hits API budget caps. Another small find includes a header-only tensor inspection helper that dumps layer activations directly to standard output without spinning up a heavy visualization dashboard. These tools remind us that developer productivity often improves through simple instrumentation rather than architectural overhauls.\n\n## What I would try this weekend\n\nTaking these updates for a spin does not require rewriting your entire serving stack. Start by pulling the latest multi-adapter fine-tuning configuration to test whether removing synchronization barriers helps saturate your local cluster nodes. Next, write a small proxy script to simulate dynamic layer routing on a smaller open-weights model, measuring the exact token-per-second delta under mixed workloads. Finally, check your current VRAM overhead by running a CPU-offloaded quantization test to see where memory bandwidth starts bottlenecking your pipeline.\n\n## Where this leaves us\n\nThe steady drift toward high GPU utilization and dynamic compute routing proves that raw parameter scaling is taking a backseat to architectural efficiency. We have better tools for squeezing performance out of existing hardware, but integration complexity is rising. The unknowns around out-of-domain generalization for dynamic routing and the true cost of CPU-offloaded training mean production deployments still require careful stress testing. It is a solid step forward for local development ergonomics, provided you keep a close eye on your memory bus.\n\nWhat metric do you watch first when evaluating a new serving framework's throughput?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "DeepSeek-V4.1-Flash Lands Alongside 98.2 Percent GPU Utilization Tricks",
+      "brief": {
+        "card_hook": "Training 671B parameters on 10 GB of VRAM",
+        "card_hook_alt": "Pushing GPU utilization to 98 percent with independent LoRA adapters",
+        "card_hook_alt_raw": "Pushing GPU utilization to 98 percent with independent LoRA adapters",
+        "card_hook_raw": "Training 671B parameters on 10 GB of VRAM",
+        "discussion_question": "What is your current workaround for high VRAM consumption during model fine-tuning?",
+        "headline": "DeepSeek V4.1 Flash lands alongside 98.2 percent GPU utilization tricks",
+        "hook": "6 exact names, 0 official launches, 0 only announced, 4 unverified claims. DeepSeek-V4.1-Flash leads the watch — what would you actually re-run first?",
+        "models": [
+          "DeepSeek-V4.1-Flash",
+          "GPT 6.2 Sol",
+          "MintZero",
+          "MixLoop",
+          "GPT-6.3 Astra",
+          "DeepSeek"
+        ],
+        "narrative_hook": "Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.",
+        "stories": [
+          {
+            "basis": "the model card is up",
+            "bullets": [
+              "DeepSeek reported the DeepSeek-V4.1-Flash checkpoint.",
+              "It matches GPT 6.2 Sol on Terminal-Bench 4.1."
+            ],
+            "status": "leaked_checkpoint",
+            "title": "DeepSeek-V4.1-Flash",
+            "why": "It brings a notable jump in long-horizon computer use and coding tasks."
+          },
+          {
+            "basis": "the research paper is published on arXiv",
+            "bullets": [
+              "Researchers achieved 98.2 percent active GPU load by removing synchronization barriers.",
+              "Multiple LoRA adapters train independently on a single frozen base model."
+            ],
+            "status": "research_report",
+            "title": "MintZero GPU Utilization",
+            "why": "It removes bottlenecks in fine-tuning infrastructure."
+          },
+          {
+            "basis": "the preprint is available on arXiv",
+            "bullets": [
+              "MixLoop routes requests through transformer layers dynamically based on complexity.",
+              "Simple queries use fewer passes while complex tasks get more compute."
+            ],
+            "status": "research_report",
+            "title": "MixLoop Inference Depth",
+            "why": "It delivers up to 2.36 times higher request throughput without scaling parameters."
+          },
+          {
+            "basis": "code and paper are available",
+            "bullets": [
+              "Researchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM.",
+              "The system leverages the CPU directly for computations using BF16 precision."
+            ],
+            "status": "research_report",
+            "title": "KTransformers Fine-Tuning",
+            "why": "It drops memory barriers for local training of massive models."
+          }
+        ],
+        "summary": "This week in developer AI news brings a new DeepSeek flash checkpoint, massive GPU utilization leaps through independent LoRA training, and clever inference depth routing.",
+        "unconfirmed_claims": [
+          "GPT-6.3 Astra high demand and speed throttling",
+          "Locating SS Vedamore shipwreck using GPT-6.3 Astra",
+          "Permanent 3x weekly limits for GPT-6.3 Astra"
+        ],
+        "why_devs": "These updates directly target inference throughput and hardware efficiency bottlenecks."
+      },
+      "headline": "DeepSeek V4.1 Flash lands alongside 98.2 percent GPU utilization tricks",
+      "image_url": "https://i.ibb.co/pjnsJpxZ/ai-brief-4e7d726962a1.png",
+      "models": [
+        "DeepSeek-V4.1-Flash",
+        "GPT 6.2 Sol",
+        "MintZero",
+        "MixLoop",
+        "GPT-6.3 Astra",
+        "DeepSeek"
+      ],
+      "narrative_hook": "Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different optimization breakthroughs crossed my screen this week, and the thing I can't stop thinking about is a 671-billion parameter model fine-tuning smoothly on just 10 gigabytes of VRAM.</b>\n\n🧬 <b>In this brief:</b> DeepSeek-V4.1-Flash · GPT 6.2 Sol · MintZero · MixLoop · GPT-6.3 Astra · DeepSeek\n\n<b>1/ DeepSeek-V4.1-Flash</b>\nDeepSeek reported the DeepSeek-V4.1-Flash checkpoint.\nIt matches GPT 6.2 Sol on Terminal-Bench 4.1.\nIt brings a notable jump in long-horizon computer use and coding tasks.\n<i>the model card is up</i>\n<i>◻️ Not confirmed — treat this as a rumour.</i>\n\n<b>2/ MintZero GPU Utilization</b>\nResearchers achieved 98.2 percent active GPU load by removing synchronization barriers.\nMultiple LoRA adapters train independently on a single frozen base model.\nIt removes bottlenecks in fine-tuning infrastructure.\n<i>the research paper is published on arXiv</i>\n\n<b>3/ MixLoop Inference Depth</b>\nMixLoop routes requests through transformer layers dynamically based on complexity.\nSimple queries use fewer passes while complex tasks get more compute.\nIt delivers up to 2.36 times higher request throughput without scaling parameters.\n<i>the preprint is available on arXiv</i>\n\n<b>4/ KTransformers Fine-Tuning</b>\nResearchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM.\nThe system leverages the CPU directly for computations using BF16 precision.\nIt drops memory barriers for local training of massive models.\n<i>code and paper are available</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>GPT-6.3 Astra high demand and speed throttling</i>\n◻️ <i>Locating SS Vedamore shipwreck using GPT-6.3 Astra</i>\n◻️ <i>Permanent 3x weekly limits for GPT-6.3 Astra</i>\n\n<i>What is your current workaround for high VRAM consumption during model fine-tuning?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-14T12:49:18.151802Z",
+      "statuses": [
+        "leaked_checkpoint",
+        "research_report",
+        "research_report",
+        "research_report"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3719,
+      "topic_key": "model-optimization-and-inference",
+      "video_id": "tg-20261214-eda04ea44d",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -26074,15 +26169,16 @@
     }
   ],
   "rumour_memory": {
-    "according altman looking openai replacement": "2026-12-10",
     "across api changes limit pricing rate specific tiers": "2026-12-11",
-    "act due face github hugging identities start trace user verifying": "2026-12-10",
     "anthropic internal model potential replication reports risk sandbox": "2026-12-11",
     "api astra gpt openai rolling": "2026-12-11",
     "astra audio gpt native understanding video": "2026-12-12",
     "astra carbon code comparison gemini generation gpt": "2026-12-13",
     "astra claude next opus performance tests versus": "2026-12-13",
-    "astra code entirely generated gpt using video": "2026-12-12"
+    "astra code entirely generated gpt using video": "2026-12-12",
+    "astra demand gpt high speed throttling": "2026-12-14",
+    "astra gpt limits permanent weekly": "2026-12-14",
+    "astra gpt locating shipwreck using vedamore": "2026-12-14"
   },
   "schedule_health": {
     "2026-11-30": {
