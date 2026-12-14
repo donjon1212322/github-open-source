@@ -966,16 +966,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-13",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1797174841.6383984,
-      4093
+      1797210828.417732,
+      3981
     ],
     [
-      1797174845.1900797,
-      1472
+      1797210831.534365,
+      1473
     ]
   ],
   "last_runs": {
@@ -1087,9 +1087,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-13T01:14:05.957291Z",
-      "repo": "aditya1404sal/wasmdroid",
-      "telegram_message_id": 3713
+      "finished_at": "2026-12-14T01:13:57.430499Z",
+      "repo": "larpcity/larp",
+      "telegram_message_id": 3718
     },
     "publish:us_midday": {
       "finished_at": "2026-12-13T18:13:52.611518Z",
@@ -12882,6 +12882,117 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "larpcity/larp": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 260,
+      "created_at": "2026-12-05T11:09:19Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "LarpCity main repository.",
+      "description_fp": "",
+      "forks": 2655,
+      "full_name": "larpcity/larp",
+      "generated": {
+        "article_markdown": "## What it is\n\nLarpCity is an open-source compatibility layer designed to run Xbox Series titles natively on Windows using files supplied by the user. It builds upon existing translation concepts to provide a structured environment complete with configuration scripts, graphics backend directories, and profile management utilities.\n\n## Why it matters\n\nRunning console titles on desktop operating systems traditionally involves complex environment configuration and opaque error handling. This project simplifies the process by organizing necessary translation components, shader caches, and memory allocation tools into a single, cohesive package.\n\n## Key features\n\n- Configure NVIDIA shader heap allocation directly via nv-profile commands.\n- Choose between pre-configured series-s and series-x VRAM presets.\n- Support raw input mouse capture and native DualSense controller integration.\n- Include dedicated shader-replace, dlss, and fsr directories.\n- Provide automatic pipeline compilation progress counters at startup.\n\n## Quick start\n\nTo clone the repository via Radicle, run:\n\n```bash\ngit clone https://iris.radicle.xyz/z2nvNqdyYH5xcH1zYiBKDdUS7C2cn.git\n```\n\n## Who should try it\n\nDevelopers and technical enthusiasts interested in graphics API translation layers, hardware emulation, and native execution environments on Windows will find this project useful.\n\n## Verdict\n\nA capable compatibility layer for running console titles on Windows, provided you carefully match your VRAM budget to your hardware limits.",
+        "article_title": "LarpCity: Open-Source Xbox Series Compatibility Layer for Windows",
+        "card_hook": "Run Xbox Series games natively on Windows",
+        "card_subline": "A compatibility layer with shader heap management and custom presets",
+        "category": "DevTools",
+        "discussion_question": "Which VRAM preset do you usually start with on your graphics card?",
+        "hook": "Open-source compatibility layer for running Xbox Series titles natively on Windows from user-supplied files",
+        "key_features": [
+          "Configure NVIDIA shader heap allocation directly via nv-profile commands",
+          "Choose between pre-configured series-s and series-x VRAM presets",
+          "Support raw input mouse capture and native DualSense controller integration",
+          "Include dedicated shader-replace, dlss, and fsr directories",
+          "Provide automatic pipeline compilation progress counters at startup"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://iris.radicle.xyz/z2nvNqdyYH5xcH1zYiBKDdUS7C2cn.git",
+        "safety": "ok",
+        "safety_reason": "The project is a compatibility layer for running software from user-supplied files and does not contain malicious exploits or credential stealers.",
+        "scene": "You drop your unpacked game assets into a local folder, run the configuration script, and wait for the initialization window to parse your files.",
+        "social_text": "Run Xbox Series titles natively on Windows with open-source compatibility tooling.",
+        "summary": "The project operates as a specialized compatibility layer that maps console instructions and resources directly to Windows graphics APIs. It handles custom VRAM budgets, shader compilation caching, and pipeline translations through dedicated configuration scripts. Users unpack the pre-configured environment, point the utility to their game asset files, and manage execution profiles via command-line flags or batch scripts.",
+        "surfaces": {
+          "Facebook_body": "Playing console games on a Windows computer is now possible using an open-source tool that translates console instructions directly for your PC graphics hardware. Instead of traditional emulation, this compatibility layer maps resources and handles custom memory budgets, shader compilation caching, and pipeline translations through dedicated configuration scripts. You simply unpack the environment, point the utility to your game files, and manage your setup using simple command-line flags or batch scripts.\n\nThe system gives you direct control over performance with features like pre-configured memory presets, raw mouse capture, controller integration, and dedicated directories for graphics upscaling and shader replacement. It is built specifically for developers, technical enthusiasts, and hobbyists who want to explore native console title execution and graphics translation layers on modern Windows hardware.",
+          "Facebook_headline": "Play your favorite console games on Windows",
+          "Facebook_lead": "Turn your Windows computer into a console runner using an open-source compatibility layer that handles graphics translation and game assets.",
+          "bluesky_headline": "Run console games natively on your Windows PC",
+          "bluesky_lead": "An open-source compatibility layer for executing Xbox Series titles using your own game files.",
+          "devto_body": "## What it is\n\nLarp is an open-source compatibility layer written in HLSL designed to run Xbox Series titles natively on Windows using user-supplied game files. It bridges the gap between console instructions and Windows graphics APIs.\n\n## How it works\n\nUnlike full system emulators, Larp acts as a translation layer. It maps console instructions and resources directly to Windows graphics APIs, handling custom VRAM budgets, shader compilation caching, and pipeline translations through dedicated configuration scripts. Users manage execution profiles via command-line flags or batch scripts.\n\n## Key features\n\n- Configure NVIDIA shader heap allocation directly via nv-profile commands\n- Choose between pre-configured series-s and series-x VRAM presets\n- Support raw input mouse capture and native DualSense controller integration\n- Include dedicated shader-replace, dlss, and fsr directories\n- Provide automatic pipeline compilation progress counters at startup\n\n## Getting started\n\nClone the larpcity/larp repository, unpack the pre-configured environment, point the utility to your game asset files, and configure your execution profiles using command-line flags or batch scripts.\n\n## When not to use it\n\nThis tool is not intended for casual players seeking a simple one-click launcher. It requires careful manual matching of your VRAM budget to your hardware specifications.",
+          "devto_requirements": [
+            "Windows operating system",
+            "User-supplied game asset files"
+          ],
+          "seo_description": "Learn how to use Larp, an open-source compatibility layer for running Xbox Series titles natively on Windows using your own game asset files.",
+          "seo_query": "open source xbox series compatibility layer windows",
+          "seo_title": "Run Xbox Series games on Windows - Open-Source Larp Tool",
+          "telegraph_angle": "Explore the architectural trade-offs of using a native compatibility layer versus traditional emulation for running console titles on Windows."
+        },
+        "tension": "Misconfigured VRAM budgets or missing texture databases trigger silent crashes and cryptic error codes right after the loading screen.",
+        "turn": "This compatibility layer automates environment setup and profile generation, though it still requires manual VRAM tuning on limited hardware.",
+        "verdict": "An essential toolkit for running console titles on Windows, provided you carefully match your VRAM budget to your hardware.",
+        "who_for": "Developers and enthusiasts exploring native console title execution and graphics API translation layers on Windows.",
+        "why_now": "Growing demand for open-source compatibility infrastructure makes native execution tooling more accessible for modern hardware."
+      },
+      "homepage": "",
+      "id": 1484590534,
+      "image_url": "https://i.ibb.co/xwhxsr3/larpcity-larp-preview-c5b48b8a70ec.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "HLSL",
+      "languages": {
+        "C++": 569664,
+        "HLSL": 53721572,
+        "Python": 476321,
+        "Rust": 17610644,
+        "Shell": 182878
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "larp",
+      "open_issues": 805,
+      "published_at": "2026-12-14T01:13:57.430171Z",
+      "pushed_at": "2026-12-14T01:04:37Z",
+      "readme_fp": "664fc4d755941978",
+      "repo_id": 1484590534,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 54.7,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 16752,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3718",
+      "telegram_message_id": 3718,
+      "telegraph_url": "https://telegra.ph/LarpCity-Open-Source-Xbox-Series-Compatibility-Layer-for-Windows-12-14",
+      "topics": [],
+      "updated_at": "2026-12-14T01:11:52Z",
+      "url": "https://github.com/larpcity/larp",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "leanprover-community/riemann-hypothesis": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -23853,97 +23964,6 @@
       "topics": [],
       "updated_at": "2026-12-14T00:23:08Z",
       "url": "https://github.com/skuza-oss/vodka"
-    },
-    {
-      "archived": false,
-      "contributors_count": 260,
-      "created_at": "2026-12-05T11:09:19Z",
-      "default_branch": "main",
-      "description": "LarpCity main repository.",
-      "disabled": false,
-      "fork": false,
-      "forks": 2653,
-      "forks_count": 2653,
-      "full_name": "larpcity/larp",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1484590534,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "HLSL",
-      "languages": {
-        "C++": 561775,
-        "HLSL": 44150250,
-        "Python": 476321,
-        "Rust": 17310612,
-        "Shell": 180564
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "larp",
-      "non_software_reason": "",
-      "open_issues": 944,
-      "open_issues_count": 944,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-14T00:12:09Z",
-      "readme": "",
-      "readme_excerpt": "# LarpCity (`larp`)\n\n[![CI](https://github.com/larpcity/larp/actions/workflows/ci.yml/badge.svg)](https://github.com/larpcity/larp/actions/workflows/ci.yml)\n[![Latest Release](https://img.shields.io/github/v/release/larpcity/larp?label=latest%20stable)](https://github.com/larpcity/larp/releases/latest)\n[![License: GPL-3.0-or-later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue.svg)](LICENSE)\n\n**LarpCity** is a modified version of VIctory, a\ncompatibility layer that runs an Xbox Series title natively on Windows from\nfiles the user supplies. LarpCity is its own project: it is not CNF's original `larp` (\"CNF-Larp\", the base it started from, see [Credits](#credits-contributors--license)) and not one of the other forks (`larp-amd`, `VIda-LARP`, `larp-amd-linux`, Darner, ...). A current LarpCity build shows `LarpCity vX.Y.Z` after the game's title in the window's title bar (LarpCity releases before v1.2.4 showed `larp NN fps` with no version; a build you compile yourself shows `LarpCity dev`) and writes a `LarpCity ... larp build vX.Y.Z` line to its log at start. The program and its files keep their names: `larp.exe`, the `Larp\\` folder, `settings.ini` and every `LARP_*` ",
-      "readme_len": 23966,
-      "repo_id": 1484590534,
-      "score": 54.7,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 8.6,
-        "appeal": 0.148,
-        "burst": 0.611,
-        "community": 0.907,
-        "content": 0.019,
-        "corroboration": 0.278,
-        "external": 0.389,
-        "forks_measured": 1,
-        "forks_per_day": 340.0,
-        "forks_rate": 0.87,
-        "freshness": 0.852,
-        "growth": 0.611,
-        "growth_measured": 1,
-        "popularity": 0.852,
-        "reliability": 0.5,
-        "stars_per_day": 2487.67
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-08",
-          9279,
-          1633
-        ],
-        [
-          "2026-12-10",
-          14123,
-          2252
-        ],
-        [
-          "2026-12-11",
-          15604,
-          2488
-        ]
-      ],
-      "stargazers_count": 16742,
-      "stars": 16742,
-      "topics": [],
-      "updated_at": "2026-12-14T00:11:58Z",
-      "url": "https://github.com/larpcity/larp"
     },
     {
       "archived": false,
@@ -42525,8 +42545,8 @@
     "larpcity/larp": {
       "first_seen_at": "2026-12-08T00:25:50.106201Z",
       "full_name": "larpcity/larp",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-14T00:25:36.008688Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-14T01:13:57.430470Z",
       "repo_id": 1484590534,
       "sources": [
         "github_search",
@@ -42550,8 +42570,8 @@
         ],
         [
           "2026-12-14",
-          16742,
-          2653
+          16752,
+          2655
         ]
       ]
     },
