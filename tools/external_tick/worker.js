@@ -26,6 +26,11 @@ const SLOTS = [
   ["13:33", { command: "article" }],
   ["15:13", { command: "publish", slot: "us_morning" }],   // 10:13 EST / 07:13 PST
   ["18:13", { command: "publish", slot: "us_midday" }],    // 13:13 EST / 10:13 PST
+  // Owner 14.12: A/B on the brief's chair. Both minutes stay in the table so
+  // the switch is a repository variable, not a Worker redeploy; whichever run
+  // arrives before the chair is open is refused inside the command itself
+  // (pipeline._news_slot_open), and a second run the same day is a no-op.
+  ["12:48", { command: "news" }],
   ["21:48", { command: "news" }],
   ["22:23", { command: "news-article" }],
   ["20:23", { command: "metrics" }],

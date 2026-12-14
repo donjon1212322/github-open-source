@@ -342,6 +342,13 @@ def _record_news_outcome(config: Config, store: StateStore, result: dict[str, An
     return result
 
 
+def _news_route(config: Config, store: StateStore) -> dict[str, Any]:
+    """Publish the brief only when its chair is open (owner 14.12 A/B)."""
+    if not _news_slot_open():
+        return {"ok": True, "published": False, "reason": "news_before_scheduled_slot"}
+    return _record_news_outcome(config, store, news_command(config, store))
+
+
 def _midday_post_enabled() -> bool:
     """Owner 04.12 experiment: two posts a day, the 18:13Z chair is off.
 
@@ -393,11 +400,11 @@ def _run_scheduled(config: Config, store: StateStore, schedule: str, *,
         # so the brief went out at 05:11 Minsk with yesterday's material.
         # Refuse an out-of-slot SCHEDULE run without writing a marker; the
         # 21:48 cron / 22:00 watchdog can still publish the evening brief.
-        "48 21 * * *": lambda: (
-            {"ok": True, "published": False, "reason": "news_before_scheduled_slot"}
-            if not _news_slot_open()
-            else _record_news_outcome(config, store, news_command(config, store))
-        ),
+        "48 21 * * *": lambda: _news_route(config, store),
+        # Owner 14.12: A/B, the brief's chair moves to 12:48Z for two weeks.
+        # Both crons stay registered so the switch is a repository variable,
+        # not a deploy; the slot guard inside decides which one may publish.
+        "48 12 * * *": lambda: _news_route(config, store),
         # Second dev.to article of the day (owner decision 2026-11-07),
         # 35 minutes after the brief it is built from.
         "23 22 * * *": lambda: news_article_command(config, store),

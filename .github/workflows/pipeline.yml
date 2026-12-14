@@ -81,7 +81,11 @@ on:
     # Continuous housekeeping.
     - cron: "17 0,18,19,20,21,22,23 * * *"   # crossposts: 7 checks after the last project slot (was 48/day)
     - cron: "33 13 * * *"    # article of the day
-    - cron: "48 21 * * *"    # AI Brief · daily, after the last project slot
+    - cron: "48 21 * * *"    # AI Brief · evening chair (default)
+    # Owner 14.12: A/B on the brief's chair. Both minutes are registered; the
+    # guard inside the command decides which one may publish, so the switch
+    # stays a repository variable (BRIEF_EARLY_SLOT) and never a code change.
+    - cron: "48 12 * * *"    # AI Brief · noon chair (A/B)
     - cron: "23 22 * * *"    # second dev.to article from the AI Brief
     - cron: "47 */3 * * *"   # moderation · every 3h
     - cron: "23 18 * * *"    # Facebook handoff (make.com), after the last project slot
@@ -138,6 +142,8 @@ jobs:
       FEATURE_BLUESKY: ${{ vars.FEATURE_BLUESKY }}
       FEATURE_MASTODON: ${{ vars.FEATURE_MASTODON }}
       FEATURE_AI_BRIEF: ${{ vars.FEATURE_AI_BRIEF }}
+      # Owner 14.12: A/B on the brief's chair (12:48Z instead of 21:48Z).
+      BRIEF_EARLY_SLOT: ${{ vars.BRIEF_EARLY_SLOT }}
       # Owner 14.12: the third chair is back; the switch never reached the
       # runner, so the rollback variable had no effect in production.
       MIDDAY_POST_ENABLED: ${{ vars.MIDDAY_POST_ENABLED }}

@@ -79,6 +79,10 @@ PYTHONPATH=src python3 -m ghos_v6.cli news --force
 **Кросс-посты не уходят.**
 Проверить `FEATURE_BLUESKY` и — для Mastodon — `FEATURE_MASTODON` вместе с
 `MASTODON_INSTANCE`/`MASTODON_TOKEN`: без обоих флаг остаётся выключенным, и
+`BRIEF_EARLY_SLOT`: A/B 14.12–28.12. `true` переносит AI Brief с 21:48Z на
+12:48Z; `false` (по умолчанию) оставляет вечерний слот. Watchdog переезжает
+вместе с брифом (дедлайн 12:55Z против 22:00Z).
+
 `MIDDAY_POST_ENABLED`: третий пост дня (18:13Z). Включён по умолчанию; `false`
 (или `0`/`no`/`off`) выключает слот, воскресный дайджест остаётся на месте.
 

@@ -1790,9 +1790,43 @@ def remove_devto_articles(config: Config, store: StateStore, ids: str = "") -> d
 # and leaves no marker, so the 19:18 cron / 20:00 watchdog can still run.
 NEWS_EARLIEST_HOUR_UTC = 19
 
+# Owner 14.12: A/B on the brief's slot, two weeks (14.12-28.12). Half of the
+# day's views arrive before the evening: by 21:48Z the brief is the fourth post
+# of the day and collects leftovers (146 views against 175 for the 01:13Z
+# chair), and its own numbers fell from 176 to 133. Moving the brief to 12:48Z
+# puts it in front of the US morning chair instead of behind it, with a clean
+# 2 h 25 min gap. Measurement after the window: views of the brief itself
+# (news_topics.views_at_24h), the brief against the same day's project posts,
+# and the views of the 15:13Z chair it now precedes.
+BRIEF_LATE_SLOT_HOUR = 21
+BRIEF_EARLY_SLOT_HOUR = 12
+
+
+def brief_early_slot() -> bool:
+    """The A/B switch: BRIEF_EARLY_SLOT=true moves the brief to 12:48Z."""
+    return (os.getenv("BRIEF_EARLY_SLOT") or "").strip().lower() in {"1", "true", "yes", "on"}
+
+
+def brief_slot_hour() -> int:
+    """One place that decides when the brief is due.
+
+    Every clock (GitHub cron, the Cloudflare worker, the watchdog, a manual
+    dispatch) reads this, so the chair cannot be "off" for one of them only -
+    that is the 06.12 lesson from the midday chair.
+    """
+    return BRIEF_EARLY_SLOT_HOUR if brief_early_slot() else BRIEF_LATE_SLOT_HOUR
+
 
 def _news_slot_open(now: datetime | None = None) -> bool:
-    return (now or datetime.now(timezone.utc)).hour >= NEWS_EARLIEST_HOUR_UTC
+    """Refuse a brief that would go out before its chair opens.
+
+    Late mode keeps the 10.11 barrier (>=19Z): a cron delivered at 02:10 must
+    never publish yesterday's material. Early mode opens at 12Z, so the same
+    guard protects the A/B instead of blocking it.
+    """
+    moment = now or datetime.now(timezone.utc)
+    earliest = BRIEF_EARLY_SLOT_HOUR if brief_early_slot() else NEWS_EARLIEST_HOUR_UTC
+    return moment.hour >= earliest
 
 
 # Owner 11.11: the standing rule is ZERO corporate / IPO / S-1 / policy

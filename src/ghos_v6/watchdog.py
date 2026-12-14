@@ -97,11 +97,22 @@ def _active_slots() -> tuple[tuple[str, tuple[int, int], dict[str, str]], ...]:
     Evaluated per run, not at import: the experiment switch must work by
     changing a repository variable, without waiting for an image rebuild.
     """
+    news_deadline = _news_deadline()
     return tuple(
-        entry
-        for entry in _SLOT_ENTRIES
-        if entry[0] != "publish:us_midday" or _midday_post_enabled()
+        (key, news_deadline if key == "news" else deadline, inputs)
+        for key, deadline, inputs in _SLOT_ENTRIES
+        if key != "publish:us_midday" or _midday_post_enabled()
     )
+
+
+def _news_deadline() -> tuple[int, int]:
+    """When the brief is late. Moves with the A/B switch (owner 14.12).
+
+    Late chair 21:48Z -> recover at 22:00Z; early chair 12:48Z -> 12:55Z.
+    """
+    from .pipeline import brief_early_slot  # local import: no cycle
+
+    return (12, 55) if brief_early_slot() else (22, 0)
 
 
 SLOTS: tuple[tuple[str, tuple[int, int], dict[str, str]], ...] = _active_slots()

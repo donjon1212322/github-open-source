@@ -102,7 +102,10 @@ def test_crons_and_routes_still_agree_after_any_schedule_change():
     # 2026-11-07: +53 19 * * * for the second daily dev.to article.
     # 2026-11-24: -13 16 * * 0 - the Sunday digest now takes the midday chair
     # (18:13Z) instead of adding a fifth post to the evening.
-    assert len(crons) == 15
+    # 2026-12-14: +48 12 * * * - the A/B noon chair for the AI Brief. Both brief
+    # crons stay registered; the guard inside the command picks one, so the
+    # switch is a repository variable rather than a workflow edit.
+    assert len(crons) == 16
 
 
 def test_documentation_agrees_with_the_current_launch_decision():
