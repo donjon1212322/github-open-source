@@ -964,16 +964,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-14",
-    "units": 9
+    "units": 18
   },
   "gemini_window": [
     [
-      1797210828.417732,
-      3981
+      1797261298.3597908,
+      3990
     ],
     [
-      1797210831.534365,
-      1473
+      1797261309.7028902,
+      1458
     ]
   ],
   "last_runs": {
@@ -1097,9 +1097,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-13T15:14:12.481368Z",
-      "repo": "flectar/mail",
-      "telegram_message_id": 3714
+      "finished_at": "2026-12-14T15:15:22.936514Z",
+      "repo": "rokartur/rscode",
+      "telegram_message_id": 3720
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -19342,6 +19342,121 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "rokartur/rscode": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 3353,
+      "created_at": "2026-11-25T10:08:13Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-14T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "description_fp": "0093e842d833562a",
+      "forks": 400,
+      "full_name": "rokartur/rscode",
+      "generated": {
+        "article_markdown": "## What it is\n\nRSCode is a complete, native-code rewrite of VS Code 1.150.0. Unlike forks that simply modify the existing Electron-based codebase, RSCode uses the GPUI framework to render the editor's interface directly in Rust. The project aims to provide the exact look, feel, and functionality of VS Code without the performance penalties associated with the Electron runtime.\n\nCrucially, it is not a fork of the VS Code source code itself. Instead, it acts as a native host for the VS Code workbench. The editor's core services, workbench, and UI are written in Rust, while the extension host runs separately using Bun. This architecture allows it to support existing VS Code extensions without modification, meaning your workflow remains largely unchanged.\n\n## Why it matters\n\nFor many developers, VS Code is the default environment, but its resource consumption is a constant friction point. Electron applications often suffer from high memory usage and slow startup times, which become particularly noticeable when managing multiple windows or large workspaces. By moving the rendering layer to Rust and GPUI, RSCode drastically reduces the memory footprint. Benchmarks indicate that while standard VS Code can easily exceed 1GB of RAM usage, RSCode stays significantly leaner, often hovering around 200-300 MiB. This makes it a compelling option for developers working on machines with limited resources or those who simply want a snappier editor experience.\n\n## Key features\n\n* **Native Rendering:** Built on GPUI, providing a responsive UI that avoids the overhead of the Chromium-based rendering engine.\n* **Extension Compatibility:** Runs unmodified VS Code extensions by offloading them to a Bun-based extension host.\n* **Resource Efficiency:** Dramatically lower memory footprint and faster startup times compared to standard VS Code.\n* **Privacy-Focused:** All telemetry, Microsoft-specific services, and AI-integrated features have been stripped out by design.\n* **Cross-Platform:** Native builds available for macOS, Linux, and Windows.\n\n## Quick start\n\nFor macOS users, the easiest way to install is via Homebrew:\n\n```sh\nbrew install --cask rscode\n```\n\nFor other platforms, you can download the latest releases directly from the GitHub repository. Note that on Windows, the binaries are currently unsigned, so you may need to bypass SmartScreen during the first run.\n\n## Who should try it\n\nRSCode is ideal for developers who are already deeply invested in the VS Code extension ecosystem but are frustrated by the editor's performance. If you find yourself frequently restarting your editor to clear memory or if you are running on hardware where every megabyte of RAM counts, this is a significant upgrade. However, if your workflow relies heavily on Microsoft's proprietary AI features, remote tunnels, or specific telemetry-dependent services, you will need to look elsewhere, as those components have been intentionally removed.\n\n## Verdict\n\nRSCode is an impressive technical achievement that proves you can have the extensibility of VS Code without the bloat of Electron. It is a solid choice for performance-minded developers, though it requires accepting the trade-off of losing proprietary Microsoft integrations.",
+        "article_title": "RSCode: A Native Rust Rebuild of VS Code",
+        "card_hook": "VS Code rebuilt in Rust",
+        "card_subline": "Native performance for your favorite editor without the Electron overhead",
+        "category": "DevTools",
+        "discussion_question": "If you could strip one more thing out of your editor to make it faster, what would it be?",
+        "hook": "Open-source alternative to VS Code that runs as a native Rust application.",
+        "key_features": [
+          "Reduces peak memory usage to approximately 200-300 MiB compared to 1GB+ in standard VS Code",
+          "Achieves sub-second window opening times with warm caches",
+          "Runs unmodified VS Code extensions via a dedicated Bun-based extension host",
+          "Removes all telemetry, Microsoft-specific services, and AI-integrated features",
+          "Provides native builds for macOS, Linux, and Windows"
+        ],
+        "llm_used": true,
+        "quick_start": "brew install --cask rscode",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source editor implementation and does not contain malicious code or exploit tools.",
+        "scene": "You open VS Code to check a quick config file, and you watch your system monitor spike as the Electron process consumes over a gigabyte of RAM just to render a text buffer.",
+        "social_text": "RSCode is a native Rust rewrite of VS Code that keeps your extensions working while cutting memory usage by over 70%. It removes telemetry and Electron bloat for a faster coding experience.",
+        "summary": "RSCode is a ground-up rewrite of VS Code 1.150.0 that utilizes the GPUI framework for native rendering. It replaces the standard Electron shell with a Rust-based workbench while maintaining compatibility with the existing VS Code extension ecosystem by executing them in a separate Bun-based host.",
+        "surfaces": {
+          "Facebook_body": "Many people who write software find that their editing tools consume a massive amount of computer memory, often slowing down other programs running at the same time. This new project offers a way to keep using the tools you are already familiar with, but with a much lighter footprint.\n\nBy rebuilding the foundation of a popular editor using a high-performance programming language, this tool reduces peak memory usage to just 200-300 megabytes, down from over a gigabyte in standard versions. It achieves this by replacing the heavy underlying technology with a native rendering engine.\n\nCrucially, you do not have to give up your favorite add-ons. It is designed to run existing extensions, so your workflow stays the same. This is an ideal solution for developers who want a snappier experience, faster window opening times, and a cleaner environment without tracking or background services. It is available for all major desktop operating systems.",
+          "Facebook_headline": "Make your computer run faster while editing code",
+          "Facebook_lead": "If your current code editor slows down your computer, this new alternative uses significantly less memory and opens almost instantly.",
+          "bluesky_headline": "A faster code editor that uses less memory",
+          "bluesky_lead": "This project rebuilds a popular editor from scratch in Rust to cut memory usage by over 700 megabytes.",
+          "devto_body": "## What it is\n\nRSCode is a ground-up rewrite of VS Code (version 1.150.0) built entirely in Rust. Unlike the standard version, which relies on a web-based shell, RSCode utilizes the GPUI framework for native rendering. The goal is to provide a drop-in replacement for power users who want the VS Code experience without the resource overhead.\n\n## How it works\n\nRSCode achieves its performance by replacing the standard Electron shell with a native Rust workbench. To maintain compatibility with the vast ecosystem of VS Code extensions, it executes them in a separate Bun-based host. This separation allows the editor to remain lightweight while still supporting the plugins you rely on for daily development.\n\n## Key features\n\n- **Memory Efficiency:** Reduces peak memory usage to 200-300 MiB, compared to 1GB+ in standard VS Code.\n- **Performance:** Sub-second window opening times with warm caches.\n- **Compatibility:** Runs unmodified VS Code extensions via a dedicated host.\n- **Privacy:** Removes all telemetry, Microsoft-specific services, and proprietary AI integrations.\n\n## Getting started\n\nRSCode provides native builds for macOS, Linux, and Windows. Because it is a rewrite of a specific version of VS Code, you can migrate your existing settings and extensions. You can find the latest releases on the official GitHub repository.\n\n## When not to use it\n\nIf your workflow depends heavily on Microsoft's proprietary AI features or specific telemetry-backed services, RSCode will not support them, as these have been stripped out. Additionally, as it is a rewrite, you may encounter edge cases with complex extensions that rely on specific internal behaviors of the original editor.",
+          "devto_requirements": [
+            "macOS, Linux, or Windows operating system"
+          ],
+          "seo_description": "RSCode is an open-source, Rust-based code editor that runs faster and uses less memory than standard VS Code while supporting existing extensions.",
+          "seo_query": "open source alternative to vs code",
+          "seo_title": "Lightweight VS Code alternative - RSCode",
+          "telegraph_angle": "Discuss the trade-offs of rebuilding established developer tools in Rust versus maintaining compatibility with existing extension ecosystems."
+        },
+        "tension": "The editor feels sluggish on startup, and you are constantly fighting the memory footprint of a dozen background processes just to keep your workspace responsive.",
+        "turn": "RSCode replaces the Electron shell with a native Rust implementation using GPUI, keeping the VS Code extension API intact while stripping out the heavy telemetry and Microsoft-specific services.",
+        "verdict": "It is a viable drop-in replacement for power users who prioritize speed and resource efficiency, provided you do not rely on Microsoft's proprietary AI or telemetry services.",
+        "who_for": "Developers who rely on the VS Code ecosystem but want to eliminate the resource overhead of Electron.",
+        "why_now": "The maturity of the GPUI framework and the ability to run extension hosts on Bun finally make a performant, native-rendering VS Code clone a practical reality."
+      },
+      "hn_points": 172,
+      "homepage": "rscode.app",
+      "id": 1471593203,
+      "image_url": "https://i.ibb.co/wZhrTnXt/rokartur-rscode-readme-preview-d49156bbe0c7.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "HTML": 37067,
+        "JavaScript": 225436,
+        "Rust": 20702626,
+        "Shell": 82403,
+        "TypeScript": 295486
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/screenshot.png",
+        "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/icon.png"
+      ],
+      "name": "rscode",
+      "open_issues": 210,
+      "published_at": "2026-12-14T15:15:22.936156Z",
+      "pushed_at": "2026-12-14T15:03:49Z",
+      "readme_fp": "80c4b6024c2ff42d",
+      "repo_id": 1471593203,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 56.93,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 7211,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3720",
+      "telegram_message_id": 3720,
+      "telegraph_url": "https://telegra.ph/RSCode-A-Native-Rust-Rebuild-of-VS-Code-12-14",
+      "topics": [],
+      "updated_at": "2026-12-14T15:13:34Z",
+      "url": "https://github.com/rokartur/rscode",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "s1dashu/quiet-md": {
       "articles": {},
       "card_style": "",
@@ -23441,116 +23556,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 27,
-      "created_at": "2026-12-09T12:17:22Z",
-      "default_branch": "main",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "disabled": false,
-      "fork": false,
-      "forks": 351,
-      "forks_count": 351,
-      "full_name": "Misakago/langcore-live2d-studio",
-      "has_readme": true,
-      "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
-      "id": 1489850156,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "languages": {
-        "CSS": 84451,
-        "GLSL": 40111,
-        "JavaScript": 787371,
-        "Python": 65708,
-        "TypeScript": 2243349
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/studio-desktop.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/studio-mobile.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/desktop-pet.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/capsules/langcore.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/capsules/dafeiyu.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/capsules/idunn.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/capsules/xiongmaoren.gif",
-        "https://raw.githubusercontent.com/Misakago/langcore-live2d-studio/main/docs/capsules/nukoruku.gif"
-      ],
-      "name": "langcore-live2d-studio",
-      "non_software_reason": "",
-      "open_issues": 49,
-      "open_issues_count": 49,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-13T15:17:14Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<p>\n  <strong>简体中文</strong> ·\n  <a href=\"./docs/README.en.md\">English</a> ·\n  <a href=\"./docs/README.ja.md\">日本語</a> ·\n  <a href=\"./docs/README.ko.md\">한국어</a>\n</p>\n\n# 语核酱 Live2D Studio\n\n转头、眨眼、微笑，浏览器里的语核酱会跟着你动。她由一张设定图拆成 47 个图层。\n\n**[▶ 打开工作台](https://langcore-live2d-studio.togetherconsider.workers.dev/)**　·　**[国内镜像 · EdgeOne](https://live2d.misakamikoto.tech/)**　·　[选择角色](#角色胶囊)　·　[AI 娘合集](#ai-娘合集)　·　[快速开始](#快速开始)　·　[Discord](https://discord.gg/8xuhXXWG8)\n\n**[最新源码 ZIP（仅语核酱）](https://langcore-live2d-studio.togetherconsider.workers.dev/?download=source)**　·　**[国内下载](https://live2d.misakamikoto.tech/?download=source)**　·　[纯文本说明 · 角色素材须署名，禁止商用](https://live2d.misakamikoto.tech/downloads/README.txt)\n\n**我们承诺，社区版将永久开源。** 我们会持续维护和更新社区版，欢迎大家[反馈问题、提出建议和贡献代码](./.github/CONTRIBUTING.md)。\n\n我们计划另行推出面向专业制作的闭源商业引擎。社区版会继续独立发展，不会转为闭源收费产品。我们也会将商业引擎中适合社区使用的成熟技术逐步引入社区版，并在这里公开相应源码。\n\n> [!IMPORTANT]\n> 本项目的有偿定制、商务合作、赞助等商业活动均由项目维护者独立开展，与语核科技无关。\n>\n> **「语核酱」的角色形象版权归语核科技所有。** 本项目的商业合作不包含「语核酱」形象的商用授权。\n\n**[点击加入 QQ 交流群 · 1137322972](https://qm.qq.com/q/y1q9qcWsQa)**　·　**[微信 · Live2D 和闪卡有偿定制 & 商务合作](./docs/wechat-contact.jpg)**\n\n<p align=\"center\">\n  <a href=\"https://mp.weixin.qq.com/s/B-A4C9KAOdot",
-      "readme_len": 23426,
-      "repo_id": 1489850156,
-      "score": 63.17,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.5,
-        "appeal": 0.926,
-        "burst": 0.611,
-        "community": 0.907,
-        "content": 0.833,
-        "corroboration": 0.741,
-        "external": 0.389,
-        "forks_measured": 1,
-        "forks_per_day": 77.9,
-        "forks_rate": 0.87,
-        "freshness": 0.333,
-        "growth": 0.611,
-        "growth_measured": 0,
-        "popularity": 0.519,
-        "reliability": 0.5,
-        "stars_per_day": 686.24
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-12",
-          2628,
-          279
-        ]
-      ],
-      "stargazers_count": 3092,
-      "stars": 3092,
-      "topics": [
-        "2d-animation",
-        "agent-skills",
-        "ai-agent",
-        "anime",
-        "arkit",
-        "avatar",
-        "cloudflare-workers",
-        "face-tracking",
-        "gemini",
-        "live2d",
-        "mediapipe",
-        "nano-banana-3",
-        "physics",
-        "react",
-        "typescript",
-        "vtuber",
-        "webgl2",
-        "zero-sdk"
-      ],
-      "updated_at": "2026-12-14T00:22:02Z",
-      "url": "https://github.com/Misakago/langcore-live2d-studio"
-    },
-    {
-      "archived": false,
       "contributors_count": 11,
       "created_at": "2026-12-11T04:21:45Z",
       "default_branch": "main",
@@ -23862,92 +23867,6 @@
       ],
       "updated_at": "2026-12-14T00:18:20Z",
       "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    {
-      "archived": false,
-      "contributors_count": 3348,
-      "created_at": "2026-11-25T10:08:13Z",
-      "default_branch": "main",
-      "description": "Visual Studio Code, rebuilt in Rust",
-      "disabled": false,
-      "fork": false,
-      "forks": 264,
-      "forks_count": 264,
-      "full_name": "rokartur/rscode",
-      "has_readme": true,
-      "hn_points": 172,
-      "homepage": "rscode.app",
-      "id": 1471593203,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "HTML": 37067,
-        "JavaScript": 225436,
-        "Rust": 20696213,
-        "Shell": 82403,
-        "TypeScript": 276512
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/screenshot.png",
-        "https://raw.githubusercontent.com/rokartur/rscode/main/port/assets/icon.png"
-      ],
-      "name": "rscode",
-      "non_software_reason": "",
-      "open_issues": 134,
-      "open_issues_count": 134,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-13T22:52:31Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"port/assets/icon.png\" alt=\"\" width=\"128\" height=\"128\">\n</p>\n\n<h1 align=\"center\">RSCode</h1>\n\n<p align=\"center\">\n  Visual Studio Code, rebuilt in Rust\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/rokartur/rscode/releases/latest\"><b>Download</b></a>\n  &nbsp;·&nbsp;\n  <a href=\"#benchmark\">Benchmark</a>\n  &nbsp;·&nbsp;\n  <a href=\"#coverage\">Coverage</a>\n  &nbsp;·&nbsp;\n  <a href=\"#translation\">Translation</a>\n  &nbsp;·&nbsp;\n  <a href=\"#build\">Build</a>\n</p>\n\n![RSCode with the VS Code source open, dark theme](port/assets/screenshot.png)\n\nVS Code 1.150.0 rebuilt as a native app in Rust on [GPUI](https://www.gpui.rs). The workbench, editor and services are Rust; extensions run unchanged in VS Code's own extension host, on Bun. Same look, keyboard, mouse, settings and extension API, checked part by part against the upstream source. Not a fork: this repository holds the port only, and VS Code is a plain checkout of its release tag that the build reads and never edits.\n\nExtensions come from Open VSX, and more VS Code galleries can be added as stores.\n\nBuilds for macOS, Linux and Windows.\n\n## Benchmark\n\nOpening the VS Code 1.148.0 source (21,627 files",
-      "readme_len": 10381,
-      "repo_id": 1471593203,
-      "score": 56.93,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 18.6,
-        "appeal": 0.537,
-        "burst": 0.611,
-        "community": 0.667,
-        "content": 0.296,
-        "corroboration": 0.741,
-        "external": 0.926,
-        "forks_measured": 1,
-        "forks_per_day": 14.2,
-        "forks_rate": 0.148,
-        "freshness": 0.741,
-        "growth": 0.611,
-        "growth_measured": 0,
-        "popularity": 0.667,
-        "reliability": 0.5,
-        "stars_per_day": 254.15
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-13",
-          1873,
-          116
-        ]
-      ],
-      "stargazers_count": 4726,
-      "stars": 4726,
-      "topics": [],
-      "updated_at": "2026-12-14T00:23:03Z",
-      "url": "https://github.com/rokartur/rscode"
     },
     {
       "archived": false,
@@ -45793,8 +45712,8 @@
     "misakago/langcore-live2d-studio": {
       "first_seen_at": "2026-12-12T00:25:53.298592Z",
       "full_name": "Misakago/langcore-live2d-studio",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-14T00:25:35.994873Z",
+      "last_decision": "rejected:description_not_english",
+      "last_seen_at": "2026-12-14T15:13:46.958417Z",
       "repo_id": 1489850156,
       "sources": [
         "github_search",
@@ -45808,8 +45727,8 @@
         ],
         [
           "2026-12-14",
-          3092,
-          351
+          3240,
+          371
         ]
       ]
     },
@@ -51982,8 +51901,8 @@
     "rokartur/rscode": {
       "first_seen_at": "2026-12-13T00:25:38.705877Z",
       "full_name": "rokartur/rscode",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-14T00:25:35.995139Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-14T15:15:22.936485Z",
       "repo_id": 1471593203,
       "sources": [
         "github_search",
@@ -51997,8 +51916,8 @@
         ],
         [
           "2026-12-14",
-          4726,
-          264
+          7211,
+          400
         ]
       ]
     },
