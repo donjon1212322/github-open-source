@@ -145,8 +145,11 @@ def test_the_midday_project_slot_is_retired_on_sunday(tmp_path, monkeypatch):
 
 
 def test_the_midday_chair_runs_the_digest_on_sunday(monkeypatch, tmp_path):
-    """One cron, decided by the weekday: digest on Sunday; on weekdays a
-    project post, or nothing while the two-post experiment runs (04.12)."""
+    """One cron, decided by the weekday: digest on Sunday, project post on weekdays.
+
+    Owner 14.12 closed the two-post experiment, so the weekday branch publishes
+    unless MIDDAY_POST_ENABLED=false.
+    """
     calls: list[str] = []
     monkeypatch.setattr(cli, "digest_command",
                         lambda config, store: (calls.append("digest"), {"ok": True})[1])
@@ -156,14 +159,12 @@ def test_the_midday_chair_runs_the_digest_on_sunday(monkeypatch, tmp_path):
                        now=datetime(2026, 11, 22, 18, 13, tzinfo=UTC), enforce_window=False)
     cli._run_scheduled(cli.Config(), StateStore(tmp_path / "mon"), "13 18 * * *",
                        now=datetime(2026, 11, 23, 18, 13, tzinfo=UTC), enforce_window=False)
-    # Owner 04.12: during the two-post experiment nothing is published on a
-    # weekday at 18:13; Sunday still belongs to the digest.
-    assert calls == ["digest"]
+    assert calls == ["digest", "us_midday"], "Sunday digest, Monday project post"
 
-    monkeypatch.setenv("MIDDAY_POST_ENABLED", "true")
+    monkeypatch.setenv("MIDDAY_POST_ENABLED", "false")
     cli._run_scheduled(cli.Config(), StateStore(tmp_path / "mon2"), "13 18 * * *",
                        now=datetime(2026, 11, 23, 18, 13, tzinfo=UTC), enforce_window=False)
-    assert calls == ["digest", "us_midday"]
+    assert calls == ["digest", "us_midday"], "the off-switch still retires the chair"
 
 
 def test_the_watchdog_does_not_chase_the_sunday_midday_slot(monkeypatch, tmp_path):

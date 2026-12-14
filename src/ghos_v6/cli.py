@@ -382,7 +382,7 @@ def _run_scheduled(config: Config, store: StateStore, schedule: str, *,
             else (
                 publish_slot(config, store, "us_midday")
                 if _midday_post_enabled()
-                else {"ok": True, "published": False, "reason": "two_post_experiment"}
+                else {"ok": True, "published": False, "reason": "midday_chair_disabled"}
             )
         ),
         "17 0,18,19,20,21,22,23 * * *": lambda: process_crossposts(config, store),

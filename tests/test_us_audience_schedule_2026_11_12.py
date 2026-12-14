@@ -63,10 +63,9 @@ def test_watchdog_deadlines_follow_the_us_schedule():
         (1, 30), {"command": "publish", "slot": "us_evening"})
     assert slots["publish:us_morning"] == (
         (15, 20), {"command": "publish", "slot": "us_morning"})
-    # Owner 04.12: the midday chair is off during the two-post experiment, but
-    # its definition stays in _SLOT_ENTRIES so MIDDAY_POST_ENABLED=true brings
-    # it back without touching code.
-    assert "publish:us_midday" not in slots
+    # Owner 14.12: the two-post experiment is closed, so the midday chair is
+    # armed by default; MIDDAY_POST_ENABLED=false retires it again.
+    assert "publish:us_midday" in slots
     assert "publish:us_midday" in {entry[0] for entry in watchdog._SLOT_ENTRIES}
     # The 11.11 recovery slots stay where they were.
     assert slots["facebook-handoff"][0] == (18, 30)

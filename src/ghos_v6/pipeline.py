@@ -716,7 +716,14 @@ MAX_PROJECT_POSTS_PER_DAY = 3
 
 
 def midday_post_enabled() -> bool:
-    """Owner 04.12 experiment: two posts a day, the 18:13Z chair is off.
+    """The 18:13Z chair. On by default; only an explicit "off" retires it.
+
+    Owner 04.12 ran a two-week experiment with two posts a day. It is closed
+    with a negative result: the channel fell to 3.4 posts a day in December
+    against 3.9 in November, and the October-November frequency table prices
+    the fourth post at +109 views a day (3 posts -> 658, 4 -> 767), while the
+    missing chair cost roughly 55 a day. Reshaping the brief was tested and
+    moved nothing, so the reach is in the number of posts.
 
     The switch lives here, in the one function every caller can reach, because
     on 06.12 the owner looked at the channel and saw three posts a day while
@@ -725,9 +732,14 @@ def midday_post_enabled() -> bool:
     and ``publish_slot`` had no idea the chair was retired. A rule that only
     one of three clocks obeys is not a rule.
 
-    Rollback stays an env change, not a deploy: MIDDAY_POST_ENABLED=true.
+    Rollback stays an env change, not a deploy: MIDDAY_POST_ENABLED=false.
     """
-    return (os.getenv("MIDDAY_POST_ENABLED") or "").strip().lower() in {"1", "true", "yes", "on"}
+    return (os.getenv("MIDDAY_POST_ENABLED") or "true").strip().lower() not in {
+        "0",
+        "false",
+        "no",
+        "off",
+    }
 # A provider-wide capacity spike (503 "high demand", 429 quota) or a dropped
 # connection says nothing about the project it interrupted. It must not count towards the per-candidate
 # failure budget and must never remove anything from the queue: on 23.11 two
@@ -812,9 +824,9 @@ def publish_slot(config: Config, store: StateStore, slot: str = "manual") -> dic
     # be refused identically whether it arrived from the GitHub cron, the
     # external Cloudflare clock, the watchdog or a hand-run dispatch.
     if slot == "us_midday" and not midday_post_enabled():
-        store.event("publish_skipped", slot=slot, reason="two_post_experiment")
+        store.event("publish_skipped", slot=slot, reason="midday_chair_disabled")
         result = {"ok": True, "published": False,
-                  "reason": "two_post_experiment", "slot": slot}
+                  "reason": "midday_chair_disabled", "slot": slot}
         _finish_publish_slot(store, slot, result)
         return result
     config.require("TELEGRAM_BOT_TOKEN")

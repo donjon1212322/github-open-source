@@ -26,30 +26,31 @@ class _Config:
 
 # --- A. два поста в день ----------------------------------------------------
 
-def test_the_midday_chair_is_off_by_default(monkeypatch):
+def test_the_midday_chair_is_back_by_default(monkeypatch):
+    """Owner 14.12 closed the experiment: two posts a day lost views."""
     monkeypatch.delenv("MIDDAY_POST_ENABLED", raising=False)
     import importlib
 
     importlib.reload(watchdog)
-    assert "publish:us_midday" not in {slot[0] for slot in watchdog.SLOTS}
+    assert "publish:us_midday" in {slot[0] for slot in watchdog.SLOTS}
     # the other chairs are untouched
     assert {"collect", "publish:us_evening", "publish:us_morning", "news"} <= {
         slot[0] for slot in watchdog.SLOTS
     }
 
 
-def test_the_rollback_switch_brings_the_midday_chair_back(monkeypatch):
-    monkeypatch.setenv("MIDDAY_POST_ENABLED", "true")
+def test_the_switch_still_retires_the_midday_chair(monkeypatch):
+    monkeypatch.setenv("MIDDAY_POST_ENABLED", "false")
     import importlib
 
     importlib.reload(watchdog)
-    assert "publish:us_midday" in {slot[0] for slot in watchdog.SLOTS}
+    assert "publish:us_midday" not in {slot[0] for slot in watchdog.SLOTS}
     monkeypatch.delenv("MIDDAY_POST_ENABLED", raising=False)
     importlib.reload(watchdog)
 
 
-def test_a_weekday_midday_run_publishes_nothing(monkeypatch, tmp_path):
-    monkeypatch.delenv("MIDDAY_POST_ENABLED", raising=False)
+def test_a_weekday_midday_run_publishes_nothing_when_switched_off(monkeypatch, tmp_path):
+    monkeypatch.setenv("MIDDAY_POST_ENABLED", "false")
     called: list[str] = []
     monkeypatch.setattr(cli, "publish_slot", lambda *a, **k: called.append("publish") or {"ok": True})
     monkeypatch.setattr(cli, "collect_command", lambda *a, **k: {"ok": True})
@@ -58,8 +59,20 @@ def test_a_weekday_midday_run_publishes_nothing(monkeypatch, tmp_path):
 
     wednesday = datetime(2026, 12, 2, 18, 13, tzinfo=timezone.utc)  # Wednesday
     result = cli._run_scheduled(_Config(), store, "13 18 * * *", now=wednesday, enforce_window=False)
-    assert result.get("reason") == "two_post_experiment"
+    assert result.get("reason") == "midday_chair_disabled"
     assert called == []
+
+
+def test_a_weekday_midday_run_publishes_the_third_post_by_default(monkeypatch, tmp_path):
+    monkeypatch.delenv("MIDDAY_POST_ENABLED", raising=False)
+    called: list[str] = []
+    monkeypatch.setattr(cli, "publish_slot", lambda *a, **k: called.append(k.get("slot", a[2] if len(a) > 2 else "")) or {"ok": True})
+    store = StateStore(tmp_path)
+    from datetime import datetime, timezone
+
+    wednesday = datetime(2026, 12, 2, 18, 13, tzinfo=timezone.utc)
+    cli._run_scheduled(_Config(), store, "13 18 * * *", now=wednesday, enforce_window=False)
+    assert called == ["us_midday"]
 
 
 def test_sunday_midday_still_belongs_to_the_digest(monkeypatch, tmp_path):
