@@ -52,6 +52,17 @@ CF_API_TOKEN=... GH_TOKEN=... python3 tools/external_tick/check.py  # + свеж
 Проверено 06.12.2026: токен `active`, cron `* * * * *`, 28 слотов в
 репозитории = 28 в Worker, последний тик `19:00:33Z`, `success`.
 
+**14.12.2026, 11:02Z: передеплой под A/B брифа.** `wrangler deploy`
+(version `de7ed5db`) добавил слот `["12:48", { command: "news" }]` — полуденный
+крон A/B, который владелец включил переменной `BRIEF_EARLY_SLOT=true`. До
+деплоя `check.py` показывал расхождение `29 in the repo, 28 in the Worker` и
+`the Worker never fires 12:48 news`; после — `29 in the repo, 29 in the Worker`,
+`cron * * * * *`, `secret list` → только `GH_PAT`, `GET /` →
+`ghos-v6 external tick: minute cron active`. `compatibility_date`, var `GH_REPO`
+и cron сохранены. Вечерний `21:48 news` в таблице оставлен намеренно: в раннем
+режиме он пустой (маркер «один бриф в сутки»), а если полуденный прогон упадёт —
+вечерний его подхватит. Переключение обратно — переменной, без передеплоя.
+
 **Токен Cloudflare живёт в `CF_API_TOKEN` и в репозиторий не попадает.** Он же
 нужен для `wrangler deploy`, если понадобится передеплой.
 
