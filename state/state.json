@@ -1013,16 +1013,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-15",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1797297230.4573956,
-      4066
+      1797347632.5438688,
+      4071
     ],
     [
-      1797297241.138896,
-      1513
+      1797347644.8277729,
+      1520
     ]
   ],
   "last_runs": {
@@ -1136,9 +1136,9 @@
       "telegram_message_id": 3721
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-14T15:15:22.936514Z",
-      "repo": "rokartur/rscode",
-      "telegram_message_id": 3720
+      "finished_at": "2026-12-15T15:14:18.749446Z",
+      "repo": "lewisorton/tailremote",
+      "telegram_message_id": 3724
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -13709,6 +13709,140 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "lewisorton/tailremote": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 1,
+      "created_at": "2026-12-02T11:33:28Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "description_fp": "2a3602499c34d346",
+      "forks": 532,
+      "full_name": "LewisOrton/tailremote",
+      "generated": {
+        "article_markdown": "## What it is\n\nTailRemote is a minimalist remote desktop host that prioritizes performance and binary size over feature bloat. Unlike traditional solutions that bundle Electron or Qt, TailRemote is written in C and hooks directly into native OS APIs—ScreenCaptureKit on macOS, DXGI on Windows, and Wayland/PipeWire on Linux. It uses a custom-built WebRTC engine, TailRTC, to handle video encoding and network transport, allowing it to fit into a binary under 0.5 MB.\n\n## Why it matters\n\nMost remote desktop software relies on heavy, general-purpose frameworks that consume significant memory and CPU even when idle. By stripping away these dependencies and using a custom C11 stack, TailRemote achieves ultra-low latency and high frame rates (up to 120fps) without the overhead. Because it uses standard WebRTC, you don't need to install a viewer client; you simply point your browser to your machine's Tailscale address or LAN IP to start your session.\n\n## Key features\n\n- **Tiny Footprint:** The host binary is roughly 0.5 MB, making it trivial to deploy on any machine.\n- **Hardware Acceleration:** Supports HEVC/H.264 encoding via VideoToolbox, NVENC, AMF, and VA-API.\n- **Browser-Native:** No client installation required; works on any modern browser that supports WebRTC.\n- **Zero-Relay Architecture:** Connects directly over your existing Tailscale or LAN tunnel, keeping traffic off third-party servers.\n- **Administrative Control:** Includes support for virtual displays and remote unlocking of UAC prompts or the Lock Screen.\n\n## Quick start\n\nFor Arch Linux users on Hyprland, you can enable the service after installing the package:\n\n```bash\nsystemctl --user enable --now tailremote-host.service\n```\n\nFor other platforms, download the appropriate binary from the releases page, install it, and navigate to `https://<your-machine>.ts.net:7443` in your browser.\n\n## Who should try it\n\nThis tool is ideal for developers who already manage their network via Tailscale or a private LAN and want a remote desktop solution that doesn't feel like a resource hog. It is particularly useful for headless servers or remote workstations where you want to minimize the attack surface and system load.\n\n## Verdict\n\nTailRemote is a refreshing take on remote access. It is fast, efficient, and respects your system resources. While it lacks some of the niche features found in gaming-focused tools (like 4:4:4 color or HDR), it excels at what it sets out to do: providing a smooth, reliable remote desktop experience that just works.",
+        "article_title": "TailRemote: A 0.5MB Open-Source Remote Desktop Host",
+        "card_hook": "Remote desktop without the bloat",
+        "card_subline": "A sub-0.5MB native host that streams your desktop to any browser over Tailscale or LAN",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer a dedicated native viewer app for remote desktop, or is a browser-based solution like this enough for your workflow?",
+        "hook": "Open-source remote desktop for macOS, Windows, and Arch that streams 120fps HEVC via P2P WebRTC at under 0.5 MB.",
+        "key_features": [
+          "Under 0.5 MB binary size by replacing libwebrtc with a custom C11 stack.",
+          "Hardware-accelerated HEVC streaming at up to 120fps.",
+          "Zero-framework native host implementation using OS-specific APIs like ScreenCaptureKit and DXGI.",
+          "Browser-based viewer eliminates the need for installing client software.",
+          "Built-in support for virtual displays and remote UAC/Lock screen unlocking."
+        ],
+        "llm_used": true,
+        "quick_start": "systemctl --user enable --now tailremote-host.service",
+        "safety": "ok",
+        "safety_reason": "Legitimate remote desktop software.",
+        "scene": "You are trying to quickly check a build on your home machine from a cafe, but the remote desktop client you installed is a 150MB Electron app that is hogging RAM and struggling to punch through the NAT.",
+        "social_text": "Stop using 100MB+ remote desktop clients. TailRemote is a 0.5MB native host that streams 120fps HEVC over your existing Tailscale or LAN connection directly to your browser.",
+        "summary": "TailRemote replaces heavy remote desktop clients with a custom C11 WebRTC engine called TailRTC. It hooks directly into native OS APIs like ScreenCaptureKit and DXGI to encode hardware-accelerated HEVC streams. By leveraging existing WireGuard tunnels like Tailscale, it removes the need for third-party cloud relays or dedicated viewer applications.",
+        "surfaces": {
+          "Facebook_body": "Accessing your computer from afar usually means installing bulky software that slows down your system. A new open-source tool lets you control your machine directly through a web browser with almost no lag and crystal-clear video.\n\nThe secret is a custom streaming engine built in the C programming language that taps directly into your operating system's built-in graphics hardware. Because it relies on secure local network tunnels you might already be using, it skips the slow third-party servers that usually cause stuttering.\n\nIt is designed for developers, system administrators, and anyone who wants fast remote access without the bloat of traditional remote desktop applications. If you already use secure private networking tools to connect your devices, this is a clean and efficient way to check in on your desktop from anywhere.",
+          "Facebook_headline": "Control your computer remotely from your web browser",
+          "Facebook_lead": "Access your work computer from anywhere with a lightweight tool that runs smoothly and does not drain your system resources.",
+          "bluesky_headline": "Stream your desktop at 120 frames per second",
+          "bluesky_lead": "A tiny remote desktop tool that runs in your browser without any heavy client software.",
+          "devto_body": "## What it is\n\nTailRemote is an open-source, lightweight remote desktop solution written in C11. Coming in at under 0.5 MB for the native host binary, it provides low-latency, 120fps HEVC streaming for macOS, Windows, and Arch Linux by leveraging WebRTC and existing Tailscale networks.\n\n## How it works\n\nInstead of bundling a heavy web framework or standard libraries, TailRemote implements a custom C11 WebRTC stack called TailRTC. It bypasses traditional cloud relay servers by operating over established Tailscale or LAN connections. On the host side, it hooks directly into native operating system capture APIs, utilizing hardware-accelerated encoding to push video frames straight to a standard web browser acting as the viewer.\n\n## Key features\n\n- Binary size under 0.5 MB via a custom C11 stack\n- Hardware-accelerated HEVC streaming at up to 120fps\n- Zero-framework native host using ScreenCaptureKit and DXGI\n- Browser-based viewer eliminating client app installation\n- Built-in virtual display and remote UAC support\n\n## Getting started\n\nTo get started, clone the repository from GitHub and ensure you have a working Tailscale setup. Build the C11 binary for your operating system and configure the host settings according to the documentation provided in the repository.\n\n## When not to use it\n\nSkip this tool if you require advanced gaming features such as 4:4:4 color accuracy or HDR support.",
+          "devto_requirements": [
+            "Operating systems: macOS, Windows, or Arch Linux",
+            "Tailscale installed and configured",
+            "Hardware supporting HEVC decoding"
+          ],
+          "seo_description": "Stream your desktop at 120fps with a 0.5 MB open-source tool that runs in your browser over Tailscale. Built for developers and sysadmins.",
+          "seo_query": "open-source remote desktop for tailscale",
+          "seo_title": "Lightweight Open-Source Remote Desktop - TailRemote",
+          "telegraph_angle": "Explain the architectural shift from heavy Electron clients to a custom C11 WebRTC stack operating over Tailscale."
+        },
+        "tension": "You are stuck waiting for the client to launch, dealing with input lag, and worrying about the privacy implications of routing your screen through a third-party cloud relay just to see your own desktop.",
+        "turn": "TailRemote replaces that heavy client with a 0.5MB native binary that connects directly via your existing Tailscale or LAN tunnel, using your browser as the viewer. It does not solve the issue of needing the host pre-installed, but it makes the connection itself nearly instantaneous.",
+        "verdict": "If you are already using Tailscale and want a lightweight, high-performance remote desktop that does not eat your system resources, this is the best option; skip it if you need specific gaming features like 4:4:4 color or HDR.",
+        "who_for": "Developers and sysadmins who need low-latency, self-hosted remote access without heavy Electron dependencies.",
+        "why_now": "Modern browsers already support hardware HEVC decoding, making the traditional \"heavy client\" model for remote desktop software unnecessary."
+      },
+      "homepage": "https://tailremote.com",
+      "id": 1480643791,
+      "image_url": "https://i.ibb.co/ZzVGY4m8/Lewis-Orton-tailremote-preview-4af0c69bc21f.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C",
+      "languages": {
+        "C": 1915250,
+        "C++": 1252298,
+        "JavaScript": 449654,
+        "Python": 229424,
+        "Swift": 1064638
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/hero-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/bench-apps-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/arch-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/stack-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/bench-tailrtc-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/bench-tailhttp-dark.svg",
+        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/logo.png"
+      ],
+      "name": "tailremote",
+      "open_issues": 46,
+      "published_at": "2026-12-15T15:14:18.749019Z",
+      "pushed_at": "2026-12-15T11:45:50Z",
+      "readme_fp": "10bb006c7a5df6bc",
+      "repo_id": 1480643791,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.04,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 6448,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3724",
+      "telegram_message_id": 3724,
+      "telegraph_url": "https://telegra.ph/TailRemote-A-05MB-Open-Source-Remote-Desktop-Host-12-15",
+      "topics": [
+        "hevc",
+        "hyprland",
+        "linux",
+        "low-latency",
+        "macos",
+        "omarchy",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "tailscale",
+        "virtual-display",
+        "webrtc",
+        "windows"
+      ],
+      "updated_at": "2026-12-15T15:12:16Z",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "lexmount/moli": {
       "articles": {},
       "card_style": "",
@@ -24228,108 +24362,6 @@
       ],
       "updated_at": "2026-12-15T00:13:39Z",
       "url": "https://github.com/PurpleDoubleD/locally-uncensored"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-02T11:33:28Z",
-      "default_branch": "main",
-      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
-      "disabled": false,
-      "fork": false,
-      "forks": 396,
-      "forks_count": 396,
-      "full_name": "LewisOrton/tailremote",
-      "has_readme": true,
-      "homepage": "https://tailremote.com",
-      "id": 1480643791,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C",
-      "languages": {
-        "C": 1915250,
-        "C++": 1252298,
-        "JavaScript": 449654,
-        "Python": 229424,
-        "Swift": 1064638
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/hero-dark.svg",
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/arch-dark.svg",
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/stack-dark.svg",
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/bench-tailrtc-dark.svg",
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/bench-tailhttp-dark.svg",
-        "https://raw.githubusercontent.com/LewisOrton/tailremote/main/docs/assets/logo.png"
-      ],
-      "name": "tailremote",
-      "non_software_reason": "",
-      "open_issues": 30,
-      "open_issues_count": 30,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-14T22:02:26Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<br />\n\n<img src=\"docs/assets/logo.png\" width=\"88\" height=\"88\" alt=\"TailRemote\" />\n\n# TailRemote\n\n**The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.**\n\n[Benchmarked #1 against Parsec, Moonlight, RDP, RustDesk, TeamViewer, AnyDesk & more →](https://tailremote.com/blog/fastest-remote-desktop-benchmark)\n\n**[Website](https://tailremote.com)** &nbsp;·&nbsp; **[Docs](https://tailremote.com/docs)** &nbsp;·&nbsp; **[SKILL.md](SKILL.md)** &nbsp;·&nbsp; **[Support](https://buymeacoffee.com/lewisorton)**\n\n<sub>\n<b>English</b> ·\n<a href=\"docs/i18n/README.zh-CN.md\">简体中文</a> ·\n<a href=\"docs/i18n/README.zh-TW.md\">繁體中文</a> ·\n<a href=\"docs/i18n/README.ja.md\">日本語</a> ·\n<a href=\"docs/i18n/README.ko.md\">한국어</a> ·\n<a href=\"docs/i18n/README.de.md\">Deutsch</a> ·\n<a href=\"docs/i18n/README.fr.md\">Français</a> ·\n<a href=\"docs/i18n/README.es.md\">Español</a> ·\n<a href=\"docs/i18n/README.pt.md\">Português</a>\n</sub>\n\n<br /><br />\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/assets/hero-dark.svg\" />\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/assets/hero-light.svg\" />",
-      "readme_len": 16285,
-      "repo_id": 1480643791,
-      "score": 64.04,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 12.5,
-        "appeal": 0.944,
-        "burst": 0.667,
-        "community": 0.222,
-        "content": 0.87,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 31.59,
-        "forks_rate": 0.667,
-        "freshness": 0.778,
-        "growth": 0.685,
-        "growth_measured": 0,
-        "popularity": 0.704,
-        "reliability": 0.5,
-        "stars_per_day": 398.91
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-10",
-          475,
-          43
-        ]
-      ],
-      "stargazers_count": 5001,
-      "stars": 5001,
-      "topics": [
-        "hevc",
-        "hyprland",
-        "linux",
-        "low-latency",
-        "macos",
-        "omarchy",
-        "remote-desktop",
-        "screen-sharing",
-        "self-hosted",
-        "tailscale",
-        "virtual-display",
-        "webrtc",
-        "windows"
-      ],
-      "updated_at": "2026-12-15T00:22:39Z",
-      "url": "https://github.com/LewisOrton/tailremote"
     },
     {
       "archived": false,
@@ -44233,8 +44265,8 @@
     "lewisorton/tailremote": {
       "first_seen_at": "2026-12-10T00:25:57.091378Z",
       "full_name": "LewisOrton/tailremote",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-15T00:26:04.055129Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-15T15:14:18.749416Z",
       "repo_id": 1480643791,
       "sources": [
         "github_search"
@@ -44247,8 +44279,8 @@
         ],
         [
           "2026-12-15",
-          5001,
-          396
+          6448,
+          532
         ]
       ]
     },
