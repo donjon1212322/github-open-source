@@ -155,15 +155,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-11-19",
-      "fingerprint": "2026-11-19|False|brief_gemini_unavailable|0|0.0000|0",
-      "kept": 0,
-      "published": false,
-      "ratio": 0.0,
-      "reason": "brief_gemini_unavailable",
-      "removed": 0
-    },
-    {
-      "date": "2026-11-19",
       "fingerprint": "2026-11-19|True|published|0|0.0000|4",
       "kept": 4,
       "published": true,
@@ -422,47 +413,54 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-15",
+      "fingerprint": "2026-12-15|True|published|1|0.0000|2",
+      "kept": 2,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 1
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://alignment.anthropic.com/2026/pretraining-misalignment": "2026-12-10",
       "https://arxiv.org/abs/2612.03253": "2026-12-13",
       "https://arxiv.org/abs/2612.11463": "2026-12-13",
       "https://arxiv.org/abs/2612.15016": "2026-12-14",
       "https://arxiv.org/abs/2612.15467": "2026-12-14",
       "https://arxiv.org/abs/2612.17346": "2026-12-12",
-      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": "2026-12-10",
       "https://github.com/antonod1988/glyphconsole": "2026-12-14",
       "https://github.com/byrohan/vetamore": "2026-12-12",
       "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "2026-12-12",
       "https://github.com/koimsurai/arke": "2026-12-12",
       "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
-      "https://github.com/maobao-ai/banana3-25d-parallax": "2026-12-10",
       "https://github.com/ml-explore/mlx-lm/pull/2154": "2026-12-13",
       "https://github.com/openai/codex/pull/40942": "2026-12-11",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-13",
       "https://github.com/pytorch/torchtitan": "2026-12-11",
-      "https://github.com/summer110622/pixel": "2026-12-10",
       "https://github.com/tencent/wemm-embedding": "2026-12-12",
+      "https://github.com/walidboulanouar/freefall": "2026-12-15",
       "https://github.com/zhojyu/nedo": "2026-12-11",
       "https://huggingface.co/amazon-fmr/ergo": "2026-12-11",
       "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
       "https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b": "2026-12-12",
-      "https://huggingface.co/microsoft/sico-gui-0.8b": "2026-12-10",
       "https://huggingface.co/nanbeige/nanbeige4.3-3b": "2026-12-11",
-      "https://openai.com/index/how-much-water-and-electricity-does-ai-use": "2026-12-10",
       "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-11",
+      "https://openai.com/index/meet-skydive": "2026-12-15",
       "https://openai.com/ru-ru/index/introducing-gpt-6-3-astra": "2026-12-11",
-      "https://openrouter.ai/recursive/flint-v1.1:free": "2026-12-10",
-      "text:3-декабря-дональд-кнут-прочл-в-стэнфорде": "2026-12-10",
+      "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
       "text:anthropic-рассказали-о-так-называемой-model-7": "2026-12-11",
       "text:breaking-openai-is-rolling-out-gpt-63": "2026-12-11",
+      "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
+      "text:google-prepares-immersive-audio-overviews-on-gemini": "2026-12-15",
       "text:gpt63-astra-научилась-нативно-понимать-видео-и": "2026-12-12",
-      "text:hugging-face-и-github-могут-начать-проверять": "2026-12-10",
+      "text:grok-bot-can-now-build-and-deploy": "2026-12-15",
       "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
-      "text:openai-по-слухам-ищут-замену-альтману-от": "2026-12-10",
+      "text:админы-сегодня-всю-ночь": "2026-12-15",
       "text:альтман-жжет-в-своем-профиле-в-х": "2026-12-13",
+      "text:в-mws-gpt-model-hub-потребление-токенов": "2026-12-15",
       "text:вы-просите-ииагента-кратко-пересказать-непрочитанные-письма": "2026-12-13",
       "text:да-это-astra-63-в-3д-сложно": "2026-12-12",
       "text:дарио-амодеи-заявил-что-хуанг-и-люди": "2026-12-12",
@@ -472,15 +470,17 @@
       "text:но-есть-и-хорошие-новости-устроил-дуэль": "2026-12-13",
       "text:один-промпт-для-двух-моделей-самолт-над": "2026-12-13",
       "text:оказывается-вчера-был-сброс-лимитов-codex-а": "2026-12-14",
+      "text:оказывается-у-новой-skydive-занятный-лор-который": "2026-12-15",
+      "text:пока-американцы-используют-термин-rsi-чтобы-запугивать": "2026-12-15",
       "text:растт-ментальный-долг-разработчик-69-лет-опыта": "2026-12-13",
       "text:тибо-кстати-подтвердил-что-утроенный-лимит-на": "2026-12-14",
       "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14",
       "text:этот-ролик-от-начала-до-конца-сделала": "2026-12-12"
     },
     "stories": {
+      "120b enterprise glm gpt growth oss token": "2026-12-15",
       "accelerated muse open pretraining rubin spark vera": "2026-12-11",
       "amazon coding ergo open releases weights": "2026-12-11",
-      "anthropic misalignment pretraining": "2026-12-10",
       "arke file manager": "2026-12-12",
       "astra gpt openai releases": "2026-12-11",
       "audiodit2 longcat": "2026-12-12",
@@ -492,11 +492,9 @@
       "depth inference mixloop": "2026-12-14",
       "embedding omni wemm": "2026-12-12",
       "fine ktransformers tuning": "2026-12-14",
-      "flint recursive": "2026-12-10",
       "framework inference weavelayer": "2026-12-13",
-      "framework pixel": "2026-12-10",
+      "freefall openai skydive": "2026-12-15",
       "gpu mintzero utilization": "2026-12-14",
-      "gui microsoft sico": "2026-12-10",
       "lightweight solvers": "2026-12-11",
       "math openai repository": "2026-12-13"
     }
@@ -1014,8 +1012,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-14",
-    "units": 30
+    "day": "2026-12-15",
+    "units": 6
   },
   "gemini_window": [
     [
@@ -1094,8 +1092,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-14T21:48:58.131947Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-15T12:49:02.983072Z",
+      "reason": "published",
+      "telegram_message_id": 3723
     },
     "news-article": {
       "devto_id": 5266427,
@@ -5586,6 +5585,89 @@
           "views": 53
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "",
+      "article_title": "",
+      "brief": {
+        "card_hook": "DeepSeek V4.1-Flash-1214 lands with dual self-improvement benchmarks",
+        "card_hook_alt": "OpenAI Skydive triggers a wave of rapid open-source clones",
+        "card_hook_alt_raw": "OpenAI Skydive triggers a wave of rapid open-source clones",
+        "card_hook_raw": "DeepSeek V4.1-Flash-1214 lands with dual self-improvement benchmarks",
+        "discussion_question": "Which specialized model in your portfolio currently handles the heaviest production load?",
+        "headline": "DeepSeek V4.1-Flash-1214 and OpenAI Skydive lead a massive week of model updates",
+        "hook": "10 exact names, 2 official launches, 0 only announced, 1 unverified claim. DeepSeek-V4.1 Flash leads the watch — what would you actually re-run first?",
+        "models": [
+          "DeepSeek-V4.1 Flash",
+          "DeepSeek V4.1-Flash-1214",
+          "Skydive",
+          "Freefall",
+          "GLM-5.3",
+          "GPT-OSS-120B",
+          "BGE-M3",
+          "Kimi-K2.6",
+          "Qwen3.6-35B-A3B",
+          "Gemma-4-31B-IT"
+        ],
+        "narrative_hook": "Three different model families dropped significant updates in four channels this week, but the thing I can't stop thinking about is 35 years of mathematical proofs falling overnight.",
+        "stories": [
+          {
+            "basis": "the official OpenAI blog post and GitHub repository",
+            "bullets": [
+              "OpenAI released Skydive for Mac, enabling advanced computer use workflows.",
+              "An independent developer built an open-source alternative called Freefall in 30 minutes with local model support."
+            ],
+            "status": "official_release",
+            "title": "OpenAI Skydive and Freefall",
+            "why": "Computer use tools are trickling down into rapid open-source experimentation faster than expected."
+          },
+          {
+            "basis": "MWS Cloud enterprise usage statistics",
+            "bullets": [
+              "MWS Cloud reported enterprise token consumption for GLM models grew over 100 times in six months.",
+              "Gemma-4-31B-IT took 19.7% of night inference traffic while GPT-OSS-120B captured 18.7%."
+            ],
+            "status": "research_report",
+            "title": "GLM-5.3 and GPT-OSS-120B enterprise token growth",
+            "why": "Enterprise inference is splintering into specialized model portfolios rather than relying on a single monolith."
+          }
+        ],
+        "summary": "This digest covers the latest model drops including DeepSeek V4.1-Flash-1214, OpenAI Skydive, token usage trends across GLM-5.3 and GPT-OSS-120B, and new self-improvement benchmarks.",
+        "unconfirmed_claims": [
+          "Claude builds custom Home Screen widgets on iOS and Android",
+          "Google prepares Immersive Audio Overviews on Gemini Notebook",
+          "Grok Bot can now build and deploy hosted web apps"
+        ],
+        "why_devs": "Developers are shifting from single monolithic APIs to orchestrated multi-model portfolios for specialized pipelines."
+      },
+      "headline": "DeepSeek V4.1-Flash-1214 and OpenAI Skydive lead a massive week of model updates",
+      "image_url": "https://i.ibb.co/nMghT29z/ai-brief-219424668e9a.png",
+      "models": [
+        "DeepSeek-V4.1 Flash",
+        "DeepSeek V4.1-Flash-1214",
+        "Skydive",
+        "Freefall",
+        "GLM-5.3",
+        "GPT-OSS-120B",
+        "BGE-M3",
+        "Kimi-K2.6",
+        "Qwen3.6-35B-A3B",
+        "Gemma-4-31B-IT"
+      ],
+      "narrative_hook": "Three different model families dropped significant updates in four channels this week, but the thing I can't stop thinking about is 35 years of mathematical proofs falling overnight.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model families dropped significant updates in four channels this week, but the thing I can't stop thinking about is 35 years of mathematical proofs falling overnight.</b>\n\n🧬 <b>In this brief:</b> DeepSeek-V4.1 Flash · DeepSeek V4.1-Flash-1214 · Skydive · Freefall · GLM-5.3 · GPT-OSS-120B · BGE-M3 · Kimi-K2.6 · Qwen3.6-35B-A3B · Gemma-4-31B-IT\n\n<b>1/ OpenAI Skydive and Freefall</b>\nOpenAI released Skydive for Mac, enabling advanced computer use workflows.\nAn independent developer built an open-source alternative called Freefall in 30 minutes with local model support.\nComputer use tools are trickling down into rapid open-source experimentation faster than expected.\n<i>the official OpenAI blog post and GitHub repository</i>\n\n<b>2/ GLM-5.3 and GPT-OSS-120B enterprise token growth</b>\nMWS Cloud reported enterprise token consumption for GLM models grew over 100 times in six months.\nGemma-4-31B-IT took 19.7% of night inference traffic while GPT-OSS-120B captured 18.7%.\nEnterprise inference is splintering into specialized model portfolios rather than relying on a single monolith.\n<i>MWS Cloud enterprise usage statistics</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Claude builds custom Home Screen widgets on iOS and Android</i>\n◻️ <i>Google prepares Immersive Audio Overviews on Gemini Notebook</i>\n◻️ <i>Grok Bot can now build and deploy hosted web apps</i>\n\n<i>Which specialized model in your portfolio currently handles the heaviest production load?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-15T12:49:02.982913Z",
+      "statuses": [
+        "official_release",
+        "research_report"
+      ],
+      "stories": 2,
+      "telegram_message_id": 3723,
+      "topic_key": "model-releases-and-benchmarks",
+      "video_id": "tg-20261215-a078cc9355",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -26655,16 +26737,16 @@
     }
   ],
   "rumour_memory": {
-    "across api changes limit pricing rate specific tiers": "2026-12-11",
-    "anthropic internal model potential replication reports risk sandbox": "2026-12-11",
-    "api astra gpt openai rolling": "2026-12-11",
+    "android builds claude custom home ios screen widgets": "2026-12-15",
+    "apps bot build deploy grok hosted web": "2026-12-15",
     "astra audio gpt native understanding video": "2026-12-12",
     "astra carbon code comparison gemini generation gpt": "2026-12-13",
     "astra claude next opus performance tests versus": "2026-12-13",
     "astra code entirely generated gpt using video": "2026-12-12",
     "astra demand gpt high speed throttling": "2026-12-14",
     "astra gpt limits permanent weekly": "2026-12-14",
-    "astra gpt locating shipwreck using vedamore": "2026-12-14"
+    "astra gpt locating shipwreck using vedamore": "2026-12-14",
+    "audio gemini google immersive notebook overviews prepares": "2026-12-15"
   },
   "schedule_health": {
     "2026-12-01": {
