@@ -1015,16 +1015,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-14",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1797272028.3860948,
-      4101
+      1797297230.4573956,
+      4066
     ],
     [
-      1797272032.0874038,
-      1473
+      1797297241.138896,
+      1513
     ]
   ],
   "last_runs": {
@@ -1127,9 +1127,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-14T01:13:57.430499Z",
-      "repo": "larpcity/larp",
-      "telegram_message_id": 3718
+      "finished_at": "2026-12-15T01:14:08.446475Z",
+      "repo": "zheznanohana/nekodrop",
+      "telegram_message_id": 3722
     },
     "publish:us_midday": {
       "finished_at": "2026-12-14T18:13:59.212351Z",
@@ -23556,6 +23556,134 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "zheznanohana/nekodrop": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 42,
+      "created_at": "2026-11-17T00:12:03Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "description_fp": "4ac59f2e7163527e",
+      "forks": 254,
+      "full_name": "zheznanohana/nekodrop",
+      "generated": {
+        "article_markdown": "## What it is\n\nNekoDrop is a utility that brings native AirDrop functionality to Windows machines by implementing the Apple Wireless Direct Link (AWDL) protocol. Unlike typical file-sharing tools that rely on a shared network or cloud storage, NekoDrop allows your laptop to communicate directly with Apple devices. It achieves this by using a custom UMDF register proxy driver that interfaces with your existing wireless hardware. Because it operates in user-space, you do not need to disable Secure Boot or run a Linux virtual machine to make it work.\n\n## Why it matters\n\nMoving files between Windows and Apple ecosystems has historically been a point of friction. You are usually forced to choose between slow cloud uploads, cumbersome USB cables, or third-party apps that require installation on both ends. NekoDrop removes these barriers by making your Windows laptop appear as a native participant in the Apple ecosystem. It is particularly useful for developers who need to move assets, logs, or builds between devices without relying on external infrastructure.\n\n## Key features\n\n*   **Native AirDrop Support:** Allows Windows machines to appear in the AirDrop discovery list on iPhones, iPads, and Macs.\n*   **Concurrent Connectivity:** On supported Intel and MediaTek cards, you can maintain an active Wi-Fi internet connection while simultaneously performing AirDrop transfers.\n*   **Multi-Protocol Compatibility:** Beyond AirDrop, the tool also supports Xiaomi, OPPO, and Google Quick Share protocols, making it a central hub for cross-device transfers.\n*   **User-Space Operation:** The tool avoids kernel-level drivers, meaning you do not need to compromise system security settings like Secure Boot.\n*   **High-Speed Transfers:** On compatible hardware, the tool has been measured at speeds up to 74.6 MB/s, making it suitable for large file transfers.\n\n## Quick start\n\nTo get started, clone the repository and follow the installation instructions provided in the documentation:\n\n```bash\ngit clone https://github.com/zheznanohana/nekodrop\n```\n\nEnsure you check the compatibility documentation in the repository to verify if your specific Wi-Fi card is supported before attempting to use the tool.\n\n## Who should try it\n\nThis tool is ideal for developers and power users who frequently switch between Windows and Apple devices and need a reliable, high-speed way to move files. If you have a laptop with a supported Intel or MediaTek wireless card, this will significantly streamline your workflow.\n\n## Verdict\n\nNekoDrop is a highly practical utility that solves a specific, annoying problem. It is not a generic file-sharing app; it is a specialized tool that leverages hardware capabilities to mimic native behavior. While it is not compatible with every single Wi-Fi card on the market, the list of supported hardware is extensive. If you are tired of cables and cloud sync, this is worth testing.",
+        "article_title": "How to use AirDrop on Windows with NekoDrop",
+        "card_hook": "Native AirDrop for Windows laptops",
+        "card_subline": "Send files between Windows and Apple devices using your existing Wi-Fi card",
+        "category": "DevTools",
+        "discussion_question": "Which file transfer method do you currently rely on for Windows-to-iPhone transfers?",
+        "hook": "Open-source AirDrop alternative for Windows that uses your laptop's built-in Wi-Fi card without extra hardware.",
+        "key_features": [
+          "Supports native AirDrop discovery and transfer on Windows 10/11",
+          "Enables concurrent Wi-Fi internet access and AirDrop transfers on supported Intel/MediaTek cards",
+          "Provides cross-protocol support for Xiaomi, OPPO, and Google Quick Share",
+          "Operates entirely in user-space with no need to disable Secure Boot or use VMs",
+          "Delivers transfer speeds up to 74.6 MB/s on compatible hardware"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/zheznanohana/nekodrop",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source utility for file transfer.",
+        "scene": "You are sitting at your desk with a Windows laptop and an iPhone, needing to move a 500MB video file quickly.",
+        "social_text": "Stop fighting with cables or slow cloud sync. NekoDrop brings native AirDrop to Windows using your laptop's existing Wi-Fi card.",
+        "summary": "NekoDrop implements the Apple Wireless Direct Link (AWDL) protocol in user-space, allowing Windows machines to communicate directly with Apple devices. It uses a custom UMDF register proxy driver to interface with specific Intel, Realtek, and MediaTek Wi-Fi cards without requiring kernel-level modifications or disabling Secure Boot.",
+        "surfaces": {
+          "Facebook_body": "Moving files between different types of computers usually requires cables, cloud storage, or third-party apps that slow down your workflow. If you use a Windows laptop alongside Apple devices, bridging that ecosystem gap can be frustrating. This open-source utility lets you send and receive files directly using your laptop's built-in Wi-Fi card, achieving fast transfer speeds without any extra adapters or virtual machines. You can keep browsing the internet normally while your transfers run in the background. It is built for developers, designers, and power users who frequently move files across different operating systems and want a native, reliable way to do it without hassle. Check your specific hardware compatibility before getting started.",
+          "Facebook_headline": "Send files from Windows to Apple instantly",
+          "Facebook_lead": "Move files between your Windows PC and Apple devices using your laptop's built-in Wi-Fi without needing extra hardware, dongles, or virtual machines.",
+          "bluesky_headline": "Transfer files between Windows and Apple devices",
+          "bluesky_lead": "An open-source tool that brings native file sharing to Windows laptops using existing Wi-Fi hardware.",
+          "devto_body": "# What it is\n\nNekoDrop is an open-source utility written in C# that brings native Apple wireless file sharing to Windows 10 and 11. It allows Windows machines to communicate directly with Apple devices using your laptop's built-in Wi-Fi card.\n\n# How it works\n\nIt implements the wireless direct link protocol in user-space and uses a custom register proxy driver to interface with specific Intel, Realtek, and MediaTek Wi-Fi cards. This design avoids kernel-level modifications, meaning you do not need to disable Secure Boot or run virtual machines.\n\n# Key features\n\n- Supports native file discovery and transfer on Windows\n- Enables concurrent Wi-Fi internet access and file transfers on supported cards\n- Provides cross-protocol support for other sharing standards\n- Operates entirely in user-space\n- Delivers transfer speeds up to 74.6 MB/s on compatible hardware\n\n# Getting started\n\nClone the repository from GitHub, verify your Wi-Fi card against the compatibility list, and follow the setup instructions for the user-space driver.\n\n# When not to use it\n\nIf your laptop uses an unsupported Wi-Fi card, the tool will not work until your hardware is added to the compatibility list. Avoid it if you cannot verify your network card model.",
+          "devto_requirements": [
+            "Operating System: Windows 10 or Windows 11",
+            "Language: C#",
+            "Hardware: Supported Intel, Realtek, or MediaTek Wi-Fi card"
+          ],
+          "seo_description": "Transfer files between Windows and Apple devices using your laptop's built-in Wi-Fi card. A native open-source utility for developers and power users.",
+          "seo_query": "airdrop for windows using built in wifi",
+          "seo_title": "AirDrop for Windows using built-in Wi-Fi - NekoDrop",
+          "telegraph_angle": "Explain the protocol implementation details and the technical hurdles of running wireless direct link protocols in user-space on Windows."
+        },
+        "tension": "You reach for a USB cable, but it is slow, or you try cloud sync, but the file size hits upload limits or takes too long to sync across the network.",
+        "turn": "NekoDrop lets you use your laptop's built-in Wi-Fi card to talk directly to the iPhone, bypassing the cloud and cables entirely.",
+        "verdict": "A solid utility for mixed-OS workflows; it works well on supported cards but check the compatibility list before installing.",
+        "who_for": "Developers and power users who frequently transfer files between Windows and Apple devices.",
+        "why_now": "It bridges the ecosystem gap for Windows users who need high-speed, native file transfers without carrying dongles or running virtual machines."
+      },
+      "homepage": "https://nekodrop.studiozhe.com",
+      "id": 1460716130,
+      "image_url": "https://i.ibb.co/7J3t46kr/zheznanohana-nekodrop-preview-f64716972a62.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C#",
+      "languages": {
+        "C#": 2276407,
+        "C++": 2030022,
+        "PowerShell": 353466,
+        "Python": 590407,
+        "Rust": 2001464
+      },
+      "license": {
+        "key": "gpl-2.0",
+        "name": "GNU General Public License v2.0",
+        "node_id": "MDc6TGljZW5zZTg=",
+        "spdx_id": "GPL-2.0",
+        "url": "https://api.github.com/licenses/gpl-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/demo.gif",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/main-radar.png",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/send.png",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/wifi.png",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/architecture.zh-CN.svg",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/app/assets/nekodrop.png",
+        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/community/qq-group.jpg"
+      ],
+      "name": "nekodrop",
+      "open_issues": 18,
+      "published_at": "2026-12-15T01:14:08.446028Z",
+      "pushed_at": "2026-12-15T01:09:53Z",
+      "readme_fp": "3e04c520e99fc4e0",
+      "repo_id": 1460716130,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.61,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 3727,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3722",
+      "telegram_message_id": 3722,
+      "telegraph_url": "https://telegra.ph/How-to-use-AirDrop-on-Windows-with-NekoDrop-12-15",
+      "topics": [
+        "airdrop",
+        "awdl",
+        "cpp20",
+        "csharp",
+        "iwlwifi",
+        "wifi",
+        "windows"
+      ],
+      "updated_at": "2026-12-15T01:09:37Z",
+      "url": "https://github.com/zheznanohana/nekodrop",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "zortos293/lichii": {
       "articles": {
         "devto": {
@@ -24146,108 +24274,6 @@
       ],
       "updated_at": "2026-12-15T00:22:56Z",
       "url": "https://github.com/erkamyaman/sleepytoken"
-    },
-    {
-      "archived": false,
-      "contributors_count": 42,
-      "created_at": "2026-11-17T00:12:03Z",
-      "default_branch": "main",
-      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-      "disabled": false,
-      "fork": false,
-      "forks": 254,
-      "forks_count": 254,
-      "full_name": "zheznanohana/nekodrop",
-      "has_readme": true,
-      "homepage": "https://nekodrop.studiozhe.com",
-      "id": 1460716130,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C#",
-      "languages": {
-        "C#": 2276407,
-        "C++": 2030022,
-        "PowerShell": 353466,
-        "Python": 590407,
-        "Rust": 2001464
-      },
-      "license": {
-        "key": "gpl-2.0",
-        "name": "GNU General Public License v2.0",
-        "node_id": "MDc6TGljZW5zZTg=",
-        "spdx_id": "GPL-2.0",
-        "url": "https://api.github.com/licenses/gpl-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/demo.gif",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/main-radar.png",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/send.png",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/screenshots/wifi.png",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/architecture.zh-CN.svg",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/app/assets/nekodrop.png",
-        "https://raw.githubusercontent.com/zheznanohana/nekodrop/main/docs/community/qq-group.jpg"
-      ],
-      "name": "nekodrop",
-      "non_software_reason": "",
-      "open_issues": 21,
-      "open_issues_count": 21,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-14T19:12:39Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"app/assets/nekodrop.png\" width=\"128\" alt=\"nekodrop\">\n</p>\n\n<h1 align=\"center\">nekodrop</h1>\n\n<p align=\"center\">\n  <b>用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网；<br>同时打通OPPO 互传、小米互传、Google Quick Share、华为分享、LocalSend 与跨生态规则中继。</b><br>\n  不需要 USB 网卡，不需要关闭安全启动，不需要 Linux 虚拟机，也不需要 Mac。\n</p>\n\n<p align=\"center\">\n  <b>简体中文</b> · <a href=\"docs/readme/README.zh-Hant.md\">繁體中文</a> · <a href=\"docs/readme/README.en.md\">English</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://nekodrop.studiozhe.com/\">官网</a> · <a href=\"../../releases/latest\">下载</a> · <a href=\"docs/ARCHITECTURE.zh-CN.md\">全景架构</a> · <a href=\"docs/COMPATIBILITY.zh-CN.md\">网卡兼容性</a> · <a href=\"#自助适配网卡\">自助适配网卡</a> · <a href=\"docs/SPONSOR.zh-CN.md\">硬件补贴计划</a> · <a href=\"CHANGELOG.md\">更新日志</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"#交流群\"><img alt=\"QQ群 1137780084\" src=\"https://img.shields.io/badge/QQ%E7%BE%A4-1137780084-12b7f5?l",
-      "readme_len": 19002,
-      "repo_id": 1460716130,
-      "score": 60.61,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 28.0,
-        "appeal": 0.63,
-        "burst": 0.667,
-        "community": 0.778,
-        "content": 0.685,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 28.33,
-        "forks_rate": 0.556,
-        "freshness": 0.667,
-        "growth": 0.685,
-        "growth_measured": 1,
-        "popularity": 0.556,
-        "reliability": 0.5,
-        "stars_per_day": 387.33
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-08",
-          2561,
-          169
-        ],
-        [
-          "2026-12-11",
-          3317,
-          224
-        ]
-      ],
-      "stargazers_count": 3723,
-      "stars": 3723,
-      "topics": [
-        "airdrop",
-        "awdl",
-        "cpp20",
-        "csharp",
-        "iwlwifi",
-        "wifi",
-        "windows"
-      ],
-      "updated_at": "2026-12-15T00:21:42Z",
-      "url": "https://github.com/zheznanohana/nekodrop"
     },
     {
       "archived": false,
@@ -62267,8 +62293,8 @@
     "zheznanohana/nekodrop": {
       "first_seen_at": "2026-12-08T00:25:50.107707Z",
       "full_name": "zheznanohana/nekodrop",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-15T00:26:04.058025Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-15T01:14:08.446417Z",
       "repo_id": 1460716130,
       "sources": [
         "github_search"
@@ -62286,7 +62312,7 @@
         ],
         [
           "2026-12-15",
-          3723,
+          3727,
           254
         ]
       ]
