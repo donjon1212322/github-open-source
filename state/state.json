@@ -1013,16 +1013,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-15",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1797347632.5438688,
-      4071
+      1797358429.0921936,
+      4012
     ],
     [
-      1797347644.8277729,
-      1520
+      1797358441.5238464,
+      1464
     ]
   ],
   "last_runs": {
@@ -1131,9 +1131,9 @@
       "telegram_message_id": 3722
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-14T18:13:59.212351Z",
-      "repo": "baarai/artex",
-      "telegram_message_id": 3721
+      "finished_at": "2026-12-15T18:14:11.790209Z",
+      "repo": "google/anneal",
+      "telegram_message_id": 3725
     },
     "publish:us_morning": {
       "finished_at": "2026-12-15T15:14:18.749446Z",
@@ -9930,6 +9930,124 @@
       ],
       "views_measured_24h": 89,
       "views_measured_24h_age": 25.2,
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
+    "google/anneal": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 4,
+      "created_at": "2026-11-24T18:24:40Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:44:11.789837+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-15T18:44:11.789837+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Formal verification for Rust programs in Lean 4",
+      "description_fp": "35a1b87c33fda613",
+      "forks": 149,
+      "full_name": "google/anneal",
+      "generated": {
+        "article_markdown": "## What it is\n\nAnneal is a formal verification tool designed to extend Rust's safety guarantees beyond safe code and beyond basic memory safety. While Rust ensures that safe code is memory safe by design, unsafe blocks bypass these type system checks and leave room for undefined behavior. Anneal addresses this gap by requiring three components: your program, a formal specification of its intended behavior, and a mathematical proof that the program satisfies that specification. It validates these artifacts together and outputs an auditable receipt indicating what has been proven correct.\n\n## Why it matters\n\nWriting high-performance systems often requires dropping into unsafe Rust, where type signatures cannot fully express complex invariants like non-zero divisors or pointer alignment. Traditionally, verifying this code relies entirely on manual code reviews and testing, which easily miss subtle edge cases. Anneal provides a machine-checked mechanism to verify that your implementation obeys its stated contracts without sacrificing performance.\n\n## Key features\n\n- Verify Rust codebases using Lean 4 proof assistants and formal specifications\n- Isolate soundness-critical code into a minimal auditable TCB under trusted/\n- Ground MIR semantics against reference models like lean-miri and MiniRust\n- Run automated mutation testing and adversarial red-teaming harnesses in CI\n- Execute cargo anneal verify to validate programs against stated contracts\n\n## Quick start\n\nTo begin verifying your Rust programs with Anneal, run the verification command in your terminal:\n\n```sh\ncargo anneal verify\n```\n\n## Who should try it\n\nThis tool is built for systems programmers, compiler engineers, and security auditors working with performance-critical Rust codebases who need machine-checked correctness guarantees.\n\n## Verdict\n\nAnneal is a powerful asset for projects operating in security-critical domains. Because it remains alpha-quality software in rapid development, it functions better as a bug-finding oracle than a plug-and-play verifier, but it offers a compelling glimpse into the future of verified systems programming.",
+        "article_title": "Anneal: Formal Verification for Rust Programs in Lean 4",
+        "card_hook": "Formal verification for Rust",
+        "card_subline": "Extend compile-time safety guarantees beyond safe Rust using Lean 4",
+        "category": "DevTools",
+        "discussion_question": "Do you write explicit safety comments for unsafe blocks or rely on tests?",
+        "hook": "Open-source verifier for Rust programs in Lean 4 that catches undefined behavior in unsafe code",
+        "key_features": [
+          "Verify Rust codebases using Lean 4 proof assistants and formal specifications",
+          "Isolate soundness-critical code into a minimal auditable TCB under trusted/",
+          "Ground MIR semantics against reference models like lean-miri and MiniRust",
+          "Run automated mutation testing and adversarial red-teaming harnesses in CI",
+          "Execute cargo anneal verify to validate programs against stated contracts"
+        ],
+        "llm_used": true,
+        "quick_start": "cargo anneal verify",
+        "safety": "ok",
+        "safety_reason": "Legitimate formal verification tool for software development and security auditing.",
+        "scene": "You spend hours auditing an unsafe block in your Rust codebase, staring at raw pointer arithmetic and praying your safety invariants hold up under edge cases.",
+        "social_text": "Bring formal verification to Rust programs in Lean 4 to catch undefined behavior in unsafe code.",
+        "summary": "Anneal translates Rust programs into Mid-level Intermediate Representation and validates them against external specifications inside Lean 4. By decoupling proof search from kernel checking, it isolates verification logic into a small Trusted Computing Base. This architecture replaces manual safety invariants with machine-checked proofs that emit human-readable audit receipts.",
+        "surfaces": {
+          "Facebook_body": "Writing high-performance software requires careful work to avoid subtle mistakes that can cause crashes or security issues. For developers working on critical systems, finding these hidden flaws early is essential. This tool helps by automatically checking your program against strict mathematical rules, ensuring your code behaves exactly as expected without manual guesswork.\n\nBy translating your source code into a structured format, the system runs automated checks and generates clear audit reports. This approach replaces tedious manual reviews with machine-checked verifications, giving you greater confidence in your software.\n\nIt is built specifically for software engineers and security professionals working on performance-sensitive projects where reliability is critical. While still in its early stages, it offers a powerful way to bring formal verification into your regular development workflow.",
+          "Facebook_headline": "Check your computer code for hidden bugs using math",
+          "Facebook_lead": "Ensure your software is safe and reliable by catching hidden errors in high-performance code before they cause problems.",
+          "bluesky_headline": "Verify Rust code automatically with mathematical proofs",
+          "bluesky_lead": "Catch hidden errors in performance-critical unsafe code using Lean 4 proofs.",
+          "devto_body": "## What it is\n\nAnneal is an open-source formal verifier for Rust programs, implemented in Lean 4. It translates Rust programs into Mid-level Intermediate Representation and validates them against external specifications to catch undefined behavior in unsafe code.\n\n## How it works\n\nThe tool decouples proof search from kernel checking, isolating verification logic into a small Trusted Computing Base. It grounds MIR semantics against reference models like lean-miri and MiniRust to ensure rigorous checking.\n\n## Key features\n\n- Verify Rust codebases using Lean 4 proof assistants and formal specifications\n- Isolate soundness-critical code into a minimal auditable TCB under trusted/\n- Ground MIR semantics against reference models like lean-miri and MiniRust\n- Run automated mutation testing and adversarial red-teaming harnesses in CI\n- Execute cargo anneal verify to validate programs against stated contracts\n\n## Getting started\n\nClone the repository and integrate the tool into your workflow by running cargo anneal verify to validate your programs against stated contracts.\n\n## When not to use it\n\nBecause the specification workflow is still maturing in alpha, it should be adopted with caution in production environments where stability is paramount.",
+          "devto_requirements": [
+            "Lean 4",
+            "Rust"
+          ],
+          "seo_description": "Catch undefined behavior in unsafe Rust code using Lean 4 proofs and automated verification workflows designed for security engineers.",
+          "seo_query": "formal verification for rust programs in lean 4",
+          "seo_title": "Verify Rust code with Lean 4 - Anneal",
+          "telegraph_angle": "Explain how formal verification can be applied to practical Rust development through automated proof checking."
+        },
+        "tension": "Safe Rust guarantees memory safety through the type system, but unsafe code leaves you entirely on your own where a single missed constraint triggers undefined behavior at runtime.",
+        "turn": "Anneal extends compile-time safety guarantees to unsafe Rust blocks by checking your program against formal specifications, though its alpha tooling still requires out-of-line Lean modules.",
+        "verdict": "An ambitious tool for security-critical Rust projects, best adopted with caution while the alpha specification workflow matures.",
+        "who_for": "Rust developers and security engineers writing performance-critical unsafe code.",
+        "why_now": "It brings formal verification and mechanized Rust semantics to practical developer workflows via familiar cargo commands."
+      },
+      "hn_points": 775,
+      "homepage": "https://anneal.rs",
+      "id": 1470611610,
+      "image_url": "https://i.ibb.co/ccPXc4Ry/google-anneal-preview-df6804c2254a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Lean",
+      "languages": {
+        "C++": 107191,
+        "Lean": 33787403,
+        "Python": 8435464,
+        "Rust": 29640467,
+        "Shell": 212041
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [],
+      "name": "anneal",
+      "open_issues": 555,
+      "published_at": "2026-12-15T18:14:11.789860Z",
+      "pushed_at": "2026-12-15T18:01:54Z",
+      "readme_fp": "38d8ae9c90d18e7f",
+      "repo_id": 1470611610,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 56.44,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 4635,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3725",
+      "telegram_message_id": 3725,
+      "telegraph_url": "https://telegra.ph/Anneal-Formal-Verification-for-Rust-Programs-in-Lean-4-12-15",
+      "topics": [
+        "formal-verification",
+        "lean4",
+        "rust",
+        "verification"
+      ],
+      "updated_at": "2026-12-15T16:11:54Z",
+      "url": "https://github.com/google/anneal",
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -24775,94 +24893,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 4,
-      "created_at": "2026-11-24T18:24:40Z",
-      "default_branch": "main",
-      "description": "Formal verification for Rust programs in Lean 4",
-      "disabled": false,
-      "fork": false,
-      "forks": 146,
-      "forks_count": 146,
-      "full_name": "google/anneal",
-      "has_readme": true,
-      "hn_points": 775,
-      "homepage": "https://anneal.rs",
-      "id": 1470611610,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Lean",
-      "languages": {
-        "C++": 107191,
-        "Lean": 33618829,
-        "Python": 8435464,
-        "Rust": 29616857,
-        "Shell": 212041
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [],
-      "name": "anneal",
-      "non_software_reason": "",
-      "open_issues": 552,
-      "open_issues_count": 552,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-15T00:04:43Z",
-      "readme": "",
-      "readme_excerpt": "# Anneal\n\n**Anneal** is a formal verifier for Rust. As the Rust aphorism goes, if it compiles,\nit works. Anneal is built to extend this aphorism beyond safe Rust (to unsafe Rust)\nand beyond memory safety (to other safety or correctness properties).\n\nAnneal requires three ingredients: your **program**, your **specification** of\nintended program behavior, and your **proof** that your program conforms to your\nspecification. Anneal validates these artifacts against each other and produces\na human-readable **receipt** of what has been *proven* to be correct, what is\n*assumed* to be correct, and what *isn't* correct.\n\n> [!WARNING]\n> Anneal is alpha quality software in rapid development. While it is not yet a\n> trustworthy oracle for program correctness, it *is* a useful oracle for program\n> bugginess. Proceed with cautious excitement.\n\n## Why safe Rust is not enough for `unsafe` code\n\nRust promises that all safe Rust code is memory safe. It does this by encoding\nthe requirements for memory safety in the type system, ensuring that if a\nprogram type checks, then it is memory safe.[^1] The same is not true of unsafe\nRust code.\n\n[^1]: Barring compiler and platform bugs, which do exist.\n\nOne ",
-      "readme_len": 12645,
-      "repo_id": 1470611610,
-      "score": 56.44,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 20.3,
-        "appeal": 0.222,
-        "burst": 0.667,
-        "community": 0.0,
-        "content": 0.426,
-        "corroboration": 0.963,
-        "external": 0.981,
-        "forks_measured": 1,
-        "forks_per_day": 7.21,
-        "forks_rate": 0.074,
-        "freshness": 0.889,
-        "growth": 0.685,
-        "growth_measured": 0,
-        "popularity": 0.63,
-        "reliability": 0.5,
-        "stars_per_day": 227.59
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-11",
-          3830,
-          111
-        ]
-      ],
-      "stargazers_count": 4609,
-      "stars": 4609,
-      "topics": [
-        "formal-verification",
-        "lean4",
-        "rust",
-        "verification"
-      ],
-      "updated_at": "2026-12-14T23:39:59Z",
-      "url": "https://github.com/google/anneal"
-    },
-    {
-      "archived": false,
       "contributors_count": 1,
       "created_at": "2026-12-07T06:58:03Z",
       "default_branch": "main",
@@ -38265,8 +38295,8 @@
     "google/anneal": {
       "first_seen_at": "2026-12-11T00:26:06.774139Z",
       "full_name": "google/anneal",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-15T00:26:04.055782Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-15T18:14:11.790181Z",
       "repo_id": 1470611610,
       "sources": [
         "github_search",
@@ -38280,8 +38310,8 @@
         ],
         [
           "2026-12-15",
-          4609,
-          146
+          4635,
+          149
         ]
       ]
     },
