@@ -1009,6 +1009,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-15T20:23:47.555295+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 80,
+        "missing": 0,
+        "ok": true,
+        "posts": 57,
+        "replies": 3,
+        "reposts": 1
+      },
+      "date": "2026-12-15",
+      "devto": {
+        "articles": 59,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 6,
+        "top_articles": [
+          {
+            "reactions": 6,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 979
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Four Model Releases and New Context Controls Hit the Wire This Week",
+            "views": 80
+          }
+        ],
+        "views": 2037,
+        "views_available": true,
+        "views_per_article": 34.5,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1081,7 +1132,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-14T20:24:00.430272Z",
+      "finished_at": "2026-12-15T20:23:47.555295Z",
       "reason": "measured",
       "updated": 12
     },
@@ -5336,9 +5387,9 @@
       "topic_key": "audio-embedding-tools",
       "video_id": "tg-20261212-16e53dcff7",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 113,
-      "views_age_hours": 52.6,
-      "views_at_24h": 80,
+      "views": 121,
+      "views_age_hours": 70.6,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-13T02:23:52.761889Z",
@@ -5364,6 +5415,11 @@
           "at": "2026-12-15T02:23:53.564739Z",
           "reactions": 0,
           "views": 113
+        },
+        {
+          "at": "2026-12-15T20:23:55.294463Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
       "views_measured_24h": 94,
@@ -5458,9 +5514,9 @@
       "topic_key": "inference-and-reasoning",
       "video_id": "tg-20261213-53ad758355",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 72,
-      "views_age_hours": 28.6,
-      "views_at_24h": 67,
+      "views": 84,
+      "views_age_hours": 46.6,
+      "views_at_24h": 62,
       "views_history": [
         {
           "at": "2026-12-14T02:23:56.281008Z",
@@ -5476,6 +5532,11 @@
           "at": "2026-12-15T02:23:53.176579Z",
           "reactions": 0,
           "views": 72
+        },
+        {
+          "at": "2026-12-15T20:23:54.867971Z",
+          "reactions": 0,
+          "views": 84
         }
       ],
       "views_measured_24h": 72,
@@ -5579,9 +5640,9 @@
       "topic_key": "model-optimization-and-inference",
       "video_id": "tg-20261214-eda04ea44d",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 53,
-      "views_age_hours": 13.6,
-      "views_at_24h": 77,
+      "views": 71,
+      "views_age_hours": 31.6,
+      "views_at_24h": 63,
       "views_history": [
         {
           "at": "2026-12-14T20:24:07.293445Z",
@@ -5592,8 +5653,15 @@
           "at": "2026-12-15T02:23:52.791892Z",
           "reactions": 0,
           "views": 53
+        },
+        {
+          "at": "2026-12-15T20:23:54.396964Z",
+          "reactions": 0,
+          "views": 71
         }
-      ]
+      ],
+      "views_measured_24h": 71,
+      "views_measured_24h_age": 31.6
     },
     {
       "Gemini_video_input": false,
@@ -5668,6 +5736,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model families dropped significant updates in four channels this week, but the thing I can't stop thinking about is 35 years of mathematical proofs falling overnight.</b>\n\n🧬 <b>In this brief:</b> DeepSeek-V4.1 Flash · DeepSeek V4.1-Flash-1214 · Skydive · Freefall · GLM-5.3 · GPT-OSS-120B · BGE-M3 · Kimi-K2.6 · Qwen3.6-35B-A3B · Gemma-4-31B-IT\n\n<b>1/ OpenAI Skydive and Freefall</b>\nOpenAI released Skydive for Mac, enabling advanced computer use workflows.\nAn independent developer built an open-source alternative called Freefall in 30 minutes with local model support.\nComputer use tools are trickling down into rapid open-source experimentation faster than expected.\n<i>the official OpenAI blog post and GitHub repository</i>\n\n<b>2/ GLM-5.3 and GPT-OSS-120B enterprise token growth</b>\nMWS Cloud reported enterprise token consumption for GLM models grew over 100 times in six months.\nGemma-4-31B-IT took 19.7% of night inference traffic while GPT-OSS-120B captured 18.7%.\nEnterprise inference is splintering into specialized model portfolios rather than relying on a single monolith.\n<i>MWS Cloud enterprise usage statistics</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Claude builds custom Home Screen widgets on iOS and Android</i>\n◻️ <i>Google prepares Immersive Audio Overviews on Gemini Notebook</i>\n◻️ <i>Grok Bot can now build and deploy hosted web apps</i>\n\n<i>Which specialized model in your portfolio currently handles the heaviest production load?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-15T12:49:02.982913Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "research_report"
@@ -5676,7 +5745,17 @@
       "telegram_message_id": 3723,
       "topic_key": "model-releases-and-benchmarks",
       "video_id": "tg-20261215-a078cc9355",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 52,
+      "views_age_hours": 7.6,
+      "views_at_24h": 104,
+      "views_history": [
+        {
+          "at": "2026-12-15T20:23:53.924939Z",
+          "reactions": 0,
+          "views": 52
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -6026,9 +6105,9 @@
       ],
       "updated_at": "2026-12-13T01:04:42Z",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
-      "value_score": 35.29,
-      "views": 113,
-      "views_age_hours": 49.2,
+      "value_score": 34.88,
+      "views": 122,
+      "views_age_hours": 67.2,
       "views_at_24h": 81,
       "views_history": [
         {
@@ -6055,6 +6134,11 @@
           "at": "2026-12-15T02:23:50.092296Z",
           "reactions": 0,
           "views": 113
+        },
+        {
+          "at": "2026-12-15T20:23:51.515681Z",
+          "reactions": 0,
+          "views": 122
         }
       ],
       "views_measured_24h": 90,
@@ -6538,9 +6622,9 @@
       ],
       "updated_at": "2026-12-12T15:12:02Z",
       "url": "https://github.com/anshpay/simbox",
-      "value_score": 33.14,
-      "views": 111,
-      "views_age_hours": 59.2,
+      "value_score": 32.36,
+      "views": 119,
+      "views_age_hours": 77.2,
       "views_at_24h": 76,
       "views_history": [
         {
@@ -6572,6 +6656,11 @@
           "at": "2026-12-15T02:23:50.495315Z",
           "reactions": 0,
           "views": 111
+        },
+        {
+          "at": "2026-12-15T20:23:51.991799Z",
+          "reactions": 0,
+          "views": 119
         }
       ],
       "views_measured_24h": 91,
@@ -6893,10 +6982,10 @@
       ],
       "updated_at": "2026-12-14T18:13:19Z",
       "url": "https://github.com/BaaRai/ARTEX",
-      "value_score": 32.73,
-      "views": 39,
-      "views_age_hours": 8.2,
-      "views_at_24h": 75,
+      "value_score": 34.76,
+      "views": 82,
+      "views_age_hours": 26.2,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-14T20:24:00.962153Z",
@@ -6907,8 +6996,15 @@
           "at": "2026-12-15T02:23:48.519479Z",
           "reactions": 0,
           "views": 39
+        },
+        {
+          "at": "2026-12-15T20:23:49.540939Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
+      "views_measured_24h": 82,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -9054,10 +9150,10 @@
       ],
       "updated_at": "2026-12-13T15:09:05Z",
       "url": "https://github.com/flectar/mail",
-      "value_score": 43.09,
-      "views": 106,
-      "views_age_hours": 35.2,
-      "views_at_24h": 90,
+      "value_score": 40.19,
+      "views": 118,
+      "views_age_hours": 53.2,
+      "views_at_24h": 83,
       "views_history": [
         {
           "at": "2026-12-13T20:23:49.574891Z",
@@ -9078,6 +9174,11 @@
           "at": "2026-12-15T02:23:49.697676Z",
           "reactions": 2,
           "views": 106
+        },
+        {
+          "at": "2026-12-15T20:23:51.030522Z",
+          "reactions": 2,
+          "views": 118
         }
       ],
       "views_measured_24h": 102,
@@ -9724,16 +9825,11 @@
       ],
       "updated_at": "2026-12-11T01:13:36Z",
       "url": "https://github.com/gnomisunpu1979/dollyard-camera",
-      "value_score": 31.97,
-      "views": 125,
-      "views_age_hours": 97.2,
-      "views_at_24h": 74,
+      "value_score": 32.02,
+      "views": 136,
+      "views_age_hours": 115.2,
+      "views_at_24h": 75,
       "views_history": [
-        {
-          "at": "2026-12-11T20:23:52.331782Z",
-          "reactions": 0,
-          "views": 74
-        },
         {
           "at": "2026-12-12T02:23:49.101967Z",
           "reactions": 0,
@@ -9768,6 +9864,11 @@
           "at": "2026-12-15T02:23:51.626414Z",
           "reactions": 0,
           "views": 125
+        },
+        {
+          "at": "2026-12-15T20:23:53.476496Z",
+          "reactions": 0,
+          "views": 136
         }
       ],
       "views_measured_24h": 78,
@@ -10035,6 +10136,7 @@
       "open_issues": 555,
       "published_at": "2026-12-15T18:14:11.789860Z",
       "pushed_at": "2026-12-15T18:01:54Z",
+      "reactions": 0,
       "readme_fp": "38d8ae9c90d18e7f",
       "repo_id": 1470611610,
       "revisit_of": "",
@@ -10058,6 +10160,17 @@
       ],
       "updated_at": "2026-12-15T16:11:54Z",
       "url": "https://github.com/google/anneal",
+      "value_score": 34.39,
+      "views": 21,
+      "views_age_hours": 2.2,
+      "views_at_24h": 78,
+      "views_history": [
+        {
+          "at": "2026-12-15T20:23:48.063627Z",
+          "reactions": 0,
+          "views": 21
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -13209,10 +13322,10 @@
       ],
       "updated_at": "2026-12-12T01:10:50Z",
       "url": "https://github.com/Koimsurai/Arke",
-      "value_score": 43.41,
-      "views": 133,
-      "views_age_hours": 73.2,
-      "views_at_24h": 86,
+      "value_score": 43.3,
+      "views": 145,
+      "views_age_hours": 91.2,
+      "views_at_24h": 87,
       "views_history": [
         {
           "at": "2026-12-12T02:23:48.479570Z",
@@ -13248,6 +13361,11 @@
           "at": "2026-12-15T02:23:50.874179Z",
           "reactions": 3,
           "views": 133
+        },
+        {
+          "at": "2026-12-15T20:23:52.437675Z",
+          "reactions": 3,
+          "views": 145
         }
       ],
       "views_measured_24h": 96,
@@ -13666,10 +13784,10 @@
       "topics": [],
       "updated_at": "2026-12-14T01:11:52Z",
       "url": "https://github.com/larpcity/larp",
-      "value_score": 37.99,
-      "views": 89,
-      "views_age_hours": 25.2,
-      "views_at_24h": 87,
+      "value_score": 34.56,
+      "views": 103,
+      "views_age_hours": 43.2,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-14T02:23:51.376203Z",
@@ -13685,6 +13803,11 @@
           "at": "2026-12-15T02:23:49.299285Z",
           "reactions": 0,
           "views": 89
+        },
+        {
+          "at": "2026-12-15T20:23:50.560935Z",
+          "reactions": 0,
+          "views": 103
         }
       ],
       "views_measured_24h": 89,
@@ -13945,6 +14068,7 @@
       "open_issues": 46,
       "published_at": "2026-12-15T15:14:18.749019Z",
       "pushed_at": "2026-12-15T11:45:50Z",
+      "reactions": 0,
       "readme_fp": "10bb006c7a5df6bc",
       "repo_id": 1480643791,
       "revisit_of": "",
@@ -13976,6 +14100,17 @@
       ],
       "updated_at": "2026-12-15T15:12:16Z",
       "url": "https://github.com/LewisOrton/tailremote",
+      "value_score": 36.4,
+      "views": 35,
+      "views_age_hours": 5.2,
+      "views_at_24h": 83,
+      "views_history": [
+        {
+          "at": "2026-12-15T20:23:48.506434Z",
+          "reactions": 0,
+          "views": 35
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -20130,10 +20265,10 @@
       "topics": [],
       "updated_at": "2026-12-14T15:13:34Z",
       "url": "https://github.com/rokartur/rscode",
-      "value_score": 36.85,
-      "views": 52,
-      "views_age_hours": 11.1,
-      "views_at_24h": 85,
+      "value_score": 31.61,
+      "views": 78,
+      "views_age_hours": 29.1,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-14T20:24:01.489459Z",
@@ -20144,8 +20279,15 @@
           "at": "2026-12-15T02:23:48.905976Z",
           "reactions": 0,
           "views": 52
+        },
+        {
+          "at": "2026-12-15T20:23:50.004992Z",
+          "reactions": 0,
+          "views": 78
         }
       ],
+      "views_measured_24h": 78,
+      "views_measured_24h_age": 29.1,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -23457,16 +23599,11 @@
       ],
       "updated_at": "2026-12-11T15:12:58Z",
       "url": "https://github.com/wrong-nebula/sculta",
-      "value_score": 33.49,
-      "views": 124,
-      "views_age_hours": 83.2,
-      "views_at_24h": 77,
+      "value_score": 34.43,
+      "views": 139,
+      "views_age_hours": 101.2,
+      "views_at_24h": 81,
       "views_history": [
-        {
-          "at": "2026-12-11T20:23:52.015999Z",
-          "reactions": 0,
-          "views": 45
-        },
         {
           "at": "2026-12-12T02:23:48.790691Z",
           "reactions": 0,
@@ -23501,6 +23638,11 @@
           "at": "2026-12-15T02:23:51.247287Z",
           "reactions": 0,
           "views": 124
+        },
+        {
+          "at": "2026-12-15T20:23:53.001119Z",
+          "reactions": 0,
+          "views": 139
         }
       ],
       "views_measured_24h": 83,
@@ -24107,15 +24249,20 @@
       ],
       "updated_at": "2026-12-15T01:09:37Z",
       "url": "https://github.com/zheznanohana/nekodrop",
-      "value_score": 17.17,
-      "views": 8,
-      "views_age_hours": 1.2,
-      "views_at_24h": 39,
+      "value_score": 41.8,
+      "views": 82,
+      "views_age_hours": 19.2,
+      "views_at_24h": 95,
       "views_history": [
         {
           "at": "2026-12-15T02:23:48.137258Z",
           "reactions": 0,
           "views": 8
+        },
+        {
+          "at": "2026-12-15T20:23:48.989727Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
       "visual_host": "imgbb",
