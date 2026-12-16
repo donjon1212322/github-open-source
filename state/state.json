@@ -1064,16 +1064,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-15",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1797358429.0921936,
-      4012
+      1797383638.9155617,
+      4017
     ],
     [
-      1797358441.5238464,
-      1464
+      1797383645.6794877,
+      1551
     ]
   ],
   "last_runs": {
@@ -1177,9 +1177,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-15T01:14:08.446475Z",
-      "repo": "zheznanohana/nekodrop",
-      "telegram_message_id": 3722
+      "finished_at": "2026-12-16T01:14:15.810533Z",
+      "repo": "skuza-oss/vodka",
+      "telegram_message_id": 3726
     },
     "publish:us_midday": {
       "finished_at": "2026-12-15T18:14:11.790209Z",
@@ -21148,6 +21148,119 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "skuza-oss/vodka": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 10,
+      "created_at": "2026-12-06T21:12:44Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "description_fp": "c8afa0cbaf921952",
+      "forks": 1228,
+      "full_name": "skuza-oss/vodka",
+      "generated": {
+        "article_markdown": "## What it is\n\nVODKA is a high-performance standalone Windows x64 compatibility layer and desktop launcher designed to execute Xbox Series titles on standard PC hardware. Built as a fork, it focuses on pushing rendered frame rates, maintaining VRAM stability, and simplifying the setup process. The project contains no proprietary game files or assets, requiring users to supply their own legally obtained copies of titles.\n\n## Why it matters\n\nRunning console titles on desktop hardware presents significant hurdles regarding graphics APIs, shader translation, and input handling. VODKA bridges this gap by implementing replacement HLSL shaders and providing direct integration with modern rendering features like Direct3D 12 Agility SDK, DLSS, and FidelityFX. This gives developers and enthusiasts a transparent codebase to study graphics pipeline translation.\n\n## Key features\n\n- Standalone Windows x64 compatibility layer with an integrated Tauri-based GUI launcher and command-line support.\n- Automated PowerShell script to download and verify pinned runtime components including D3D12, DLSS, Streamline, and SDL3.\n- Comprehensive HDR10 configuration options with adjustable peak brightness, black levels, and paper white settings.\n- Built-in support for alternative controller inputs, including SDL mapping and device priority overrides.\n- Experimental support for DLSS neural rendering and native frame generation on compatible NVIDIA hardware.\n\n## Quick start\n\nFor a portable installation, download the release archive and verify its SHA-256 hash. To fetch required runtimes via PowerShell, run the following command in the extracted directory:\n\n```powershell\n.\\scripts\\get-runtimes.ps1 -Components D3D12,DLSS,Streamline,MFG,FSR,SDL3\n$env:LARP_DLSS_PATH = Join-Path $PWD.Path 'dlss'\n$env:LARP_STREAMLINE_DIR = Join-Path $PWD.Path 'streamline'\n$env:LARP_MFG_UNLOCKER = Join-Path $PWD.Path 'mfg\\MFGUnlocker.dll'\n$env:LARP_FSR_PATH = Join-Path $PWD.Path 'fsr'\n$env:LARP_RESOLUTION = '1920x1080'\n$env:LARP_FRAME_RATE = '60'\n.\\vodka.exe run 'F:\\Games\\Xbox Series Title\\game_scarlett_master.exe' --execute --console series-s\n```\n\n## Who should try it\n\nDevelopers and systems programmers interested in graphics API translation, D3D12 descriptor indexing, and compatibility layers will find the codebase informative. Gamers with compatible NVIDIA RTX hardware and technical patience can also explore its performance tuning options.\n\n## Verdict\n\nVODKA provides a structured approach to running Xbox Series titles on desktop Windows environments, though hardware prerequisites and manual configuration mean it is best suited for technical users.",
+        "article_title": "VODKA: High-Performance Windows D3D12 Xbox Series Compatibility Layer",
+        "card_hook": "Xbox Series compatibility layer for PC",
+        "card_subline": "Run Xbox Series titles on Windows desktop hardware with D3D12 frame rates and VRAM stability",
+        "category": "DevTools",
+        "discussion_question": "Which graphics upscaler do you usually pair with D3D12 compatibility layers?",
+        "hook": "Open-source Windows D3D12 Xbox Series compatibility layer that runs Series titles on desktop PC hardware with high-performance frame rates",
+        "key_features": [
+          "Run Xbox Series titles on Windows 10 or 11 x64 with AVX2 CPU requirements",
+          "Integrate DLSS, FidelityFX, Streamline, and SDL3 via automated PowerShell runtime downloads",
+          "Configure HDR10 settings including peak brightness, black levels, and paper white adjustments",
+          "Utilize a built-in GUI launcher for managing game paths, runtimes, and updates",
+          "Enable experimental DLSS neural rendering and native frame generation on supported NVIDIA GPUs"
+        ],
+        "llm_used": true,
+        "quick_start": "powershell\n.\\scripts\\get-runtimes.ps1 -Components D3D12,DLSS,Streamline,MFG,FSR,SDL3\n.\\vodka.exe run 'F:\\Games\\Xbox Series Title\\game_scarlett_master.exe' --execute --console series-s",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate graphics compatibility layer and launcher for educational and research purposes regarding D3D12 and game asset execution.",
+        "scene": "You are trying to run an Xbox Series title on your Windows desktop, but you run into compatibility limits and lack a clean way to manage frame rates and graphics runtimes.",
+        "social_text": "Run Xbox Series titles on Windows desktop hardware using an open-source D3D12 compatibility layer and launcher.",
+        "summary": "VODKA is a high-performance standalone Windows x64 fork of the larp compatibility layer designed to execute Xbox Series titles using user-supplied game files. It relies on custom replacement HLSL shaders and integrates direct runtime support for upscaling and graphics pipelines. The project provides a GUI launcher and command-line options to manage runtimes, controller inputs, and display configurations.",
+        "surfaces": {
+          "Facebook_body": "If you have ever wanted to play console-exclusive games on your desktop computer, a new project might be the solution you are looking for. This tool acts as a bridge, allowing your Windows PC to understand and run software originally designed for the Xbox Series console. It handles the complex graphics translation required to make these games work on desktop hardware.\n\nThe project includes a simple visual menu that helps you manage your game files and settings, making it easier to get things running without needing to be a computer expert. It also includes support for modern graphics features like upscaling, which helps keep the picture sharp and the motion smooth even when the game is running on different hardware than it was built for.\n\nThis is primarily designed for enthusiasts and developers who enjoy tinkering with graphics settings and compatibility. While it is a powerful way to bridge the gap between platforms, keep in mind that it requires a capable computer to handle the translation process smoothly.",
+          "Facebook_headline": "Run Xbox Series games on your Windows PC",
+          "Facebook_lead": "You can now play console-exclusive titles on your desktop computer with a new tool that bridges the gap between systems.",
+          "bluesky_headline": "Play Xbox Series games on your PC",
+          "bluesky_lead": "This new compatibility layer lets you run console titles directly on Windows hardware with high frame rates.",
+          "devto_body": "## What it is\n\nVODKA is a standalone Windows x64 compatibility layer designed to execute Xbox Series titles on desktop PC hardware. Built primarily using HLSL, it functions as a high-performance translation layer that maps console-specific graphics pipelines to D3D12, allowing for native-like execution of console titles on Windows 10 and 11.\n\n## How it works\n\nThe project operates by intercepting console-specific calls and rerouting them through custom replacement shaders. It utilizes a modular runtime system that downloads necessary dependencies—such as DLSS, FidelityFX, and SDL3—via automated PowerShell scripts. This ensures that the graphics translation is handled dynamically, allowing the user to tune rendering parameters like HDR10 peak brightness and black levels directly through the provided GUI launcher.\n\n## Key features\n\n- **Native Rendering:** Direct D3D12 execution path for Xbox Series titles.\n- **Upscaling Support:** Integrated support for DLSS, FidelityFX, and Streamline.\n- **GUI Management:** A built-in launcher for managing game paths, runtime versions, and controller configurations.\n- **Advanced Graphics:** Native frame generation support on compatible NVIDIA hardware.\n\n## Getting started\n\nTo get started, clone the repository from the skuza-oss organization. Ensure your system meets the AVX2 CPU requirements. The project relies on PowerShell scripts to fetch the necessary runtimes; run these scripts via the GUI launcher to populate your environment before launching your first title.\n\n## When not to use it\n\nVODKA is an experimental compatibility layer. It is not a polished commercial emulator. Users should expect varying levels of stability depending on the specific title. It is not suitable for users on older CPUs lacking AVX2 instruction sets or those seeking a 'plug-and-play' experience without any configuration tuning.",
+          "devto_requirements": [
+            "Windows 10 or 11 x64",
+            "CPU with AVX2 instruction set support",
+            "NVIDIA GPU required for DLSS and frame generation features"
+          ],
+          "seo_description": "VODKA is an open-source compatibility layer that allows you to run Xbox Series titles on Windows 10 and 11 using custom D3D12 graphics shaders.",
+          "seo_query": "how to run xbox series games on windows pc",
+          "seo_title": "Run Xbox Series games on PC - VODKA compatibility layer",
+          "telegraph_angle": "Explain the technical challenge of translating console-specific graphics pipelines to Windows D3D12 and the trade-offs of using a compatibility layer versus native ports."
+        },
+        "tension": "Custom compatibility layers often break on setup, lack proper controller integration, or fail to maintain stable frame rates and VRAM usage on standard PC hardware.",
+        "turn": "This project offers a high-performance D3D12 compatibility layer and launcher that handles runtime downloads, input mapping, and graphical adjustments out of the box, while still requiring your own game files and compatible hardware.",
+        "verdict": "An impressive tool for enthusiasts and developers exploring graphics compatibility, though hardware requirements remain steep and experimental features require tuning.",
+        "who_for": "Developers and enthusiasts interested in graphics compatibility layers and running Xbox Series titles on Windows hardware.",
+        "why_now": "The release provides an updated standalone compatibility layer with expanded runtime download scripts, GUI management, and high-performance D3D12 rendering options."
+      },
+      "homepage": "",
+      "id": 1486230957,
+      "image_url": "https://i.ibb.co/JRKmvYSC/skuza-oss-vodka-preview-65f9d00f4f48.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "HLSL",
+      "languages": {
+        "C++": 562394,
+        "HLSL": 44863105,
+        "JavaScript": 222237,
+        "Rust": 17032644,
+        "TypeScript": 2134051
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "vodka",
+      "open_issues": 2369,
+      "published_at": "2026-12-16T01:14:15.810179Z",
+      "pushed_at": "2026-12-16T01:10:41Z",
+      "readme_fp": "947ffed885b6e64d",
+      "repo_id": 1486230957,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.09,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 11474,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3726",
+      "telegram_message_id": 3726,
+      "telegraph_url": "https://telegra.ph/VODKA-High-Performance-Windows-D3D12-Xbox-Series-Compatibility-Layer-12-16",
+      "topics": [],
+      "updated_at": "2026-12-16T01:13:53Z",
+      "url": "https://github.com/skuza-oss/vodka",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "storytold/cadcraft": {
       "articles": {},
       "card_style": "",
@@ -25228,88 +25341,6 @@
       ],
       "updated_at": "2026-12-16T00:17:08Z",
       "url": "https://github.com/51bodila/all-uncensored-ai"
-    },
-    {
-      "archived": false,
-      "contributors_count": 10,
-      "created_at": "2026-12-06T21:12:44Z",
-      "default_branch": "main",
-      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "disabled": false,
-      "fork": false,
-      "forks": 1224,
-      "forks_count": 1224,
-      "full_name": "skuza-oss/vodka",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1486230957,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "HLSL",
-      "languages": {
-        "C++": 562394,
-        "HLSL": 44863105,
-        "JavaScript": 222237,
-        "Rust": 17032644,
-        "TypeScript": 2134051
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "vodka",
-      "non_software_reason": "",
-      "open_issues": 2362,
-      "open_issues_count": 2362,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-15T05:57:36Z",
-      "readme": "",
-      "readme_excerpt": "# VODKA\n\n**[💬 Join VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)** · **[☕ Support on Ko-fi](https://ko-fi.com/skuza)**\n\nVODKA (by **skuza**) is a high-performance standalone Windows x64 fork of `larp`, an Xbox Series compatibility layer. It runs the title from a copy you supply and focuses on pushing rendered frame rates, VRAM stability, and effortless PC setup.\n\n**This repository and its release ZIP contain no original game files, game code, game assets, saves, caches, or proprietary SDK binaries.** Supply your own copy of the Xbox Series title. The project is independent of the game's developer and publisher. The layer uses replacement HLSL written by hand or adapted from the layer's own shader translation output. See `shaders/replace/README.md` in the source tree.\n\n## Community & support\n\n- Chat, help and news: [VODKA on Fluxer](https://fluxer.gg/KWtkSeP9)\n- Support development: [Ko-fi](https://ko-fi.com/skuza)\n- Mirror (code and releases, used by the launcher when GitHub is down): [git.gtahub.st/skuza/vodka](https://git.gtahub.st/skuza/vodka)\n\n## Requirements\n\n- **NVIDIA GeForce RTX** is the tested Windows configuration. **AMD Radeon RDNA 2 and newer** support is experimental. S",
-      "readme_len": 32632,
-      "repo_id": 1486230957,
-      "score": 60.09,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 9.1,
-        "appeal": 0.426,
-        "burst": 0.667,
-        "community": 0.63,
-        "content": 0.0,
-        "corroboration": 0.87,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 134.0,
-        "forks_rate": 0.963,
-        "freshness": 0.296,
-        "growth": 0.796,
-        "growth_measured": 0,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 1252.31
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-14",
-          8126,
-          826
-        ]
-      ],
-      "stargazers_count": 11439,
-      "stars": 11439,
-      "topics": [],
-      "updated_at": "2026-12-16T00:23:35Z",
-      "url": "https://github.com/skuza-oss/vodka"
     },
     {
       "archived": false,
@@ -56975,8 +57006,8 @@
     "skuza-oss/vodka": {
       "first_seen_at": "2026-12-14T00:25:35.998756Z",
       "full_name": "skuza-oss/vodka",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-16T00:26:06.377371Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-16T01:14:15.810503Z",
       "repo_id": 1486230957,
       "sources": [
         "github_search",
@@ -56990,8 +57021,8 @@
         ],
         [
           "2026-12-16",
-          11439,
-          1224
+          11474,
+          1228
         ]
       ]
     },
