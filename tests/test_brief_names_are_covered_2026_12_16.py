@@ -1,0 +1,119 @@
+"""Owner 16.12: "на карточке указана модель, но про неё ничего не рассказывается".
+
+Three live briefs carried a name no story was about:
+
+* 14.12 - the card said "Also inside: GPT 6.2 Sol", while the four stories were
+  DeepSeek-V4.1-Flash, MintZero, MixLoop and KTransformers. GPT 6.2 Sol appears
+  once, as a benchmark comparison inside the DeepSeek bullet.
+* 13.12 - "In this brief: Qwen3.5-9B · DeepSeek-V4.1-Flash" on a post about an
+  OpenAI math repo, MLX-LM, WeaveLayer and CausalViT: neither name is in a story.
+* 15.12 - ten names in the line, two stories; BGE-M3, Kimi-K2.6, Qwen3.6-35B-A3B
+  and Gemma-4-31B-IT came from passing stats inside one bullet.
+
+The rule now: a name is covered when a story is ABOUT it - its title, its
+declared models, or the lead claim - never because some sentence mentions it.
+"""
+from __future__ import annotations
+
+from ghos_v6 import news
+
+BRIEF_1412 = {
+    "headline": "DeepSeek V4.1 Flash lands alongside 98.2 percent GPU utilization tricks",
+    "models": ["DeepSeek-V4.1-Flash", "GPT 6.2 Sol", "MintZero", "MixLoop", "GPT-6.3 Astra", "DeepSeek"],
+    "stories": [
+        {"title": "DeepSeek-V4.1-Flash", "bullets": [
+            "DeepSeek reported the DeepSeek-V4.1-Flash checkpoint.",
+            "It matches GPT 6.2 Sol on Terminal-Bench 4.1."], "status": "official"},
+        {"title": "MintZero GPU Utilization", "bullets": [
+            "Researchers achieved 98.2 percent active GPU load by removing synchronization barriers.",
+            "Multiple LoRA adapters train independently on a single frozen base model."], "status": "paper"},
+        {"title": "MixLoop Inference Depth", "bullets": [
+            "MixLoop routes requests through transformer layers dynamically based on complexity."],
+         "status": "paper"},
+        {"title": "KTransformers Fine-Tuning", "bullets": [
+            "Researchers fine-tuned a 671-billion parameter DeepSeek model using only 10 GB of VRAM."],
+         "status": "paper"},
+    ],
+    "unconfirmed_claims": ["GPT-6.3 Astra high demand and speed throttling"],
+}
+
+BRIEF_1312 = {
+    "headline": "Qwen3.5-9B · DeepSeek-V4.1-Flash lead the model watch",
+    "models": ["Qwen3.5-9B", "DeepSeek-V4.1-Flash"],
+    "stories": [
+        {"title": "OpenAI Math Repository Update", "bullets": [
+            "OpenAI updated its math repository with 12 new papers."], "status": "official"},
+        {"title": "MLX-LM Prefix Caching Speedup", "bullets": [
+            "MLX-LM improved prefix caching for hybrid models on Apple Silicon."], "status": "project"},
+        {"title": "WeaveLayer Inference Framework", "bullets": [
+            "An NVIDIA engineer used AI agents to build WeaveLayer, an inference framework."],
+         "status": "project"},
+        {"title": "CausalViT Visual Encoder", "bullets": [
+            "Kling AI showed CausalViT with a recurrent memory for video tokens."], "status": "project"},
+    ],
+}
+
+BRIEF_1512 = {
+    "headline": "DeepSeek V4.1-Flash-1214 and OpenAI Skydive lead a massive week of model updates",
+    "models": ["DeepSeek-V4.1 Flash", "DeepSeek V4.1-Flash-1214", "Skydive", "Freefall", "GLM-5.3",
+               "GPT-OSS-120B", "BGE-M3", "Kimi-K2.6", "Qwen3.6-35B-A3B", "Gemma-4-31B-IT"],
+    "stories": [
+        {"title": "OpenAI Skydive and Freefall", "bullets": [
+            "OpenAI released Skydive for Mac, enabling advanced computer use workflows.",
+            "An independent developer built an open-source alternative called Freefall in 30 minutes."],
+         "status": "official"},
+        {"title": "GLM-5.3 and GPT-OSS-120B enterprise token growth", "bullets": [
+            "MWS Cloud reported enterprise token consumption for GLM models grew over 100 times.",
+            "Gemma-4-31B-IT took 19.7% of night inference traffic while GPT-OSS-120B captured 18.7%."],
+         "status": "official"},
+    ],
+}
+
+
+def test_a_benchmark_comparison_is_not_a_story():
+    covered = news.brief_covered_names(BRIEF_1412)
+    assert "DeepSeek-V4.1-Flash" in covered
+    assert "MintZero" in covered and "MixLoop" in covered
+    assert "GPT 6.2 Sol" not in covered, "only compared against, never covered"
+    assert "GPT-6.3 Astra" not in covered, "a rumour is not a story"
+
+
+def test_a_name_no_story_mentions_never_reaches_the_line():
+    covered = news.brief_covered_names(BRIEF_1312)
+    assert covered == [], "Qwen3.5-9B and DeepSeek-V4.1-Flash are not in any story"
+
+
+def test_passing_stats_in_a_bullet_do_not_crown_a_model():
+    covered = news.brief_covered_names(BRIEF_1512)
+    assert covered == ["Skydive", "Freefall", "GLM-5.3", "GPT-OSS-120B"]
+    for stray in ("BGE-M3", "Kimi-K2.6", "Qwen3.6-35B-A3B", "Gemma-4-31B-IT"):
+        assert stray not in covered, stray
+
+
+def test_the_post_line_falls_back_to_story_titles_instead_of_a_false_name():
+    text = news.format_ai_brief_digest(BRIEF_1312)
+    line = next(row for row in text.splitlines() if "In this brief:" in row)
+    assert "Qwen3.5-9B" not in line and "DeepSeek-V4.1-Flash" not in line
+    assert "OpenAI Math Repository Update" in line
+
+
+def test_the_post_line_lists_only_covered_names():
+    text = news.format_ai_brief_digest(BRIEF_1412)
+    line = next(row for row in text.splitlines() if "In this brief:" in row)
+    assert "GPT 6.2 Sol" not in line
+    assert "DeepSeek-V4.1-Flash" in line and "MixLoop" in line
+
+
+def test_the_card_never_prints_an_uncovered_name_in_large_type():
+    """The card's biggest element comes from the first covered name."""
+    names = news.brief_covered_names(BRIEF_1412)
+    assert names[0] == "DeepSeek-V4.1-Flash"
+    inside = news.brief_card_inside(BRIEF_1412)
+    assert "GPT 6.2 Sol" not in inside
+    assert "MintZero" in inside
+
+
+def test_the_legacy_formatter_uses_the_same_rule():
+    text = news.format_ai_brief(BRIEF_1512)
+    line = next(row for row in text.splitlines() if "In this brief:" in row)
+    assert "Gemma-4-31B-IT" not in line and "Skydive" in line

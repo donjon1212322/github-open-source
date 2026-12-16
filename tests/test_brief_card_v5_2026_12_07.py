@@ -128,7 +128,13 @@ def test_the_prompt_bans_the_headline_habits_the_owner_called_weak():
 
 
 def test_one_model_brief_fills_the_inside_line_with_its_stories():
-    """Owner 07.12: the real card was left with a void under the benefit line."""
+    """Owner 07.12: the real card was left with a void under the benefit line.
+
+    Owner 16.12 sharpened it: a model name leads the line only when a story is
+    about it. Here the three stories are the exam, the paper and the release,
+    and nothing covers Qwen4-35B-A3B, so the stories fill the line and the
+    stray model stays out.
+    """
     brief = {
         "models": ["Qwen4-35B-A3B"],
         "stories": [
@@ -138,17 +144,20 @@ def test_one_model_brief_fills_the_inside_line_with_its_stories():
         ],
     }
     line = news.brief_card_inside(brief)
-    assert line.startswith("Qwen4-35B-A3B")
-    assert "Google DeepMind's Humanity's First Exam" in line
-    assert len(line.split(" · ")) == 4  # the lead model plus three stories
+    assert "Qwen4-35B-A3B" not in line, "no story is about it"
+    assert line.startswith("Google DeepMind's Humanity's First Exam")
+    assert len(line.split(" · ")) == 3  # exactly the three stories, nothing else
 
 
-def test_inside_line_puts_model_names_before_story_titles():
+def test_inside_line_puts_covered_model_names_before_story_titles():
     brief = {"models": ["Qwen4-35B-A3B", "MiniMax M4"],
-             "stories": [{"title": "Story one"}, {"title": "Story two"}]}
+             "stories": [
+                 {"title": "Qwen4-35B-A3B needs 35 MB", "bullets": ["Qwen4-35B-A3B runs locally."]},
+                 {"title": "MiniMax M4 release", "bullets": ["MiniMax M4 shipped today."]},
+             ]}
     items = news.brief_card_inside(brief).split(" · ")
     assert items[:2] == ["Qwen4-35B-A3B", "MiniMax M4"]
-    assert "Story one" in items
+    assert "Qwen4-35B-A3B needs 35 MB" in items
 
 
 def test_a_comparison_bullet_does_not_become_a_run_on_fact():

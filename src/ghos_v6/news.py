@@ -1332,6 +1332,35 @@ def _haystack(brief: dict[str, Any]) -> str:
     return " ".join(parts)
 
 
+def _subject_haystack(brief: dict[str, Any]) -> str:
+    """What each STORY is about: its title, its declared models, its lead claim.
+
+    Owner 16.12: "в брифе указана модель, включая на карточке, но про неё ничего
+    не рассказывается". The 14.12 card said "Also inside: GPT 6.2 Sol" while all
+    four stories were about something else: GPT 6.2 Sol appeared exactly once, as
+    a benchmark comparison inside the DeepSeek story ("It matches GPT 6.2 Sol on
+    Terminal-Bench"). The old rule counted any mention anywhere in the prose as
+    coverage, so a comparison, a rumour and a passing stat all became labels.
+    The 13.12 brief was worse: "In this brief: Qwen3.5-9B · DeepSeek-V4.1-Flash"
+    on a post whose four stories were an OpenAI math repo, MLX-LM, WeaveLayer and
+    CausalViT - neither name appeared in a story at all.
+
+    A name counts as covered when a story is ABOUT it, not when a story happens
+    to mention it.
+    """
+    parts: list[str] = []
+    for raw in brief.get("stories") or []:
+        if isinstance(raw, dict):
+            parts.append(str(raw.get("title") or ""))
+            # brief_stories() normalises the dict and drops this field.
+            parts.append(" ".join(str(x) for x in (raw.get("models") or [])))
+    for story in brief_stories(brief):
+        bullets = story.get("bullets") or []
+        if bullets:
+            parts.append(str(bullets[0]))
+    return " ".join(" ".join(part.split()) for part in parts)
+
+
 def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
     """Keep only the names the brief actually covers.
 
@@ -1339,8 +1368,12 @@ def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
     five stories was about it - the model came from Gemini's list and never
     reached the text. A name nobody can find inside the brief is a false label
     on the card and in the "In this brief" line.
+
+    Owner 16.12 narrowed it further: the haystack is the stories themselves
+    (title, declared models, lead claim), not every sentence. A benchmark
+    comparison is not coverage.
     """
-    haystack = _haystack(brief)
+    haystack = _subject_haystack(brief) or _haystack(brief)
     packed = _compact(haystack)
     if not packed:
         return names
@@ -1352,7 +1385,11 @@ def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
             continue
         if core in packed or any(core.startswith(tok) for tok in tokens):
             kept.append(name)
-    return kept or names
+    # Owner 16.12: an empty list is honest and every caller has a fallback -
+    # the "In this brief" line lists story titles, the card prints the first
+    # story's name. Returning the raw list here was how Qwen3.5-9B and
+    # DeepSeek-V4.1-Flash reached a post that covered neither.
+    return kept
 
 
 def brief_exact_names(brief: dict[str, Any]) -> list[str]:
@@ -1572,7 +1609,12 @@ def format_ai_brief(brief: dict[str, Any]) -> str:
         for item in (brief.get("unconfirmed_claims") or brief.get("video_only_claims") or [])
         if _clean_unconfirmed(item)
     ][:2]
-    models_line = " · ".join(brief_covered_names(brief)[:12])
+    # Owner 16.12: when no story is about a named model, list the stories
+    # instead of a model nobody covers - an empty line loses the "what is
+    # inside" promise, a false name breaks it.
+    models_line = " · ".join(brief_covered_names(brief)[:12]) or " · ".join(
+        str(item.get("title") or "").strip() for item in brief_stories(brief)[:3]
+    ).strip(" ·")
     divider = "──────────────"
 
     def receipt_tally() -> str:
@@ -2086,7 +2128,9 @@ def format_ai_brief_digest(brief: dict[str, Any]) -> str:  # noqa: C901
         _clip_preserving(_clean_unconfirmed(item), 200, names)
         for item in dedupe_claims(brief.get("unconfirmed_claims"))
     ]
-    models_line = " · ".join(names[:12])
+    models_line = " · ".join(brief_covered_names(brief)[:12]) or " · ".join(
+        str(item.get("title") or "").strip() for item in brief_stories(brief)[:3]
+    ).strip(" ·")
 
     def render() -> str:
         lines = ["🛰️ <b>AI Brief</b>", ""]
