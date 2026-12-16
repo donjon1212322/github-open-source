@@ -23,6 +23,7 @@ on:
           - digest
           - digest-card-fix
           - preview-fix
+          - preview-audit
           - brief-preview-fix
           - channel-description
           - poll-preview
@@ -190,10 +191,13 @@ jobs:
           REPO: ${{ inputs.repo }}
           EVENT_NAME: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
+          # Owner 16.12: after every publish slot, look at the live post and
+          # restore a picture Telegram dropped. Off in tests, on in CI.
+          GHOS_LIVE_PREVIEW_AUDIT: "1"
         run: |
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             case "$COMMAND" in
-              collect|publish|crossposts|article|article-update|article-unseries|devto-remove|devto-descriptions|news|news-article|quality-fix|brief-dedup-fix|digest|digest-card-fix|preview-fix|brief-preview-fix|channel-description|poll-preview|poll-replace|report|moderation|facebook-handoff|metrics|metrics-night|learn|poll-close|requeue) ;;
+              collect|publish|crossposts|article|article-update|article-unseries|devto-remove|devto-descriptions|news|news-article|quality-fix|brief-dedup-fix|digest|digest-card-fix|preview-fix|preview-audit|brief-preview-fix|channel-description|poll-preview|poll-replace|report|moderation|facebook-handoff|metrics|metrics-night|learn|poll-close|requeue) ;;
               *) echo "::error::invalid command: $COMMAND"; exit 1 ;;
             esac
             if [[ "$COMMAND" == "publish" ]]; then

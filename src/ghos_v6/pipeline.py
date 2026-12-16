@@ -1203,9 +1203,16 @@ def publish_slot(config: Config, store: StateStore, slot: str = "manual") -> dic
         store.data.get("publish_failures", {}).pop(key, None)
         _remember_publish_slot(store, slot, repo=key, message_id=message_id)
         store.save()
+        # Owner 16.12: "нет карточки в посте" is a defect even when the reason
+        # is Telegram's own preview picker. posts 3714 and 3724 went out with
+        # no picture and nothing in the log: send_text had retried, Telegram
+        # still dropped the preview, and the fallback hid it. Check the live
+        # page and heal it in place before the slot ends.
+        healed = _audit_new_preview(config, store, record, key)
         return {
             "ok": True,
             "published": True,
+            "preview": healed,
             "repo": key,
             "telegram_message_id": message_id,
             "telegram_link": record["telegram_link"],
@@ -3195,6 +3202,127 @@ def brief_preview_fix_command(config: Config, store: StateStore, *,
         "ok": True, "fixed": 1, "message_id": message_id,
         "hosted_by": hosted_by, "url": hosted,
         "published_at": record.get("published_at"),
+    }
+
+
+def public_preview_missing(link: str, message_id: int) -> bool | None:
+    """True when the live post shows no picture at all. None when unknown.
+
+    Telegram decides on its own whether to unfold a link preview, and it can
+    drop one that was explicitly requested. The only way to know what the
+    reader sees is the public page: a post with a preview carries either
+    ``tgme_widget_message_link_preview`` or ``tgme_widget_message_photo_wrap``.
+    Read-only and best-effort: an unavailable page answers None, never False.
+    """
+    link = str(link or "")
+    if not message_id or "t.me/" not in link or "/c/" in link:
+        return None
+    channel = link.split("t.me/", 1)[1].split("/")[0].strip()
+    if not channel:
+        return None
+    url = f"https://t.me/s/{channel}/{message_id}?embed=1&mode=tme"
+    try:
+        response = requests.get(
+            url, timeout=20, headers={"User-Agent": "Mozilla/5.0 (compatible; ghos-v6)"}
+        )
+        if response.status_code != 200:
+            return None
+        page = response.text
+    except Exception as exc:  # noqa: BLE001 - best effort only
+        logger.warning("preview check failed: %s", type(exc).__name__)
+        return None
+    marker = f'data-post="{channel}/{message_id}"'
+    start = page.find(marker)
+    if start < 0:
+        return None
+    segment = page[start:]
+    nxt = segment.find('data-post="', len(marker))
+    if nxt > 0:
+        segment = segment[:nxt]
+    if "tgme_widget_message_link_preview" in segment:
+        return False
+    if "tgme_widget_message_photo_wrap" in segment:
+        return False
+    if "tgme_widget_message_text" not in segment:
+        return None  # the page has not rendered the body yet
+    return True
+
+
+def _preview_audit_enabled() -> bool:
+    """Off by default so tests and local runs never touch the network."""
+    return os.environ.get("GHOS_LIVE_PREVIEW_AUDIT", "0") == "1"
+
+
+def _audit_new_preview(
+    config: Config, store: StateStore, record: dict[str, Any], repo: str
+) -> str:
+    """Verify the post just published and heal a dropped preview once."""
+    if not _preview_audit_enabled():
+        return "not_checked"
+    message_id = int(record.get("telegram_message_id") or 0)
+    link = str(record.get("telegram_link") or "")
+    state: bool | None = None
+    for pause in (0, 12):
+        if pause:
+            time.sleep(pause)
+        state = public_preview_missing(link, message_id)
+        if state is not None:
+            break
+    if state is None:
+        store.event("preview_unverified", repo=repo, message_id=message_id)
+        return "unverified"
+    if not state:
+        return "present"
+    store.event("preview_missing", repo=repo, message_id=message_id)
+    result = preview_fix_command(config, store, repo=repo)
+    healed = bool(result.get("ok"))
+    name = "preview_healed" if healed else "preview_heal_failed"
+    store.event(name, repo=repo, message_id=message_id, reason=result.get("reason") or "")
+    return "healed" if healed else "missing"
+
+
+def preview_audit_command(config: Config, store: StateStore, limit: int = 8) -> dict[str, Any]:
+    """Sweep the newest live posts and restore any preview Telegram dropped.
+
+    Owner 16.12: two posts (3714 flectar/mail, 3724 lewisorton/tailremote) were
+    published without a picture and nobody knew. This command is the manual
+    version of the check that now runs at the end of every publish slot.
+    """
+    config.require("TELEGRAM_BOT_TOKEN")
+    published = store.data.get("published") or {}
+    records = sorted(
+        ((key, value) for key, value in published.items() if isinstance(value, dict)),
+        key=lambda item: str(item[1].get("published_at") or ""),
+        reverse=True,
+    )[: max(1, int(limit))]
+    present = healed = failed = unverified = 0
+    for key, record in records:
+        message_id = int(record.get("telegram_message_id") or 0)
+        state = public_preview_missing(str(record.get("telegram_link") or ""), message_id)
+        if state is None:
+            unverified += 1
+            continue
+        if not state:
+            present += 1
+            continue
+        result = preview_fix_command(config, store, repo=key)
+        if result.get("ok"):
+            healed += 1
+            store.event("preview_healed", repo=key, message_id=message_id)
+        else:
+            failed += 1
+            store.event(
+                "preview_heal_failed", repo=key, message_id=message_id,
+                reason=result.get("reason") or "",
+            )
+    store.save()
+    return {
+        "ok": True,
+        "checked": len(records),
+        "present": present,
+        "healed": healed,
+        "failed": failed,
+        "unverified": unverified,
     }
 
 

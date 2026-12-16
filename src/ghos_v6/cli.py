@@ -25,6 +25,7 @@ from .pipeline import (
     digest_card_fix_command,
     brief_preview_fix_command,
     channel_description_command,
+    preview_audit_command,
     preview_fix_command,
     poll_preview_command,
     poll_replace_command,
@@ -112,6 +113,11 @@ def _parser() -> argparse.ArgumentParser:
     preview_fix = sub.add_parser(
         "preview-fix", help="Re-pick a blank/broken preview of a live post and edit it in place"
     )
+    preview_audit = sub.add_parser(
+        "preview-audit",
+        help="Check the newest live posts and restore any preview Telegram dropped",
+    )
+    preview_audit.add_argument("--limit", type=int, default=8, help="how many posts to check")
     preview_fix.add_argument("--repo", default="", help="owner/name of the published project")
     sub.add_parser(
         "channel-description",
@@ -503,6 +509,8 @@ def main(argv: list[str] | None = None) -> int:
             result = digest_card_fix_command(config, store)
         elif args.command == "preview-fix":
             result = preview_fix_command(config, store, repo=args.repo)
+        elif args.command == "preview-audit":
+            result = preview_audit_command(config, store, limit=args.limit)
         elif args.command == "channel-description":
             result = channel_description_command(config, store)
         elif args.command == "brief-preview-fix":
