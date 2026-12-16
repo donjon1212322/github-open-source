@@ -1065,16 +1065,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-16",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1797383638.9155617,
-      4017
+      1797434028.310924,
+      4090
     ],
     [
-      1797383645.6794877,
-      1551
+      1797434048.7575536,
+      1532
     ]
   ],
   "last_runs": {
@@ -1189,9 +1189,9 @@
       "telegram_message_id": 3725
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-15T15:14:18.749446Z",
-      "repo": "lewisorton/tailremote",
-      "telegram_message_id": 3724
+      "finished_at": "2026-12-16T15:14:15.265951Z",
+      "repo": "ace-music/ace-music-v1-flash",
+      "telegram_message_id": 3728
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -6084,6 +6084,140 @@
   },
   "publish_failures": {},
   "published": {
+    "ace-music/ace-music-v1-flash": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 16,
+      "created_at": "2026-12-11T04:21:45Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "description_fp": "2d20e89570f15b45",
+      "forks": 237,
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "generated": {
+        "article_markdown": "## What it is\n\nACE Music V1 Flash is a local text-to-music generation tool built on a modified Qwen3.5 2B model. Unlike standard transformer models that require massive VRAM to scale, Flash utilizes a 'looped transformer' architecture. It takes the middle layers of the model and runs them multiple times per token, effectively simulating the depth of a much larger model while keeping the memory footprint low enough for consumer GPUs.\n\n## Why it matters\n\nMost AI music generation is gated behind cloud APIs, which introduces latency, costs, and a lack of control over the output. Flash changes this by bringing the entire pipeline to your local machine. Because it is optimized for local inference, it can generate audio faster than real-time playback, which is a significant shift for developers who need to iterate on audio assets quickly without waiting for server queues.\n\n## Key features\n\n- Generates up to 10 minutes of 48 kHz stereo audio from text prompts.\n- Achieves faster-than-real-time inference on consumer hardware like RTX 5090 or M5 Max.\n- Provides editable ABC notation for melody and chords before audio generation.\n- Supports cross-platform local execution via CLI, HTTP API, or desktop app.\n- Includes a JSON-based planning mode to tweak tempo, key, and meter before rendering.\n\n## Quick start\n\nInstall the program and its dependencies with a single command:\n\n```sh\ncurl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\n```\n\nOnce installed, you can generate a song directly from the terminal:\n\n```sh\nacemusic run \"A melancholic piano melody in C minor\" -o song.flac\n```\n\n## Who should try it\n\nThis tool is ideal for developers and musicians who need to generate custom audio assets for games or videos and want to avoid the privacy and latency issues of cloud-based AI. If you have a machine with at least 8GB of VRAM, you can run this locally.\n\n## Verdict\n\nACE Music V1 Flash is currently the most practical way to run high-quality music generation on your own hardware. The ability to edit the underlying ABC score is a major differentiator, giving you actual control over the composition rather than just hoping for a good prompt result. It is not for users without a dedicated GPU, but for everyone else, it is a powerful addition to the local AI toolkit.",
+        "article_title": "ACE Music V1 Flash: Local Text-to-Music Generation",
+        "card_hook": "Generate studio-quality music locally",
+        "card_subline": "Run a looped transformer model on your own hardware to create songs faster than they play",
+        "category": "AI",
+        "discussion_question": "If you could edit the MIDI/ABC score of an AI-generated song, would you prefer to start with a prompt or a melody sketch?",
+        "hook": "Open-source text-to-music tool that runs locally on consumer GPUs to generate songs faster than they play.",
+        "key_features": [
+          "Generates up to 10 minutes of 48 kHz stereo audio from text prompts.",
+          "Achieves faster-than-real-time inference on consumer hardware like RTX 5090 or M5 Max.",
+          "Provides editable ABC notation for melody and chords before audio generation.",
+          "Supports cross-platform local execution via CLI, HTTP API, or desktop app.",
+          "Includes a JSON-based planning mode to tweak tempo, key, and meter before rendering."
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh",
+        "safety": "ok",
+        "safety_reason": "It is a local generative AI model for music.",
+        "scene": "You are trying to prototype a background track for a game or video, but every iteration requires uploading to a cloud service, waiting in a queue, and paying for credits.",
+        "social_text": "Generate full songs locally with ACE Music V1 Flash. It uses a looped transformer to run faster than playback on consumer GPUs, giving you full control over the score.",
+        "summary": "ACE Music V1 Flash uses a modified Qwen3.5 2B model with a 'looped transformer' architecture that passes tokens through recurrent layers multiple times. This mechanism achieves the depth of a larger model while maintaining a small memory footprint, allowing it to run on consumer-grade hardware. It replaces cloud-based generation pipelines with a local desktop app or CLI that outputs audio in real-time.",
+        "surfaces": {
+          "Facebook_body": "Creating music using artificial intelligence usually means sending your ideas to remote cloud servers, which adds delay and takes away your privacy. A new open-source application lets you generate complete songs directly on your own computer, turning simple text prompts into full audio tracks faster than the music actually plays.\n\nThe system relies on a compact and efficient engine that packs the power of much larger models into a size that consumer-grade graphics cards can handle easily. It outputs high-quality stereo sound and lets you adjust details like tempo, key, and meter using a planning mode before rendering the final audio.\n\nThis tool is built for musicians, developers, and hobbyists who want to experiment with AI music generation locally. It gives you full control over the process without requiring a paid subscription or an active internet connection.",
+          "Facebook_headline": "Make complete songs from text prompts at home",
+          "Facebook_lead": "Create up to ten minutes of stereo music right on your own computer without using cloud services. Perfect for musicians and creators who want privacy and speed.",
+          "bluesky_headline": "Generate full songs from text on your own computer",
+          "bluesky_lead": "A local music generator that creates stereo audio faster than it plays, running entirely on consumer hardware.",
+          "devto_body": "## What it is\nACE Music V1 Flash is an open-source Python-based tool designed to generate up to 10 minutes of 48 kHz stereo audio from text prompts locally on consumer hardware.\n\n## How it works\nThe project uses a modified 2 billion parameter language model featuring a looped transformer architecture. By passing tokens through recurrent layers multiple times, it achieves the depth of a larger model while keeping memory usage low enough to run on desktop GPUs.\n\n## Key features\n- Faster-than-real-time inference on consumer hardware.\n- Editable ABC notation for melody and chords.\n- JSON-based planning mode for tempo, key, and meter.\n- Cross-platform local execution via CLI, HTTP API, or desktop app.\n\n## Getting started\nClone the repository, ensure you have Python and PyTorch or vLLM installed, and run the application locally via your terminal or desktop interface.\n\n## When not to use it\nIf you lack a high-end consumer GPU like an RTX 5090 or M5 Max, performance will degrade significantly and you may not achieve real-time generation speeds.",
+          "devto_requirements": [
+            "Consumer-grade GPU such as RTX 5090 or M5 Max",
+            "Python runtime environment"
+          ],
+          "seo_description": "Generate complete songs from text prompts locally on your computer with this open-source tool. Ideal for musicians and developers seeking privacy.",
+          "seo_query": "open source local ai music generator",
+          "seo_title": "Open-Source Local AI Music Generator - ACE Music V1 Flash",
+          "telegraph_angle": "Explain how looped transformer architectures enable local audio generation and discuss the hardware trade-offs involved."
+        },
+        "tension": "The latency kills the creative flow, and you lose control over the specific melody or chord progression because you are stuck with whatever the black-box model spits out.",
+        "turn": "This project brings the model to your machine, letting you edit the underlying score in ABC notation and iterate instantly without external dependencies.",
+        "verdict": "It is the best local option for those who need control over the musical structure, though it requires a decent GPU to get the best performance.",
+        "who_for": "Developers and musicians who want privacy-first, local AI music generation without cloud latency.",
+        "why_now": "Recent advancements in looped transformer architectures have finally made high-quality, long-form audio generation practical on consumer-grade hardware."
+      },
+      "hn_points": 43,
+      "homepage": "https://acemusic.ai",
+      "id": 1492178819,
+      "image_url": "https://i.ibb.co/GfMnn930/ace-music-ace-music-v1-flash-readme-preview-345b802e7077.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "C++": 169525,
+        "CSS": 85865,
+        "JavaScript": 886763,
+        "Python": 1882195,
+        "Rust": 887582
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/aa-vocal-leaderboard.png",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/quality-light.svg",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/control-light.svg",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/speed-light.svg",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/loop-light.svg",
+        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/second-pass-light.svg"
+      ],
+      "name": "ACE-Music-V1-Flash",
+      "open_issues": 41,
+      "published_at": "2026-12-16T15:14:15.265675Z",
+      "pushed_at": "2026-12-16T09:16:13Z",
+      "readme_fp": "",
+      "repo_id": 1492178819,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 68.81,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:open_source_friend",
+        "telegram:github_repos"
+      ],
+      "stars": 2862,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3728",
+      "telegram_message_id": 3728,
+      "telegraph_url": "https://telegra.ph/ACE-Music-V1-Flash-Local-Text-to-Music-Generation-12-16",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "updated_at": "2026-12-16T15:13:10Z",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "aditya1404sal/wasmdroid": {
       "articles": {
         "devto": {
@@ -24726,250 +24860,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 137,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 695,
-      "forks_count": 695,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "HLSL": 33261,
-        "PowerShell": 26244,
-        "Python": 63843,
-        "Rust": 22197345,
-        "Swift": 1208543
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/compare-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/copy-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 670,
-      "open_issues_count": 670,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-16T00:08:51Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.hi.md\">हिंदी</a> ·\n  <a href=\"README.ml.md\">മലയാളം</a> ·\n  <a href=\"README.gu.md\">ગુજરાતી</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" width=\"25%\"><h3>0.1 s</h3>to open a folder of 100,000 files<br><sub>File Explorer: 1.15 s</sub></td>\n    <td align=\"center\" width=\"25%\"><h3>17×</h3>faster copying of 10,000 small fi",
-      "readme_len": 42845,
-      "repo_id": 1449695486,
-      "score": 70.45,
-      "score_parts": {
-        "acceleration": 0.727,
-        "acceleration_known": 1,
-        "acceleration_ratio": 2.24,
-        "age_days": 38.2,
-        "appeal": 0.889,
-        "burst": 0.13,
-        "community": 0.778,
-        "content": 0.741,
-        "corroboration": 0.37,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 46.36,
-        "forks_rate": 0.815,
-        "freshness": 0.852,
-        "growth": 0.796,
-        "growth_measured": 1,
-        "popularity": 1.0,
-        "reliability": 0.5,
-        "stars_per_day": 777.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-29",
-          871,
-          46
-        ],
-        [
-          "2026-12-01",
-          2024,
-          98
-        ],
-        [
-          "2026-12-03",
-          3063,
-          182
-        ],
-        [
-          "2026-12-05",
-          3602,
-          228
-        ],
-        [
-          "2026-12-06",
-          3778,
-          241
-        ],
-        [
-          "2026-12-07",
-          4298,
-          268
-        ],
-        [
-          "2026-12-13",
-          8363,
-          507
-        ]
-      ],
-      "stargazers_count": 11749,
-      "stars": 11749,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-16T00:23:43Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
-      "contributors_count": 16,
-      "created_at": "2026-12-11T04:21:45Z",
-      "default_branch": "main",
-      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "disabled": false,
-      "fork": false,
-      "forks": 224,
-      "forks_count": 224,
-      "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "has_readme": true,
-      "hn_points": 43,
-      "homepage": "https://acemusic.ai",
-      "id": 1492178819,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "C++": 169525,
-        "CSS": 78203,
-        "JavaScript": 819599,
-        "Python": 1824184,
-        "Rust": 799127
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/app-page.gif",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/overview.png",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/aa-vocal-leaderboard.png",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/quality-light.svg",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/control-light.svg",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/speed-light.svg",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/loop-light.svg",
-        "https://raw.githubusercontent.com/ACE-Music/ACE-Music-V1-Flash/main/docs/images/second-pass-light.svg"
-      ],
-      "name": "ACE-Music-V1-Flash",
-      "non_software_reason": "",
-      "open_issues": 33,
-      "open_issues_count": 33,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-15T17:04:20Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/images/flash-logo.jpg\" alt=\"ACE Music v1 Flash\" width=\"160\"></p>\n<h1 align=\"center\">ACE Music V1 Flash</h1>\n<h3 align=\"center\">Loop Is All You Need for SOTA Music Generation</h3>\n<p align=\"center\">\n    <a href=\"https://acemusic.ai\"><img src=\"https://img.shields.io/badge/ACE%20Music-acemusic.ai-111111\" alt=\"ACE Music\"></a>\n    <a href=\"https://huggingface.co/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-model-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face\"></a>\n    <a href=\"https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/Hugging%20Face-Space-FFD21E?logo=huggingface&logoColor=black\" alt=\"Hugging Face Space\"></a>\n    <a href=\"https://modelscope.cn/models/acemusic/ACE-Music-V1-Flash\"><img src=\"https://img.shields.io/badge/ModelScope-model-624AFF?logo=modelscope&logoColor=white\" alt=\"ModelScope\"></a>\n    <a href=\"https://acemusic.ai/acemusic-v1-flash/\"><img src=\"https://img.shields.io/badge/Project-page-2EA44F\" alt=\"Project page\"></a>\n    <a href=\"https://discord.gg/PeWDxrkdj7\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoCo",
-      "readme_len": 15931,
-      "repo_id": 1492178819,
-      "score": 68.81,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.8,
-        "appeal": 0.426,
-        "burst": 0.667,
-        "community": 0.667,
-        "content": 0.741,
-        "corroboration": 1.0,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 46.32,
-        "forks_rate": 0.778,
-        "freshness": 0.481,
-        "growth": 0.796,
-        "growth_measured": 0,
-        "popularity": 0.63,
-        "reliability": 0.5,
-        "stars_per_day": 559.1
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:open_source_friend",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-14",
-          1980,
-          159
-        ]
-      ],
-      "stargazers_count": 2704,
-      "stars": 2704,
-      "topics": [
-        "llama-cpp",
-        "local-ai",
-        "looped-transformer",
-        "mlx",
-        "music-generation",
-        "song-generation",
-        "text-to-audio",
-        "text-to-music",
-        "vllm"
-      ],
-      "updated_at": "2026-12-16T00:14:26Z",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
-    },
-    {
-      "archived": false,
       "contributors_count": 14,
       "created_at": "2026-03-24T21:52:47Z",
       "default_branch": "master",
@@ -28583,8 +28473,8 @@
     "ace-music/ace-music-v1-flash": {
       "first_seen_at": "2026-12-14T00:25:35.993953Z",
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-16T00:26:06.374066Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-16T15:14:15.265924Z",
       "repo_id": 1492178819,
       "sources": [
         "github_search",
@@ -28600,8 +28490,8 @@
         ],
         [
           "2026-12-16",
-          2704,
-          224
+          2862,
+          237
         ]
       ]
     },
@@ -38913,8 +38803,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-16T00:26:06.374717Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-16T15:13:47.317336Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -38957,8 +38847,8 @@
         ],
         [
           "2026-12-16",
-          11749,
-          695
+          12734,
+          747
         ]
       ]
     },
