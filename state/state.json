@@ -154,15 +154,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-20",
-      "fingerprint": "2026-11-20|False|duplicate_digest|2|0.6700|0",
-      "kept": 0,
-      "published": false,
-      "ratio": 0.67,
-      "reason": "duplicate_digest",
-      "removed": 2
-    },
-    {
       "date": "2026-11-21",
       "fingerprint": "2026-11-21|True|published|0|0.0000|6",
       "kept": 6,
@@ -422,6 +413,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-16",
+      "fingerprint": "2026-12-16|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -431,41 +431,41 @@
       "https://arxiv.org/abs/2612.15016": "2026-12-14",
       "https://arxiv.org/abs/2612.15467": "2026-12-14",
       "https://arxiv.org/abs/2612.17346": "2026-12-12",
+      "https://github.com/alesha-pro/llm.asm": "2026-12-16",
       "https://github.com/antonod1988/glyphconsole": "2026-12-14",
       "https://github.com/byrohan/vetamore": "2026-12-12",
       "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "2026-12-12",
+      "https://github.com/cinderella-man/vramshare": "2026-12-16",
+      "https://github.com/google-antigravity/antigravity-cli/issues/1641": "2026-12-16",
       "https://github.com/koimsurai/arke": "2026-12-12",
       "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
       "https://github.com/ml-explore/mlx-lm/pull/2154": "2026-12-13",
-      "https://github.com/openai/codex/pull/40942": "2026-12-11",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-13",
-      "https://github.com/pytorch/torchtitan": "2026-12-11",
       "https://github.com/tencent/wemm-embedding": "2026-12-12",
       "https://github.com/walidboulanouar/freefall": "2026-12-15",
-      "https://github.com/zhojyu/nedo": "2026-12-11",
-      "https://huggingface.co/amazon-fmr/ergo": "2026-12-11",
       "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
       "https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b": "2026-12-12",
-      "https://huggingface.co/nanbeige/nanbeige4.3-3b": "2026-12-11",
-      "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-11",
       "https://openai.com/index/meet-skydive": "2026-12-15",
-      "https://openai.com/ru-ru/index/introducing-gpt-6-3-astra": "2026-12-11",
       "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
-      "text:anthropic-рассказали-о-так-называемой-model-7": "2026-12-11",
-      "text:breaking-openai-is-rolling-out-gpt-63": "2026-12-11",
       "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
+      "text:deepseek-обновила-v41-flash-цена-прежняя-а": "2026-12-16",
       "text:google-prepares-immersive-audio-overviews-on-gemini": "2026-12-15",
       "text:gpt63-astra-научилась-нативно-понимать-видео-и": "2026-12-12",
       "text:grok-bot-can-now-build-and-deploy": "2026-12-15",
       "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
+      "text:youtubecomwatchvsuihohnhgao-стрим-openai-с-какойто-новинкой-начинается": "2026-12-16",
       "text:админы-сегодня-всю-ночь": "2026-12-15",
       "text:альтман-жжет-в-своем-профиле-в-х": "2026-12-13",
       "text:в-mws-gpt-model-hub-потребление-токенов": "2026-12-15",
       "text:вы-просите-ииагента-кратко-пересказать-непрочитанные-письма": "2026-12-13",
+      "text:вышел-новый-чекпоинт-deepseekv41flash-разбирайте-httpshuggingfacecodeepseekaideepseekv41flash1214-на": "2026-12-16",
+      "text:выяснилось-как-на-самом-деле-работает-skydive": "2026-12-16",
       "text:да-это-astra-63-в-3д-сложно": "2026-12-12",
       "text:дарио-амодеи-заявил-что-хуанг-и-люди": "2026-12-12",
-      "text:итак-главное-про-новую-gpt63-astra-бьет": "2026-12-11",
+      "text:и-самым-популярным-запросом-к-skydive-на": "2026-12-16",
+      "text:иианализ-выявил-500-научных-статей-в-том": "2026-12-16",
       "text:как-в-1945-году-едва-не-объявили": "2026-12-14",
+      "text:математики-обвиняют-anthropic-в-антинаучном-подходе-к": "2026-12-16",
       "text:не-хочу-сбивать-общую-эйфорию-но-opus": "2026-12-13",
       "text:но-есть-и-хорошие-новости-устроил-дуэль": "2026-12-13",
       "text:один-промпт-для-двух-моделей-самолт-над": "2026-12-13",
@@ -479,11 +479,13 @@
     },
     "stories": {
       "120b enterprise glm gpt growth oss token": "2026-12-15",
-      "accelerated muse open pretraining rubin spark vera": "2026-12-11",
-      "amazon coding ergo open releases weights": "2026-12-11",
+      "across communication different direct gpu vendors vram": "2026-12-16",
+      "aggressive antigravity fixing google loop ssd write": "2026-12-16",
+      "analysis flags generators number papers pseudorandom published": "2026-12-16",
+      "anthropic controversy formal math obfuscated proofs spark": "2026-12-16",
       "arke file manager": "2026-12-12",
-      "astra gpt openai releases": "2026-12-11",
       "audiodit2 longcat": "2026-12-12",
+      "booting directly gpu hardware qwen without": "2026-12-16",
       "caching mlx prefix speedup": "2026-12-13",
       "causalvit encoder visual": "2026-12-13",
       "code pixels": "2026-12-12",
@@ -495,7 +497,6 @@
       "framework inference weavelayer": "2026-12-13",
       "freefall openai skydive": "2026-12-15",
       "gpu mintzero utilization": "2026-12-14",
-      "lightweight solvers": "2026-12-11",
       "math openai repository": "2026-12-13"
     }
   },
@@ -1063,8 +1064,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-15",
-    "units": 36
+    "day": "2026-12-16",
+    "units": 6
   },
   "gemini_window": [
     [
@@ -1144,8 +1145,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-15T21:48:50.008899Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-16T12:49:20.735865Z",
+      "reason": "published",
+      "telegram_message_id": 3727
     },
     "news-article": {
       "devto_id": 5276489,
@@ -5768,6 +5770,113 @@
           "views": 67
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "",
+      "article_title": "",
+      "brief": {
+        "card_hook": "A 704 KB bootloader runs Qwen straight off a flash drive without an OS",
+        "card_hook_alt": "Bypassing CUDA entirely lets mismatched GPUs share VRAM directly",
+        "card_hook_alt_raw": "Bypassing CUDA entirely lets mismatched GPUs share VRAM directly",
+        "card_hook_raw": "A 704 KB bootloader runs Qwen straight off a flash drive without an OS",
+        "discussion_question": "What is the most hacky hardware workaround you have had to rely on in production?",
+        "headline": "A bare-metal bootloader runs Qwen directly on an RTX 3090 without an operating system",
+        "hook": "3 exact names, 3 official launches, 0 only announced, 2 unverified claims. Qwen3.5-9B leads the watch — what would you actually re-run first?",
+        "models": [
+          "Qwen3.5-9B",
+          "Qwen4-35B-A3B",
+          "Claude"
+        ],
+        "narrative_hook": "Three different projects this week figured out how to bypass standard kernels, drivers, and memory bottlenecks, but the thing I can't stop thinking about is a 704 KB bootloader that boots a model straight off a flash drive.",
+        "stories": [
+          {
+            "basis": "the repository and source code are up",
+            "bullets": [
+              "A developer created a 704 KB bootloader called llm.asm written in assembly.",
+              "It boots an RTX 3090 or RTX 4090 directly from a 16 GB flash drive into Qwen3.5-9B without Linux, Windows, CUDA, or NVIDIA drivers.",
+              "The author measured speeds of 105.4 tokens per second on the 9B model and around 150 tokens per second on Qwen4-35B-A3B."
+            ],
+            "status": "official_release",
+            "title": "Booting Qwen directly on GPU hardware without an OS",
+            "why": "It removes layers of OS and driver overhead, letting you run inference straight on raw silicon."
+          },
+          {
+            "basis": "github repository and benchmarks",
+            "bullets": [
+              "An open-source project called VRAMShare enables direct data exchange between mismatched GPUs like an NVIDIA RTX 3080 and an AMD Radeon RX 6800 XT without routing through host RAM.",
+              "The project adds a custom option to the open NVIDIA driver module and a small AMD module.",
+              "PyTorch training steps shortened by 20%, and llama.cpp tensor parallel prompt reads became 14% to 22% faster."
+            ],
+            "status": "official_release",
+            "title": "Direct VRAM-to-VRAM communication across different GPU vendors",
+            "why": "It breaks through hardware vendor lock-in for mixed-GPU setups."
+          },
+          {
+            "basis": "release notes and github issues",
+            "bullets": [
+              "Google released Antigravity Desktop 2.40.1 and CLI 1.5.31 to fix a bug where background command logs caused hundreds of gigabytes of SSD writes in hours by rewriting the entire log file every second.",
+              "Users reported up to 287 GB of writes in 3.5 hours.",
+              "While the release notes state it now appends only new output, some macOS users noted the behavior persisted."
+            ],
+            "status": "official_release",
+            "title": "Fixing an aggressive SSD write loop in Google Antigravity",
+            "why": "Unchecked log rewrites can rapidly burn through consumer SSD write endurance."
+          },
+          {
+            "basis": "startup research report and dataset",
+            "bullets": [
+              "Startup Blacklight analyzed over a million research papers using AI and found more than 500 articles where randomly generated numbers were presented as measured real-world data.",
+              "Some papers matched NumPy or standard PRNG formulas with random seeds to 14 decimal places, including a study co-authored by a 2024 Nobel laureate.",
+              "The team published a dataset of the flagged papers."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "AI analysis flags pseudorandom number generators in published papers",
+            "why": "It highlights a massive integrity blind spot in automated literature reviews and published research."
+          },
+          {
+            "basis": "published lean repository and public critique",
+            "bullets": [
+              "An Anthropic researcher published 14.6 million lines of Lean code containing formal proofs generated by Claude for 41 mathematical statements.",
+              "Mathematicians criticized the release because the code was systematically obfuscated with random identifiers like w072955 instead of descriptive names.",
+              "The author defended the approach as a way to speed up publication."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "Anthropic's obfuscated formal math proofs spark controversy",
+            "why": "It pits machine generation speed against human readability and scientific transparency."
+          }
+        ],
+        "summary": "This digest explores engineering workarounds for hardware limits, including a bare-metal LLM loader, cross-vendor VRAM sharing, AI-detected random number generation in science papers, and obfuscated formal proofs.",
+        "unconfirmed_claims": [
+          "OpenAI streaming an unannounced product launch",
+          "DeepSeek-V4.1-Flash checkpoint released on HuggingFace",
+          "DeepSeek V4.1 Flash API updates and benchmark performance claims"
+        ],
+        "why_devs": "Stripping away operating systems, drivers, and hidden I/O loops keeps you closer to the metal."
+      },
+      "headline": "A bare-metal bootloader runs Qwen directly on an RTX 3090 without an operating system",
+      "image_url": "https://i.ibb.co/5h0rdPwn/ai-brief-53487d0163a8.png",
+      "models": [
+        "Qwen3.5-9B",
+        "Qwen4-35B-A3B",
+        "Claude"
+      ],
+      "narrative_hook": "Three different projects this week figured out how to bypass standard kernels, drivers, and memory bottlenecks, but the thing I can't stop thinking about is a 704 KB bootloader that boots a model straight off a flash drive.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different projects this week figured out how to bypass standard kernels, drivers, and memory bottlenecks, but the thing I can't stop thinking about is a 704 KB bootloader that boots a model straight off a flash drive.</b>\n\n🧬 <b>In this brief:</b> Qwen3.5-9B · Qwen4-35B-A3B · Claude\n\n<b>1/ Booting Qwen directly on GPU hardware without an OS</b>\nA developer created a 704 KB bootloader called llm.asm written in assembly.\nIt boots an RTX 3090 or RTX 4090 directly from a 16 GB flash drive into Qwen3.5-9B without Linux, Windows, CUDA, or NVIDIA drivers.\nThe author measured speeds of 105.4 tokens per second on the 9B model and around 150 tokens per second on Qwen4-35B-A3B.\nIt removes layers of OS and driver overhead, letting you run inference straight on raw silicon.\n<i>the repository and source code are up</i>\n\n<b>2/ Direct Vram-to-Vram communication across different GPU vendors</b>\nAn open-source project called VRAMShare enables direct data exchange between mismatched GPUs like an NVIDIA RTX 3080 and an AMD Radeon RX 6800 XT without routing through host RAM.\nThe project adds a custom option to the open NVIDIA driver module and a small AMD module.\nPyTorch training steps shortened by 20%, and llama.cpp tensor parallel prompt reads became 14% to 22% faster.\nIt breaks through hardware vendor lock-in for mixed-GPU setups.\n<i>github repository and benchmarks</i>\n\n<b>3/ Fixing an aggressive SSD write loop in Google Antigravity</b>\nGoogle released Antigravity Desktop 2.40.1 and CLI 1.5.31 to fix a bug where background command logs caused hundreds of gigabytes of SSD writes in hours by rewriting the entire log file every second.\nUsers reported up to 287 GB of writes in 3.5 hours.\nWhile the release notes state it now appends only new output, some macOS users noted the behavior persisted.\nUnchecked log rewrites can rapidly burn through consumer SSD write endurance.\n<i>release notes and github issues</i>\n\n<b>4/ AI analysis flags pseudorandom number generators in published papers</b>\nStartup Blacklight analyzed over a million research papers using AI and found more than 500 articles where randomly generated numbers were presented as measured real-world data.\nSome papers matched NumPy or standard PRNG formulas with random seeds to 14 decimal places, including a study co-authored by a 2024 Nobel laureate.\nThe team published a dataset of the flagged papers.\nIt highlights a massive integrity blind spot in automated literature reviews and published research.\n<i>startup research report and dataset</i>\n\n<b>5/ Anthropic's obfuscated formal math proofs spark controversy</b>\nAn Anthropic researcher published 14.6 million lines of Lean code containing formal proofs generated by Claude for 41 mathematical statements.\nMathematicians criticized the release because the code was systematically obfuscated with random identifiers like w072955 instead of descriptive names.\nThe author defended the approach as a way to speed up publication.\nIt pits machine generation speed against human readability and scientific transparency.\n<i>published lean repository and public critique</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI streaming an unannounced product launch</i>\n◻️ <i>DeepSeek-V4.1-Flash checkpoint released on HuggingFace</i>\n\n<i>What is the most hacky hardware workaround you have had to rely on in production?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-16T12:49:20.735727Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "demo_or_benchmark",
+        "demo_or_benchmark"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3727,
+      "topic_key": "hardware-and-engineering-workarounds",
+      "video_id": "tg-20261216-93b788551b",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -27570,15 +27679,16 @@
   ],
   "rumour_memory": {
     "android builds claude custom home ios screen widgets": "2026-12-15",
+    "api benchmark claims deepseek flash performance updates": "2026-12-16",
     "apps bot build deploy grok hosted web": "2026-12-15",
-    "astra audio gpt native understanding video": "2026-12-12",
     "astra carbon code comparison gemini generation gpt": "2026-12-13",
     "astra claude next opus performance tests versus": "2026-12-13",
-    "astra code entirely generated gpt using video": "2026-12-12",
     "astra demand gpt high speed throttling": "2026-12-14",
     "astra gpt limits permanent weekly": "2026-12-14",
     "astra gpt locating shipwreck using vedamore": "2026-12-14",
-    "audio gemini google immersive notebook overviews prepares": "2026-12-15"
+    "audio gemini google immersive notebook overviews prepares": "2026-12-15",
+    "checkpoint deepseek flash huggingface released": "2026-12-16",
+    "launch openai product streaming unannounced": "2026-12-16"
   },
   "schedule_health": {
     "2026-12-02": {
