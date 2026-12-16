@@ -58,7 +58,7 @@ from .news import (
     brief_model_names,
     brief_stories,
     brief_number_facts,
-    card_hook_text,
+    card_benefit_line,
     card_identifier,
     fix_subject_verb_agreement,
     replace_masthead,
@@ -2080,7 +2080,7 @@ def news_command(
         with tempfile.TemporaryDirectory() as tmp:
             # The card uses the HOOK, not the dry summary, and knows how
             # many stories it represents (owner feedback 04.11.2026).
-            standfirst = card_hook_text(brief)
+            standfirst = card_benefit_line(brief)
             card_fn = render_ai_brief_card_v5 if use_telegram else render_ai_brief_card
             card_kwargs: dict[str, Any] = {
                 "stories": len(stories),
@@ -2097,7 +2097,7 @@ def news_command(
             card_path = card_fn(
                 str(brief.get("headline") or "AI model watch"),
                 standfirst,
-                " · ".join(names[:2]),
+                card_identifier(brief, standfirst),
                 Path(tmp) / "ai-brief.png",
                 **card_kwargs,
             )
@@ -3158,7 +3158,7 @@ def brief_preview_fix_command(config: Config, store: StateStore, *,
         published = _parse_iso(record.get("published_at")) or datetime.now(timezone.utc)
         date_label = published.strftime("%d %b %Y").upper()
         with tempfile.TemporaryDirectory() as tmp:
-            benefit = card_hook_text(brief)
+            benefit = card_benefit_line(brief)
             card_path = render_ai_brief_card_v5(
                 str(brief.get("headline") or record.get("headline") or "AI model watch"),
                 benefit,
@@ -3617,7 +3617,7 @@ def quality_fix_command(config: Config, store: StateStore) -> dict[str, Any]:
     preview_url = str(topic.get("image_url") or "")
     try:
         with tempfile.TemporaryDirectory() as tmp:
-            benefit = card_hook_text(brief)
+            benefit = card_benefit_line(brief)
             card = render_ai_brief_card_v5(
                 str(brief.get("headline") or "AI model watch"),
                 benefit,

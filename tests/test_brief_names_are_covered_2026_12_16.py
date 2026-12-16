@@ -117,3 +117,42 @@ def test_the_legacy_formatter_uses_the_same_rule():
     text = news.format_ai_brief(BRIEF_1512)
     line = next(row for row in text.splitlines() if "In this brief:" in row)
     assert "Gemma-4-31B-IT" not in line and "Skydive" in line
+
+
+def test_the_big_name_follows_the_benefit_line():
+    """Live 3719 card: "DeepSeek-V4.1-Flash" in 96 px over the KTransformers line.
+
+    The 671B/10 GB number was true, but it came from the fourth story while the
+    name came from the first, so the card read as a claim DeepSeek never made.
+    """
+    brief = dict(BRIEF_1412)
+    brief["card_hook"] = brief["card_hook_raw"] = "Training 671B parameters on 10 GB of VRAM"
+    benefit = news.card_benefit_line(brief)
+    assert "671B" in benefit  # the number survives
+    assert news.card_identifier(brief, benefit) == "KTransformers"
+
+
+def test_a_line_about_a_model_no_story_covers_is_replaced():
+    """Live 3723 card: "DeepSeek V4.1-Flash-1214 lands with dual self-improvement
+    benchmarks" - no story covered that model; nothing in the post was about it.
+    """
+    brief = dict(BRIEF_1512)
+    brief["card_hook"] = brief["card_hook_raw"] = (
+        "DeepSeek V4.1-Flash-1214 lands with dual self-improvement benchmarks"
+    )
+    benefit = news.card_benefit_line(brief)
+    assert "DeepSeek" not in benefit
+    assert benefit.startswith("OpenAI released Skydive")
+    assert news.card_identifier(brief, benefit) == "Skydive"
+
+
+def test_an_honest_card_line_is_left_alone():
+    brief = dict(BRIEF_1412)
+    brief["card_hook"] = brief["card_hook_raw"] = "Training 671B parameters on 10 GB of VRAM"
+    assert news.card_benefit_line(brief) == "Training 671B parameters on 10 GB of VRAM"
+
+
+def test_a_vendor_word_does_not_take_a_slot_in_also_inside():
+    inside = news.brief_card_inside(BRIEF_1412)
+    assert inside.split(" · ").count("DeepSeek") == 0
+    assert "KTransformers Fine-Tuning" in inside

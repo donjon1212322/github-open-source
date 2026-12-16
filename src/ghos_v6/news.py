@@ -871,6 +871,7 @@ _FACT_LEAD_VERBS = frozenset({
     "trained", "built", "shipped", "released", "launched", "improved",
     "reduced", "boosted", "accelerated", "processed", "generated", "saves",
     "saved", "keeps", "kept", "uses", "used", "offers", "offered",
+    "took", "takes", "ships", "shipped",
 })
 
 
@@ -882,6 +883,10 @@ _FACT_EDGE_FILLER = frozenset({
     "of", "with", "on", "the", "a", "an", "is", "was", "were", "are", "be",
     "that", "which", "also", "now", "still", "just", "using", "via", "across",
     "instead", "while", "when", "running",
+    # Owner 16.12: the 3723 footer read "called Freefall in 30 minutes with
+    # local model support" - a fragment that starts mid-sentence. A name
+    # introducer carries no fact and belongs to the cut, not to the strip.
+    "called", "named", "dubbed", "alternative", "based", "model", "models",
 })
 
 
@@ -931,6 +936,22 @@ def _fact_with_context(text: str, start: int, end: int, limit: int = 56) -> str:
     return words.rstrip(" ,.;:")
 
 
+def _clean_number_match(line: str, pattern: "re.Pattern[str]") -> "re.Match[str] | None":
+    """The first number that is a whole token, not a slice of a model name.
+
+    Owner 16.12: the 3723 footer read "31B -IT took" - the regex matched the
+    "31B" inside "Gemma-4-31B-IT" and cut the name in half. A number glued to
+    letters or hyphens on either side belongs to a name, not to a measurement.
+    """
+    for match in pattern.finditer(line):
+        before = line[match.start() - 1] if match.start() else " "
+        after = line[match.end()] if match.end() < len(line) else " "
+        if before in "-_" or after in "-_" or (before.isalnum() and before != " "):
+            continue
+        return match
+    return None
+
+
 def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
     """Concrete numbers from audited bullets, for the card's fact strip.
 
@@ -943,11 +964,13 @@ def brief_number_facts(brief: dict[str, Any], limit: int = 3) -> list[str]:
     # silently dropped "35 MB" - a headline number of the whole story.
     pattern = _re.compile(
         r"\b\d[\d.,]*\s*(?:per second|vulnerabilities|parameters|seconds|minutes|"
-        r"hours|tokens|MB|GB|KB|TB|B|T|x|ms|bits|percent|%)\b", _re.I
+        # The closing guard is a lookahead, not \b: "19.7%" ends on a symbol,
+        # so \b refused the match and a whole measured fact disappeared.
+        r"hours|tokens|MB|GB|KB|TB|B|T|x|ms|bits|percent|%)(?![A-Za-z0-9])", _re.I
     )
     for story in brief_stories(brief):
         for line in story.get("bullets") or []:
-            match = pattern.search(str(line))
+            match = _clean_number_match(str(line), pattern)
             if not match:
                 continue
             fact = _fact_with_context(str(line), match.start(), match.end())
@@ -1469,12 +1492,122 @@ def brief_stories(brief: dict[str, Any]) -> list[dict[str, Any]]:
     return []
 
 
+_CARD_STOPWORDS = frozenset(
+    """the and for with from that this these those into over under after before
+    only just more than then their there what when where which while about
+    their they them its it's its been being were was are has have had does did
+    will would could should can may might must not but out off onto per via""".split()
+)
+
+
+def _content_words(text: str) -> set[str]:
+    """Comparable words: long enough to mean something, minus glue.
+
+    Stems of five letters, because the model writes "671B parameters" on the
+    card and "a 671-billion parameter model" in the story, and the card must
+    still see that the two sentences are about the same thing.
+    """
+    words = re.findall(r"[a-z0-9][a-z0-9.\-]+", str(text or "").lower())
+    stems = set()
+    for raw in words:
+        word = raw.strip(".-")
+        if len(word) < 4 or word in _CARD_STOPWORDS:
+            continue
+        stems.add(word[:5] if len(word) >= 5 else word)
+    return stems
+
+
+def _story_text(story: dict[str, Any]) -> str:
+    return " ".join(
+        [str(story.get("title") or ""), *(str(x) for x in (story.get("bullets") or []))]
+    )
+
+
+def _anchor_story(brief: dict[str, Any], benefit: str) -> dict[str, Any] | None:
+    """The story the benefit line is taken from, if any story matches it.
+
+    Owner 16.12: the 3719 card read "DeepSeek-V4.1-Flash" in 96 px over
+    "Training 671B parameters on 10 GB of VRAM" - a real number from a real
+    story, but from the KTransformers story, not from the DeepSeek one. The
+    name and the line have to come from the same place.
+    """
+    words = _content_words(benefit)
+    if not words:
+        return None
+    best: dict[str, Any] | None = None
+    best_score = 0
+    for story in brief_stories(brief):
+        score = len(words & _content_words(_story_text(story)))
+        if score > best_score:
+            best, best_score = story, score
+    # One shared word is a coincidence ("model", "faster"); two is a subject.
+    return best if best_score >= 2 else None
+
+
+def _named_models_in(text: str, names: list[str]) -> list[str]:
+    packed = _compact(text)
+    return [name for name in names if _compact(name) and _compact(name) in packed]
+
+
+def card_benefit_line(brief: dict[str, Any]) -> str:
+    """The benefit line under the big name: never about a name the brief lacks.
+
+    Owner 16.12: "карточка не должна обещать того, чего нет в тексте". The
+    3723 card said "DeepSeek V4.1-Flash-1214 lands with dual self-improvement
+    benchmarks" - the model came from the headline, no story covered it, and
+    nothing in the post was about it. Such a line is replaced with the lead
+    claim of the story it sits above, so the card always promises exactly what
+    the post delivers.
+    """
+    text = card_hook_text(brief)
+    if not text:
+        return text
+    covered = {_compact(name) for name in brief_covered_names(brief)}
+    stray = [
+        name
+        for name in _named_models_in(text, brief_model_names(brief))
+        if _compact(name) not in covered
+    ]
+    if not stray:
+        return text
+    stories = brief_stories(brief)
+    anchor = _anchor_story(brief, text) or (stories[0] if stories else None)
+    if not anchor:
+        return text
+    lead = next((str(b).strip() for b in (anchor.get("bullets") or []) if str(b).strip()), "")
+    return clip_card_line(lead or str(anchor.get("title") or "")) or text
+
+
+def _without_vendor_duplicates(names: list[str]) -> list[str]:
+    """Drop a bare vendor that repeats a model already named before it.
+
+    The 3719 card printed "DeepSeek-V4.1-Flash · MintZero · MixLoop · DeepSeek":
+    the trailing "DeepSeek" is the vendor of the first name, not a fourth item,
+    and it took the slot of the KTransformers story.
+    """
+    kept: list[str] = []
+    for name in names:
+        core = _compact(name)
+        if not core:
+            continue
+        if any(core != _compact(other) and core in _compact(other) for other in kept):
+            continue
+        kept.append(name)
+    return kept
+
+
 def card_identifier(brief: dict[str, Any], benefit: str = "") -> str:
     """The one name printed in 96 px - and it must match the benefit line.
 
     Owner 08.12: the card announced Qwen4-35B-A3B, a model no story covered.
     A plain "first covered name" is not enough either: with the benefit line
     talking about one story, a name from another story reads as a mix-up.
+
+    Owner 16.12 fixed the direction: the name follows the line. First a covered
+    name the line itself names, then the name covering the story the line comes
+    from, then that story's own title ("KTransformers" over a 671B/10 GB line,
+    not "DeepSeek-V4.1-Flash"). A vendor word that only prefixes another name
+    is not an identifier.
     """
     names = brief_covered_names(brief)
     lowered_benefit = " ".join(str(benefit or "").split()).lower()
@@ -1482,14 +1615,23 @@ def card_identifier(brief: dict[str, Any], benefit: str = "") -> str:
         if name.lower() in lowered_benefit:
             return name
     stories = brief_stories(brief)
-    if stories:
-        head = str(stories[0].get("title") or "").split()
+    anchor = _anchor_story(brief, benefit) or (stories[0] if stories else None)
+    if anchor is not None:
+        in_story = _named_models_in(_story_text(anchor), names)
+        for name in in_story:
+            core = _compact(name)
+            generic = any(
+                core != _compact(other) and _compact(other).startswith(core) for other in names
+            )
+            if not generic:
+                return name
+        head = str(anchor.get("title") or "").split()
         if head:
             first = head[0].strip(",:;—-")
-            if len(first) >= 4 and first[:1].isupper() and first.isalnum():
+            if len(first) >= 4 and re.fullmatch(r"[A-Z][A-Za-z0-9.\-+]*", first):
                 return first
-        title = " ".join(str(stories[0].get("title") or "").split())
-        if title and not names:
+        title = " ".join(str(anchor.get("title") or "").split())
+        if title and not in_story:
             return title[:40]
     return names[0] if names else ""
 
@@ -1503,13 +1645,19 @@ def brief_card_inside(brief: dict[str, Any], limit: int = 3) -> str:
     the line when there is no second model name.
     """
     items: list[str] = []
-    for name in brief_covered_names(brief):
+    for name in _without_vendor_duplicates(brief_covered_names(brief)):
         text = " ".join(str(name).split())
         if text and text not in items:
             items.append(text)
     for story in brief_stories(brief):
         title = " ".join(str(story.get("title") or "").split())
-        if title and title not in items:
+        # A story titled after the model it covers ("MintZero GPU Utilization")
+        # repeats the name above it; the slot belongs to the next story.
+        core = _compact(title)
+        if title and title not in items and not any(
+            _compact(item).startswith(core) or core.startswith(_compact(item))
+            for item in items
+        ):
             items.append(title)
         if len(items) >= limit + 1:
             break
@@ -1612,7 +1760,7 @@ def format_ai_brief(brief: dict[str, Any]) -> str:
     # Owner 16.12: when no story is about a named model, list the stories
     # instead of a model nobody covers - an empty line loses the "what is
     # inside" promise, a false name breaks it.
-    models_line = " · ".join(brief_covered_names(brief)[:12]) or " · ".join(
+    models_line = " · ".join(_without_vendor_duplicates(brief_covered_names(brief))[:12]) or " · ".join(
         str(item.get("title") or "").strip() for item in brief_stories(brief)[:3]
     ).strip(" ·")
     divider = "──────────────"
@@ -2128,7 +2276,7 @@ def format_ai_brief_digest(brief: dict[str, Any]) -> str:  # noqa: C901
         _clip_preserving(_clean_unconfirmed(item), 200, names)
         for item in dedupe_claims(brief.get("unconfirmed_claims"))
     ]
-    models_line = " · ".join(brief_covered_names(brief)[:12]) or " · ".join(
+    models_line = " · ".join(_without_vendor_duplicates(brief_covered_names(brief))[:12]) or " · ".join(
         str(item.get("title") or "").strip() for item in brief_stories(brief)[:3]
     ).strip(" ·")
 

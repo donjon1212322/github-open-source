@@ -157,7 +157,8 @@ def test_inside_line_puts_covered_model_names_before_story_titles():
              ]}
     items = news.brief_card_inside(brief).split(" · ")
     assert items[:2] == ["Qwen4-35B-A3B", "MiniMax M4"]
-    assert "Qwen4-35B-A3B needs 35 MB" in items
+    # A story titled after the model already listed adds no new name.
+    assert "Qwen4-35B-A3B needs 35 MB" not in items
 
 
 def test_a_comparison_bullet_does_not_become_a_run_on_fact():
@@ -214,3 +215,21 @@ def test_a_repeat_beats_an_empty_inside_line():
 
     line = inside_items("Qwen4-35B-A3B lands with 3B active parameters", "Qwen4-35B-A3B", "")
     assert line == "Qwen4-35B-A3B lands with 3B active parameters", line
+
+
+def test_a_fact_never_opens_with_a_name_introducer():
+    """Live 3723 footer: "called Freefall in 30 minutes with local model support"."""
+    brief = {"stories": [{"bullets": [
+        "An independent developer built an open-source alternative called Freefall in 30 minutes",
+    ]}]}
+    facts = news.brief_number_facts(brief)
+    assert facts == ["Freefall in 30 minutes"], facts
+
+
+def test_a_number_glued_into_a_model_name_is_not_a_measurement():
+    """Live 3723 footer: "31B -IT took" cut out of "Gemma-4-31B-IT"."""
+    brief = {"stories": [{"bullets": [
+        "Gemma-4-31B-IT took 19.7% of night inference traffic",
+    ]}]}
+    facts = news.brief_number_facts(brief)
+    assert facts == ["19.7% of night inference traffic"], facts
