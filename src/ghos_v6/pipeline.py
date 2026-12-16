@@ -3253,32 +3253,61 @@ def _preview_audit_enabled() -> bool:
     return os.environ.get("GHOS_LIVE_PREVIEW_AUDIT", "0") == "1"
 
 
+#: How long Telegram needs to render a fresh post's preview on the public page.
+#: Checking at once reported "missing" for the post that had just been sent -
+#: 3728, 16.12 15:14 - and the repair then failed the whole slot with
+#: "message is not modified". A repair must never be able to fail a publish.
+_PREVIEW_SETTLE_SECONDS = 45
+
+
 def _audit_new_preview(
     config: Config, store: StateStore, record: dict[str, Any], repo: str
 ) -> str:
-    """Verify the post just published and heal a dropped preview once."""
+    """Verify the post just published and heal a dropped preview once.
+
+    Never raises: the post is already live, so a failed check is a note in the
+    event log, not a red run that hides the publish.
+    """
     if not _preview_audit_enabled():
         return "not_checked"
     message_id = int(record.get("telegram_message_id") or 0)
     link = str(record.get("telegram_link") or "")
-    state: bool | None = None
-    for pause in (0, 12):
-        if pause:
+    try:
+        state: bool | None = None
+        for pause in (_PREVIEW_SETTLE_SECONDS, 20):
             time.sleep(pause)
-        state = public_preview_missing(link, message_id)
-        if state is not None:
-            break
-    if state is None:
-        store.event("preview_unverified", repo=repo, message_id=message_id)
-        return "unverified"
-    if not state:
-        return "present"
-    store.event("preview_missing", repo=repo, message_id=message_id)
-    result = preview_fix_command(config, store, repo=repo)
-    healed = bool(result.get("ok"))
-    name = "preview_healed" if healed else "preview_heal_failed"
-    store.event(name, repo=repo, message_id=message_id, reason=result.get("reason") or "")
-    return "healed" if healed else "missing"
+            state = public_preview_missing(link, message_id)
+            if state is not None:
+                break
+        if state is None:
+            store.event("preview_unverified", repo=repo, message_id=message_id)
+            return "unverified"
+        if not state:
+            return "present"
+        store.event("preview_missing", repo=repo, message_id=message_id)
+        try:
+            result = preview_fix_command(config, store, repo=repo)
+        except Exception as exc:  # noqa: BLE001 - the post stays as it is
+            error = sanitize(str(exc))[:200]
+            if "not modified" in error.lower():
+                # Telegram had the picture all along; the page simply lagged.
+                store.event("preview_present_late", repo=repo, message_id=message_id)
+                return "present"
+            store.event(
+                "preview_heal_failed", repo=repo, message_id=message_id, error=error
+            )
+            return "failed"
+        healed = bool(result.get("ok"))
+        name = "preview_healed" if healed else "preview_heal_failed"
+        store.event(name, repo=repo, message_id=message_id, reason=result.get("reason") or "")
+        return "healed" if healed else "missing"
+    except Exception as exc:  # noqa: BLE001 - never fail a publish over a check
+        logger.warning("preview audit skipped: %s", sanitize(str(exc))[:200])
+        store.event(
+            "preview_check_failed", repo=repo, message_id=message_id,
+            error=sanitize(str(exc))[:200],
+        )
+        return "error"
 
 
 def preview_audit_command(config: Config, store: StateStore, limit: int = 8) -> dict[str, Any]:

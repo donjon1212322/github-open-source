@@ -1355,33 +1355,70 @@ def _haystack(brief: dict[str, Any]) -> str:
     return " ".join(parts)
 
 
-def _subject_haystack(brief: dict[str, Any]) -> str:
-    """What each STORY is about: its title, its declared models, its lead claim.
+def _story_units(brief: dict[str, Any]) -> list[dict[str, Any]]:
+    """Each story as the four places a reader can meet a model name.
 
-    Owner 16.12: "в брифе указана модель, включая на карточке, но про неё ничего
-    не рассказывается". The 14.12 card said "Also inside: GPT 6.2 Sol" while all
-    four stories were about something else: GPT 6.2 Sol appeared exactly once, as
-    a benchmark comparison inside the DeepSeek story ("It matches GPT 6.2 Sol on
-    Terminal-Bench"). The old rule counted any mention anywhere in the prose as
-    coverage, so a comparison, a rumour and a passing stat all became labels.
-    The 13.12 brief was worse: "In this brief: Qwen3.5-9B · DeepSeek-V4.1-Flash"
-    on a post whose four stories were an OpenAI math repo, MLX-LM, WeaveLayer and
-    CausalViT - neither name appeared in a story at all.
-
-    A name counts as covered when a story is ABOUT it, not when a story happens
-    to mention it.
+    ``brief_stories`` normalises the dict and drops the declared models, so the
+    raw payload is read again here: a model a story DECLARES is what the story
+    is about, even when the name is not repeated in the prose.
     """
-    parts: list[str] = []
-    for raw in brief.get("stories") or []:
-        if isinstance(raw, dict):
-            parts.append(str(raw.get("title") or ""))
-            # brief_stories() normalises the dict and drops this field.
-            parts.append(" ".join(str(x) for x in (raw.get("models") or [])))
-    for story in brief_stories(brief):
-        bullets = story.get("bullets") or []
-        if bullets:
-            parts.append(str(bullets[0]))
-    return " ".join(" ".join(part.split()) for part in parts)
+    raw = [item for item in (brief.get("stories") or []) if isinstance(item, dict)]
+    units: list[dict[str, Any]] = []
+    for index, story in enumerate(brief_stories(brief)):
+        declared: list[str] = []
+        if index < len(raw):
+            declared = [str(x) for x in (raw[index].get("models") or [])]
+        units.append(
+            {
+                "title": story.get("title") or "",
+                "bullets": story.get("bullets") or [],
+                "why": story.get("why") or "",
+                "models": declared,
+            }
+        )
+    return units
+
+
+def _used_in(core: str, text: str, min_prefix: int = 8) -> bool:
+    """Does this text name the model - as itself or as its own family?
+
+    ``LongCat-AudioDiT2-AR-2.5B`` is named by a story titled "LongCat-AudioDiT2":
+    the family is a prefix of the name, long enough not to be a coincidence.
+    """
+    if not core:
+        return False
+    packed = _compact(text)
+    if core in packed:
+        return True
+    for token in re.findall(r"[a-z0-9][a-z0-9.\-]*", str(text or "").lower()):
+        token = _compact(token)
+        if len(token) >= min_prefix and core.startswith(token):
+            return True
+    return False
+
+
+def _name_weight(name: str, unit: dict[str, Any]) -> tuple[bool, int]:
+    """(is a story ABOUT it, how many times the story names it).
+
+    Owner 16.12: the label may only promise what a story tells. "About" means
+    the title, a declared model, or the lead claim; a mention further down is
+    counted but does not crown the name - "It matches GPT 6.2 Sol on
+    Terminal-Bench" is a comparison, not a story about GPT 6.2 Sol.
+    """
+    core = _compact(name)
+    if not core:
+        return False, 0
+    about = _used_in(core, str(unit.get("title") or ""))
+    about = about or any(_compact(str(model)) == core for model in unit.get("models") or [])
+    mentions = 0
+    for index, bullet in enumerate(unit.get("bullets") or []):
+        if _used_in(core, str(bullet)):
+            mentions += 1
+            if index == 0:
+                about = True
+    if _used_in(core, str(unit.get("why") or "")):
+        mentions += 1
+    return about, mentions
 
 
 def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
@@ -1392,22 +1429,38 @@ def _covered_names(names: list[str], brief: dict[str, Any]) -> list[str]:
     reached the text. A name nobody can find inside the brief is a false label
     on the card and in the "In this brief" line.
 
-    Owner 16.12 narrowed it further: the haystack is the stories themselves
-    (title, declared models, lead claim), not every sentence. A benchmark
-    comparison is not coverage.
+    Owner 16.12 narrowed it: the 14.12 card said "Also inside: GPT 6.2 Sol"
+    because one benchmark comparison counted, and the 13.12 line named
+    Qwen3.5-9B and DeepSeek-V4.1-Flash on a post that covered neither. But a
+    rule that is too tight is just as wrong: it left today's brief with the
+    single name "Claude" while its lead story runs Qwen3.5-9B off a flash
+    drive. So: a story must be ABOUT the name (title, declared model, lead
+    claim), or the name must be named twice inside one story, or the brief's
+    own headline must name it. Everything else is a passing comparison.
     """
-    haystack = _subject_haystack(brief) or _haystack(brief)
-    packed = _compact(haystack)
-    if not packed:
+    units = _story_units(brief)
+    if not units:
+        # Nothing to judge by: a payload without stories (legacy callers, titles
+        # built from a bare model list) keeps the raw names.
         return names
-    tokens = {tok for tok in re.findall(r"[a-z0-9]{6,}", haystack.lower())}
-    kept = []
+    lead = " ".join(
+        [str(brief.get("headline") or ""), str(brief.get("narrative_hook") or brief.get("hook") or "")]
+    )
+    kept: list[str] = []
     for name in names:
         core = _compact(name)
         if not core:
             continue
-        if core in packed or any(core.startswith(tok) for tok in tokens):
-            kept.append(name)
+        for unit in units:
+            about, mentions = _name_weight(name, unit)
+            if about or mentions >= 2:
+                kept.append(name)
+                break
+            # A model the brief's own headline is about, told once in a story,
+            # still belongs to the brief.
+            if mentions and _used_in(core, lead, min_prefix=4):
+                kept.append(name)
+                break
     # Owner 16.12: an empty list is honest and every caller has a fallback -
     # the "In this brief" line lists story titles, the card prints the first
     # story's name. Returning the raw list here was how Qwen3.5-9B and

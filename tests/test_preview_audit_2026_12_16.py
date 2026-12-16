@@ -174,3 +174,55 @@ def test_the_audit_command_sweeps_the_newest_posts(monkeypatch):
     assert result["checked"] == 3
     assert result["present"] == 1 and result["healed"] == 2
     assert sorted(healed_repos) == ["flectar/mail", "lewisorton/tailremote"]
+
+
+def test_a_failing_repair_never_fails_the_publish(monkeypatch):
+    """16.12 15:14: post 3728 was live and fine; the repair raised
+    "message is not modified" and turned a successful publish into a red run."""
+    monkeypatch.setenv("GHOS_LIVE_PREVIEW_AUDIT", "1")
+    monkeypatch.setattr(pipeline, "public_preview_missing", lambda *a, **k: True)
+    monkeypatch.setattr(pipeline.time, "sleep", lambda _s: None)
+
+    def boom(*_a, **_k):
+        raise RuntimeError("Telegram editMessageText failed: message is not modified")
+
+    monkeypatch.setattr(pipeline, "preview_fix_command", boom)
+    store = _Store()
+    outcome = pipeline._audit_new_preview(None, store, {"telegram_message_id": 3728}, "a/b")
+    assert outcome == "present", "the picture was there, the page lagged"
+    assert [name for name, _ in store.events] == ["preview_missing", "preview_present_late"]
+
+
+def test_any_other_repair_error_is_recorded_not_raised(monkeypatch):
+    monkeypatch.setenv("GHOS_LIVE_PREVIEW_AUDIT", "1")
+    monkeypatch.setattr(pipeline, "public_preview_missing", lambda *a, **k: True)
+    monkeypatch.setattr(pipeline.time, "sleep", lambda _s: None)
+
+    def boom(*_a, **_k):
+        raise RuntimeError("imgbb said no")
+
+    monkeypatch.setattr(pipeline, "preview_fix_command", boom)
+    store = _Store()
+    assert pipeline._audit_new_preview(None, store, {"telegram_message_id": 5}, "a/b") == "failed"
+    assert store.events[-1][0] == "preview_heal_failed"
+
+
+def test_the_check_waits_for_the_page_to_render(monkeypatch):
+    """The immediate check was the bug: a fresh post has no preview block yet."""
+    monkeypatch.setenv("GHOS_LIVE_PREVIEW_AUDIT", "1")
+    monkeypatch.setattr(pipeline.time, "sleep", lambda _s: None)
+    seen_after: list[str] = []
+
+    def first_missing_then_present(link, _message_id):
+        seen_after.append(link)
+        # The page renders the preview on the second look.
+        return None if len(seen_after) == 1 else False
+
+    monkeypatch.setattr(pipeline, "public_preview_missing", first_missing_then_present)
+    monkeypatch.setattr(
+        pipeline, "preview_fix_command",
+        lambda *a, **k: pytest.fail("nothing to repair"),
+    )
+    store = _Store()
+    assert pipeline._audit_new_preview(None, store, {"telegram_message_id": 6}, "a/b") == "present"
+    assert len(seen_after) == 2
