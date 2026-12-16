@@ -1065,16 +1065,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-16",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1797434028.310924,
-      4090
+      1797444825.9433756,
+      2716
     ],
     [
-      1797434048.7575536,
-      1532
+      1797444834.0223908,
+      1493
     ]
   ],
   "last_runs": {
@@ -1184,9 +1184,9 @@
       "telegram_message_id": 3726
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-15T18:14:11.790209Z",
-      "repo": "google/anneal",
-      "telegram_message_id": 3725
+      "finished_at": "2026-12-16T18:13:59.561165Z",
+      "repo": "petergpt/cpp-3d-styles",
+      "telegram_message_id": 3729
     },
     "publish:us_morning": {
       "finished_at": "2026-12-16T15:14:15.265951Z",
@@ -18982,6 +18982,124 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "petergpt/cpp-3d-styles": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 1,
+      "created_at": "2026-12-11T16:31:45Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:43:59.560808+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-16T18:43:59.560808+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "description_fp": "f5197baeb9666f7d",
+      "forks": 267,
+      "full_name": "petergpt/cpp-3d-styles",
+      "generated": {
+        "article_markdown": "## What it is\n\nC++ 3D Styles is an open-source collection of 630 animation styles and 15 longer films built to be explored, studied, and adapted by coding agents. Rather than relying on traditional graphical editors, every scene, lighting setup, and animation frame is defined entirely in C++. Each entry in the library comes with a short rendered video clip, a concise recipe detailing the visual approach, and the underlying source code.\n\n## Why it matters\n\nProcedural generation gives developers precise control over timing and composition, but setting up lighting and motion parameters from scratch is tedious. This repository bridges the gap by offering a vast corpus of working C++ graphics code that modern coding agents can readily comprehend, modify, and render into new video sequences without losing structural coherence.\n\n## Key features\n\n- Explore 630 distinct 3D animation styles with accompanying C++ code.\n- Study 15 longer films with complete shot breakdowns and scores.\n- Use the Code to Video C++ skill to guide agents through scene creation.\n- Copy recipes directly into prompts to transfer styles to new projects.\n- Render scenes locally on Mac or Linux machines with custom scripts.\n\n## Quick start\n\nTo get started with the repository, clone it locally using git:\n\n```bash\ngit clone https://github.com/petergpt/cpp-3d-styles.git\n```\n\n## Who should try it\n\nDevelopers, graphics enthusiasts, and experimenters working with AI coding agents who want to push programmatic 3D video generation beyond basic prototypes.\n\n## Verdict\n\nA fascinating collection for anyone looking to experiment with code-driven graphics and agent workflows, provided you are comfortable working directly with C++ rendering code.",
+        "article_title": "petergpt/cpp-3d-styles: C++ Animation Styles and Films for Coding Agents",
+        "card_hook": "Render 3D films with C++ and agents",
+        "card_subline": "Explore 630 animation styles, copy recipes, and adapt C++ code for generative video",
+        "category": "AI",
+        "discussion_question": "Which animation style would you test first for a programmatic short film?",
+        "hook": "C++ animation library that renders 630 3D styles and 15 films via coding agents",
+        "key_features": [
+          "Explore 630 distinct 3D animation styles with accompanying C++ code",
+          "Study 15 longer films with complete shot breakdowns and scores",
+          "Use the Code to Video C++ skill to guide agents through scene creation",
+          "Copy recipes directly into prompts to transfer styles to new projects",
+          "Render scenes locally on Mac or Linux machines with custom scripts"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/petergpt/cpp-3d-styles.git",
+        "safety": "ok",
+        "safety_reason": "The repository is a legitimate educational and creative project containing C++ animation code, styles, and agent instructions.",
+        "scene": "You want to generate a custom 3D animation using code, but writing complex rendering pipelines and lighting setups from scratch takes hours of trial and error.",
+        "social_text": "Explore 630 C++ animation styles and 15 films designed for coding agents to adapt and render.",
+        "summary": "This repository provides a collection of 630 C++ animation styles and 15 longer films designed to be read and adapted by coding agents. Each entry includes a short rendered clip, a recipe describing the aesthetic, and the raw C++ code used to generate the scene. Users can browse the collection online or use the provided skill to instruct an agent to build custom video sequences.",
+        "surfaces": {
+          "Facebook_body": "Turning a text prompt into a fully realized 3D video sequence is getting easier as coding assistants improve at parsing visual code, lighting models, and rendering pipelines. A new open-source collection offers 630 distinct animation styles and 15 complete short films, providing both the rendered clips and the raw code used to build them. Instead of traditional timeline editing, you browse the recipes online and use a specialized skill to instruct your coding agent to generate custom video sequences based on the styles you select. You can then render the scenes locally using custom scripts. This approach is aimed at developers and creators who are already experimenting with agent-driven graphics pipelines and want to study programmatic scene creation or adapt existing recipes for new projects. Working inside a code-based rendering environment requires patience and comfort with programming, but it opens up powerful ways to automate video generation.",
+          "Facebook_headline": "Create 3D animations and films with code",
+          "Facebook_lead": "Explore hundreds of animation styles and full short films you can adapt and render using coding assistants.",
+          "bluesky_headline": "Generate 3D animations and short films using C++ code",
+          "bluesky_lead": "A collection of 630 styles and 15 films designed to be adapted by coding agents.",
+          "devto_body": "## What it is\n\ncpp-3d-styles is an open-source C++ animation library containing 630 distinct 3D animation styles and 15 longer films. Published under an open-source licence, it provides developers with raw C++ code, short rendered clips, and aesthetic recipes designed to be read and adapted by coding agents.\n\n## How it works\n\nThe repository bridges the gap between text prompts and programmatic 3D rendering. Coding agents parse the provided code-driven scenes, model lighting, and render short films. Developers can browse the collection, copy recipes directly into prompts, and use the included Code to Video C++ skill to guide agents through custom scene creation.\n\n## Key features\n\n- Explore 630 distinct 3D animation styles with accompanying C++ code.\n- Study 15 longer films with complete shot breakdowns and scores.\n- Use the Code to Video C++ skill to guide agents through scene creation.\n- Copy recipes directly into prompts to transfer styles to new projects.\n\n## Getting started\n\nClone the repository from GitHub and use the provided scripts to render scenes locally. Ensure you have a compatible environment for C++ compilation and rendering.\n\n## When not to use it\n\nIf you prefer traditional graphical user interfaces and timeline-based video editors, this code-based rendering pipeline will not suit your workflow.",
+          "devto_requirements": [
+            "Operating system: Mac or Linux",
+            "Language: C++",
+            "Toolchain and scripts for local rendering"
+          ],
+          "seo_description": "Explore 630 C++ animation styles and 15 short films designed for coding agents to generate programmatic 3D video content.",
+          "seo_query": "C++ 3D animation library open source",
+          "seo_title": "C++ 3D Animation Library - Open Source Styles and Films",
+          "telegraph_angle": "Explain the rise of agent-driven C++ graphics and how parsing code-driven scenes enables automated video creation."
+        },
+        "tension": "Tweaking procedural animations manually often breaks downstream timing, forcing you to rebuild entire sequences just to adjust a single movement.",
+        "turn": "This project supplies 630 pre-tested C++ animation styles and agent skills that let you adapt existing code to new scenes while keeping object timing intact.",
+        "verdict": "An inspiring resource for experimenting with agent-driven C++ graphics, though practical use depends entirely on your willingness to work inside code-based rendering pipelines.",
+        "who_for": "Developers and creators using coding agents to generate programmatic 3D video content in C++.",
+        "why_now": "Coding agents have reached a level of competence where they can parse code-driven scenes, model lighting, and render short films directly from text prompts."
+      },
+      "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/",
+      "id": 1492916537,
+      "image_url": "https://i.ibb.co/kst3t80g/petergpt-cpp-3d-styles-readme-preview-22fccfd9614b.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C++": 32149824,
+        "HTML": 301683,
+        "JavaScript": 144846,
+        "Python": 921681,
+        "Shell": 142147
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/docs/viewer.webp",
+        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film02/frame.jpg",
+        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film11/frame.jpg",
+        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film16/frame.jpg"
+      ],
+      "name": "cpp-3d-styles",
+      "open_issues": 2,
+      "published_at": "2026-12-16T18:13:59.560834Z",
+      "pushed_at": "2026-12-12T23:04:18Z",
+      "readme_fp": "cce9783fffebbeee",
+      "repo_id": 1492916537,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 54.09,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 2080,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3729",
+      "telegram_message_id": 3729,
+      "telegraph_url": "https://telegra.ph/petergptcpp-3d-styles-C-Animation-Styles-and-Films-for-Coding-Agents-12-16",
+      "topics": [],
+      "updated_at": "2026-12-16T17:40:38Z",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "pierridotite/mobile-agent-testers": {
       "articles": {},
       "card_style": "",
@@ -25638,93 +25756,6 @@
       ],
       "updated_at": "2026-12-16T00:20:31Z",
       "url": "https://github.com/EschatiaLabs/localdive"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-11T16:31:45Z",
-      "default_branch": "main",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "disabled": false,
-      "fork": false,
-      "forks": 248,
-      "forks_count": 248,
-      "full_name": "petergpt/cpp-3d-styles",
-      "has_readme": true,
-      "homepage": "https://cpp-3d-styles.petergostev.chatgpt.site/",
-      "id": 1492916537,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C++": 32149824,
-        "HTML": 301683,
-        "JavaScript": 144846,
-        "Python": 921681,
-        "Shell": 142147
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/docs/viewer.webp",
-        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film02/frame.jpg",
-        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film11/frame.jpg",
-        "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/main/films/night-shift/film16/frame.jpg"
-      ],
-      "name": "cpp-3d-styles",
-      "non_software_reason": "",
-      "open_issues": 2,
-      "open_issues_count": 2,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-12T23:04:18Z",
-      "readme": "",
-      "readme_excerpt": "# C++ 3D Styles\n\n**[Browse all 630 styles on ChatGPT Sites](https://cpp-3d-styles.petergostev.chatgpt.site/)** · [Explore 15 longer films](films/README.md) · [Watch the 20-second demo](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/demo.mp4)\n\nCoding agents are surprisingly good at making 3D films with C++. They can model a scene, light it, animate it and render every frame. Because the scene is code, you can change the timing of one movement and keep everything else in the shot.\n\nEach style comes with a six-second film, a short recipe for the look and the C++ that made it.\n\n[![The style viewer zooms in on a rainy street. A tram passes and its headlamp ripples across the road.](docs/viewer.webp)](https://github.com/petergpt/cpp-3d-styles/releases/download/v1.0.0/demo.mp4)\n\n## Inside the films\n\n[**Night Shift · 13 short films**](films/night-shift/README.md) runs for 23 minutes and 44 seconds. In one film a conductor has to keep the orchestra together while somebody unwraps a sweet. In another, a dog chases a ball through five paintings. [Pick a film](films/night-shift/README.md#the-films) to download the MP4, find a shot in the edit and see the C++ that draws it a",
-      "readme_len": 4931,
-      "repo_id": 1492916537,
-      "score": 54.09,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.3,
-        "appeal": 0.426,
-        "burst": 0.667,
-        "community": 0.222,
-        "content": 0.185,
-        "corroboration": 0.87,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 57.28,
-        "forks_rate": 0.889,
-        "freshness": 0.037,
-        "growth": 0.796,
-        "growth_measured": 0,
-        "popularity": 0.407,
-        "reliability": 0.5,
-        "stars_per_day": 452.95
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-14",
-          1263,
-          138
-        ]
-      ],
-      "stargazers_count": 1961,
-      "stars": 1961,
-      "topics": [],
-      "updated_at": "2026-12-16T00:21:26Z",
-      "url": "https://github.com/petergpt/cpp-3d-styles"
     },
     {
       "archived": false,
@@ -52001,8 +52032,8 @@
     "petergpt/cpp-3d-styles": {
       "first_seen_at": "2026-12-14T00:25:36.002864Z",
       "full_name": "petergpt/cpp-3d-styles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-16T00:26:06.375998Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-16T18:13:59.561139Z",
       "repo_id": 1492916537,
       "sources": [
         "github_search",
@@ -52016,8 +52047,8 @@
         ],
         [
           "2026-12-16",
-          1961,
-          248
+          2080,
+          267
         ]
       ]
     },
