@@ -1257,13 +1257,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5287545,
-      "finished_at": "2026-12-16T22:24:06.221524Z",
+      "devto_id": 5297179,
+      "finished_at": "2026-12-17T22:23:50.624053Z",
       "published": true,
-      "title": "Qwen3.5-9B + Qwen4-35B-A3B: Bare-Metal LLM Bootloaders and Direct Cross-Vendor VRAM Sharing",
-      "topic_key": "hardware-and-engineering-workarounds",
-      "url": "https://dev.to/githubopensource/qwen35-9b-qwen4-35b-a3b-bare-metal-llm-bootloaders-and-direct-cross-vendor-vram-sharing-42a7",
-      "words": 1078
+      "title": "Gemini Decision 2: Browser-Native Generation and Decision Models Reshape Local Deployment",
+      "topic_key": "browser-ai-and-local-models",
+      "url": "https://dev.to/githubopensource/gemini-decision-2-browser-native-generation-and-decision-models-reshape-local-deployment-1l6e",
+      "words": 1096
     },
     "poll-close": {
       "finished_at": "2026-12-17T18:53:50.431696Z",
@@ -6148,6 +6148,7 @@
         "Claude Haiku 5.5"
       ],
       "narrative_hook": "Six model drops landed across channels this week, but the thing that caught my eye was running heavy weights locally in a browser tab.",
+      "news_cover_url": "https://i.ibb.co/bMMh864V/project-news-cover-5378eb6690be.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six model drops landed across channels this week, but the thing that caught my eye was running heavy weights locally in a browser tab.</b>\n\n🧬 <b>In this brief:</b> Qwen-Image 2.1 · FLUX.3 Klein · Wan 2.1 · ACE-Step 1.5 · Gemini Decision 2 · GLiDE v1.3 · Noema 1.5 · GPT-6 Luna · Claude Haiku 5.5\n\n<b>1/ Diffusers.js</b>\nHugging Face released Diffusers.js on WebGPU for browser-based generation.\nSupports 8 model families including image, video, and audio generation.\nEnables running generative models directly in the browser without server infrastructure.\n<i>the blog post and repo are up</i>\n\n<b>2/ Gemini Decision 2</b>\nGoogle released Gemini Decision 2 returning probabilities instead of text.\nTask time dropped from 211 to 123 ms.\nImproves decision-making workflows for AI agents with faster execution times.\n<i>the model announcement is live</i>\n\n<b>3/ anclav</b>\nA new open-source tool lets developers run Claude Code and Codex inside disposable Linux micro-VMs.\nSpins up a lightweight VM in about 0.5 seconds.\nIsolates coding agents in secure sandboxes while keeping local editors usable.\n<i>the GitHub repository is public</i>\n\n<b>4/ Noema 1.5</b>\nSabi released Noema 1.5 using LoopRes technology.\nFeatures 256k context and a quantized version fitting in 16 GB.\nProvides high performance in an open-source model under 30 billion parameters.\n<i>the weights are on Hugging Face</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini-live-1 went live in the Gemini API</i>\n◻️ <i>Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs</i>\n◻️ <i>OpenAI works on new social features for ChatGPT profiles</i>\n\n<i>Are you planning to shift any model execution workloads directly into the browser using WebGPU?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-17T12:49:39.372267Z",
