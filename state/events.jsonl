@@ -1788,3 +1788,6 @@
 {"deleted": 0, "ts": "2026-12-17T15:47:49.609600Z", "type": "moderation_completed", "updates": 3}
 {"minutes_late": 317.1, "schedule": "48 12 * * *", "ts": "2026-12-17T18:05:05.489093Z", "type": "late_schedule_ignored"}
 {"minutes_late": 138.8, "schedule": "47 */3 * * *", "ts": "2026-12-17T18:05:47.659697Z", "type": "late_schedule_ignored"}
+{"reasons": ["safety:reject"], "repo": "lostfnm/hotd0g", "safety_reason": "This project is an unpatched 0-day iOS sandbox escape exploit.", "stage": "post_llm", "ts": "2026-12-17T18:14:06.555574Z", "type": "publish_candidate_rejected"}
+{"preview_host": "imgbb", "repo": "jesdga95/basalt", "ts": "2026-12-17T18:14:25.627956Z", "type": "published_as_text"}
+{"repo": "jesdga95/basalt", "score": 46.11, "telegram_message_id": 3733, "telegraph_url": "https://telegra.ph/Basalt-Local-Inference-Engine-for-NVIDIA-Blackwell-12-17", "ts": "2026-12-17T18:14:25.991957Z", "type": "project_published"}

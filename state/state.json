@@ -1115,16 +1115,24 @@
   ],
   "gemini_daily": {
     "day": "2026-12-17",
-    "units": 18
+    "units": 30
   },
   "gemini_window": [
     [
-      1797520435.3140187,
-      4082
+      1797531231.789853,
+      3392
     ],
     [
-      1797520443.9861526,
-      1538
+      1797531241.8005173,
+      1456
+    ],
+    [
+      1797531247.7355242,
+      3985
+    ],
+    [
+      1797531255.20794,
+      1480
     ]
   ],
   "last_runs": {
@@ -1233,9 +1241,9 @@
       "telegram_message_id": 3730
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-16T18:13:59.561165Z",
-      "repo": "petergpt/cpp-3d-styles",
-      "telegram_message_id": 3729
+      "finished_at": "2026-12-17T18:14:25.992096Z",
+      "repo": "jesdga95/basalt",
+      "telegram_message_id": 3733
     },
     "publish:us_morning": {
       "finished_at": "2026-12-17T15:14:18.771537Z",
@@ -12305,6 +12313,124 @@
       "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
+    },
+    "jesdga95/basalt": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 563,
+      "created_at": "2026-10-06T22:17:02Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-17T18:44:25.991756+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-17T18:44:25.991756+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description_fp": "221adf1fd35477e6",
+      "forks": 1270,
+      "full_name": "jesdga95/basalt",
+      "generated": {
+        "article_markdown": "## What it is\n\nBasalt is a local inference engine written in C++ designed to run large language models on NVIDIA Blackwell hardware. It targets Linux and Windows environments across x86-64 and Arm64 architectures, providing native support for chips featuring compute capability 12.0 and 12.1. The engine manages model weights by loading active layers onto the GPU while placing overflow mixture-of-experts layers into system RAM.\n\n## Why it matters\n\nRunning large models locally often hits a hard wall when model sizes exceed available VRAM. Basalt bridges this gap on Blackwell hardware by providing an architecture that coordinates between VRAM and system RAM without sacrificing API compatibility. By exposing standard endpoints, it drops into existing development setups cleanly.\n\n## Key features\n\n- Native OpenAI and Anthropic API server implementations\n- Automatic memory offloading for mixture-of-experts models exceeding VRAM\n- Built-in diagnostic command to check drivers, cuBLAS dependencies, and hardware\n- Vision support for processing images and video inputs\n\n## Quick start\n\nTo build the engine from source and initialize the environment, run:\n\n```sh\ngit clone https://github.com/jesdga95/basalt\ncd basalt\ncmake --workflow --preset release\n```\n\n## Who should try it\n\nDevelopers and engineers with NVIDIA Blackwell hardware who need to host large language models locally with minimal friction and standard API compliance.\n\n## Verdict\n\nA focused, high-performance inference engine for its target hardware. If you have a Blackwell GPU, it is worth evaluating; otherwise, look elsewhere.",
+        "article_title": "Basalt: Local Inference Engine for NVIDIA Blackwell",
+        "card_hook": "Local LLM engine for NVIDIA Blackwell",
+        "card_subline": "Run large language models on NVIDIA Blackwell GPUs with system RAM fallback for mixture-of-experts models",
+        "category": "AI",
+        "discussion_question": "Which mixture-of-experts model are you planning to run locally on Blackwell?",
+        "hook": "C++ local inference engine for NVIDIA Blackwell that runs large models with system RAM fallback",
+        "key_features": [
+          "Speaks both OpenAI and Anthropic API specifications natively",
+          "Offloads mixture-of-experts layers that exceed VRAM capacity into system RAM",
+          "Includes built-in diagnostic tooling via basalt doctor to verify drivers and runtimes",
+          "Supports multi-model configuration files with per-model context and GPU mapping",
+          "Provides vision capabilities for decoding images and video streams"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/jesdga95/basalt\ncd basalt\ncmake --workflow --preset release",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source local inference engine for large language models.",
+        "scene": "You are trying to spin up a local model on your Blackwell workstation, but standard runtimes lack native support for the new GPU architecture or choke when large mixture-of-experts models exceed your VRAM limits.",
+        "social_text": "C++ local inference engine optimized for NVIDIA Blackwell with system RAM fallback and OpenAI-compatible APIs.",
+        "summary": "Basalt is a C++ inference engine built specifically to run large language models on NVIDIA Blackwell hardware. It handles mixture-of-experts models by keeping active weights on the GPU while spilling excess expert layers into system RAM. The server exposes OpenAI and Anthropic compatible endpoints, integrating directly with existing client applications without custom wrappers.",
+        "surfaces": {
+          "Facebook_body": "Running large artificial intelligence models locally usually requires expensive hardware upgrades when you run out of memory. A new open-source tool lets developers run these models on NVIDIA Blackwell hardware by smartly managing memory, shifting excess layers into your regular system memory when the graphics card runs out of space.\n\nThe software acts as a local server that speaks the same language as major commercial AI interfaces, meaning you can plug it straight into your existing applications without writing custom wrapper code. It also includes built-in diagnostic tools to verify your drivers and supports processing images and video streams.\n\nThis project is built specifically for developers and technical hobbyists who have access to NVIDIA Blackwell architecture and want to run their own models locally with full API compatibility.",
+          "Facebook_headline": "Run large AI models locally on your new NVIDIA hardware",
+          "Facebook_lead": "Get a local server that runs large AI models on NVIDIA Blackwell hardware, spilling excess layers into system RAM when needed.",
+          "bluesky_headline": "Run local AI models on NVIDIA Blackwell",
+          "bluesky_lead": "A C++ inference engine that offloads excess mixture-of-experts layers to system RAM.",
+          "devto_body": "## What it is\n\nBasalt is a C++ inference engine built specifically to run large language models on NVIDIA Blackwell hardware. It handles mixture-of-experts models by keeping active weights on the GPU while spilling excess expert layers into system RAM.\n\n## How it works\n\nThe server exposes OpenAI and Anthropic compatible endpoints, integrating directly with existing client applications without custom wrappers. By managing VRAM and system RAM intelligently, it allows you to run models that exceed your GPU capacity.\n\n## Key features\n\n- Speaks both OpenAI and Anthropic API specifications natively\n- Offloads mixture-of-experts layers that exceed VRAM capacity into system RAM\n- Includes built-in diagnostic tooling via basalt doctor to verify drivers and runtimes\n- Supports multi-model configuration files with per-model context and GPU mapping\n- Provides vision capabilities for decoding images and video streams\n\n## Getting started\n\nClone the repository, ensure you have a C++ toolchain and NVIDIA Blackwell hardware, and configure your multi-model setup using the provided configuration files. Use basalt doctor to verify your drivers.\n\n## When not to use it\n\nThis runtime is irrelevant if you are running on older GPU architectures that do not support NVIDIA Blackwell.",
+          "devto_requirements": [
+            "NVIDIA Blackwell hardware",
+            "System RAM for model fallback",
+            "C++ toolchain"
+          ],
+          "seo_description": "Run large language models locally on NVIDIA Blackwell hardware with this C++ inference engine featuring system RAM fallback.",
+          "seo_query": "C++ inference engine for NVIDIA Blackwell",
+          "seo_title": "Basalt - C++ Inference Engine for NVIDIA Blackwell",
+          "telegraph_angle": "Explain why NVIDIA Blackwell requires purpose-built inference runtimes and how system RAM fallback changes local model execution."
+        },
+        "tension": "Your local deployment stalls out, forcing you to downscale models or write custom offloading logic just to keep inference running locally.",
+        "turn": "Basalt provides an out-of-the-box C++ inference engine designed for Blackwell hardware that automatically manages memory spilling into system RAM, though you still need to ensure your system meets the specific CUDA and driver requirements.",
+        "verdict": "An essential local runtime if you are developing on NVIDIA Blackwell hardware, though irrelevant if you are running on older GPU architectures.",
+        "who_for": "Developers running local LLMs on NVIDIA Blackwell hardware who need an API-compatible inference server.",
+        "why_now": "The release of NVIDIA Blackwell hardware requires purpose-built inference runtimes to fully leverage its compute capabilities and memory architectures."
+      },
+      "homepage": "https://basaltllm.com",
+      "id": 1407972121,
+      "image_url": "https://i.ibb.co/pjyMRVQT/jesdga95-basalt-readme-preview-21f80d467fcb.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C++": 18684653,
+        "Cuda": 5301850,
+        "JavaScript": 574989,
+        "NASL": 398822,
+        "Python": 6064950
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+        "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
+        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/kofi.svg",
+        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/paypal.svg"
+      ],
+      "name": "basalt",
+      "open_issues": 505,
+      "published_at": "2026-12-17T18:14:25.991780Z",
+      "pushed_at": "2026-12-17T18:02:50Z",
+      "readme_fp": "6fecdaff4f036da5",
+      "repo_id": 1407972121,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 46.11,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 7950,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3733",
+      "telegram_message_id": 3733,
+      "telegraph_url": "https://telegra.ph/Basalt-Local-Inference-Engine-for-NVIDIA-Blackwell-12-17",
+      "topics": [],
+      "updated_at": "2026-12-17T18:06:25Z",
+      "url": "https://github.com/jesdga95/basalt",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
     },
     "jev-chat/jev-chat-jarvis": {
       "articles": {
@@ -26330,86 +26456,6 @@
     {
       "archived": false,
       "contributors_count": 1,
-      "created_at": "2026-12-11T20:58:48Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 371,
-      "forks_count": 371,
-      "full_name": "lostfnm/hotd0g",
-      "has_readme": true,
-      "hn_points": 2477,
-      "homepage": "",
-      "id": 1493178280,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Objective-C",
-      "languages": {
-        "Objective-C": 59398,
-        "Swift": 6379
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "hotd0g",
-      "non_software_reason": "",
-      "open_issues": 1,
-      "open_issues_count": 1,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-11T23:09:26Z",
-      "readme": "",
-      "readme_excerpt": "# hotd0g\n\n## TLDR\n\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\n\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n\n- `/private/var/mobile/Containers`\n- `/private/var/mobile/Media`\n- `/private/var/mobile/Library`\n\n`siriactionsd` coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as `mobile` but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.\n\nIn the following I'll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in `PhotosFileProvider` to largely improve its impact.\n\n## Background\n\nAs you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that's not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to",
-      "readme_len": 7638,
-      "repo_id": 1493178280,
-      "score": 57.48,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.1,
-        "appeal": 0.148,
-        "burst": 0.704,
-        "community": 0.278,
-        "content": 0.037,
-        "corroboration": 0.926,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 72.13,
-        "forks_rate": 0.981,
-        "freshness": 0.037,
-        "growth": 0.815,
-        "growth_measured": 0,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 387.07
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          677,
-          184
-        ]
-      ],
-      "stargazers_count": 1991,
-      "stars": 1991,
-      "topics": [],
-      "updated_at": "2026-12-17T00:23:41Z",
-      "url": "https://github.com/lostfnm/hotd0g"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
       "created_at": "2026-12-16T12:56:18Z",
       "default_branch": "main",
       "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
@@ -26972,93 +27018,6 @@
       "topics": [],
       "updated_at": "2026-12-17T00:09:05Z",
       "url": "https://github.com/BilibiliSponsorBlock/plugin"
-    },
-    {
-      "archived": false,
-      "contributors_count": 540,
-      "created_at": "2026-10-06T22:17:02Z",
-      "default_branch": "main",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "disabled": false,
-      "fork": false,
-      "forks": 1246,
-      "forks_count": 1246,
-      "full_name": "jesdga95/basalt",
-      "has_readme": true,
-      "homepage": "https://basaltllm.com",
-      "id": 1407972121,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C++": 18357466,
-        "Cuda": 5274258,
-        "JavaScript": 520178,
-        "NASL": 398822,
-        "Python": 5937078
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
-        "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
-        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
-        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/kofi.svg",
-        "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/paypal.svg"
-      ],
-      "name": "basalt",
-      "non_software_reason": "",
-      "open_issues": 529,
-      "open_issues_count": 529,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-16T23:35:03Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/basalt-lockup-dark.png\"><img src=\"assets/basalt-lockup-light.png\" alt=\"Basalt\" width=\"480\"></picture></p>\n\nBasalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4** and **GLM-5.3-Flash**. It runs\non an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n(Arm64, sm_121), with what does not fit in VRAM\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basaltllm.com](https://basaltllm.com).\n\n<p align=\"center\"><img src=\"docs/img/frontend.webp\" alt=\"The Basalt web UI while a reply streams\" width=\"720\"></p>\n\n**Help wanted:** spare Blackwell compute for testing? See [Contributing](CONTRIBUTING.md#other-ways-to-help).\n\nQuestions, help or just hanging out: join the [Discord](https://discord.gg/HMakYWw9G6).\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/j",
-      "readme_len": 11993,
-      "repo_id": 1407972121,
-      "score": 46.11,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 71.1,
-        "appeal": 0.148,
-        "burst": 0.13,
-        "community": 0.963,
-        "content": 0.204,
-        "corroboration": 0.426,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 17.53,
-        "forks_rate": 0.63,
-        "freshness": 0.852,
-        "growth": 0.333,
-        "growth_measured": 0,
-        "popularity": 0.852,
-        "reliability": 0.5,
-        "stars_per_day": 108.47
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-07",
-          3945,
-          743
-        ]
-      ],
-      "stargazers_count": 7711,
-      "stars": 7711,
-      "topics": [],
-      "updated_at": "2026-12-16T23:51:17Z",
-      "url": "https://github.com/jesdga95/basalt"
     },
     {
       "archived": false,
@@ -44409,8 +44368,8 @@
     "jesdga95/basalt": {
       "first_seen_at": "2026-12-07T19:42:13.814886Z",
       "full_name": "jesdga95/basalt",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-17T00:25:55.352395Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-17T18:14:25.992071Z",
       "repo_id": 1407972121,
       "sources": [
         "github_search"
@@ -44423,8 +44382,8 @@
         ],
         [
           "2026-12-17",
-          7711,
-          1246
+          7950,
+          1270
         ]
       ]
     },
@@ -47659,8 +47618,8 @@
     "lostfnm/hotd0g": {
       "first_seen_at": "2026-12-15T00:26:04.070287Z",
       "full_name": "lostfnm/hotd0g",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-17T00:25:55.378095Z",
+      "last_decision": "rejected:safety:reject",
+      "last_seen_at": "2026-12-17T18:14:06.555539Z",
       "repo_id": 1493178280,
       "sources": [
         "github_search",
@@ -47675,8 +47634,8 @@
         ],
         [
           "2026-12-17",
-          1991,
-          371
+          2288,
+          418
         ]
       ]
     },
