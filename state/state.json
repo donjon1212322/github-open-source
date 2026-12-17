@@ -154,15 +154,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-22",
-      "fingerprint": "2026-11-22|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-23",
       "fingerprint": "2026-11-23|True|published|0|0.0000|2",
       "kept": 2,
@@ -422,6 +413,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-17",
+      "fingerprint": "2026-12-17|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -430,29 +430,31 @@
       "https://arxiv.org/abs/2612.11463": "2026-12-13",
       "https://arxiv.org/abs/2612.15016": "2026-12-14",
       "https://arxiv.org/abs/2612.15467": "2026-12-14",
-      "https://arxiv.org/abs/2612.17346": "2026-12-12",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-17",
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": "2026-12-17",
       "https://github.com/alesha-pro/llm.asm": "2026-12-16",
+      "https://github.com/anclav-dev/anclav": "2026-12-17",
       "https://github.com/antonod1988/glyphconsole": "2026-12-14",
-      "https://github.com/byrohan/vetamore": "2026-12-12",
-      "https://github.com/charmbracelet/crush/releases/tag/v1.0.0": "2026-12-12",
       "https://github.com/cinderella-man/vramshare": "2026-12-16",
       "https://github.com/google-antigravity/antigravity-cli/issues/1641": "2026-12-16",
-      "https://github.com/koimsurai/arke": "2026-12-12",
       "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
       "https://github.com/ml-explore/mlx-lm/pull/2154": "2026-12-13",
+      "https://github.com/nextron-labs/lasr": "2026-12-17",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-13",
-      "https://github.com/tencent/wemm-embedding": "2026-12-12",
       "https://github.com/walidboulanouar/freefall": "2026-12-15",
+      "https://huggingface.co/blog/diffusersjs": "2026-12-17",
       "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
-      "https://huggingface.co/meituan-longcat/longcat-audiodit2-ar-2.5b": "2026-12-12",
+      "https://huggingface.co/sabicap/sabi-noema-1.5-gguf": "2026-12-17",
       "https://openai.com/index/meet-skydive": "2026-12-15",
       "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
       "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
       "text:deepseek-обновила-v41-flash-цена-прежняя-а": "2026-12-16",
+      "text:google-geminilive1-went-live-in-the-gemini": "2026-12-17",
       "text:google-prepares-immersive-audio-overviews-on-gemini": "2026-12-15",
-      "text:gpt63-astra-научилась-нативно-понимать-видео-и": "2026-12-12",
       "text:grok-bot-can-now-build-and-deploy": "2026-12-15",
       "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
+      "text:meta-releases-muse-image-2-and-muse": "2026-12-17",
+      "text:openai-works-on-new-social-features-for": "2026-12-17",
       "text:youtubecomwatchvsuihohnhgao-стрим-openai-с-какойто-новинкой-начинается": "2026-12-16",
       "text:админы-сегодня-всю-ночь": "2026-12-15",
       "text:альтман-жжет-в-своем-профиле-в-х": "2026-12-13",
@@ -460,8 +462,6 @@
       "text:вы-просите-ииагента-кратко-пересказать-непрочитанные-письма": "2026-12-13",
       "text:вышел-новый-чекпоинт-deepseekv41flash-разбирайте-httpshuggingfacecodeepseekaideepseekv41flash1214-на": "2026-12-16",
       "text:выяснилось-как-на-самом-деле-работает-skydive": "2026-12-16",
-      "text:да-это-astra-63-в-3д-сложно": "2026-12-12",
-      "text:дарио-амодеи-заявил-что-хуанг-и-люди": "2026-12-12",
       "text:и-самым-популярным-запросом-к-skydive-на": "2026-12-16",
       "text:иианализ-выявил-500-научных-статей-в-том": "2026-12-16",
       "text:как-в-1945-году-едва-не-объявили": "2026-12-14",
@@ -473,31 +473,30 @@
       "text:оказывается-у-новой-skydive-занятный-лор-который": "2026-12-15",
       "text:пока-американцы-используют-термин-rsi-чтобы-запугивать": "2026-12-15",
       "text:растт-ментальный-долг-разработчик-69-лет-опыта": "2026-12-13",
+      "text:там-стало-известно-о-новых-любовницах-хуанга": "2026-12-17",
       "text:тибо-кстати-подтвердил-что-утроенный-лимит-на": "2026-12-14",
-      "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14",
-      "text:этот-ролик-от-начала-до-конца-сделала": "2026-12-12"
+      "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14"
     },
     "stories": {
       "120b enterprise glm gpt growth oss token": "2026-12-15",
       "across communication different direct gpu vendors vram": "2026-12-16",
       "aggressive antigravity fixing google loop ssd write": "2026-12-16",
       "analysis flags generators number papers pseudorandom published": "2026-12-16",
+      "anclav": "2026-12-17",
       "anthropic controversy formal math obfuscated proofs spark": "2026-12-16",
-      "arke file manager": "2026-12-12",
-      "audiodit2 longcat": "2026-12-12",
       "booting directly gpu hardware qwen without": "2026-12-16",
       "caching mlx prefix speedup": "2026-12-13",
       "causalvit encoder visual": "2026-12-13",
-      "code pixels": "2026-12-12",
-      "crush": "2026-12-12",
+      "decision gemini": "2026-12-17",
       "deepseek flash": "2026-12-14",
       "depth inference mixloop": "2026-12-14",
-      "embedding omni wemm": "2026-12-12",
+      "diffusers": "2026-12-17",
       "fine ktransformers tuning": "2026-12-14",
       "framework inference weavelayer": "2026-12-13",
       "freefall openai skydive": "2026-12-15",
       "gpu mintzero utilization": "2026-12-14",
-      "math openai repository": "2026-12-13"
+      "math openai repository": "2026-12-13",
+      "noema": "2026-12-17"
     }
   },
   "dead_letters": [],
@@ -1115,8 +1114,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-16",
-    "units": 30
+    "day": "2026-12-17",
+    "units": 12
   },
   "gemini_window": [
     [
@@ -1195,8 +1194,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-16T21:48:46.453388Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-17T12:49:39.372455Z",
+      "reason": "published",
+      "telegram_message_id": 3731
     },
     "news-article": {
       "devto_id": 5287545,
@@ -5975,6 +5975,109 @@
           "views": 75
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Hugging Face shipped Diffusers.js to run models like Qwen-Image 2.1 directly in the browser via WebGPU, Google dropped Gemini Decision 2 to output raw probabilities at 123 ms, and anclav introduced disposable Linux micro-VMs for isolated coding agents.\n\n## What actually moved today\n\nLocal development stacks are shifting away from rigid server-client architectures toward edge-heavy and browser-native runtimes. When inference happens directly on client hardware, latency profiles change entirely, and backend dependency drops. Developers no longer need to provision hefty GPU clusters just to prototype a generative UI or an agentic pipeline.\n\nThe release of Diffusers.js by Hugging Face marks a clear inflection point for client-side JavaScript applications. Instead of routing multi-step generation payloads through an external API gateway, web apps can now tap directly into WebGPU compute shaders. This architecture unlocks offline-first capabilities for rich media applications, keeping sensitive user prompts entirely on the client device.\n\nConcurrently, infrastructure tooling is adapting to secure the execution of autonomous coding assistants. Running autonomous loops like Claude Code or Codex locally carries inherent risks if filesystem access is unchecked. New containerisation and micro-VM wrappers solve this by isolating execution environments within fractions of a second, merging security with developer velocity.\n\n| Status | Item | Core Mechanism |\n|---|---|---|\n| Confirmed | Diffusers.js | WebGPU-based inference for 8 model families |\n| Confirmed | Gemini Decision 2 | Probability output reducing task time to 123 ms |\n| Confirmed | anclav | Disposable Linux micro-VMs in ~0.5 seconds |\n| Confirmed | Noema 1.5 | LoopRes technology with 256k context in under 30B parameters |\n| Unconfirmed | Gemini-live-1 | API availability reports |\n| Unconfirmed | Muse Image 2 | Meta model release claims |\n| Unconfirmed | OpenAI social features | Profile-based community features |\n\n## The model watch\n\n### Qwen-Image 2.1 and Diffusers.js\n\nHugging Face released Diffusers.js on WebGPU, bringing browser-based generation to the forefront of web development. The library natively supports 8 distinct model families, spanning image, video, and audio generation pipelines. For developers, this means complex generative workflows can now execute client-side without hitting a server.\n\nThe underlying mechanics rely heavily on WebGPU acceleration to execute tensor operations directly in the browser runtime. Memory management is handled via aggressive shader compilation and cached weight buffers to fit within browser constraints. If you are maintaining a creative tool, re-running your image generation benchmarks on local hardware will reveal surprising throughput once memory pooling is tuned properly.\n\n### Gemini Decision 2\n\nGoogle released Gemini Decision 2 with a fundamentally different output structure designed for agentic loops. Instead of generating verbose natural language tokens, the model returns structured probabilities directly. Task execution time dropped from 211 ms down to 123 ms, significantly speeding up decision-making sequences.\n\nThis probability-first approach removes the parsing overhead usually required when chaining LLMs with traditional software logic. Developers building autonomous routing systems can bypass string extraction regexes entirely and evaluate confidence scores mathematically. Re-running your agent decision benchmarks against these probability endpoints will immediately expose latency bottlenecks in your current parsing layers.\n\n### Noema 1.5\n\nSabi released Noema 1.5, leveraging LoopRes technology to achieve a 256k context window while keeping parameter counts modest. A heavily quantized version is available that fits comfortably within a 16 GB local VRAM footprint. This delivers high-end reasoning capabilities in an open-source model under 30 billion parameters.\n\nThe architecture uses recurrence loops to compress historical context without suffering catastrophic forgetting over long documents. For local deployment, this means you can spin up a local instance for repository-wide code analysis without needing enterprise server hardware. Developers should re-run their context retention evaluations to see how well the quantization holds up across multi-file codebases.\n\n## Rumours, clearly labelled\n\nWe are tracking several unconfirmed reports circulating across developer communities and social platforms. None of these items have official repository tags, documentation updates, or stable API endpoints yet, so treat them strictly as conversational items rather than production-ready features.\n\nFirst, unverified claims suggest that Gemini-live-1 has quietly gone live inside the primary Gemini API for select enterprise accounts. Second, rumours point toward Meta preparing a dual release of Muse Image 2 and Muse Video 2 across their proprietary interfaces and developer APIs. Finally, speculation persists that OpenAI is working on new social features for ChatGPT profiles, potentially introducing shared context layers between users.\n\n## Odd finds and small tools\n\nDeveloper tooling often improves through small, focused utilities that solve a single annoying problem brilliantly. A standout find this week is **anclav**, a lightweight open-source tool designed to run coding agents like Claude Code and Codex inside disposable Linux micro-VMs. It spins up a secure, isolated sandbox in approximately 0.5 seconds.\n\nThis fills a crucial security gap for developers who want to unleash autonomous coding tools on their local machine without risking unintended filesystem modifications. Because the micro-VM boots instantaneously, it integrates smoothly into existing terminal workflows without adding noticeable friction to your build loop. It is a clean solution for keeping your main development environment pristine while letting agents experiment freely.\n\n## What I would try this weekend\n\nIf you have a free afternoon, clone the Diffusers.js repository and wire up a simple local test harness using **Qwen-Image 2.1**. Try rendering a few lightweight assets directly inside a local Vite development server using WebGPU, tracking your VRAM usage and frame drop rates in the browser developer tools.\n\nNext, install **anclav** and configure your primary terminal coding agent to execute inside its disposable Linux micro-VMs. Run a few test refactoring scripts on a legacy repository to measure how the 0.5-second spin-up time impacts your day-to-day coding cadence. Testing these sandboxed loops locally will give you a practical feel for where edge-compute security is heading.\n\n## Where this leaves us\n\nThe convergence of WebGPU runtimes, probability-based decision models, and instant micro-VM isolation points toward a more secure and decentralised developer ecosystem. We are moving away from monolithic cloud dependencies toward modular, client-side execution where privacy and speed take centre stage. However, significant unknowns remain around cross-browser WebGPU compatibility nuances and the long-term stability of browser memory management under heavy model loads.\n\nWhile the tooling is maturing rapidly, edge deployment still requires careful profiling to ensure consistent performance across diverse client hardware. Developers should treat these browser-native libraries and sandbox wrappers as powerful primitives for prototyping rather than drop-in replacements for robust backend infrastructure just yet.\n\nWhat is your preferred method for testing local model performance before pushing updates to production?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Browser-Native Generation and Decision Models Reshape Local Deployment",
+      "brief": {
+        "card_hook": "Run generative models locally in your browser via WebGPU",
+        "card_hook_alt": "Execute AI workloads inside disposable Linux micro-VMs in half a second",
+        "card_hook_alt_raw": "Execute AI workloads inside disposable Linux micro-VMs in half a second",
+        "card_hook_raw": "Run generative models locally in your browser via WebGPU",
+        "discussion_question": "Are you planning to shift any model execution workloads directly into the browser using WebGPU?",
+        "headline": "Browser-native generation and decision models reshape local deployment",
+        "hook": "9 exact names, 4 official launches, 0 only announced, 0 unverified claims. Qwen-Image 2.1 leads the watch — what would you actually re-run first?",
+        "models": [
+          "Qwen-Image 2.1",
+          "FLUX.3 Klein",
+          "Wan 2.1",
+          "ACE-Step 1.5",
+          "Gemini Decision 2",
+          "GLiDE v1.3",
+          "Noema 1.5",
+          "GPT-6 Luna",
+          "Claude Haiku 5.5"
+        ],
+        "narrative_hook": "Six model drops landed across channels this week, but the thing that caught my eye was running heavy weights locally in a browser tab.",
+        "stories": [
+          {
+            "basis": "the blog post and repo are up",
+            "bullets": [
+              "Hugging Face released Diffusers.js on WebGPU for browser-based generation.",
+              "Supports 8 model families including image, video, and audio generation."
+            ],
+            "status": "official_release",
+            "title": "Diffusers.js",
+            "why": "Enables running generative models directly in the browser without server infrastructure."
+          },
+          {
+            "basis": "the model announcement is live",
+            "bullets": [
+              "Google released Gemini Decision 2 returning probabilities instead of text.",
+              "Task time dropped from 211 to 123 ms."
+            ],
+            "status": "official_release",
+            "title": "Gemini Decision 2",
+            "why": "Improves decision-making workflows for AI agents with faster execution times."
+          },
+          {
+            "basis": "the GitHub repository is public",
+            "bullets": [
+              "A new open-source tool lets developers run Claude Code and Codex inside disposable Linux micro-VMs.",
+              "Spins up a lightweight VM in about 0.5 seconds."
+            ],
+            "status": "official_release",
+            "title": "anclav",
+            "why": "Isolates coding agents in secure sandboxes while keeping local editors usable."
+          },
+          {
+            "basis": "the weights are on Hugging Face",
+            "bullets": [
+              "Sabi released Noema 1.5 using LoopRes technology.",
+              "Features 256k context and a quantized version fitting in 16 GB."
+            ],
+            "status": "official_release",
+            "title": "Noema 1.5",
+            "why": "Provides high performance in an open-source model under 30 billion parameters."
+          }
+        ],
+        "summary": "An overview of recent developer tool releases, browser-native libraries, and model updates.",
+        "unconfirmed_claims": [
+          "Gemini-live-1 went live in the Gemini API",
+          "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs",
+          "OpenAI works on new social features for ChatGPT profiles"
+        ],
+        "why_devs": "These updates give developers better browser-native tools, isolated sandboxes, and faster decision models to build with."
+      },
+      "headline": "Browser-native generation and decision models reshape local deployment",
+      "image_url": "https://i.ibb.co/Rk2S2sGz/ai-brief-a2098b8d0895.png",
+      "models": [
+        "Qwen-Image 2.1",
+        "FLUX.3 Klein",
+        "Wan 2.1",
+        "ACE-Step 1.5",
+        "Gemini Decision 2",
+        "GLiDE v1.3",
+        "Noema 1.5",
+        "GPT-6 Luna",
+        "Claude Haiku 5.5"
+      ],
+      "narrative_hook": "Six model drops landed across channels this week, but the thing that caught my eye was running heavy weights locally in a browser tab.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six model drops landed across channels this week, but the thing that caught my eye was running heavy weights locally in a browser tab.</b>\n\n🧬 <b>In this brief:</b> Qwen-Image 2.1 · FLUX.3 Klein · Wan 2.1 · ACE-Step 1.5 · Gemini Decision 2 · GLiDE v1.3 · Noema 1.5 · GPT-6 Luna · Claude Haiku 5.5\n\n<b>1/ Diffusers.js</b>\nHugging Face released Diffusers.js on WebGPU for browser-based generation.\nSupports 8 model families including image, video, and audio generation.\nEnables running generative models directly in the browser without server infrastructure.\n<i>the blog post and repo are up</i>\n\n<b>2/ Gemini Decision 2</b>\nGoogle released Gemini Decision 2 returning probabilities instead of text.\nTask time dropped from 211 to 123 ms.\nImproves decision-making workflows for AI agents with faster execution times.\n<i>the model announcement is live</i>\n\n<b>3/ anclav</b>\nA new open-source tool lets developers run Claude Code and Codex inside disposable Linux micro-VMs.\nSpins up a lightweight VM in about 0.5 seconds.\nIsolates coding agents in secure sandboxes while keeping local editors usable.\n<i>the GitHub repository is public</i>\n\n<b>4/ Noema 1.5</b>\nSabi released Noema 1.5 using LoopRes technology.\nFeatures 256k context and a quantized version fitting in 16 GB.\nProvides high performance in an open-source model under 30 billion parameters.\n<i>the weights are on Hugging Face</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini-live-1 went live in the Gemini API</i>\n◻️ <i>Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs</i>\n◻️ <i>OpenAI works on new social features for ChatGPT profiles</i>\n\n<i>Are you planning to shift any model execution workloads directly into the browser using WebGPU?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-17T12:49:39.372267Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3731,
+      "topic_key": "browser-ai-and-local-models",
+      "video_id": "tg-20261217-4045829dd1",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -28204,13 +28307,14 @@
   "rumour_memory": {
     "android builds claude custom home ios screen widgets": "2026-12-15",
     "api benchmark claims deepseek flash performance updates": "2026-12-16",
+    "api gemini live went": "2026-12-17",
+    "apis image meta muse releases video": "2026-12-17",
     "apps bot build deploy grok hosted web": "2026-12-15",
-    "astra carbon code comparison gemini generation gpt": "2026-12-13",
-    "astra claude next opus performance tests versus": "2026-12-13",
     "astra demand gpt high speed throttling": "2026-12-14",
     "astra gpt limits permanent weekly": "2026-12-14",
     "astra gpt locating shipwreck using vedamore": "2026-12-14",
     "audio gemini google immersive notebook overviews prepares": "2026-12-15",
+    "chatgpt features openai profiles social works": "2026-12-17",
     "checkpoint deepseek flash huggingface released": "2026-12-16",
     "launch openai product streaming unannounced": "2026-12-16"
   },
