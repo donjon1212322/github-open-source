@@ -1116,16 +1116,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-16",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1797444825.9433756,
-      2716
+      1797470040.4451594,
+      4121
     ],
     [
-      1797444834.0223908,
-      1493
+      1797470047.0955942,
+      1540
     ]
   ],
   "last_runs": {
@@ -1228,9 +1228,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-16T01:14:15.810533Z",
-      "repo": "skuza-oss/vodka",
-      "telegram_message_id": 3726
+      "finished_at": "2026-12-17T01:14:16.176756Z",
+      "repo": "saadkamal/opensky",
+      "telegram_message_id": 3730
     },
     "publish:us_midday": {
       "finished_at": "2026-12-16T18:13:59.561165Z",
@@ -20984,6 +20984,150 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "saadkamal/opensky": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 33,
+      "created_at": "2026-12-14T22:23:08Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-17T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-17T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "description_fp": "8d97c0a5d7e0541b",
+      "forks": 426,
+      "full_name": "saadkamal/opensky",
+      "generated": {
+        "article_markdown": "## What it is\n\nOpensky is an open-source desktop agent built for macOS, Windows, and Linux that lets you control your operating system using voice or text commands. It bridges language and vision models directly to your screen, allowing you to open applications, click buttons, scroll, and type across windows. Rather than relying entirely on proprietary cloud infrastructure, it is designed to give you a choice of backend providers, ranging from cloud-based subscriptions to fully offline setups.\n\n## Why it matters\n\nDesktop automation tools often force a trade-off between convenience and privacy by streaming continuous screen and microphone data to remote servers. Opensky addresses this by supporting local runtimes like Ollama and Whisper. This architectural flexibility means you can run voice-controlled desktop tasks entirely on your own machine without sending proprietary workflows or personal screen data to third-party endpoints.\n\n## Key features\n\n- Run completely offline using Ollama vision models and Whisper for speech recognition.\n- Stream screen content and audio directly with Gemini Live or connect via Codex.\n- Inspect local window controls and click elements without sending screenshots to the model.\n- Label active window elements by number for precise manual or voice selection.\n- Save and replay short sequences of local commands as repeatable workflows.\n- Sign-in and run locally without requiring an external account or API key for basic actions.\n\n## Quick start\n\nTo build and run Opensky from source, use the standard repository setup:\n\n```bash\ngit clone https://github.com/saadkamal/opensky.git\ncd opensky\nnpm install\nnpm run build\n```\n\n## Who should try it\n\nThis project is well-suited for developers, Linux enthusiasts, and privacy-conscious power users who want to experiment with desktop agents without being locked into a single commercial ecosystem. It requires basic familiarity with granting operating system accessibility and screen recording permissions.\n\n## Verdict\n\nOpensky is a capable, transparent alternative to proprietary desktop agents. While setting up local models or configuring window managers like Hyprland requires some initial effort, the ability to run offline makes it a compelling choice for local AI workflows.",
+        "article_title": "Opensky: Open-Source AI Desktop Agent for Voice and Text Control",
+        "card_hook": "Control your desktop by voice or text",
+        "card_subline": "Free AI desktop agent that runs with ChatGPT, Gemini Live, or offline via Ollama",
+        "category": "AI",
+        "discussion_question": "Would you run your desktop agent completely offline with Ollama, or connect it to a cloud provider like Gemini Live?",
+        "hook": "Open-source alternative to OpenAI Skydive that controls your desktop by voice or text across macOS, Windows and Linux",
+        "key_features": [
+          "Run completely offline using Ollama vision models and Whisper for speech recognition",
+          "Stream screen content and audio directly with Gemini Live or connect via Codex",
+          "Inspect local window controls and click elements without sending screenshots to the model",
+          "Label active window elements by number for precise manual or voice selection",
+          "Save and replay short sequences of local commands as repeatable workflows",
+          "Sign-in and run locally without requiring an external account or API key for basic actions"
+        ],
+        "llm_used": true,
+        "quick_start": "npm install && npm run build",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source desktop automation and voice control tool.",
+        "scene": "You are trying to automate a repetitive multi-window workflow on your workstation, but commercial AI desktop tools lock your data into proprietary cloud services.",
+        "social_text": "Control your desktop by voice or text with an open-source alternative to OpenAI Skydive supporting local models.",
+        "summary": "Opensky provides an Electron-based desktop interface that interacts with the operating system via local accessibility tools and window managers. It routes text or voice commands to supported vision and language models, allowing users to execute actions like clicking buttons, scrolling, or opening files. The application supports multiple connection backends, ranging from managed APIs to fully offline local runtimes.",
+        "surfaces": {
+          "Facebook_body": "Controlling your computer entirely through conversation is now much simpler. A new open-source application allows you to manage your desktop using your voice or written text, handling tasks like clicking buttons, scrolling through pages, and opening files without touching your mouse.\n\nThe system works by connecting your voice or text instructions to advanced processing models. It can inspect window controls directly or stream content to handle interactions, and it runs on multiple operating systems.\n\nIt is designed for developers and power users who want hands-free desktop automation while keeping their setup private and flexible, offering options to run completely offline without relying on cloud services.",
+          "Facebook_headline": "Control your computer using your voice",
+          "Facebook_lead": "Manage your desktop completely hands-free. This open-source tool lets you open files, click buttons, and run tasks using simple voice or text commands across Windows, Mac, and Linux.",
+          "bluesky_headline": "Control your desktop with voice commands",
+          "bluesky_lead": "An open-source desktop assistant that clicks, scrolls, and opens files using text or speech.",
+          "devto_body": "## What it is\n\nOpensky is an open-source desktop assistant written in JavaScript that lets you control your operating system using voice or text commands. It serves as an alternative to proprietary desktop automation tools, supporting macOS, Windows, and Linux.\n\n## How it works\n\nThe application is built on an Electron-based desktop interface. It interacts with your operating system through local accessibility tools and window managers. It routes your text or voice instructions to supported vision and language models, enabling actions like clicking, scrolling, and launching files.\n\n## Key features\n\n- Run completely offline using local vision models and speech recognition\n- Stream screen content and audio directly with managed backends\n- Inspect local window controls without sending raw screenshots\n- Label active window elements by number for precise selection\n- Save and replay short sequences of commands as repeatable workflows\n\n## Getting started\n\nTo get started, clone the repository from GitHub and install the dependencies. Ensure you have your preferred local runtimes or API connections configured before launching the Electron interface.\n\n## When not to use it\n\nIf you prefer plug-and-play software that requires no manual configuration of local runtimes or accessibility permissions, this tool may require more setup than it is worth.",
+          "devto_requirements": [
+            "Operating system: macOS, Windows, or Linux",
+            "JavaScript runtime environment"
+          ],
+          "seo_description": "Control your computer by voice or text with an open-source desktop assistant for macOS, Windows, and Linux. Run locally or connect to cloud backends.",
+          "seo_query": "open source voice desktop automation",
+          "seo_title": "Open-Source Voice Desktop Assistant - Opensky",
+          "telegraph_angle": "Explain the architectural trade-offs between using managed cloud backends and fully offline local runtimes for voice-driven desktop automation."
+        },
+        "tension": "Using cloud-hosted assistants exposes your active screen and microphone stream to third-party servers while offering zero visibility into how commands are translated into desktop events.",
+        "turn": "Opensky brings desktop automation into an open-source client that connects to your own local models or subscriptions, though it still requires careful permission setup on Wayland and restricted window managers.",
+        "verdict": "An essential tool if you want voice-driven desktop automation without cloud lock-in, provided you are willing to manage local model setups.",
+        "who_for": "Developers and power users who want an open-source desktop automation assistant with local-first privacy options.",
+        "why_now": "The convergence of local vision-language models like Ollama and Whisper makes fully offline desktop voice control practical on consumer hardware."
+      },
+      "hn_points": 422,
+      "homepage": "https://saadkamal.github.io/opensky/",
+      "id": 1496974666,
+      "image_url": "https://i.ibb.co/gZHSZ1qZ/saadkamal-opensky-readme-preview-d90e8c75b586.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 12688,
+        "HTML": 16809,
+        "JavaScript": 1181857,
+        "PowerShell": 7210,
+        "Python": 26261
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/opensky.gif",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/shopping-preview.jpg",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/stargazing-preview.jpg",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/command.png",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/listening.png",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/connect.png",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/permissions.png",
+        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/gemini.png"
+      ],
+      "name": "opensky",
+      "open_issues": 77,
+      "published_at": "2026-12-17T01:14:16.176410Z",
+      "pushed_at": "2026-12-17T00:59:04Z",
+      "readme_fp": "d69bd1652bd36290",
+      "repo_id": 1496974666,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 77.57,
+      "slot": "us_evening",
+      "sources": [
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 2944,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3730",
+      "telegram_message_id": 3730,
+      "telegraph_url": "https://telegra.ph/Opensky-Open-Source-AI-Desktop-Agent-for-Voice-and-Text-Control-12-17",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "desktop-agent",
+        "desktop-automation",
+        "electron",
+        "gemini-live",
+        "hyprland",
+        "linux",
+        "macos",
+        "ollama",
+        "omarchy",
+        "openai-skydive",
+        "openrouter",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "updated_at": "2026-12-17T01:13:21Z",
+      "url": "https://github.com/saadkamal/opensky",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "seearms/keystone": {
       "articles": {},
       "card_style": "",
@@ -25139,119 +25283,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 33,
-      "created_at": "2026-12-14T22:23:08Z",
-      "default_branch": "main",
-      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "disabled": false,
-      "fork": false,
-      "forks": 411,
-      "forks_count": 411,
-      "full_name": "saadkamal/opensky",
-      "has_readme": true,
-      "hn_points": 422,
-      "homepage": "https://saadkamal.github.io/opensky/",
-      "id": 1496974666,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "CSS": 12688,
-        "HTML": 16809,
-        "JavaScript": 1181857,
-        "PowerShell": 7210,
-        "Python": 26261
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/opensky.gif",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/shopping-preview.jpg",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/demo/stargazing-preview.jpg",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/command.png",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/listening.png",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/connect.png",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/permissions.png",
-        "https://raw.githubusercontent.com/saadkamal/opensky/main/docs/screenshots/gemini.png"
-      ],
-      "name": "opensky",
-      "non_software_reason": "",
-      "open_issues": 76,
-      "open_issues_count": 76,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-16T20:50:25Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/\"><img src=\"docs/banner.png\" width=\"600\" alt=\"Opensky — Your desktop, by voice or text.\"></a>\n</p>\n\n# The best open-source alternative to OpenAI Skydive\n\n**Opensky is a free AI desktop agent for macOS, Windows and Linux.** Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or [run offline with Ollama and Whisper](docs/local.md).\n\n**[Download Opensky](#download)** · [33-second demo](https://saadkamal.github.io/opensky/#demo) · [Quick start](#quick-start) · [Compare with Skydive](#opensky-vs-openai-skydive) · [FAQ](#frequently-asked-questions) · [74 languages](docs/languages/README.md)\n\n[Community discussions](https://github.com/saadkamal/opensky/discussions) · [Roadmap and where to help](ROADMAP.md) · [Contributing](CONTRIBUTING.md) · [Security and privacy](SECURITY.md) · [How decisions are made](GOVERNANCE.md)\n\n<p align=\"center\">\n  <a href=\"https://saadkamal.github.io/opensky/#demo\"><img src=\"docs/demo/opensky.gif\" width=\"640\" alt=\"Asked to pull up reviews for a pink camera, Opensky opens the re",
-      "readme_len": 35071,
-      "repo_id": 1496974666,
-      "score": 77.57,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.1,
-        "appeal": 0.889,
-        "burst": 0.704,
-        "community": 0.963,
-        "content": 0.796,
-        "corroboration": 0.926,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 197.1,
-        "forks_rate": 0.981,
-        "freshness": 0.667,
-        "growth": 0.815,
-        "growth_measured": 0,
-        "popularity": 0.667,
-        "reliability": 0.5,
-        "stars_per_day": 1383.03
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-17",
-          2884,
-          411
-        ]
-      ],
-      "stargazers_count": 2884,
-      "stars": 2884,
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation",
-        "electron",
-        "gemini-live",
-        "hyprland",
-        "linux",
-        "macos",
-        "ollama",
-        "omarchy",
-        "openai-skydive",
-        "openrouter",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "updated_at": "2026-12-17T00:25:21Z",
-      "url": "https://github.com/saadkamal/opensky"
-    },
     {
       "archived": false,
       "contributors_count": 50,
@@ -56705,8 +56736,8 @@
     "saadkamal/opensky": {
       "first_seen_at": "2026-12-17T00:25:55.377876Z",
       "full_name": "saadkamal/opensky",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-17T00:25:55.377880Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-17T01:14:16.176731Z",
       "repo_id": 1496974666,
       "sources": [
         "hacker_news",
@@ -56715,8 +56746,8 @@
       "star_history": [
         [
           "2026-12-17",
-          2884,
-          411
+          2944,
+          426
         ]
       ]
     },
