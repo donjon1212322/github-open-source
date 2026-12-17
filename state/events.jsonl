@@ -1763,3 +1763,4 @@
 {"minutes_late": 352.4, "schedule": "13 18 * * *", "ts": "2026-12-17T00:05:23.322302Z", "type": "late_schedule_ignored"}
 {"discovered": 447, "enriched": 120, "passed_gate": 81, "queued": 28, "rejections": {"blocklist:jailbreak": 1, "blocklist:no api key needed": 1, "blocklist:without an api key": 1, "curation_repo": 2, "description_not_english": 7, "narrow:topic:awesome-list": 2, "narrow:topic:plugins": 1, "no_community": 7, "no_license": 24, "no_push_date": 1, "no_readme": 2, "not_software:topic:awesome": 1, "not_software:topic:awesome-list": 1, "not_software:topic:learning": 1, "not_software:topic:music": 1, "readme_not_english": 5, "stars<100": 5, "velocity_too_high": 1}, "ts": "2026-12-17T00:25:55.401371Z", "type": "collect_completed"}
 {"minutes_late": 363.5, "schedule": "23 18 * * *", "ts": "2026-12-17T00:26:32.963544Z", "type": "late_schedule_ignored"}
+{"deleted": 0, "ts": "2026-12-17T00:47:50.099158Z", "type": "moderation_completed", "updates": 0}
