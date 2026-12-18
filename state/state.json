@@ -29058,12 +29058,6 @@
     "launch openai product streaming unannounced": "2026-12-16"
   },
   "schedule_health": {
-    "2026-12-03": {
-      "last_schedule": "23 22 * * *",
-      "late_ignored": 8,
-      "notified": true,
-      "skipped_brief": ""
-    },
     "2026-12-04": {
       "last_schedule": "47 */3 * * *",
       "late_ignored": 12,
@@ -29147,6 +29141,12 @@
       "late_ignored": 21,
       "notified": true,
       "skipped_brief": "already_published"
+    },
+    "2026-12-18": {
+      "last_schedule": "48 21 * * *",
+      "late_ignored": 1,
+      "notified": true,
+      "skipped_brief": ""
     }
   },
   "seen_repos": {
