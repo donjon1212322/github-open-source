@@ -1306,13 +1306,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5297179,
-      "finished_at": "2026-12-17T22:23:50.624053Z",
+      "devto_id": 5307055,
+      "finished_at": "2026-12-18T22:23:55.214580Z",
       "published": true,
-      "title": "Gemini Decision 2: Browser-Native Generation and Decision Models Reshape Local Deployment",
-      "topic_key": "browser-ai-and-local-models",
-      "url": "https://dev.to/githubopensource/gemini-decision-2-browser-native-generation-and-decision-models-reshape-local-deployment-1l6e",
-      "words": 1096
+      "title": "NemoChonk Nano: Mistral 5 drops alongside local edge models and keyboard transformers",
+      "topic_key": "model-releases-and-edge-ai",
+      "url": "https://dev.to/githubopensource/nemochonk-nano-mistral-5-drops-alongside-local-edge-models-and-keyboard-transformers-4i7e",
+      "words": 1037
     },
     "poll-close": {
       "finished_at": "2026-12-17T18:53:50.431696Z",
@@ -6356,6 +6356,7 @@
         "Qwen2.5-Omni-7B"
       ],
       "narrative_hook": "Six different model drops showed up across independent feeds this week, but the thing I can't stop thinking about is a 36 kilobyte transformer crammed directly into a keyboard firmware.",
+      "news_cover_url": "https://i.ibb.co/Tx93MXCr/project-news-cover-0f8e3784f0b6.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different model drops showed up across independent feeds this week, but the thing I can't stop thinking about is a 36 kilobyte transformer crammed directly into a keyboard firmware.</b>\n\n🧬 <b>In this brief:</b> NemoChonk Nano · NemoChonk Flash · EdgeIn-Omni-2B · Gemma 4 E2B · GPT-6.3 Astra · Qwen3.8-Flash-Next · Qwen2.5-Omni-7B\n\n<b>1/ Mistral 5 Release</b>\nMistral released NemoChonk Nano with 95B parameters and 7B active.\nMistral released NemoChonk Flash with 422B parameters and 24B active.\nModels were trained jointly with Nvidia on the NVIDIA DSX AI Factory.\nThey offer competitive intelligence-per-dollar ratios and reduced parameter footprints compared to previous generations.\n<i>the model release post is up</i>\n\n<b>2/ Keyboard Firmware LLM</b>\nEnthusiasts embedded a 36 KB transformer into a Keychron V1 keyboard firmware.\nThe model runs on a chip with 64 KB RAM without requiring a computer.\nA 4 KB filter prevents the Enter key from sending raw API keys or PINs.\nRunning tiny models directly on peripheral hardware drastically cuts down keystrokes locally.\n<i>the project documentation is published</i>\n\n<b>3/ EdgeIn-Omni-2B Edge Model</b>\nA startup introduced a 2 billion parameter multimodal model running offline.\nIt operates on $100 single-board computers requiring under 1 TOPS.\nReal-time multimodal local processing becomes feasible on cheap hardware.\n<i>repository weights are public</i>\n\n<b>4/ Strata Inference Engine</b>\nStrata launched as an open-source inference engine for local hardware.\nIt manages GPU memory and system RAM to run large models locally.\nDevelopers can run massive models locally without paying cloud API fees.\n<i>the GitHub repository is live</i>\n\n<b>5/ GPT-6.3 Astra Video Understanding</b>\nOpenAI updated GPT-6.3 Astra with direct video sound and motion parsing.\nUsers demonstrated handwriting and lock code recovery from camera feeds.\nUnintended side channels in video calls can leak typed text and secure inputs.\n<i>user demonstrations and official notes</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Stanford student restored 182 shredded documents using GPT-6.3 Astra</i>\n◻️ <i>Perplexity launched Perplexity for Engineering coding agent</i>\n\n<i>What is the weirdest hardware peripheral you would actually embed a 36 kilobyte language model into?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-18T12:49:28.036541Z",
