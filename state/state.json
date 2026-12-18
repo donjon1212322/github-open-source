@@ -1167,16 +1167,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-18",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1797606831.8274326,
-      3385
+      1797617635.5125113,
+      3397
     ],
     [
-      1797606840.2177124,
-      1525
+      1797617646.3632324,
+      1475
     ]
   ],
   "last_runs": {
@@ -1290,9 +1290,9 @@
       "telegram_message_id": 3734
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-17T18:14:25.992096Z",
-      "repo": "jesdga95/basalt",
-      "telegram_message_id": 3733
+      "finished_at": "2026-12-18T18:14:13.986264Z",
+      "repo": "lostfnm/hotd0g",
+      "telegram_message_id": 3737
     },
     "publish:us_morning": {
       "finished_at": "2026-12-18T15:14:31.178942Z",
@@ -16146,6 +16146,117 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "lostfnm/hotd0g": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Security",
+      "contributors_count": 1,
+      "created_at": "2026-12-11T20:58:48Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:44:13.985825+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:44:13.985825+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 427,
+      "full_name": "lostfnm/hotd0g",
+      "generated": {
+        "article_markdown": "## What it is\n\nhotd0g is a security research project that documents a sandbox escape vulnerability affecting iOS versions 15.0 through 27.3 (RC). At its core, the project exploits a missing access control check within the `siriactionsd` daemon, which is responsible for managing Siri Shortcuts. By interacting with the `com.apple.siri.VoiceShortcuts.xpc` service, specifically the `VCVoiceShortcutManagerAccessWrapper`, it becomes possible to resolve bookmark data that should otherwise be restricted.\n\n## Why it matters\n\nSecurity boundaries in iOS are enforced through sandbox extensions. Normally, a process must mint a sandbox extension to access a specific path. The vulnerability in `hotd0g` highlights a failure in the `resolveBookmarkData:completion:` method, which lacks the `VCAccessSpecifier` check found in other similar methods. Because this check is missing, the system does not verify if the calling application is actually authorized to resolve file bookmarks. This oversight allows for unauthorized access to sensitive directories, including `/private/var/mobile/Containers` and `/private/var/mobile/Library`.\n\n## Key features\n\n- **Sandbox Bypass:** Operates on iOS 15.0 through 27.3 (RC) by exploiting logic flaws in system daemons.\n- **XPC Exploitation:** Targets the `siriactionsd` mach service to resolve arbitrary file bookmarks.\n- **Path Traversal:** Chains the primary exploit with `PhotosFileProvider` to traverse out of restricted trees and into application containers.\n- **Inode Resolution:** Utilizes `fsgetpath` to turn inodes into real paths, enabling access to `/private/var/mobile/Library`.\n\n## Quick start\n\nTo explore the source code and the documented exploit chain, clone the repository:\n\n```bash\ngit clone https://github.com/lostfnm/hotd0g\n```\n\n## Who should try it\n\nThis project is intended for security researchers and developers interested in iOS internals, XPC communication, and sandbox security. It is not a tool for general application development, and it serves primarily as a proof-of-concept for a vulnerability that has been disclosed due to a lack of timely patching.\n\n## Verdict\n\nhotd0g is a stark reminder of the fragility of access control in complex system daemons. While the exploit is powerful, its release as a 0-day underscores the frustration researchers face when vulnerability reports go unaddressed for months. It is a valuable study in how small oversights in XPC interface design can lead to significant sandbox escapes.",
+        "article_title": "Understanding the hotd0g iOS Sandbox Escape and siriactionsd Vulnerability",
+        "card_hook": "iOS sandbox escape for mobile containers",
+        "card_subline": "Exploiting a missing XPC check in siriactionsd to bypass iOS sandbox restrictions",
+        "category": "Security",
+        "discussion_question": "Have you ever encountered an XPC interface that felt like it was missing proper access validation?",
+        "hook": "Open-source Objective-C security tool that grants read/write access to iOS mobile containers.",
+        "key_features": [
+          "Bypasses sandbox restrictions on iOS 15.0 through 27.3 (RC)",
+          "Targets siriactionsd to resolve arbitrary file bookmarks",
+          "Chains with PhotosFileProvider to traverse out of restricted trees",
+          "Provides read/write access to /private/var/mobile/Containers and /private/var/mobile/Media",
+          "Uses fsgetpath to resolve inodes for deeper library access"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/lostfnm/hotd0g",
+        "safety": "dual_use",
+        "safety_reason": "This is a security research disclosure regarding a vulnerability in iOS. It is not a malicious tool, but it describes an exploit mechanism.",
+        "scene": "You are developing an iOS app and hit a wall where you need to access data in a shared container or a system path that the sandbox strictly forbids. You know the file exists, but the OS denies every attempt to touch it, leaving you stuck with limited, siloed data.",
+        "social_text": "A new iOS sandbox escape targeting siriactionsd allows read/write access to mobile containers on iOS 15.0-27.3. A look at the exploit chain and the risks of unpatched vulnerabilities.",
+        "summary": "hotd0g leverages a vulnerability in the siriactionsd daemon, which manages Siri Shortcuts. By exploiting a missing access check in the VCVoiceShortcutManagerAccessWrapper, the tool allows an attacker to resolve arbitrary bookmark data. This effectively bypasses the sandbox, granting read and write access to specific directories like /private/var/mobile/Containers and /private/var/mobile/Library.",
+        "surfaces": {
+          "Facebook_body": "Security researchers have released a tool that reveals a significant vulnerability in how iPhones manage background tasks. By targeting a specific process responsible for voice commands, the tool can bypass the usual restrictions that keep apps from accessing each other's private data.\n\nThis vulnerability allows for reading and writing files in directories that are typically locked away from user-installed software. It works by exploiting a missing check in the system's voice shortcut management, effectively tricking the phone into granting access to restricted storage areas.\n\nThis project is intended for security researchers and developers who want to understand how sandbox boundaries work on mobile devices. Because this vulnerability has remained unpatched for several months, it serves as a practical example of the challenges in maintaining strict data isolation on modern mobile operating systems. Users should be aware that this is a research-focused disclosure intended to demonstrate system weaknesses rather than for general use.",
+          "Facebook_headline": "New research tool explores iOS security gaps",
+          "Facebook_lead": "A recently discovered security flaw allows researchers to access restricted files on iPhones. This tool highlights how background processes can sometimes bypass standard privacy protections.",
+          "bluesky_headline": "Access restricted iOS files via Siri shortcuts",
+          "bluesky_lead": "This research tool demonstrates how a flaw in Siri's background processes can bypass sandbox protections.",
+          "devto_body": "## What it is\n\nhotd0g is an open-source security research tool written in Objective-C designed to explore iOS sandbox boundaries. It specifically targets the `siriactionsd` daemon, exploiting a missing access check in the `VCVoiceShortcutManagerAccessWrapper` to resolve arbitrary bookmark data. This allows researchers to traverse outside of restricted trees and gain read/write access to sensitive directories.\n\n## How it works\n\nThe tool leverages a vulnerability in the Siri Shortcuts management system. By manipulating the way the system resolves file bookmarks, hotd0g can bypass the sandbox restrictions that normally prevent applications from accessing private containers. It chains this with the `PhotosFileProvider` to traverse directories and uses `fsgetpath` to resolve inodes, effectively granting access to `/private/var/mobile/Containers` and `/private/var/mobile/Media`.\n\n## Key features\n\n- Sandbox bypass for iOS 15.0 through 17.3 (RC).\n- Exploits `siriactionsd` to resolve arbitrary file bookmarks.\n- Enables traversal of restricted file trees.\n- Provides read/write access to core mobile containers.\n\n## Getting started\n\nThis tool is intended for security research and vulnerability analysis. To use it, you will need a device running a vulnerable version of iOS and the necessary environment to compile Objective-C code. Clone the repository and review the provided exploit logic to understand the specific XPC interface failures being targeted.\n\n## When not to use it\n\nDo not use this tool on production devices containing sensitive personal data. This is a security research disclosure demonstrating a 0-day vulnerability that remains unpatched. It is intended for educational purposes and authorized penetration testing environments only. Misuse of this tool can lead to data loss or system instability.",
+          "devto_requirements": [
+            "iOS device running version 15.0 through 17.3 (RC)",
+            "Objective-C development environment"
+          ],
+          "seo_description": "Learn how the hotd0g tool exploits a vulnerability in iOS Siri Shortcuts to access restricted file containers for security research purposes.",
+          "seo_query": "how to bypass ios sandbox for security research",
+          "seo_title": "iOS sandbox bypass tool - Security Research",
+          "telegraph_angle": "Discuss the implications of unpatched 0-day vulnerabilities in core iOS daemons and the ongoing friction between security researchers and Apple's disclosure process."
+        },
+        "tension": "The sandbox is designed to prevent this, but the cost of these restrictions is often a complete inability to debug or integrate with system-level data, forcing developers to find increasingly complex workarounds or simply abandon features.",
+        "turn": "hotd0g changes this by demonstrating how a missing check in siriactionsd allows you to bypass these restrictions entirely. It does not fix the underlying OS architecture, but it exposes a specific path to escalate privileges and access restricted containers.",
+        "verdict": "A significant, if controversial, security disclosure that demonstrates how easily sandbox boundaries can be crossed when XPC interfaces lack proper access control. Useful for researchers, but requires caution.",
+        "who_for": "Security researchers and iOS developers interested in sandbox internals.",
+        "why_now": "This is a 0-day vulnerability disclosure for iOS that has remained unpatched for five months, highlighting issues in Apple's bounty and reporting process."
+      },
+      "hn_points": 2507,
+      "homepage": "",
+      "id": 1493178280,
+      "image_url": "https://i.ibb.co/Hfzf00sS/lostfnm-hotd0g-preview-a998a8a68244.jpg",
+      "is_dual_use": true,
+      "is_hidden_gem": false,
+      "language": "Objective-C",
+      "languages": {
+        "Objective-C": 59398,
+        "Swift": 6379
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "hotd0g",
+      "open_issues": 1,
+      "published_at": "2026-12-18T18:14:13.985854Z",
+      "pushed_at": "2026-12-11T23:09:26Z",
+      "readme_fp": "265e705a750a48b9",
+      "repo_id": 1493178280,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 51.26,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 2346,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3737",
+      "telegram_message_id": 3737,
+      "telegraph_url": "https://telegra.ph/Understanding-the-hotd0g-iOS-Sandbox-Escape-and-siriactionsd-Vulnerability-12-18",
+      "topics": [],
+      "updated_at": "2026-12-18T18:02:36Z",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "louis-cfm/coucou": {
       "articles": {
         "devto": {
@@ -27577,92 +27688,6 @@
       ],
       "updated_at": "2026-12-17T23:43:14Z",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-11T20:58:48Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 423,
-      "forks_count": 423,
-      "full_name": "lostfnm/hotd0g",
-      "has_readme": true,
-      "hn_points": 2507,
-      "homepage": "",
-      "id": 1493178280,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Objective-C",
-      "languages": {
-        "Objective-C": 59398,
-        "Swift": 6379
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "hotd0g",
-      "non_software_reason": "",
-      "open_issues": 1,
-      "open_issues_count": 1,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-11T23:09:26Z",
-      "readme": "",
-      "readme_excerpt": "# hotd0g\n\n## TLDR\n\nHotd0g is a sandbox escape for iOS 15.0 to 27.3 (RC). (Note: as of writing, Hotd0g is a 0 day. This section will be updated once it is finally fixed.)\n\nHotd0g can read and write the following roots and anything mobile owned under them (excluding Keychain, TCC and live Health):\n\n- `/private/var/mobile/Containers`\n- `/private/var/mobile/Media`\n- `/private/var/mobile/Library`\n\n`siriactionsd` coordinates running and syncing of shortcuts created in the Shortcuts application, among other Shortcuts-related auxiliary tasks. It runs as `mobile` but has a bunch of sandbox exceptions and exposes an XPC interface. It looked interesting enough so I decided to spend some of my time and tokens on it.\n\nIn the following I'll describe what I found while exploring VoiceShortcuts and how I managed to chain it with another bug in `PhotosFileProvider` to largely improve its impact.\n\n## Background\n\nAs you should know processes can mint a sandbox extension which it then consumes to access one specific path/file that's not available otherwise. One of the ways you can actually get one of these extensions is by resolving a bookmark. You give iOS a bookmark, it figures out what it points to",
-      "readme_len": 7638,
-      "repo_id": 1493178280,
-      "score": 51.26,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.1,
-        "appeal": 0.093,
-        "burst": 0.648,
-        "community": 0.296,
-        "content": 0.0,
-        "corroboration": 0.981,
-        "external": 0.981,
-        "forks_measured": 1,
-        "forks_per_day": 119.5,
-        "forks_rate": 0.815,
-        "freshness": 0.037,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.519,
-        "reliability": 0.5,
-        "stars_per_day": 815.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          677,
-          184
-        ],
-        [
-          "2026-12-17",
-          2288,
-          418
-        ]
-      ],
-      "stargazers_count": 2307,
-      "stars": 2307,
-      "topics": [],
-      "updated_at": "2026-12-18T00:21:00Z",
-      "url": "https://github.com/lostfnm/hotd0g"
     },
     {
       "archived": false,
@@ -49076,8 +49101,8 @@
     "lostfnm/hotd0g": {
       "first_seen_at": "2026-12-15T00:26:04.070287Z",
       "full_name": "lostfnm/hotd0g",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-18T00:25:56.043262Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-18T18:14:13.986191Z",
       "repo_id": 1493178280,
       "sources": [
         "github_search",
@@ -49097,8 +49122,8 @@
         ],
         [
           "2026-12-18",
-          2307,
-          423
+          2346,
+          427
         ]
       ]
     },
