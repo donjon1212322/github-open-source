@@ -1167,16 +1167,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-18",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1797556438.5609605,
-      3998
+      1797606831.8274326,
+      3385
     ],
     [
-      1797556445.0962436,
-      1488
+      1797606840.2177124,
+      1525
     ]
   ],
   "last_runs": {
@@ -1295,9 +1295,9 @@
       "telegram_message_id": 3733
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-17T15:14:18.771537Z",
-      "repo": "sudiptacmd/homedroid",
-      "telegram_message_id": 3732
+      "finished_at": "2026-12-18T15:14:31.178942Z",
+      "repo": "azakhary/humanoit",
+      "telegram_message_id": 3736
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -7579,6 +7579,127 @@
       ],
       "views_measured_24h": 89,
       "views_measured_24h_age": 29.2,
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "azakhary/humanoit": {
+      "articles": {},
+      "card_style": "",
+      "category": "Web",
+      "contributors_count": 6,
+      "created_at": "2026-12-15T16:09:30Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "description_fp": "f79110cc30d86e44",
+      "forks": 284,
+      "full_name": "azakhary/humanoit",
+      "generated": {
+        "article_markdown": "## What it is\n\nHumanoit is an open-source 3D character editor that runs directly in your browser. It brings together workflows typically split across heavy desktop applications, allowing you to handle body and face sculpting, strand-based hair grooming, and pattern-based garment design in a single project tab.\n\n## Why it matters\n\nTraditional character pipelines require constant file exchanges between specialized applications for modeling, hair, and clothing. Changing a character proportion late in the process often breaks downstream assets. Humanoit unifies these steps into one workflow, letting you adjust proportions and immediately inspect how hair and clothing react without leaving the editor.\n\n## Key features\n\n- Sculpt body and face geometry with direct landmark dragging and depth controls.\n- Groom strand-based hair using custom tint brushes and layered wave presets.\n- Design and sew 2D clothing patterns with real-time fabric drape simulation.\n- Export rigged models, animation clips, measurement CSVs, and PNG viewport renders.\n- Run locally using Node.js with optional companion tools for heavy simulation tasks.\n\n## Quick start\n\nUse Node.js 22.12 or newer. From the repository root, run:\n\n```sh\nnpm ci\nnpm run dev\n```\n\nOpen localhost:5848/editor to start using the tool.\n\n## Who should try it\n\nDevelopers and 3D artists looking for an open-source, browser-based environment for character creation and prototyping will find this setup worth exploring.\n\n## Verdict\n\nAn impressive open-source approach to browser-based 3D tooling, though you must configure the companion application to handle local file preparation and simulation solvers.",
+        "article_title": "Humanoit: Open-Source Browser-Based 3D Character Editor",
+        "card_hook": "Shape and animate 3D characters in your browser",
+        "card_subline": "An open-source editor combining body sculpting, hair grooming, and garment simulation",
+        "category": "Web",
+        "discussion_question": "Which DCC tool do you currently rely on most for character clothing simulation?",
+        "hook": "Open-source 3D character editor for sculpting, hair grooming, and garment design in the browser",
+        "key_features": [
+          "Sculpt body and face geometry with direct landmark dragging and depth controls",
+          "Groom strand-based hair using custom tint brushes and layered wave presets",
+          "Design and sew 2D clothing patterns with real-time fabric drape simulation",
+          "Export rigged models, animation clips, measurement CSVs, and PNG viewport renders",
+          "Run locally using Node.js with optional companion tools for heavy simulation tasks"
+        ],
+        "llm_used": true,
+        "quick_start": "npm ci\nnpm run dev",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source 3D character editor tool.",
+        "scene": "You switch between a sculpting package, a groom tool, and a clothing simulator just to update a single character mesh.",
+        "social_text": "Shape, dress and animate 3D characters in your browser with this open-source editor.",
+        "summary": "Humanoit consolidates character creation workflows into a single browser interface backed by a local companion app that handles file preparation and cloth simulation solvers. It eliminates the need to shuttle assets between separate DCC tools by providing native body sculpting, strand-based hair grooming, and pattern-based clothing design in one environment. Projects are saved locally as custom format files or exported directly as standard GLB and OBJ models.",
+        "surfaces": {
+          "Facebook_body": "Building detailed 3D characters usually requires jumping between several heavy desktop applications just to sculpt bodies, style hair, and design clothing. A new open-source project brings these tools together into a single web browser interface, letting you handle everything in one place.\n\nThe system combines a browser environment with a local companion app running on Node.js to manage file preparation and fabric simulations. You can directly sculpt facial features, brush and tint strand-based hair, and sew 2D clothing patterns that drape realistically in real time, then export your finished work as standard 3D model files.\n\nThis project is built for 3D artists and developers who want a streamlined, browser-based pipeline for character creation without relying on fragmented commercial software suites.",
+          "Facebook_headline": "Design 3D characters right inside your web browser",
+          "Facebook_lead": "Create custom 3D characters, design clothing, and groom hair in one browser window, eliminating the need to juggle complex desktop software.",
+          "bluesky_headline": "Sculpt 3D characters directly in your web browser",
+          "bluesky_lead": "An open-source suite for body sculpting, hair grooming, and clothing design without native desktop tools.",
+          "devto_body": "## What it is\n\nHumanoit is an open-source browser-based 3D character editor written in JavaScript. It consolidates body and face sculpting, strand-based hair grooming, and pattern-based garment design into a single interface, backed by a local companion app to handle heavy solvers like cloth simulation.\n\n## How it works\n\nThe architecture splits rendering and interface work into the browser while a local Node.js companion application manages file preparation and local compute tasks. Finished projects can be saved in a custom format or exported directly to standard formats like GLB and OBJ for use in external engines and applications.\n\n## Key features\n\n- Sculpt body and face geometry with direct landmark dragging and depth controls\n- Groom strand-based hair using custom tint brushes and layered wave presets\n- Design and sew 2D clothing patterns with real-time fabric drape simulation\n- Export rigged models, animation clips, measurement CSVs, and PNG viewport renders\n\n## Getting started\n\nTo run Humanoit locally, ensure you have Node.js installed, then set up the repository and its local companion tools according to the project documentation.\n\n## When not to use it\n\nAvoid this tool if you need a fully offline solution without configuring a local Node.js companion app, or if your pipeline strictly requires proprietary DCC software features not yet replicated here.",
+          "devto_requirements": [
+            "Node.js",
+            "JavaScript runtime environment"
+          ],
+          "seo_description": "Sculpt 3D characters, groom hair, and design garments in your browser with Humanoit, an open-source JavaScript character creation suite.",
+          "seo_query": "open source 3d character editor browser",
+          "seo_title": "Open-source 3D character editor - Humanoit browser suite",
+          "telegraph_angle": "Explain the architectural shift of moving heavy 3D character pipelines into the browser using a local companion app."
+        },
+        "tension": "Exporting intermediate formats breaks skin weights, misaligns hair strands, and forces tedious manual fixes every time a proportion changes.",
+        "turn": "Humanoit brings body sculpting, hair grooming, and fabric simulation into a single browser interface while requiring a local companion for heavy tasks.",
+        "verdict": "An ambitious open-source suite for character work, though it requires setting up the local companion app before you can begin.",
+        "who_for": "3D artists and developers building characters who want an integrated browser-based creation pipeline.",
+        "why_now": "Browser-based graphics capabilities and local companion architectures now make heavy 3D sculpting and garment simulation practical outside of native desktop suites."
+      },
+      "homepage": "https://humanoit.dev",
+      "id": 1498030094,
+      "image_url": "https://i.ibb.co/rGXQ1KpW/azakhary-humanoit-readme-preview-f44b73ccff3c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "CSS": 221768,
+        "HTML": 35131,
+        "JavaScript": 8745397,
+        "Python": 226624,
+        "TypeScript": 43352
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/eye-motion.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/iris.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/ribbon.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/stance.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/tiptoe.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/face.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/hair.webp",
+        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/pattern.webp"
+      ],
+      "name": "humanoit",
+      "open_issues": 9,
+      "published_at": "2026-12-18T15:14:31.178655Z",
+      "pushed_at": "2026-12-18T15:02:33Z",
+      "readme_fp": "952a86fd41d0a835",
+      "repo_id": 1498030094,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 56.26,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 1990,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3736",
+      "telegram_message_id": 3736,
+      "telegraph_url": "https://telegra.ph/Humanoit-Open-Source-Browser-Based-3D-Character-Editor-12-18",
+      "topics": [],
+      "updated_at": "2026-12-18T15:07:34Z",
+      "url": "https://github.com/azakhary/humanoit",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -26971,97 +27092,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 6,
-      "created_at": "2026-12-15T16:09:30Z",
-      "default_branch": "main",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "disabled": false,
-      "fork": false,
-      "forks": 219,
-      "forks_count": 219,
-      "full_name": "azakhary/humanoit",
-      "has_readme": true,
-      "homepage": "https://humanoit.dev",
-      "id": 1498030094,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "CSS": 221768,
-        "HTML": 35131,
-        "JavaScript": 8745397,
-        "Python": 226624,
-        "TypeScript": 43352
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/eye-motion.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/iris.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/ribbon.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/stance.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/tiptoe.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/face.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/hair.webp",
-        "https://raw.githubusercontent.com/azakhary/humanoit/main/docs/images/pattern.webp"
-      ],
-      "name": "humanoit",
-      "non_software_reason": "",
-      "open_issues": 5,
-      "open_issues_count": 5,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-17T22:02:15Z",
-      "readme": "",
-      "readme_excerpt": "<h1 align=\"center\">Humanoit</h1>\n\n<p align=\"center\">Shape, dress and animate 3D characters in your browser.</p>\n\n[![A character’s eyes follow the cursor in Humanoit’s eye motion editor](docs/images/eye-motion.webp)][demo]\n\n<div align=\"center\">\n\n**[▶ Watch the full demo (1:16)][demo]** · [Open the editor](https://humanoit.dev/)\n\n[![Code license MIT](https://img.shields.io/badge/code-MIT-388160?style=flat-square)](LICENSE)\n[![Editor built with Three.js](https://img.shields.io/badge/editor-Three.js-c47352?style=flat-square)](#your-first-character)\n[![Desktop Chrome and Edge](https://img.shields.io/badge/desktop-Chrome_%C2%B7_Edge-496eaa?style=flat-square)](#run-locally)\n[![Node.js 22.12 or newer](https://img.shields.io/badge/Node.js-22.12%2B-567846?style=flat-square)](#run-locally)\n[![GLB and OBJ export](https://img.shields.io/badge/export-GLB_%C2%B7_OBJ-82609d?style=flat-square)](#save-and-export)\n\n[![Donate any amount via Stripe](https://img.shields.io/badge/Donate-any_amount-46672f?style=for-the-badge)](https://humanoit.dev/donate)\n\n[Run locally](#run-locally) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CON",
-      "readme_len": 8194,
-      "repo_id": 1498030094,
-      "score": 56.26,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.3,
-        "appeal": 0.704,
-        "burst": 0.648,
-        "community": 0.407,
-        "content": 0.167,
-        "corroboration": 0.778,
-        "external": 0.389,
-        "forks_measured": 1,
-        "forks_per_day": 93.4,
-        "forks_rate": 0.815,
-        "freshness": 0.63,
-        "growth": 0.648,
-        "growth_measured": 0,
-        "popularity": 0.37,
-        "reliability": 0.5,
-        "stars_per_day": 684.08
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-18",
-          1604,
-          219
-        ]
-      ],
-      "stargazers_count": 1604,
-      "stars": 1604,
-      "topics": [],
-      "updated_at": "2026-12-18T00:21:45Z",
-      "url": "https://github.com/azakhary/humanoit"
-    },
-    {
-      "archived": false,
       "contributors_count": 30,
       "created_at": "2026-10-12T12:11:07Z",
       "default_branch": "main",
@@ -32912,8 +32942,8 @@
     "azakhary/humanoit": {
       "first_seen_at": "2026-12-18T00:25:56.039231Z",
       "full_name": "azakhary/humanoit",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-18T00:25:56.039233Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-18T15:14:31.178918Z",
       "repo_id": 1498030094,
       "sources": [
         "github_search",
@@ -32922,8 +32952,8 @@
       "star_history": [
         [
           "2026-12-18",
-          1604,
-          219
+          1990,
+          284
         ]
       ]
     },
