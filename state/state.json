@@ -155,15 +155,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-11-24",
-      "fingerprint": "2026-11-24|False|brief_gemini_unavailable|0|0.0000|0",
-      "kept": 0,
-      "published": false,
-      "ratio": 0.0,
-      "reason": "brief_gemini_unavailable",
-      "removed": 0
-    },
-    {
-      "date": "2026-11-24",
       "fingerprint": "2026-11-24|True|published|0|0.0000|5",
       "kept": 5,
       "published": true,
@@ -422,12 +413,19 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-18",
+      "fingerprint": "2026-12-18|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://arxiv.org/abs/2612.03253": "2026-12-13",
-      "https://arxiv.org/abs/2612.11463": "2026-12-13",
       "https://arxiv.org/abs/2612.15016": "2026-12-14",
       "https://arxiv.org/abs/2612.15467": "2026-12-14",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-17",
@@ -438,15 +436,19 @@
       "https://github.com/cinderella-man/vramshare": "2026-12-16",
       "https://github.com/google-antigravity/antigravity-cli/issues/1641": "2026-12-16",
       "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
-      "https://github.com/ml-explore/mlx-lm/pull/2154": "2026-12-13",
       "https://github.com/nextron-labs/lasr": "2026-12-17",
-      "https://github.com/openai/math/blob/main/history.md": "2026-12-13",
+      "https://github.com/niko1221/strata": "2026-12-18",
       "https://github.com/walidboulanouar/freefall": "2026-12-15",
       "https://huggingface.co/blog/diffusersjs": "2026-12-17",
       "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
+      "https://huggingface.co/edgeinstant/edgein-omni-2b": "2026-12-18",
       "https://huggingface.co/sabicap/sabi-noema-1.5-gguf": "2026-12-17",
+      "https://huggingface.co/spaces/makes-sense/keyboard": "2026-12-18",
+      "https://mistral.ai/news/mistral-5": "2026-12-18",
+      "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-18",
       "https://openai.com/index/meet-skydive": "2026-12-15",
       "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
+      "https://www.anthropic.com/institute/scaling-agents": "2026-12-18",
       "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
       "text:deepseek-обновила-v41-flash-цена-прежняя-а": "2026-12-16",
       "text:google-geminilive1-went-live-in-the-gemini": "2026-12-17",
@@ -455,26 +457,24 @@
       "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
       "text:meta-releases-muse-image-2-and-muse": "2026-12-17",
       "text:openai-works-on-new-social-features-for": "2026-12-17",
+      "text:perplexity-launched-perplexity-for-engineering-a-coding": "2026-12-18",
       "text:youtubecomwatchvsuihohnhgao-стрим-openai-с-какойто-новинкой-начинается": "2026-12-16",
       "text:админы-сегодня-всю-ночь": "2026-12-15",
-      "text:альтман-жжет-в-своем-профиле-в-х": "2026-12-13",
       "text:в-mws-gpt-model-hub-потребление-токенов": "2026-12-15",
-      "text:вы-просите-ииагента-кратко-пересказать-непрочитанные-письма": "2026-12-13",
       "text:вышел-новый-чекпоинт-deepseekv41flash-разбирайте-httpshuggingfacecodeepseekaideepseekv41flash1214-на": "2026-12-16",
       "text:выяснилось-как-на-самом-деле-работает-skydive": "2026-12-16",
       "text:и-самым-популярным-запросом-к-skydive-на": "2026-12-16",
       "text:иианализ-выявил-500-научных-статей-в-том": "2026-12-16",
       "text:как-в-1945-году-едва-не-объявили": "2026-12-14",
       "text:математики-обвиняют-anthropic-в-антинаучном-подходе-к": "2026-12-16",
-      "text:не-хочу-сбивать-общую-эйфорию-но-opus": "2026-12-13",
-      "text:но-есть-и-хорошие-новости-устроил-дуэль": "2026-12-13",
-      "text:один-промпт-для-двух-моделей-самолт-над": "2026-12-13",
+      "text:ок-меня-рутит-на-новый-fable-попросил": "2026-12-18",
       "text:оказывается-вчера-был-сброс-лимитов-codex-а": "2026-12-14",
       "text:оказывается-у-новой-skydive-занятный-лор-который": "2026-12-15",
       "text:пока-американцы-используют-термин-rsi-чтобы-запугивать": "2026-12-15",
-      "text:растт-ментальный-долг-разработчик-69-лет-опыта": "2026-12-13",
+      "text:студент-стэнфорда-благодаря-gpt63-astra-восстановил-182": "2026-12-18",
       "text:там-стало-известно-о-новых-любовницах-хуанга": "2026-12-17",
       "text:тибо-кстати-подтвердил-что-утроенный-лимит-на": "2026-12-14",
+      "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18",
       "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14"
     },
     "stories": {
@@ -484,18 +484,19 @@
       "analysis flags generators number papers pseudorandom published": "2026-12-16",
       "anclav": "2026-12-17",
       "anthropic controversy formal math obfuscated proofs spark": "2026-12-16",
+      "astra gpt understanding video": "2026-12-18",
       "booting directly gpu hardware qwen without": "2026-12-16",
-      "caching mlx prefix speedup": "2026-12-13",
-      "causalvit encoder visual": "2026-12-13",
       "decision gemini": "2026-12-17",
       "deepseek flash": "2026-12-14",
       "depth inference mixloop": "2026-12-14",
       "diffusers": "2026-12-17",
+      "edge edgein omni": "2026-12-18",
+      "engine inference strata": "2026-12-18",
       "fine ktransformers tuning": "2026-12-14",
-      "framework inference weavelayer": "2026-12-13",
+      "firmware keyboard llm": "2026-12-18",
       "freefall openai skydive": "2026-12-15",
       "gpu mintzero utilization": "2026-12-14",
-      "math openai repository": "2026-12-13",
+      "mistral": "2026-12-18",
       "noema": "2026-12-17"
     }
   },
@@ -1165,8 +1166,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-17",
-    "units": 36
+    "day": "2026-12-18",
+    "units": 15
   },
   "gemini_window": [
     [
@@ -1250,8 +1251,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-17T21:48:45.029248Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-18T12:49:28.036724Z",
+      "reason": "published",
+      "telegram_message_id": 3735
     },
     "news-article": {
       "devto_id": 5297179,
@@ -6182,6 +6184,117 @@
           "views": 60
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Mistral rolled out NemoChonk Nano and NemoChonk Flash with hybrid parameter counts. A custom keyboard firmware now hosts Gemma 4 E2B directly on an embedded microcontroller, while EdgeIn-Omni-2B brings offline multimodal inference to budget single-board computers.\n\n## What actually moved today\n\nThe landscape of local and edge inference shifts again as parameter efficiency takes center stage. Hardware-level integration is finally moving past standard desktop runtimes and finding homes in unexpected microcontrollers. Developers now have access to smaller footprint models that drastically reduce cloud dependency without sacrificing baseline comprehension.\n\nThe focus has clearly shifted toward maximizing tokens per watt on restricted hardware. Let us break down the exact mechanics behind these recent deployments and what they mean for your local setup.\n\n## The model watch\n\n### NemoChonk Nano and NemoChonk Flash mechanics\n\nMistral released **NemoChonk Nano** with 95B total parameters and **7B active**, alongside **NemoChonk Flash** scaling at 422B total parameters with **24B active**. Both models were trained jointly with Nvidia on the NVIDIA DSX AI Factory, heavily leaning into sparse mixture-of-experts routing. For developers, this means re-running evals makes sense if you are testing multi-turn instruction following under tight latency constraints.\n\nThe sparse activation strategy drastically drops the compute requirement during inference compared to dense equivalents. Memory bandwidth remains the primary bottleneck when loading these weights locally. You will want to benchmark how your current local loader handles the active parameter footprint before pushing these architectures to production.\n\n### EdgeIn-Omni-2B and keyboard firmware deployments\n\nEdge hardware received a massive boost with the release of **EdgeIn-Omni-2B**, a 2 billion parameter multimodal model designed to run offline on single-board computers costing around $100. It requires under 1 TOPS of compute, making real-time multimodal local processing entirely feasible on cheap hardware. Meanwhile, enthusiasts embedded a 36 KB transformer using **Gemma 4 E2B** into a Keychron V1 keyboard firmware, running directly on a chip with 64 KB RAM without a host computer.\n\nThis keyboard implementation includes a strict 4 KB local filter preventing the Enter key from pushing raw API keys or PINs upstream. Developers looking at edge security should evaluate how peripheral-level token processing can intercept sensitive text before it hits the operating system layer. The mechanics of running tiny models directly on microcontrollers open up entirely new paradigms for hardware-level automation.\n\n| Item Status | Component / Model | Description |\n| :--- | :--- | :--- |\n| Confirmed | **NemoChonk Nano** | Official release with 95B total / 7B active parameters |\n| Confirmed | **EdgeIn-Omni-2B** | Public weights for offline multimodal processing under 1 TOPS |\n| Unconfirmed | **Perplexity for Engineering** | Rumoured standalone coding agent leaked via social posts |\n\n## Rumours, clearly labelled\n\nNot everything making the rounds has official weight behind it yet. A persistent rumour suggests a Stanford student managed to restore 182 shredded physical documents using **GPT-6.3 Astra** vision capabilities, though this remains an unverified workshop demo rather than a shipped capability. Additionally, whispers around a dedicated **Perplexity for Engineering** coding agent continue to circulate without public documentation or repository access.\n\nTreat these claims with healthy skepticism for now. They highlight interesting directions for future tooling, but they lack the reproducible artifacts needed for an honest local benchmark.\n\n## Odd finds and small tools\n\nPeripheral-level tooling often brings the most creative engineering solutions. The recent integration of tiny models into keyboard firmware proves that you do not always need a discrete GPU to handle basic text classification or macro generation. Developers can look at how constrained memory footprints force creative quantization and pruning techniques.\n\nExploring these fringe use cases helps build intuition for writing code that survives in hostile, memory-starved environments. When you stop relying on gigabytes of VRAM, you start writing much leaner systems code.\n\n## What I would try this weekend\n\nI would grab the **EdgeIn-Omni-2B** weights and deploy them to a cheap single-board computer sitting in my drawer to test offline multimodal ingestion speeds. Setting up a local benchmark script to measure memory allocation versus token throughput will give you a clear picture of how these models perform outside of a pristine cloud environment.\n\nPairing this with a lightweight local inference engine like **Strata** can help manage GPU memory and system RAM efficiently. It is a great way to understand the true cost of local execution without committing to heavy infrastructure changes.\n\n## Where this leaves us\n\nWe are clearly entering an era where model size no longer dictates utility. Sparse activation architectures and ultra-low parameter edge models are bridging the gap between cloud intelligence and local execution. However, memory bandwidth limitations and hardware constraints remain stubborn bottlenecks.\n\nUntil quantization tools catch up entirely with these exotic routing mechanisms, deploying mixture-of-experts models locally will require careful memory tuning. The tooling is improving rapidly, but mastering the underlying hardware constraints is still up to us.\n\nWhat is the most resource-constrained microcontroller you have ever managed to successfully flash an inference runtime onto?\n\n## Migration and evaluation checklist for targeted identifiers\n\nTransitioning workloads across these diverse architectures demands a rigorous checklist to ensure stability and performance parity. Begin your migration by isolating the exact memory footprints of Qwen3.8-Flash-Next alongside NemoChonk Nano to verify whether your current caching layers can handle the sparse routing overhead without dropping frames. Next, audit your input validation pipelines against the multimodal parsing behaviors demonstrated by Qwen2.5-Omni-7B to catch any unexpected latency spikes before pushing updates to production clusters. When evaluating peripheral implementations such as the Keychron V1 setup powered by Gemma 4 E2B, measure the execution duration of the local filter to guarantee that token interception operates within tight hardware interrupt thresholds. Document every allocation metric for EdgeIn-Omni-2B when scaling down to single-board computers, ensuring that execution remains well under the single TOPS ceiling during peak throughput. Finally, cross-reference all inference logs with the capabilities claimed by GPT-6.3 Astra to isolate potential side channels or unexpected data persistence before clearing artifacts for deployment. Establishing this strict baseline prevents silent regressions when shifting logic from traditional cloud runtimes directly to constrained local environments.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Mistral 5 drops alongside local edge models and keyboard transformers",
+      "brief": {
+        "card_hook": "Running language models directly inside keyboard firmware changes local typing automation.",
+        "card_hook_alt": "New multimodal edge models bring real-time audio and video processing to cheap hardware.",
+        "card_hook_alt_raw": "New multimodal edge models bring real-time audio and video processing to cheap hardware.",
+        "card_hook_raw": "Running language models directly inside keyboard firmware changes local typing automation.",
+        "discussion_question": "What is the weirdest hardware peripheral you would actually embed a 36 kilobyte language model into?",
+        "headline": "Mistral 5 drops alongside local edge models and keyboard transformers",
+        "hook": "7 exact names, 4 official launches, 0 only announced, 1 unverified claim. NemoChonk Nano leads the watch — what would you actually re-run first?",
+        "models": [
+          "NemoChonk Nano",
+          "NemoChonk Flash",
+          "EdgeIn-Omni-2B",
+          "Gemma 4 E2B",
+          "GPT-6.3 Astra",
+          "Qwen3.8-Flash-Next",
+          "Qwen2.5-Omni-7B"
+        ],
+        "narrative_hook": "Six different model drops showed up across independent feeds this week, but the thing I can't stop thinking about is a 36 kilobyte transformer crammed directly into a keyboard firmware.",
+        "stories": [
+          {
+            "basis": "the model release post is up",
+            "bullets": [
+              "Mistral released NemoChonk Nano with 95B parameters and 7B active.",
+              "Mistral released NemoChonk Flash with 422B parameters and 24B active.",
+              "Models were trained jointly with Nvidia on the NVIDIA DSX AI Factory."
+            ],
+            "status": "official_release",
+            "title": "Mistral 5 Release",
+            "why": "They offer competitive intelligence-per-dollar ratios and reduced parameter footprints compared to previous generations."
+          },
+          {
+            "basis": "the project documentation is published",
+            "bullets": [
+              "Enthusiasts embedded a 36 KB transformer into a Keychron V1 keyboard firmware.",
+              "The model runs on a chip with 64 KB RAM without requiring a computer.",
+              "A 4 KB filter prevents the Enter key from sending raw API keys or PINs."
+            ],
+            "status": "official_release",
+            "title": "Keyboard Firmware LLM",
+            "why": "Running tiny models directly on peripheral hardware drastically cuts down keystrokes locally."
+          },
+          {
+            "basis": "repository weights are public",
+            "bullets": [
+              "A startup introduced a 2 billion parameter multimodal model running offline.",
+              "It operates on $100 single-board computers requiring under 1 TOPS."
+            ],
+            "status": "official_release",
+            "title": "EdgeIn-Omni-2B Edge Model",
+            "why": "Real-time multimodal local processing becomes feasible on cheap hardware."
+          },
+          {
+            "basis": "the GitHub repository is live",
+            "bullets": [
+              "Strata launched as an open-source inference engine for local hardware.",
+              "It manages GPU memory and system RAM to run large models locally."
+            ],
+            "status": "official_release",
+            "title": "Strata Inference Engine",
+            "why": "Developers can run massive models locally without paying cloud API fees."
+          },
+          {
+            "basis": "user demonstrations and official notes",
+            "bullets": [
+              "OpenAI updated GPT-6.3 Astra with direct video sound and motion parsing.",
+              "Users demonstrated handwriting and lock code recovery from camera feeds."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "GPT-6.3 Astra Video Understanding",
+            "why": "Unintended side channels in video calls can leak typed text and secure inputs."
+          }
+        ],
+        "summary": "A comprehensive look at recent open-source model releases from Mistral, edge AI hardware benchmarks, firmware-level LLMs on keyboards, and inference engines for local machines.",
+        "unconfirmed_claims": [
+          "Stanford student restored 182 shredded documents using GPT-6.3 Astra",
+          "Perplexity launched Perplexity for Engineering coding agent"
+        ],
+        "why_devs": "These releases give us smaller parameter footprints and local execution options that bypass cloud latency entirely."
+      },
+      "headline": "Mistral 5 drops alongside local edge models and keyboard transformers",
+      "image_url": "https://raw.githubusercontent.com/donjon1212322/github-open-source/media/cards/2026-12-18T124924-ai-brief-c426b36ef6eb.png",
+      "models": [
+        "NemoChonk Nano",
+        "NemoChonk Flash",
+        "EdgeIn-Omni-2B",
+        "Gemma 4 E2B",
+        "GPT-6.3 Astra",
+        "Qwen3.8-Flash-Next",
+        "Qwen2.5-Omni-7B"
+      ],
+      "narrative_hook": "Six different model drops showed up across independent feeds this week, but the thing I can't stop thinking about is a 36 kilobyte transformer crammed directly into a keyboard firmware.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different model drops showed up across independent feeds this week, but the thing I can't stop thinking about is a 36 kilobyte transformer crammed directly into a keyboard firmware.</b>\n\n🧬 <b>In this brief:</b> NemoChonk Nano · NemoChonk Flash · EdgeIn-Omni-2B · Gemma 4 E2B · GPT-6.3 Astra · Qwen3.8-Flash-Next · Qwen2.5-Omni-7B\n\n<b>1/ Mistral 5 Release</b>\nMistral released NemoChonk Nano with 95B parameters and 7B active.\nMistral released NemoChonk Flash with 422B parameters and 24B active.\nModels were trained jointly with Nvidia on the NVIDIA DSX AI Factory.\nThey offer competitive intelligence-per-dollar ratios and reduced parameter footprints compared to previous generations.\n<i>the model release post is up</i>\n\n<b>2/ Keyboard Firmware LLM</b>\nEnthusiasts embedded a 36 KB transformer into a Keychron V1 keyboard firmware.\nThe model runs on a chip with 64 KB RAM without requiring a computer.\nA 4 KB filter prevents the Enter key from sending raw API keys or PINs.\nRunning tiny models directly on peripheral hardware drastically cuts down keystrokes locally.\n<i>the project documentation is published</i>\n\n<b>3/ EdgeIn-Omni-2B Edge Model</b>\nA startup introduced a 2 billion parameter multimodal model running offline.\nIt operates on $100 single-board computers requiring under 1 TOPS.\nReal-time multimodal local processing becomes feasible on cheap hardware.\n<i>repository weights are public</i>\n\n<b>4/ Strata Inference Engine</b>\nStrata launched as an open-source inference engine for local hardware.\nIt manages GPU memory and system RAM to run large models locally.\nDevelopers can run massive models locally without paying cloud API fees.\n<i>the GitHub repository is live</i>\n\n<b>5/ GPT-6.3 Astra Video Understanding</b>\nOpenAI updated GPT-6.3 Astra with direct video sound and motion parsing.\nUsers demonstrated handwriting and lock code recovery from camera feeds.\nUnintended side channels in video calls can leak typed text and secure inputs.\n<i>user demonstrations and official notes</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Stanford student restored 182 shredded documents using GPT-6.3 Astra</i>\n◻️ <i>Perplexity launched Perplexity for Engineering coding agent</i>\n\n<i>What is the weirdest hardware peripheral you would actually embed a 36 kilobyte language model into?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-18T12:49:28.036541Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "demo_or_benchmark"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3735,
+      "topic_key": "model-releases-and-edge-ai",
+      "video_id": "tg-20261218-0075094ee6",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -29130,14 +29243,13 @@
     }
   ],
   "rumour_memory": {
+    "182 astra documents gpt restored shredded stanford student using": "2026-12-18",
+    "agent coding engineering launched perplexity": "2026-12-18",
     "android builds claude custom home ios screen widgets": "2026-12-15",
     "api benchmark claims deepseek flash performance updates": "2026-12-16",
     "api gemini live went": "2026-12-17",
     "apis image meta muse releases video": "2026-12-17",
     "apps bot build deploy grok hosted web": "2026-12-15",
-    "astra demand gpt high speed throttling": "2026-12-14",
-    "astra gpt limits permanent weekly": "2026-12-14",
-    "astra gpt locating shipwreck using vedamore": "2026-12-14",
     "audio gemini google immersive notebook overviews prepares": "2026-12-15",
     "chatgpt features openai profiles social works": "2026-12-17",
     "checkpoint deepseek flash huggingface released": "2026-12-16",
