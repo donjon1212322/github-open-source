@@ -1166,24 +1166,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-17",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1797531231.789853,
-      3392
+      1797556438.5609605,
+      3998
     ],
     [
-      1797531241.8005173,
-      1456
-    ],
-    [
-      1797531247.7355242,
-      3985
-    ],
-    [
-      1797531255.20794,
-      1480
+      1797556445.0962436,
+      1488
     ]
   ],
   "last_runs": {
@@ -1291,9 +1283,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-17T01:14:16.176756Z",
-      "repo": "saadkamal/opensky",
-      "telegram_message_id": 3730
+      "finished_at": "2026-12-18T01:14:15.031461Z",
+      "repo": "tiann/idroid",
+      "telegram_message_id": 3734
     },
     "publish:us_midday": {
       "finished_at": "2026-12-17T18:14:25.992096Z",
@@ -23535,6 +23527,124 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "tiann/idroid": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 127,
+      "created_at": "2026-12-09T12:52:57Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-18T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open an app. You're in iOS.",
+      "description_fp": "",
+      "forks": 1759,
+      "full_name": "tiann/iDroid",
+      "generated": {
+        "article_markdown": "## What it is\n\niDroid is an open-source project that allows you to run unmodified iOS firmware natively on arm64 Android devices and Linux hosts. Rather than relying on traditional CPU emulation or hypervisors, iDroid uses a custom program named ikernel to intercept and handle Apple XNU system calls through seccomp. Each guest process runs directly as a standard Linux process within the app's sandbox, sharing memory states and mapping host hardware like touchscreens, audio outputs, and motion sensors directly to the guest environment.\n\n## Why it matters\n\nHistorically, running mobile operating systems across different architectures meant dealing with immense performance overhead from full instruction emulation. By leveraging shared arm64 hardware foundations, iDroid demonstrates that native execution with hardware-accelerated graphics via Vulkan is feasible. This opens up new avenues for cross-platform testing and systems engineering research on mobile devices.\n\n## Key features\n\n- Intercepts iOS system calls via seccomp through a custom ikernel program standing in for XNU.\n- Translates Metal graphics commands to Vulkan for hardware-accelerated rendering up to 120 FPS.\n- Runs each iOS process as a native Linux process inside the app sandbox sharing kernel state.\n- Exposes Android display, touch, volume keys, and motion sensors directly as iOS devices.\n- Supports installing unencrypted .ipa and .tipa application builds onto the guest Home Screen.\n\n## Quick start\n\nYou can run iDroid inside an arm64 Linux container or Apple Silicon Mac via Docker using the following command:\n\n```sh\ndocker run --rm -it \\\n  --platform linux/arm64 \\\n  --security-opt seccomp=unconfined \\\n  -p 127.0.0.1:8080:8080 \\\n  -v idroid-data:/data \\\n  ghcr.io/tiann/idroid:latest\n```\n\n## Who should try it\n\nThis project fits systems developers, security researchers, and mobile enthusiasts with supported arm64 hardware who want to explore low-level operating system virtualization. It is not intended as a stable daily driver replacement for consumer use.\n\n## Verdict\niDroid pushes the boundaries of what is possible within mobile application sandboxes, offering remarkable technical execution while remaining a demanding work in progress.",
+        "article_title": "iDroid: Run Unmodified iOS Natively on Android and ARM64 Linux",
+        "card_hook": "Run iOS natively on Android",
+        "card_subline": "Execute unmodified iOS apps and firmware inside an ordinary Android app without root or flashing",
+        "category": "DevTools",
+        "discussion_question": "Which arm64 device are you planning to test iDroid on?",
+        "hook": "Self-hosted iOS virtual machine for Android that runs unmodified firmware on arm64 natively",
+        "key_features": [
+          "Intercepts iOS system calls via seccomp through a custom ikernel program standing in for XNU",
+          "Translates Metal graphics commands to Vulkan for hardware-accelerated rendering up to 120 FPS",
+          "Runs each iOS process as a native Linux process inside the app sandbox sharing kernel state",
+          "Exposes Android display, touch, volume keys, and motion sensors directly as iOS devices",
+          "Supports installing unencrypted .ipa and .tipa application builds onto the guest Home Screen"
+        ],
+        "llm_used": true,
+        "quick_start": "docker run --rm -it --platform linux/arm64 --security-opt seccomp=unconfined -p 127.0.0.1:8080:8080 -v idroid-data:/data ghcr.io/tiann/idroid:latest",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source virtualization and virtualization research project for running mobile operating systems.",
+        "scene": "You want to test an unencrypted iOS application build on your daily Android device, but you are blocked by completely different system architectures and firmware constraints.",
+        "social_text": "Run unmodified iOS natively on arm64 Android devices inside an ordinary app without root or flashing using iDroid.",
+        "summary": "iDroid runs unmodified iOS natively on arm64 Android devices by replacing Apple's XNU kernel with a lightweight host-side program called ikernel. Instead of emulating a CPU, it intercepts system calls via seccomp, translates Metal graphics commands to Vulkan, and maps hardware components directly to the guest system inside a standard application sandbox.",
+        "surfaces": {
+          "Facebook_body": "Running Apple applications on an Android device is now possible without heavy CPU emulation. This project allows you to experience unmodified mobile firmware directly on your phone hardware by translating system commands and mapping built-in sensors on the fly.\n\nThe system works by running guest processes inside a standard application sandbox while translating graphics instructions to match your device display. It intercepts system requests through a custom host program and connects physical components like touchscreens, volume keys, and motion sensors directly to the guest environment.\n\nThis project is built for hardware enthusiasts and developers who want to experiment with cross-platform environments on modern mobile hardware. It requires specific arm64 devices and certain graphics capabilities to function properly, making it an ambitious project for advanced users.",
+          "Facebook_headline": "Run Apple apps on an Android device",
+          "Facebook_lead": "Turn your Android phone into an Apple environment without slow emulation, using native hardware mapping for smooth performance.",
+          "bluesky_headline": "Run real iOS apps natively on your Android phone",
+          "bluesky_lead": "A self-hosted virtual machine that executes unencrypted firmware on arm64 hardware.",
+          "devto_body": "## What it is\n\niDroid is an open-source project written in C++ that runs unmodified iOS firmware natively on arm64 Android devices. Instead of traditional CPU emulation, it uses a lightweight host-side program called ikernel to replace Apple's XNU kernel and execute guest processes directly within a standard application sandbox.\n\n## How it works\n\nThe architecture relies on direct hardware mapping and system call interception. It uses seccomp to intercept iOS system calls via the ikernel program. Graphics commands written for Metal are translated on the fly into Vulkan for hardware-accelerated rendering capable of reaching up to 120 frames per second. Hardware components such as the display, touch screen, volume keys, and motion sensors are exposed directly to the guest system.\n\n## Key features\n\n- Intercepts iOS system calls via seccomp through a custom ikernel program\n- Translates Metal graphics commands to Vulkan for rendering up to 120 FPS\n- Runs each iOS process as a native Linux process inside the app sandbox\n- Exposes Android display, touch, and sensors directly to the guest system\n- Supports installing unencrypted .ipa and .tipa application builds\n\n## Getting started\n\nTo get started with iDroid, clone the repository from GitHub and ensure your target arm64 Android device meets the necessary hardware and GPU requirements. Build the C++ codebase using your standard toolchain, configure the sandbox environment, and load your unencrypted firmware and application builds.\n\n## When not to use it\n\nThis project is an early-stage work in progress. Do not use it if you need a stable daily driver environment, lack an arm64 Android device with appropriate Vulkan support, or require encrypted application compatibility.",
+          "devto_requirements": [
+            "arm64 Android device",
+            "C++ build toolchain"
+          ],
+          "seo_description": "Run unmodified iOS firmware natively on arm64 Android devices with this open-source virtual machine. Built for hardware enthusiasts and developers.",
+          "seo_query": "run ios on android arm64 open source",
+          "seo_title": "Run iOS on Android - Open Source Virtual Machine",
+          "telegraph_angle": "Explain the engineering breakthrough behind running iOS natively on Android without CPU emulation, detailing the ikernel architecture and current hardware limitations."
+        },
+        "tension": "Carrying a secondary Apple device just for testing or setting up heavy desktop emulation chains wastes considerable time, hardware resources, and workspace.",
+        "turn": "iDroid lets you boot unmodified iOS right inside an ordinary Android app or arm64 Linux container, though it still requires specific kernel configurations and powerful hardware.",
+        "verdict": "An extraordinary engineering feat for hardware enthusiasts, but still a work in progress with strict device and GPU requirements.",
+        "who_for": "Android developers and enthusiasts experimenting with running cross-platform firmware environments",
+        "why_now": "Modern arm64 mobile hardware and advanced kernel interception capabilities make it possible to execute native guest operating systems without heavy CPU emulation."
+      },
+      "homepage": "https://idroid.run/",
+      "id": 1489890511,
+      "image_url": "https://i.ibb.co/vC0BmGRz/tiann-idroid-readme-preview-f057def5d1e7.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C": 952778,
+        "C++": 3636237,
+        "Go": 713211,
+        "Java": 1851891,
+        "Objective-C": 367162
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://img.youtube.com/vi/Af5EwiU-crM/maxresdefault.jpg",
+        "https://raw.githubusercontent.com/tiann/iDroid/main/assets/idroid-logo.svg"
+      ],
+      "name": "iDroid",
+      "open_issues": 459,
+      "published_at": "2026-12-18T01:14:15.031110Z",
+      "pushed_at": "2026-12-18T01:10:07Z",
+      "readme_fp": "6661a7c74311539e",
+      "repo_id": 1489890511,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 58.44,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 15527,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3734",
+      "telegram_message_id": 3734,
+      "telegraph_url": "https://telegra.ph/iDroid-Run-Unmodified-iOS-Natively-on-Android-and-ARM64-Linux-12-18",
+      "topics": [
+        "android",
+        "ios",
+        "virtual-machine"
+      ],
+      "updated_at": "2026-12-18T01:13:57Z",
+      "url": "https://github.com/tiann/iDroid",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "trustno1-coder/victory-nvidia": {
       "articles": {
         "devto": {
@@ -26164,119 +26274,6 @@
       ],
       "updated_at": "2026-12-18T00:22:56Z",
       "url": "https://github.com/Rover1218/PixelPerch"
-    },
-    {
-      "archived": false,
-      "contributors_count": 125,
-      "created_at": "2026-12-09T12:52:57Z",
-      "default_branch": "main",
-      "description": "Open an app. You're in iOS.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1753,
-      "forks_count": 1753,
-      "full_name": "tiann/iDroid",
-      "has_readme": true,
-      "homepage": "https://idroid.run/",
-      "id": 1489890511,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C": 952778,
-        "C++": 3636237,
-        "Go": 713211,
-        "Java": 1851891,
-        "Objective-C": 367162
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://img.youtube.com/vi/Af5EwiU-crM/maxresdefault.jpg",
-        "https://raw.githubusercontent.com/tiann/iDroid/main/assets/idroid-logo.svg"
-      ],
-      "name": "iDroid",
-      "non_software_reason": "",
-      "open_issues": 586,
-      "open_issues_count": 586,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-17T23:20:08Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"assets/idroid-logo.svg\" alt=\"iDroid\" width=\"96\" height=\"96\">\n</p>\n\n<h1 align=\"center\">iDroid</h1>\n\n<p align=\"center\">\n  Run unmodified iOS natively on Android, inside an ordinary app.<br>\n  No flashing. No root. No CPU emulation.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://idroid.run/\">Website</a> ·\n  <a href=\"https://github.com/tiann/iDroid/releases/latest\">Download APK</a> ·\n  <a href=\"https://youtube.com/shorts/Af5EwiU-crM\">Demo Video</a> ·\n  <a href=\"KNOWN-ISSUES.md\">Known Issues</a> ·\n  <a href=\"https://github.com/tiann/iDroid/discussions\">Discussions</a>\n</p>\n\n---\n\niDroid runs an unmodified iOS system on Android — up to the Home Screen and apps — natively\non your phone's arm64 CPU, inside an ordinary app, without root or flashing. There is no CPU\nemulation and no hypervisor: a small program, `ikernel`, stands in for Apple's XNU kernel.\n\n> **Work in progress.** Expect rough edges and missing features. iDroid contains no Apple\n> software: the app downloads the firmware directly from Apple's servers onto your device.\n\n## Demo\n\n<p align=\"center\">\n  <a href=\"https://youtube.com/shorts/Af5EwiU-crM\">\n    <img src=\"https://img.youtube.com/vi/Af5EwiU-crM",
-      "readme_len": 11031,
-      "repo_id": 1489890511,
-      "score": 58.44,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 1,
-        "acceleration_ratio": 0.94,
-        "age_days": 8.5,
-        "appeal": 0.426,
-        "burst": 0.648,
-        "community": 0.944,
-        "content": 0.259,
-        "corroboration": 0.296,
-        "external": 0.389,
-        "forks_measured": 1,
-        "forks_per_day": 294.2,
-        "forks_rate": 0.815,
-        "freshness": 0.741,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 2818.6
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-10",
-          1404,
-          282
-        ],
-        [
-          "2026-12-11",
-          4811,
-          587
-        ],
-        [
-          "2026-12-12",
-          8056,
-          861
-        ],
-        [
-          "2026-12-13",
-          10059,
-          1075
-        ],
-        [
-          "2026-12-14",
-          11504,
-          1246
-        ],
-        [
-          "2026-12-15",
-          12984,
-          1419
-        ]
-      ],
-      "stargazers_count": 15497,
-      "stars": 15497,
-      "topics": [
-        "android",
-        "ios",
-        "virtual-machine"
-      ],
-      "updated_at": "2026-12-18T00:22:39Z",
-      "url": "https://github.com/tiann/iDroid"
     },
     {
       "archived": false,
@@ -62889,8 +62886,8 @@
     "tiann/idroid": {
       "first_seen_at": "2026-12-10T00:25:57.090576Z",
       "full_name": "tiann/iDroid",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-18T00:25:56.039762Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-18T01:14:15.031427Z",
       "repo_id": 1489890511,
       "sources": [
         "github_search",
@@ -62930,8 +62927,8 @@
         ],
         [
           "2026-12-18",
-          15497,
-          1753
+          15527,
+          1759
         ]
       ]
     },
