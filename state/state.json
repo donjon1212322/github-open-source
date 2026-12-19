@@ -1219,16 +1219,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-19",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1797642832.2023566,
-      4113
+      1797693232.2328572,
+      3971
     ],
     [
-      1797642836.5283895,
-      1547
+      1797693242.9103813,
+      1500
     ]
   ],
   "last_runs": {
@@ -1347,9 +1347,9 @@
       "telegram_message_id": 3737
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-18T15:14:31.178942Z",
-      "repo": "azakhary/humanoit",
-      "telegram_message_id": 3736
+      "finished_at": "2026-12-19T15:14:08.264029Z",
+      "repo": "onekb/openuu",
+      "telegram_message_id": 3740
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -19645,6 +19645,121 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "onekb/openuu": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 2,
+      "created_at": "2026-11-20T07:01:28Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 271,
+      "full_name": "onekb/OpenUU",
+      "generated": {
+        "article_markdown": "## What it is\n\nOpenUU is a remote desktop tool that fundamentally changes how you interact with secondary machines. Instead of the traditional approach—where you connect to a remote computer and view its entire desktop inside a single, constrained window—OpenUU streams individual application windows. \n\nWhen you run an app from a remote machine, it appears on your local desktop as a native window. It shows up in your local taskbar or Dock, responds to your local window management shortcuts (like Cmd+Tab or Alt+Tab), and behaves as if it were running on your local OS. It effectively turns a collection of disparate machines into a single, unified workspace.\n\n## Why it matters\n\nMost remote desktop software was built for IT support, where seeing the entire screen is necessary to troubleshoot system settings. But for developers and power users, that \"screen-in-a-screen\" experience is a constant source of friction. You end up with nested menu bars, confusing keyboard shortcuts, and text that is often scaled incorrectly. \n\nOpenUU solves this by focusing on the application layer rather than the display layer. By hooking into the windowing systems of the host—whether it is X11/Wayland on Linux, the Windows window manager, or macOS—it transmits only the necessary window buffers. This reduces the cognitive load of switching contexts and makes remote assets feel like local tools.\n\n## Key features\n\n- **Native OS Integration:** Remote apps appear in your local taskbar, Mission Control, or `Cmd+Tab` switcher. On Windows, it assigns a unique `AppUserModelID` so apps aren't grouped under the remote desktop client.\n- **Cross-Platform Support:** It works across macOS, Windows, Linux, and even HarmonyOS, allowing you to mix and match environments on a single display.\n- **Mobile 'Snug' Mode:** For mobile devices, it offers a specialized workspace that adapts remote windows to touch interfaces, including inertial scrolling and virtual trackpad modes.\n- **File & Clipboard Sync:** You can drag and drop files between your local machine and the remote host, and the clipboard is synchronized bidirectionally.\n- **Per-App Audio:** It streams 48 kHz stereo audio specifically from the remote app, with an option to mute the host machine automatically.\n\n## Quick start\n\nTo get started with the source code, clone the repository:\n\n```bash\ngit clone https://github.com/onekb/OpenUU\n```\n\n## Who should try it\n\nIf you regularly switch between a Mac, a Windows PC, and a Linux server, this is a significant quality-of-life upgrade. It is particularly useful if you have a specific workflow that requires a tool locked to a specific OS, but you want to keep that tool within your primary desktop environment. If you only need to perform full-system administration, a standard VNC or RDP client might still be faster, but for daily application usage, this is a much smoother experience.\n\n## Verdict\n\nOpenUU is an excellent solution for anyone tired of the \"box-in-a-box\" remote desktop experience. It requires a bit of setup—you must install the host agent on every machine you want to control—but the payoff is a seamless, unified workspace that feels native. It is a practical, well-engineered tool for multi-device workflows.",
+        "article_title": "OpenUU: Stream Remote Apps as Native Windows",
+        "card_hook": "Stream remote apps as native windows",
+        "card_subline": "Run apps from any PC or phone directly on your desktop without the full-screen remote desktop box",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer a full-screen remote desktop or just having the specific app window you need?",
+        "hook": "Open-source alternative to TeamViewer that streams individual remote apps as native windows on your local desktop.",
+        "key_features": [
+          "Streams individual app windows instead of the full desktop",
+          "Integrates remote apps into local OS (Cmd+Tab, taskbar, Mission Control)",
+          "Supports bidirectional file drag-and-drop and clipboard sync",
+          "Includes a mobile 'Snug' mode for touch-based desktop control",
+          "Native support for macOS, Windows, Linux, and HarmonyOS"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/onekb/OpenUU",
+        "safety": "ok",
+        "safety_reason": "This is a legitimate remote desktop and productivity tool.",
+        "scene": "You are sitting at your primary workstation, but you need to reference a legacy Windows app or a specific Linux tool running on a machine under your desk.",
+        "social_text": "Stop fighting with 'screen-in-a-screen' remote desktops. OpenUU lets you stream individual remote apps as native windows on your desktop, complete with local taskbar integration.",
+        "summary": "OpenUU uses a streaming protocol to isolate individual application windows from a remote host and render them locally. Instead of capturing the entire framebuffer, it hooks into the host's windowing system—such as X11, Wayland, or the Windows/macOS window manager—to transmit specific window buffers. This allows the client to treat remote apps as native processes, complete with their own taskbar icons, window management, and OS-level integration.",
+        "surfaces": {
+          "Facebook_body": "Working across multiple devices often means dealing with outdated remote desktop tools that mirror an entire display inside a single window. This box-in-a-box experience can feel frustrating when you just want to run one program on another machine.\n\nInstead of capturing a whole screen, this open-source tool isolates individual application windows from a remote host and renders them locally. The client treats remote apps as native processes, complete with their own taskbar icons and window management. You get bidirectional file drag-and-drop, clipboard synchronization, and a mobile touch mode for control on the go.\n\nIt is built for developers and power users who manage multiple machines and want seamless operating system integration without the clutter of a full screen mirror. You will need to install the host agent on every machine you want to control, making it a powerful bridge for mixed-device setups.",
+          "Facebook_headline": "Use remote programs as if they were installed locally",
+          "Facebook_lead": "Stop dealing with clunky desktop mirroring. Stream individual remote apps so they behave like regular programs on your own computer.",
+          "bluesky_headline": "Stream remote apps as native local windows",
+          "bluesky_lead": "An open-source TeamViewer alternative that runs remote programs inside your local taskbar and window manager.",
+          "devto_body": "## What it is\n\nOpenUU is an open-source remote access tool written in Swift that lets you stream individual application windows from a remote host to a local desktop. Instead of mirroring an entire display, it integrates remote apps directly into your local OS as native windows.\n\n## How it works\n\nUnlike traditional remote desktop software that captures the full framebuffer, OpenUU hooks into the host operating system window manager to transmit specific window buffers. This allows the client to handle remote processes with local OS integration, including taskbar icons and window switching.\n\n## Key features\n\n- Streams individual app windows instead of the full desktop\n- Local OS integration for remote apps including taskbar and window manager\n- Bidirectional file drag-and-drop and clipboard sync\n- Mobile Snug mode for touch-based control\n- Cross-platform support for macOS, Windows, Linux, and HarmonyOS\n\n## Getting started\n\nTo use OpenUU, you need to install the host agent on every machine you wish to control and connect via the client application. The project is written in Swift and is available under an open-source license.\n\n## When not to use it\n\nIf you need to view an entire remote desktop session or manage a machine without installing a host agent beforehand, this tool will not fit your workflow.",
+          "devto_requirements": [
+            "Swift runtime support",
+            "Host agent installed on target machines"
+          ],
+          "seo_description": "Stream individual remote application windows as native local processes. An open-source remote desktop alternative for developers and power users.",
+          "seo_query": "open source remote app streaming tool",
+          "seo_title": "Open-source remote app streaming alternative to TeamViewer",
+          "telegraph_angle": "Explain how application streaming replaces traditional full desktop mirroring and the trade-offs of installing host agents."
+        },
+        "tension": "You open a traditional remote desktop client, and suddenly you are trapped in a 'screen-in-a-screen' box, fighting two taskbars, two menu bars, and text that is scaled down to the point of being unreadable.",
+        "turn": "OpenUU breaks that box, streaming just the specific application window so it sits alongside your local apps, behaving like a native process, though you still need to install the host agent on every machine you want to access.",
+        "verdict": "It is the best way to bridge multiple OS environments if you hate the 'box-in-a-box' remote desktop experience, though it requires installing the host agent on every machine you want to control.",
+        "who_for": "Developers and power users who manage multiple machines and want to use remote apps as if they were local.",
+        "why_now": "Remote work setups are increasingly multi-device, yet existing remote desktop tools still rely on the outdated paradigm of mirroring an entire display rather than individual application windows."
+      },
+      "homepage": "https://openuu.1kb.ren",
+      "id": 1465096154,
+      "image_url": "https://i.ibb.co/JRSbyfvn/onekb-openuu-readme-preview-c83269a5720e.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Swift",
+      "languages": {
+        "C#": 1823927,
+        "JavaScript": 662122,
+        "Kotlin": 1470634,
+        "Rust": 1680064,
+        "Swift": 2957894
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/macos/Resources/BrandMark.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-en.png",
+        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-en.png"
+      ],
+      "name": "OpenUU",
+      "open_issues": 35,
+      "published_at": "2026-12-19T15:14:08.263667Z",
+      "pushed_at": "2026-12-17T01:39:55Z",
+      "readme_fp": "67f579028e60b1d7",
+      "repo_id": 1465096154,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 49.04,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 3168,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3740",
+      "telegram_message_id": 3740,
+      "telegraph_url": "https://telegra.ph/OpenUU-Stream-Remote-Apps-as-Native-Windows-12-19",
+      "topics": [],
+      "updated_at": "2026-12-19T14:49:19Z",
+      "url": "https://github.com/onekb/OpenUU",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "openai/math": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -27721,89 +27836,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 19,
-      "created_at": "2026-10-11T04:00:54Z",
-      "default_branch": "main",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "disabled": false,
-      "fork": false,
-      "forks": 2019,
-      "forks_count": 2019,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1413906275,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "languages": {
-        "C#": 1413870,
-        "JavaScript": 1920008,
-        "Kotlin": 1756642,
-        "Rust": 2055774,
-        "TypeScript": 2457566
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/images/banner.svg"
-      ],
-      "name": "Hentai-Park",
-      "non_software_reason": "",
-      "open_issues": 32,
-      "open_issues_count": 32,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-18T09:23:35Z",
-      "readme": "",
-      "readme_excerpt": "[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)\n\n<p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark · 18+\" width=\"100%\"></p>\n\n<p align=\"center\"><strong>成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>\n\n<p align=\"center\">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\"><img src=\"https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442\" alt=\"Download\"></a>\n  <img src=\"https://img.shields.io/badge/18%2B-Adult_content-C96442\" alt=\"18+\">\n  <img src=\"https://img.shields.io/badge/Android_7.0%2B-333333\" alt=\"Android 7.0+\">\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\">下载</a> · <a href=\"#screenshots\">产品演示</a> · <a href=\"#features\">功能</a> · <a href=\"#faq\">常见问题</a> · <a href=\"https://github.com/twobirdsfly/Hentai-Park/issues\">反馈</a></p>\n\n> **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。\n\n#",
-      "readme_len": 4656,
-      "repo_id": 1413906275,
-      "score": 53.33,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 68.9,
-        "appeal": 0.426,
-        "burst": 0.093,
-        "community": 0.741,
-        "content": 0.074,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 29.32,
-        "forks_rate": 0.704,
-        "freshness": 0.37,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.926,
-        "reliability": 0.5,
-        "stars_per_day": 288.7
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          14913,
-          1813
-        ]
-      ],
-      "stargazers_count": 19877,
-      "stars": 19877,
-      "topics": [],
-      "updated_at": "2026-12-19T00:23:37Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
-    },
-    {
-      "archived": false,
       "contributors_count": 2,
       "created_at": "2026-12-16T21:15:39Z",
       "default_branch": "main",
@@ -28097,96 +28129,6 @@
       "topics": [],
       "updated_at": "2026-12-18T23:04:24Z",
       "url": "https://github.com/amosblomqvist/learnharness"
-    },
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-11-20T07:01:28Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 270,
-      "forks_count": 270,
-      "full_name": "onekb/OpenUU",
-      "has_readme": true,
-      "homepage": "https://openuu.1kb.ren",
-      "id": 1465096154,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "languages": {
-        "C#": 1823927,
-        "JavaScript": 662122,
-        "Kotlin": 1470634,
-        "Rust": 1680064,
-        "Swift": 2957894
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/apps/macos/Resources/BrandMark.png",
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/single-window-en.png",
-        "https://raw.githubusercontent.com/onekb/OpenUU/main/docs/images/web-client-en.png"
-      ],
-      "name": "OpenUU",
-      "non_software_reason": "",
-      "open_issues": 34,
-      "open_issues_count": 34,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-17T01:39:55Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"./apps/macos/Resources/BrandMark.png\" width=\"92\" alt=\"OpenUU Logo\" />\n</p>\n\n<h1 align=\"center\">OpenUU</h1>\n\n<p align=\"center\">\n  <b>English</b> · <a href=\"./README.zh-CN.md\">简体中文</a> · <a href=\"https://openuu.1kb.ren\">Website</a>\n</p>\n\n<p align=\"center\">\n  <b>Free, open-source remote desktop that can put a single app from another computer on your screen as a real window.</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/onekb/OpenUU/releases/latest\"><img src=\"https://img.shields.io/github/v/release/onekb/OpenUU?style=flat-square&color=18181b&label=Release\" alt=\"Latest Release\" /></a>\n  <a href=\"./LICENSE\"><img src=\"https://img.shields.io/badge/License-MIT-3f3f46?style=flat-square\" alt=\"MIT License\" /></a>\n  <a href=\"https://github.com/onekb/OpenUU/stargazers\"><img src=\"https://img.shields.io/github/stars/onekb/OpenUU?style=flat-square&color=18181b\" alt=\"GitHub Stars\" /></a>\n</p>\n\n<p align=\"center\">\n  <b><a href=\"https://github.com/onekb/OpenUU/releases/latest\">Download</a></b> ·\n  <b><a href=\"https://openuu.1kb.ren/web/\">Open in Browser →</a></b> ·\n  <a href=\"#single-app-window-mode\">Single-App Windows</a> ·\n  <a href=\"#mobile-snug-style-touc",
-      "readme_len": 39739,
-      "repo_id": 1465096154,
-      "score": 49.04,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 28.7,
-        "appeal": 0.167,
-        "burst": 0.611,
-        "community": 0.407,
-        "content": 0.296,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 15.25,
-        "forks_rate": 0.444,
-        "freshness": 0.148,
-        "growth": 0.759,
-        "growth_measured": 1,
-        "popularity": 0.556,
-        "reliability": 0.5,
-        "stars_per_day": 255.25
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-12",
-          2127,
-          209
-        ],
-        [
-          "2026-12-16",
-          2920,
-          252
-        ]
-      ],
-      "stargazers_count": 3148,
-      "stars": 3148,
-      "topics": [],
-      "updated_at": "2026-12-18T21:30:44Z",
-      "url": "https://github.com/onekb/OpenUU"
     },
     {
       "archived": false,
@@ -55365,8 +55307,8 @@
     "onekb/openuu": {
       "first_seen_at": "2026-12-12T00:25:53.315501Z",
       "full_name": "onekb/OpenUU",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-19T00:25:46.334532Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-19T15:14:08.263991Z",
       "repo_id": 1465096154,
       "sources": [
         "github_search"
@@ -55384,8 +55326,8 @@
         ],
         [
           "2026-12-19",
-          3148,
-          270
+          3168,
+          271
         ]
       ]
     },
@@ -65438,8 +65380,8 @@
     "twobirdsfly/hentai-park": {
       "first_seen_at": "2026-12-15T00:26:04.070620Z",
       "full_name": "twobirdsfly/Hentai-Park",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-19T00:25:46.335579Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-19T15:13:51.403776Z",
       "repo_id": 1413906275,
       "sources": [
         "github_search"
@@ -65452,8 +65394,8 @@
         ],
         [
           "2026-12-19",
-          19877,
-          2019
+          20310,
+          2061
         ]
       ]
     },
