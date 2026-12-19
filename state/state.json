@@ -1219,16 +1219,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-19",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1797693232.2328572,
-      3971
+      1797704034.5647676,
+      3972
     ],
     [
-      1797693242.9103813,
-      1500
+      1797704043.2016764,
+      1467
     ]
   ],
   "last_runs": {
@@ -1342,9 +1342,9 @@
       "telegram_message_id": 3738
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-18T18:14:13.986264Z",
-      "repo": "lostfnm/hotd0g",
-      "telegram_message_id": 3737
+      "finished_at": "2026-12-19T18:14:09.583268Z",
+      "repo": "naklecha/caramel-2",
+      "telegram_message_id": 3741
     },
     "publish:us_morning": {
       "finished_at": "2026-12-19T15:14:08.264029Z",
@@ -18813,6 +18813,115 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "naklecha/caramel-2": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 1,
+      "created_at": "2026-12-16T01:37:29Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:44:09.582846+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:44:09.582846+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Caramel-2, a voice model that runs on your MacBook",
+      "description_fp": "1acfd4940a7dc583",
+      "forks": 67,
+      "full_name": "naklecha/caramel-2",
+      "generated": {
+        "article_markdown": "## What it is\n\nCaramel-2 is a 1.1B parameter text-to-speech model built to run locally on Apple Silicon. Unlike cloud-based TTS services that require an internet connection and often charge per character, Caramel-2 processes everything on your machine. It is designed to capture the nuances of human speech—including hesitations, stutters, and breaths—rather than just reading text in a flat, robotic monotone.\n\n## Why it matters\n\nFor developers building voice-enabled applications, the feedback loop is often the biggest bottleneck. Waiting for a cloud API to synthesize a sentence makes it difficult to iterate on the \"feel\" of a character or a voice interface. Caramel-2 removes that latency. Because it runs locally, you can generate audio in real-time, making it significantly easier to experiment with different tones and pauses during development. It also removes the cost barrier for high-volume testing.\n\n## Key features\n\n- **Natural speech markers**: The model is trained to include breaths, stutters, and hesitations, which makes the output sound less like a machine and more like a person.\n- **Emotional tones**: It supports six different styles, including 'happy', 'thinking', and 'shout', allowing you to adjust the delivery based on the context of your script.\n- **Streaming support**: You can stream audio directly from Python, which allows your application to start playing the first sound while the rest of the file is still being generated.\n- **Local web UI**: It includes a simple web interface, allowing you to quickly test different prompts and settings without writing code.\n- **Customizable pauses**: You can inject specific pause lengths into your text using simple tags, giving you control over the pacing of the speech.\n\n## Quick start\n\nTo get started, ensure you have `uv` and `ffmpeg` installed. Clone the repository and set up your environment:\n\n```bash\ngit clone https://github.com/naklecha/caramel-2.git\ncd caramel-2\nuv venv --python 3.12 .venv\nuv pip install --python .venv/bin/python -r requirements.txt\n```\n\nAfter downloading the model weights, you can generate audio from the command line:\n\n```bash\n.venv/bin/python caramel.py --tone happy \"Wait, hold on... you actually got the apartment?\"\n```\n\n## Who should try it\n\nCaramel-2 is ideal for developers who are already working on macOS and want to experiment with voice interfaces without relying on external APIs. It is particularly useful for game developers, interactive storytellers, or anyone building a voice-based prototype who needs immediate feedback on how their dialogue sounds.\n\n## Verdict\n\nCaramel-2 is a strong tool for local development. It is fast, free, and surprisingly expressive for its size. However, it is not a silver bullet; it is optimized for short exchanges and can struggle with long-form text. If you need a cross-platform solution or are generating long audiobooks, you might find its limitations frustrating. But for quick, high-quality local synthesis on a Mac, it is a great addition to your toolkit.",
+        "article_title": "Caramel-2: Local Text-to-Speech for Apple Silicon",
+        "card_hook": "Local voice synthesis for your Mac",
+        "card_subline": "Run a 1.1B parameter text-to-speech model offline with support for natural hesitations and tones",
+        "category": "AI",
+        "discussion_question": "Do you prefer local TTS models for privacy and cost, or do you stick with cloud APIs for better long-form consistency?",
+        "hook": "Open-source text-to-speech model for Apple Silicon that generates natural, human-sounding audio locally.",
+        "key_features": [
+          "Supports natural speech markers including stutters, hesitations, and breaths",
+          "Provides six distinct emotional tones: normal, thinking, happy, excited, serious, and shout",
+          "Enables streaming audio generation via Python with sub-second latency on M3 Pro chips",
+          "Runs entirely offline, eliminating cloud API costs and privacy concerns",
+          "Includes a local web interface for quick testing of voices and tones"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/naklecha/caramel-2.git && cd caramel-2 && uv venv --python 3.12 .venv && uv pip install -r requirements.txt",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate text-to-speech model for local use.",
+        "scene": "You are prototyping a voice-based interface, and every time you want to tweak a line of dialogue, you have to wait for a cloud API to return the file.",
+        "social_text": "Generate natural-sounding speech locally on your Mac. Caramel-2 is a 1.1B parameter TTS model that handles stutters, breaths, and emotional tones offline.",
+        "summary": "Caramel-2 is a 1.1B parameter text-to-speech model designed to run inference locally on Apple Silicon hardware. It accepts text input with specific tags for pauses and emotional tones, outputting 48 kHz WAV files. The engine leverages local compute to handle speech markers like stutters and breaths without requiring external API calls.",
+        "surfaces": {
+          "Facebook_body": "Turning written text into natural speech on your computer is now faster and more private, letting you generate realistic audio without relying on external cloud services. By using local hardware, this tool processes your text directly on your machine, producing clear voice output complete with realistic pauses, breaths, and emotional variations.\n\nOperating entirely offline, the system utilizes local compute resources to synthesize high-quality audio at 48 kHz. It accepts specially tagged text input to control pacing and delivery, offering multiple emotional states ranging from calm to excited. This setup completely eliminates cloud subscription fees and keeps your audio data private.\n\nIt is built specifically for developers and creators working on macOS who want to integrate voice capabilities into local prototypes or applications. Whether you are building an offline assistant or testing speech generation on Apple hardware, this model provides a straightforward way to add voices to your projects without needing an internet connection.",
+          "Facebook_headline": "Turn text into lifelike speech right on your Mac",
+          "Facebook_lead": "Create natural-sounding audio with pauses and emotional tones locally on your computer without sending data to the cloud.",
+          "bluesky_headline": "Generate natural speech locally on your Mac",
+          "bluesky_lead": "A 1.1B parameter text-to-speech model with emotional tones and pauses, running entirely offline.",
+          "devto_body": "## What it is\n\nCaramel-2 is an open-source 1.1B parameter text-to-speech model built to run locally on Apple Silicon hardware. It processes text inputs locally to generate 48 kHz audio files without making external API calls.\n\n## How it works\n\nThe engine leverages local compute to handle speech synthesis entirely offline. It accepts text inputs containing specific tags to control pauses, breaths, and emotional tones, rendering natural-sounding audio directly on your Mac.\n\n## Key features\n\n- Generates natural speech with stutters, hesitations, and breaths\n- Supports six distinct emotional tones: normal, thinking, happy, excited, serious, and shout\n- Enables streaming audio generation via Python with sub-second latency on M3 Pro chips\n- Runs entirely offline with no cloud API dependency\n- Includes a built-in local web interface for testing\n\n## Getting started\n\nClone the repository and set up your Python environment on a compatible Mac. Use the provided web interface or Python scripts to start generating local audio.\n\n## When not to use it\n\nSkip this model if you require cross-platform support outside of macOS or if you need to generate long-form audio.",
+          "devto_requirements": [
+            "Apple Silicon hardware",
+            "Python"
+          ],
+          "seo_description": "Generate natural, human-sounding audio locally on Apple Silicon with Caramel-2. An open-source text-to-speech model for developers.",
+          "seo_query": "open source text to speech for apple silicon",
+          "seo_title": "Local text-to-speech for Mac - Caramel-2",
+          "telegraph_angle": "Explain the shift toward local audio synthesis on Apple Silicon and evaluate the practical trade-offs of running a 1.1B parameter model offline."
+        },
+        "tension": "You are burning through API credits just to test simple phrases, and the network latency makes it impossible to iterate on the rhythm and feel of a conversation in real-time.",
+        "turn": "Caramel-2 moves the model to your local machine, allowing you to generate audio instantly without network calls, though it currently requires Apple Silicon and is optimized for short exchanges rather than long-form narration.",
+        "verdict": "A practical choice for local prototyping if you have a Mac, but skip it if you need cross-platform support or long-form audio generation.",
+        "who_for": "Developers building voice-enabled prototypes or apps on macOS.",
+        "why_now": "Local inference models have reached a point where high-quality audio synthesis can run efficiently on consumer hardware without cloud dependencies."
+      },
+      "homepage": "",
+      "id": 1498578373,
+      "image_url": "https://i.ibb.co/zhKXz1PL/naklecha-caramel-2-readme-preview-24c6d38a317b.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "Python": 60030
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/naklecha/caramel-2/main/cover.png"
+      ],
+      "name": "caramel-2",
+      "open_issues": 10,
+      "published_at": "2026-12-19T18:14:09.582873Z",
+      "pushed_at": "2026-12-16T03:03:22Z",
+      "readme_fp": "19ea6ecab48407a0",
+      "repo_id": 1498578373,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 47.52,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 780,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3741",
+      "telegram_message_id": 3741,
+      "telegraph_url": "https://telegra.ph/Caramel-2-Local-Text-to-Speech-for-Apple-Silicon-12-19",
+      "topics": [],
+      "updated_at": "2026-12-19T16:48:30Z",
+      "url": "https://github.com/naklecha/caramel-2",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "nexu-io/opengame": {
       "articles": {},
       "card_style": "",
@@ -28434,85 +28543,6 @@
       ],
       "updated_at": "2026-12-18T23:35:08Z",
       "url": "https://github.com/ds-kimi/keytremor"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-16T01:37:29Z",
-      "default_branch": "main",
-      "description": "Caramel-2, a voice model that runs on your MacBook",
-      "disabled": false,
-      "fork": false,
-      "forks": 64,
-      "forks_count": 64,
-      "full_name": "naklecha/caramel-2",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1498578373,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "Python": 60030
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/naklecha/caramel-2/main/cover.png"
-      ],
-      "name": "caramel-2",
-      "non_software_reason": "",
-      "open_issues": 10,
-      "open_issues_count": 10,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-16T03:03:22Z",
-      "readme": "",
-      "readme_excerpt": "# Caramel-2, a voice model that runs on your MacBook\n\n![Caramel-2](cover.png)\n\n**Caramel-2 is a 1.1B parameter text-to-speech model that we believe is the current state-of-the-art at producing human-sounding audio.** It's free, open source and runs on consumer-grade hardware.\n\nYou type a sentence and it says it like a person would. It can laugh, hesitate and stutter the way humans do. There are two English voices, one female and one male, and everything runs offline on a Mac with Apple Silicon.\n\nIt was built entirely on [Cloudy](https://cloudy.so).\n\n- [Listen to it](https://cloudy.so/caramel), the post has 16 clips\n- [Download the model](https://huggingface.co/naklecha/caramel-2) from Hugging Face\n- It's free to use, including commercially\n\n## set it up\n\nThe easy way is to let your coding agent do it. Copy this prompt into Claude Code, Codex or Cursor. It asks what you want to make first, then sets everything up. If you don't have a Mac, it can try to get Caramel-2 running on what you do have, like an NVIDIA GPU. We've only tested it on Macs.\n\n```text\nHelp me set up Caramel-2 and make something magical with it. Caramel-2 is a free, open source text-to-speech model that sounds like ",
-      "readme_len": 9966,
-      "repo_id": 1498578373,
-      "score": 47.52,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.0,
-        "appeal": 0.167,
-        "burst": 0.611,
-        "community": 0.37,
-        "content": 0.167,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 21.69,
-        "forks_rate": 0.667,
-        "freshness": 0.074,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.259,
-        "reliability": 0.5,
-        "stars_per_day": 253.88
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-18",
-          677,
-          55
-        ]
-      ],
-      "stargazers_count": 749,
-      "stars": 749,
-      "topics": [],
-      "updated_at": "2026-12-19T00:02:21Z",
-      "url": "https://github.com/naklecha/caramel-2"
     },
     {
       "archived": false,
@@ -53653,8 +53683,8 @@
     "naklecha/caramel-2": {
       "first_seen_at": "2026-12-18T00:25:56.053938Z",
       "full_name": "naklecha/caramel-2",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-19T00:25:46.338752Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-19T18:14:09.583238Z",
       "repo_id": 1498578373,
       "sources": [
         "github_search"
@@ -53667,8 +53697,8 @@
         ],
         [
           "2026-12-19",
-          749,
-          64
+          780,
+          67
         ]
       ]
     },
