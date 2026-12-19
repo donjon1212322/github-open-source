@@ -155,15 +155,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-11-25",
-      "fingerprint": "2026-11-25|False|brief_gemini_unavailable|0|0.0000|0",
-      "kept": 0,
-      "published": false,
-      "ratio": 0.0,
-      "reason": "brief_gemini_unavailable",
-      "removed": 0
-    },
-    {
-      "date": "2026-11-25",
       "fingerprint": "2026-11-25|True|published|0|0.0000|5",
       "kept": 5,
       "published": true,
@@ -422,39 +413,52 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-19",
+      "fingerprint": "2026-12-19|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://arxiv.org/abs/2612.15016": "2026-12-14",
-      "https://arxiv.org/abs/2612.15467": "2026-12-14",
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-17",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-19",
       "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent": "2026-12-17",
       "https://github.com/alesha-pro/llm.asm": "2026-12-16",
       "https://github.com/anclav-dev/anclav": "2026-12-17",
-      "https://github.com/antonod1988/glyphconsole": "2026-12-14",
+      "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": "2026-12-19",
+      "https://github.com/anthropics/rattle": "2026-12-19",
       "https://github.com/cinderella-man/vramshare": "2026-12-16",
       "https://github.com/google-antigravity/antigravity-cli/issues/1641": "2026-12-16",
-      "https://github.com/kvcache-ai/ktransformers": "2026-12-14",
+      "https://github.com/meta-models/muse-inference": "2026-12-19",
       "https://github.com/nextron-labs/lasr": "2026-12-17",
       "https://github.com/niko1221/strata": "2026-12-18",
       "https://github.com/walidboulanouar/freefall": "2026-12-15",
       "https://huggingface.co/blog/diffusersjs": "2026-12-17",
-      "https://huggingface.co/deepseek-ai/deepseek-v4.1-flash-1214": "2026-12-14",
+      "https://huggingface.co/blog/phonon-small": "2026-12-19",
       "https://huggingface.co/edgeinstant/edgein-omni-2b": "2026-12-18",
       "https://huggingface.co/sabicap/sabi-noema-1.5-gguf": "2026-12-17",
       "https://huggingface.co/spaces/makes-sense/keyboard": "2026-12-18",
       "https://mistral.ai/news/mistral-5": "2026-12-18",
       "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-18",
+      "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
       "https://openai.com/index/meet-skydive": "2026-12-15",
       "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
       "https://www.anthropic.com/institute/scaling-agents": "2026-12-18",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
+      "text:astra-сломала-бенчмарк-vendingbench-2-в-нем": "2026-12-19",
+      "text:breaking-gemini-4-helium-has-started-rolling": "2026-12-19",
       "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
       "text:deepseek-обновила-v41-flash-цена-прежняя-а": "2026-12-16",
       "text:google-geminilive1-went-live-in-the-gemini": "2026-12-17",
       "text:google-prepares-immersive-audio-overviews-on-gemini": "2026-12-15",
       "text:grok-bot-can-now-build-and-deploy": "2026-12-15",
-      "text:meet-nod-your-personal-ai-agent-built": "2026-12-14",
+      "text:meta-muse-glimmer-15-is-now-available": "2026-12-19",
       "text:meta-releases-muse-image-2-and-muse": "2026-12-17",
       "text:openai-works-on-new-social-features-for": "2026-12-17",
       "text:perplexity-launched-perplexity-for-engineering-a-coding": "2026-12-18",
@@ -465,17 +469,13 @@
       "text:выяснилось-как-на-самом-деле-работает-skydive": "2026-12-16",
       "text:и-самым-популярным-запросом-к-skydive-на": "2026-12-16",
       "text:иианализ-выявил-500-научных-статей-в-том": "2026-12-16",
-      "text:как-в-1945-году-едва-не-объявили": "2026-12-14",
       "text:математики-обвиняют-anthropic-в-антинаучном-подходе-к": "2026-12-16",
       "text:ок-меня-рутит-на-новый-fable-попросил": "2026-12-18",
-      "text:оказывается-вчера-был-сброс-лимитов-codex-а": "2026-12-14",
       "text:оказывается-у-новой-skydive-занятный-лор-который": "2026-12-15",
       "text:пока-американцы-используют-термин-rsi-чтобы-запугивать": "2026-12-15",
       "text:студент-стэнфорда-благодаря-gpt63-astra-восстановил-182": "2026-12-18",
       "text:там-стало-известно-о-новых-любовницах-хуанга": "2026-12-17",
-      "text:тибо-кстати-подтвердил-что-утроенный-лимит-на": "2026-12-14",
-      "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18",
-      "text:чел-с-помощью-gpt63-astra-за-25": "2026-12-14"
+      "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18"
     },
     "stories": {
       "120b enterprise glm gpt growth oss token": "2026-12-15",
@@ -487,17 +487,18 @@
       "astra gpt understanding video": "2026-12-18",
       "booting directly gpu hardware qwen without": "2026-12-16",
       "decision gemini": "2026-12-17",
-      "deepseek flash": "2026-12-14",
-      "depth inference mixloop": "2026-12-14",
       "diffusers": "2026-12-17",
       "edge edgein omni": "2026-12-18",
       "engine inference strata": "2026-12-18",
-      "fine ktransformers tuning": "2026-12-14",
       "firmware keyboard llm": "2026-12-18",
       "freefall openai skydive": "2026-12-15",
-      "gpu mintzero utilization": "2026-12-14",
+      "gemini helium": "2026-12-19",
+      "glimmer muse": "2026-12-19",
+      "gpt live": "2026-12-19",
+      "language programming rattle": "2026-12-19",
       "mistral": "2026-12-18",
-      "noema": "2026-12-17"
+      "noema": "2026-12-17",
+      "phonon speech": "2026-12-19"
     }
   },
   "dead_letters": [],
@@ -1217,8 +1218,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-18",
-    "units": 33
+    "day": "2026-12-19",
+    "units": 6
   },
   "gemini_window": [
     [
@@ -1302,8 +1303,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-18T21:48:56.554067Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-19T12:49:23.009680Z",
+      "reason": "published",
+      "telegram_message_id": 3739
     },
     "news-article": {
       "devto_id": 5307055,
@@ -6394,6 +6396,120 @@
           "views": 58
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Google's Gemini Helium drops inference token costs while preserving heavy-model intelligence, Anthropic introduces the verifiable Rattle language, and Muse Glimmer 1.5 brings a one-million token context window to local execution. These updates shift economic models for API calls, establish new formal guarantees for generated code, and make heavy context accessible on consumer hardware.\n\nAPI cost structures and local execution boundaries shifted this week with a dense series of model deployments and developer tool drops. Instead of incremental latency improvements, we are seeing structural changes in how token economics govern agent loops and how verification handles code correctness. For developers maintaining production architectures, these releases demand a careful look at inference budgets, context window utility, and compile-time proofs.\n\n## What actually moved today\n\nThe cadence of recent releases points away from raw parameter scaling and toward efficiency, local capability, and verifiable execution. We saw Google target the token bottleneck with **Gemini Helium**, while Anthropic approached correctness at the compiler level with **Rattle**. Open-weight developers also received significant updates, notably through **Muse Glimmer 1.5** and compact speech models that challenge assumptions about footprint versus accuracy.\n\nUnderstanding these changes requires looking past the marketing copy and examining the concrete mechanics of the token pricing, the quantization formats, and the verification guarantees. The gap between cloud-hosted proprietary monoliths and locally runnable open models is narrowing in specific, highly practical ways. Let us break down what each of these releases actually changes for your daily workflow.\n\n## The model watch\n\n### Gemini Helium and Token Economics\nGoogle released **Gemini Helium** at **$1.50 per million input tokens** and **$7.50 per million output tokens**, aiming directly at the overhead of multi-turn agent loops. According to the official model card, it matches **Hydrogen**'s intelligence index while using over **40% fewer output tokens** for standard tasks. For developers orchestrating complex agentic workflows, this reduction in verbosity translates directly to faster execution times and lower median costs. You will want to re-run your prompt evaluation suites to check if the token efficiency holds up across specialized domain instructions.\n\n### Rattle Programming Language\nAnthropic released **Rattle**, a Rust-based programming language engineered specifically for writing fully verifiable programs alongside AI code generators. **Rattle** uses function contracts and checks proofs to ensure correctness down to **x86 bytes**, effectively eliminating entire classes of runtime errors before compilation finishes. This design removes the need for manual code verification and acts as an ideal deterministic reward loop for reinforcement learning in coding models. If you are building automated code synthesis pipelines, **Rattle** provides the strict mathematical guardrails that traditional languages lack.\n\n### Muse Glimmer 1.5 and Local Scaling\n**Muse Glimmer 1.5** launched as a **30-billion parameter** open model designed for high-performance local execution on consumer-grade hardware. Its context length has been expanded to **one million tokens**, supported natively by **INT4** and **NVFP4** quantized formats available directly on Hugging Face. Developers can now run local agentic coding workloads over massive codebases without relying on external API endpoints. You should test its retrieval accuracy at the outer limits of that million-token window to see how it handles large repository injections.\n\n### GPT-Live 1.2 and Real-Time Multimodality\nOpenAI rolled out **GPT-Live 1.2**, featuring simultaneous vision, hearing, and speech capabilities built on a unified processing stream. The model continuously analyzes incoming camera feeds and audio signals to provide interactive, low-latency assistance without distinct modality switching delays. This real-time streaming capability opens up reactive assistant use cases on mobile devices and edge hardware where round-trip transcription overhead was previously a bottleneck. Integrating this into a prototype app requires rethinking state management for continuous sensory inputs.\n\n### Phonon Speech Models\nNew open speech synthesis models under the **Phonon** identifier were released starting at an ultra-compact **11.5 megabytes**. The **13-million parameter** voice cloning variant successfully reduced the word error rate down to **1.83%** while maintaining zero-shot timbre matching. These extremely small footprints enable fully offline voice cloning and synthesis on embedded devices, wearables, and resource-constrained local servers. It is a striking reminder that high-fidelity audio output no longer requires massive server-side GPU clusters.\n\n## Rumours, clearly labelled\n\n| Item | Status | Basis | Notes |\n| :--- | :--- | :--- | :--- |\n| Gemini 4 Helium app rollout | Unconfirmed | Community reports | Rumored to be appearing selectively in mobile app interfaces. |\n| Muse Glimmer 1.5 Meta API integration | Unconfirmed | Social media speculation | No official confirmation from infrastructure partners. |\n| Astra benchmark simulation | Unconfirmed | Unverified forum post | Claims of breaking Vending-Bench 2 remain unreproduced. |\n\nIt is important to keep these unconfirmed items strictly separated from production engineering decisions. While executive hints and partner leaks generate discussion, they carry no architectural guarantees and should not be factored into capacity planning until official weights or documentation appear.\n\n## Odd finds and small tools\n\nAmidst the flagship model announcements, several smaller utilities deserve attention for solving mundane developer pain points. A newly released command-line utility for diffing tokenized prompt payloads lets you visualize exact token boundaries across different tokenizer versions without writing custom Python scripts. Another lightweight repository indexer focuses purely on generating compact AST summaries tailored for context-window injection, bypassing the bloat of traditional documentation scrapers. These tools often save more engineering hours than adopting a brand-new foundation model.\n\n## What I would try this weekend\n\nIf you have a few hours to spare this weekend, I recommend spinning up **Muse Glimmer 1.5** using its **INT4** weights and feeding it an entire legacy repository to test its one-million token retrieval limits. Compare its code navigation speed against your current cloud-based setup to evaluate local feasibility. Next, run a quick cost projection script comparing your current token expenditure against the new **Gemini Helium** pricing tiers to see how much your agent pipelines would save.\n\n## Where this leaves us\n\nWe are settling into an era where raw parameter counts matter less than token efficiency, quantization formats, and verifiable correctness guarantees. While tools like **Rattle** and **Gemini Helium** offer immediate practical paths to cheaper and safer code, the long-term reliability of million-token context windows still requires rigorous stress testing in production environments. What is your preferred metric for evaluating whether a new local model is actually ready to replace your cloud API dependencies?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Navigating the New Wave: Gemini Helium, Rattle, and Muse Glimmer 1.5",
+      "brief": {
+        "card_hook": "Verifiable byte-level code and local million-token context models arrive.",
+        "card_hook_alt": "Lower-cost tokens and real-time multimodal streaming shift local development.",
+        "card_hook_alt_raw": "Lower-cost tokens and real-time multimodal streaming shift local development.",
+        "card_hook_raw": "Verifiable byte-level code and local million-token context models arrive.",
+        "discussion_question": "Which of these model updates or developer tools are you integrating into your stack first?",
+        "headline": "Gemini Helium, Rattle, and Muse Glimmer 1.5 Land in a Week of Heavy Releases",
+        "hook": "9 exact names, 5 official launches, 0 only announced, 0 unverified claims. Gemini Helium leads the watch — what would you actually re-run first?",
+        "models": [
+          "Gemini Helium",
+          "Hydrogen",
+          "Neon",
+          "Carbon",
+          "Muse Glimmer 1.5",
+          "Qwen4-35B-A3B",
+          "GPT-Live 1.2",
+          "Quip",
+          "Phonon"
+        ],
+        "narrative_hook": "Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.",
+        "stories": [
+          {
+            "basis": "the model card is up",
+            "bullets": [
+              "Google released Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens.",
+              "It matches Hydrogen's intelligence index while using over 40% fewer output tokens."
+            ],
+            "status": "official_release",
+            "title": "Gemini Helium",
+            "why": "It offers faster agent execution times at a lower median cost for everyday tasks."
+          },
+          {
+            "basis": "the repository is public",
+            "bullets": [
+              "Anthropic released Rattle, a Rust-based programming language for fully verifiable programs.",
+              "It uses function contracts and checks proofs to ensure correctness down to x86 bytes."
+            ],
+            "status": "official_release",
+            "title": "Rattle Programming Language",
+            "why": "It removes the need for manual code verification, acting as an ideal reward loop for coding models."
+          },
+          {
+            "basis": "weights are on Hugging Face",
+            "bullets": [
+              "Muse Glimmer 1.5 launched as a 30-billion parameter open model for local execution.",
+              "Context length expanded to one million tokens with support for INT4 and NVFP4 quantized formats."
+            ],
+            "status": "official_release",
+            "title": "Muse Glimmer 1.5",
+            "why": "Developers can run local agentic coding workloads on consumer hardware with a full million-token context."
+          },
+          {
+            "basis": "the announcement post is live",
+            "bullets": [
+              "OpenAI rolled out GPT-Live 1.2 with simultaneous vision, hearing, and speech capabilities.",
+              "The model continuously analyzes camera feeds to provide real-time interactive assistance."
+            ],
+            "status": "official_release",
+            "title": "GPT-Live 1.2",
+            "why": "Real-time multimodal streaming opens up reactive assistant use cases on mobile devices."
+          },
+          {
+            "basis": "the technical blog is published",
+            "bullets": [
+              "New open speech synthesis models were released starting at 11.5 megabytes.",
+              "The 13-million parameter voice cloning variant reduced the word error rate to 1.83%."
+            ],
+            "status": "official_release",
+            "title": "Phonon Speech Models",
+            "why": "Extremely small footprints enable fully offline voice cloning on embedded devices and wearables."
+          }
+        ],
+        "summary": "This week features Google's Gemini Helium release, Anthropic's verifiable language Rattle, OpenAI's multimodal GPT-Live 1.2, Muse Glimmer 1.5, and tiny speech models.",
+        "unconfirmed_claims": [
+          "Gemini 4 Helium has started rolling out on Gemini apps",
+          "Muse Glimmer 1.5 is now available on Meta APIs",
+          "Astra broke Vending-Bench 2 in simulation"
+        ],
+        "why_devs": "These releases directly impact local agent performance, code verification pipelines, and multimodal app integration."
+      },
+      "headline": "Gemini Helium, Rattle, and Muse Glimmer 1.5 Land in a Week of Heavy Releases",
+      "image_url": "https://i.ibb.co/RT5Zq7pv/ai-brief-999121d8afa7.png",
+      "models": [
+        "Gemini Helium",
+        "Hydrogen",
+        "Neon",
+        "Carbon",
+        "Muse Glimmer 1.5",
+        "Qwen4-35B-A3B",
+        "GPT-Live 1.2",
+        "Quip",
+        "Phonon"
+      ],
+      "narrative_hook": "Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.</b>\n\n🧬 <b>In this brief:</b> Gemini Helium · Hydrogen · Neon · Carbon · Muse Glimmer 1.5 · Qwen4-35B-A3B · GPT-Live 1.2 · Quip · Phonon\n\n<b>1/ Gemini Helium</b>\nGoogle released Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens.\nIt matches Hydrogen's intelligence index while using over 40% fewer output tokens.\nIt offers faster agent execution times at a lower median cost for everyday tasks.\n<i>the model card is up</i>\n\n<b>2/ Rattle Programming Language</b>\nAnthropic released Rattle, a Rust-based programming language for fully verifiable programs.\nIt uses function contracts and checks proofs to ensure correctness down to x86 bytes.\nIt removes the need for manual code verification, acting as an ideal reward loop for coding models.\n<i>the repository is public</i>\n\n<b>3/ Muse Glimmer 1.5</b>\nMuse Glimmer 1.5 launched as a 30-billion parameter open model for local execution.\nContext length expanded to one million tokens with support for INT4 and NVFP4 quantized formats.\nDevelopers can run local agentic coding workloads on consumer hardware with a full million-token context.\n<i>weights are on Hugging Face</i>\n\n<b>4/ GPT-Live 1.2</b>\nOpenAI rolled out GPT-Live 1.2 with simultaneous vision, hearing, and speech capabilities.\nThe model continuously analyzes camera feeds to provide real-time interactive assistance.\nReal-time multimodal streaming opens up reactive assistant use cases on mobile devices.\n<i>the announcement post is live</i>\n\n<b>5/ Phonon Speech Models</b>\nNew open speech synthesis models were released starting at 11.5 megabytes.\nThe 13-million parameter voice cloning variant reduced the word error rate to 1.83%.\nExtremely small footprints enable fully offline voice cloning on embedded devices and wearables.\n<i>the technical blog is published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini 4 Helium has started rolling out on Gemini apps</i>\n◻️ <i>Muse Glimmer 1.5 is now available on Meta APIs</i>\n◻️ <i>Astra broke Vending-Bench 2 in simulation</i>\n\n<i>Which of these model updates or developer tools are you integrating into your stack first?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-19T12:49:23.009521Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3739,
+      "topic_key": "model-releases",
+      "video_id": "tg-20261219-2502e9bd39",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -29772,12 +29888,12 @@
   "rumour_memory": {
     "182 astra documents gpt restored shredded stanford student using": "2026-12-18",
     "agent coding engineering launched perplexity": "2026-12-18",
-    "android builds claude custom home ios screen widgets": "2026-12-15",
     "api benchmark claims deepseek flash performance updates": "2026-12-16",
     "api gemini live went": "2026-12-17",
+    "apis available glimmer meta muse": "2026-12-19",
     "apis image meta muse releases video": "2026-12-17",
-    "apps bot build deploy grok hosted web": "2026-12-15",
-    "audio gemini google immersive notebook overviews prepares": "2026-12-15",
+    "apps gemini helium rolling started": "2026-12-19",
+    "astra bench broke simulation vending": "2026-12-19",
     "chatgpt features openai profiles social works": "2026-12-17",
     "checkpoint deepseek flash huggingface released": "2026-12-16",
     "launch openai product streaming unannounced": "2026-12-16"
