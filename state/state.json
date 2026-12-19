@@ -1218,16 +1218,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-18",
-    "units": 27
+    "units": 33
   },
   "gemini_window": [
     [
-      1797617635.5125113,
-      3397
+      1797642832.2023566,
+      4113
     ],
     [
-      1797617646.3632324,
-      1475
+      1797642836.5283895,
+      1547
     ]
   ],
   "last_runs": {
@@ -1335,9 +1335,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-18T01:14:15.031461Z",
-      "repo": "tiann/idroid",
-      "telegram_message_id": 3734
+      "finished_at": "2026-12-19T01:14:02.372453Z",
+      "repo": "lymvista/deskdive",
+      "telegram_message_id": 3738
     },
     "publish:us_midday": {
       "finished_at": "2026-12-18T18:14:13.986264Z",
@@ -17166,6 +17166,144 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "lymvista/deskdive": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 13,
+      "created_at": "2026-12-15T09:45:49Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-19T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description_fp": "5787aba958cef24f",
+      "forks": 368,
+      "full_name": "lymvista/DeskDive",
+      "generated": {
+        "article_markdown": "## What it is\n\nDeskDive is an open-source, native Rust desktop control and automation utility designed for Linux, macOS, and Windows. Weighing in as a single 14 to 18 megabyte binary, it equips any AI model or coding agent with low-latency screen observation, pointer and keyboard control, and click-through overlays. It avoids heavy Electron runtimes and removes the need for dedicated CUDA hardware on default motor and verification paths.\n\n## Why it matters\n\nMost existing desktop automation setups tie you to proprietary platforms with restrictive monthly subscription tiers and locked-in model choices. DeskDive strips away those limitations by offering a transparent, local-first architecture. It operates via a resident daemon that enforces strict safety boundaries, such as immediate physical takeover pauses and local confirmation gates that external MCP clients cannot bypass.\n\n## Key features\n\n- Captures screens in under 6 milliseconds across Linux X11, Wayland, macOS, and Windows.\n- Pauses execution instantly if you move your physical mouse or press any keyboard key.\n- Excludes floating HUD elements from screenshot frames to prevent visual feedback loops.\n- Enforces a local click-to-confirm gate for destructive or risky actions.\n- Ships as a standalone binary supporting standalone TUI, CLI commands, and Model Context Protocol integrations.\n\n## Quick start\n\nTo install DeskDive directly from source using Cargo, run:\n\n```sh\ncargo install --locked --git https://github.com/lymvista/DeskDive\n```\n\n## Who should try it\n\nThis project is built for developers, systems engineers, and AI researchers who want to test computer-use agents on their own hardware using open models like Ollama, DeepSeek, or Gemini, without relying on consumer-locked desktop apps.\n\n## Verdict\n\nDeskDive is a lean, well-architected utility for anyone looking to build or test local desktop agents. While certain platforms like Wayland require attention to input verification constraints, its speed and modular design make it a strong alternative to proprietary toolchains.",
+        "article_title": "DeskDive: Open-Source Rust Desktop Control Alternative to OpenAI Skydive",
+        "card_hook": "Desktop control for any AI model",
+        "card_subline": "A native Rust alternative to OpenAI Skydive with <6 ms capture and zero Electron overhead",
+        "category": "DevTools",
+        "discussion_question": "Which coding agent or model are you pairing with local desktop automation tools right now?",
+        "hook": "Open-source alternative to OpenAI Skydive that runs as a 17 MB Rust binary across Linux, macOS, and Windows.",
+        "key_features": [
+          "Captures screens in under 6 milliseconds across Linux X11, Wayland, macOS, and Windows",
+          "Provides physical takeover protection that pauses automation immediately when you move your mouse or press a key",
+          "Excludes its floating HUD overlays from captured screenshot frames to keep AI context clean",
+          "Requires a local explicit click on confirmation cards for risky actions that external clients cannot bypass",
+          "Operates as a self-contained 17 MB binary with no Electron shell or heavy dependencies"
+        ],
+        "llm_used": true,
+        "quick_start": "cargo install --locked --git https://github.com/lymvista/DeskDive",
+        "safety": "ok",
+        "safety_reason": "The repository is a legitimate open-source desktop control and agent integration utility.",
+        "scene": "You are trying to wire up a desktop agent to test a UI flow, but your current setup forces you through a bloated proprietary application with rigid model locks and opaque background telemetry.",
+        "social_text": "Run local computer-use agents with an open-source 17 MB Rust alternative to OpenAI Skydive supporting any model.",
+        "summary": "DeskDive provides a native desktop automation backend that connects any AI model or coding agent to local screen observation and pointer control. Built around a single-writer resident daemon, it routes tasks across five modular inference roles without requiring a CUDA setup. The tool exposes its capabilities through a terminal UI, an eighteen-command CLI, a Model Context Protocol server, and local ACP uplinks.",
+        "surfaces": {
+          "Facebook_body": "Automating your computer with artificial intelligence no longer requires bulky software or expensive monthly subscriptions. A new open-source utility lets you connect virtually any AI model directly to your screen and pointer, allowing the system to assist with daily desktop workflows while keeping your data private.\n\nThe software operates as a compact background program written in Rust, requiring only 17 megabytes of space without any heavy web browser wrappers. It captures your screen in under six milliseconds across major operating systems and communicates using standard developer protocols. Safety is built directly into the physical design: the system immediately pauses automation the moment you touch your own mouse or keyboard, and risky actions require a manual on-screen click to proceed.\n\nThis utility is built specifically for developers, designers, and hobbyists experimenting with local computer-use assistants who want fast, low-latency control without relying on vendor-locked commercial platforms.",
+          "Facebook_headline": "Let AI help you control your computer safely",
+          "Facebook_lead": "Skip the costly monthly fees and bulky apps. This lightweight open-source tool lets you connect local AI assistants directly to your screen and mouse, with instant safety pauses whenever you move your hands.",
+          "bluesky_headline": "Control your desktop with local AI models",
+          "bluesky_lead": "A 17 MB utility that connects any AI assistant to your screen and mouse with built-in safety pauses.",
+          "devto_body": "## What it is\n\nDeskDive is an open-source desktop automation backend written in Rust. It serves as a local alternative to proprietary tools like OpenAI Skydive, connecting any AI model or coding agent to local screen observation and pointer control.\n\n## How it works\n\nBuilt around a single-writer resident daemon, DeskDive routes tasks across five modular inference roles without needing a CUDA setup. It exposes its capabilities via a terminal UI, an 18-command CLI, a Model Context Protocol server, and local ACP uplinks. Screen capture takes under 6 milliseconds across Linux X11, Wayland, macOS, and Windows.\n\n## Key features\n\n- Sub-6 millisecond screen capture across Linux, macOS, and Windows\n- Physical takeover protection that pauses automation when you move your mouse or press a key\n- Floating HUD overlays are automatically excluded from captured screenshot frames\n- Required local explicit clicks on confirmation cards for risky actions\n- Self-contained 17 MB binary with no Electron dependencies\n\n## Getting started\n\nClone the repository from GitHub and compile the Rust binary to run the daemon locally alongside your preferred AI client or MCP-compatible editor.\n\n## When not to use it\n\nIf you require managed cloud automation services with pre-built graphical workflows rather than a low-level developer daemon, this tool may require more manual configuration than you need.",
+          "devto_requirements": [
+            "Rust toolchain for compilation",
+            "Linux (X11 or Wayland), macOS, or Windows"
+          ],
+          "seo_description": "Connect local AI models to your screen and pointer with DeskDive, a 17 MB open-source Rust alternative for Linux, macOS, and Windows.",
+          "seo_query": "open source ai desktop automation tool",
+          "seo_title": "Open-source AI desktop automation backend - DeskDive",
+          "telegraph_angle": "Explain the architecture of local desktop automation backends and the safety trade-offs of giving AI pointer control."
+        },
+        "tension": "You burn hours wrestling with heavy Electron shells, missing multi-monitor DPI scaling, and missing physical safety switches that let runaway scripts click things they shouldn't.",
+        "turn": "DeskDive replaces those heavyweight wrappers with a native Rust binary that handles screen observation and pointer control locally, though Wayland setups still require manual fallback handling for input origin verification.",
+        "verdict": "An essential utility for developers experimenting with local computer-use agents who need low-latency capture without commercial lock-in.",
+        "who_for": "Developers building or running local desktop agents who want to bypass vendor-locked consumer tools.",
+        "why_now": "The rise of desktop-capable AI models has collided with clunky, proprietary wrapper apps that demand high monthly fees and lack local safety boundaries."
+      },
+      "hn_points": 36,
+      "homepage": "https://lymvista.github.io/DeskDive/",
+      "id": 1497571407,
+      "image_url": "https://i.ibb.co/jZ6cZCKq/lymvista-deskdive-readme-preview-0e17e00025a0.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "CSS": 24537,
+        "HTML": 277574,
+        "JavaScript": 18471,
+        "Python": 112096,
+        "Rust": 4243086
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif",
+        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-how-it-works.png",
+        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-benchmarks.png",
+        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-logo-light.png"
+      ],
+      "name": "DeskDive",
+      "open_issues": 74,
+      "published_at": "2026-12-19T01:14:02.372103Z",
+      "pushed_at": "2026-12-19T00:10:10Z",
+      "readme_fp": "a9779970e672514a",
+      "repo_id": 1497571407,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 74.15,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 3326,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3738",
+      "telegram_message_id": 3738,
+      "telegraph_url": "https://telegra.ph/DeskDive-Open-Source-Rust-Desktop-Control-Alternative-to-OpenAI-Skydive-12-19",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ],
+      "updated_at": "2026-12-19T01:13:38Z",
+      "url": "https://github.com/lymvista/DeskDive",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "mdiri-ai/soduwork": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -26656,114 +26794,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 13,
-      "created_at": "2026-12-15T09:45:49Z",
-      "default_branch": "main",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "disabled": false,
-      "fork": false,
-      "forks": 364,
-      "forks_count": 364,
-      "full_name": "lymvista/DeskDive",
-      "has_readme": true,
-      "hn_points": 36,
-      "homepage": "https://lymvista.github.io/DeskDive/",
-      "id": 1497571407,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "CSS": 24537,
-        "HTML": 160786,
-        "JavaScript": 18471,
-        "Python": 96054,
-        "Rust": 1791718
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-demo.gif",
-        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-how-it-works.png",
-        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-benchmarks.png",
-        "https://raw.githubusercontent.com/lymvista/DeskDive/main/assets/deskdive-logo-light.png"
-      ],
-      "name": "DeskDive",
-      "non_software_reason": "",
-      "open_issues": 74,
-      "open_issues_count": 74,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-19T00:10:10Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<picture>\n  <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/deskdive-logo-dark.png\">\n  <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/deskdive-logo-light.png\">\n  <img alt=\"DeskDive\" src=\"assets/deskdive-logo-light.png\" width=\"300\">\n</picture>\n\n# DeskDive\n\n**Native Rust open-source desktop control for Linux, macOS, and Windows.**\n**Any model. One ~14–18 MB binary. Instant physical takeover and local confirmation.**\n\n<sub>Upgrading from v0.3? Read the <a href=\"https://github.com/lymvista/DeskDive/discussions\">v0.4.0 upgrade and architecture guide in Discussions</a>.</sub>\n\n<p>\n  English |\n  <a href=\"README.zh-CN.md\">简体中文</a> |\n  <a href=\"docs/i18n/README.ja.md\">日本語</a> |\n  <a href=\"docs/i18n/README.ko.md\">한국어</a> |\n  <a href=\"docs/i18n/README.es.md\">Español</a> |\n  <a href=\"docs/i18n/README.pt-BR.md\">Português</a>\n</p>\n\n<p>\n  <a href=\"https://github.com/lymvista/DeskDive/releases/tag/v0.4.0\"><img alt=\"Release v0.4.0\" src=\"https://img.shields.io/badge/release-v0.4.0-D94E28?style=flat-square\"></a>\n  <a href=\"LICENSE-MIT\"><img alt=\"License: MIT OR Apache-2.0\" src=\"https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-111214?style=fla",
-      "readme_len": 10406,
-      "repo_id": 1497571407,
-      "score": 74.15,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.6,
-        "appeal": 0.833,
-        "burst": 0.611,
-        "community": 0.648,
-        "content": 0.759,
-        "corroboration": 0.981,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 100.8,
-        "forks_rate": 0.963,
-        "freshness": 0.741,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.667,
-        "reliability": 0.5,
-        "stars_per_day": 912.75
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-18",
-          2260,
-          257
-        ]
-      ],
-      "stargazers_count": 3296,
-      "stars": 3296,
-      "topics": [
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek",
-        "desktop-agent",
-        "desktop-automation",
-        "gemini-live",
-        "gui-agent",
-        "linux",
-        "macos",
-        "mcp",
-        "ollama",
-        "openai-skydive",
-        "rust",
-        "skydive",
-        "skydive-alternative",
-        "voice-control",
-        "windows"
-      ],
-      "updated_at": "2026-12-19T00:21:56Z",
-      "url": "https://github.com/lymvista/DeskDive"
-    },
     {
       "archived": false,
       "contributors_count": 157,
@@ -50663,8 +50693,8 @@
     "lymvista/deskdive": {
       "first_seen_at": "2026-12-18T00:25:56.037578Z",
       "full_name": "lymvista/DeskDive",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-19T00:25:46.324899Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-19T01:14:02.372425Z",
       "repo_id": 1497571407,
       "sources": [
         "github_search",
@@ -50679,8 +50709,8 @@
         ],
         [
           "2026-12-19",
-          3296,
-          364
+          3326,
+          368
         ]
       ]
     },
