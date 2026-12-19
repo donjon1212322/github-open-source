@@ -1233,11 +1233,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-18T13:34:27.828283Z",
+      "finished_at": "2026-12-19T13:33:56.374394Z",
       "published": true,
       "reason": "published",
-      "repo": "tiann/idroid",
-      "url": "https://dev.to/githubopensource/idroid-run-ios-on-android-open-source-virtual-machine-45ak"
+      "repo": "lymvista/deskdive",
+      "url": "https://dev.to/githubopensource/open-source-ai-desktop-automation-backend-deskdive-3m36"
     },
     "collect": {
       "discovered": 445,
@@ -17333,7 +17333,13 @@
       "visual_kind": "card"
     },
     "lymvista/deskdive": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5312335,
+          "published_at": "2026-12-19T13:33:56.374242Z",
+          "url": "https://dev.to/githubopensource/open-source-ai-desktop-automation-backend-deskdive-3m36"
+        }
+      },
       "card_style": "",
       "category": "DevTools",
       "contributors_count": 13,
@@ -17352,6 +17358,7 @@
       },
       "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "description_fp": "5787aba958cef24f",
+      "devto_cover_url": "https://i.ibb.co/5hHvYFj1/lymvista-deskdive-devto-cover-8dcde8a1b9e2.png",
       "forks": 368,
       "full_name": "lymvista/DeskDive",
       "generated": {
