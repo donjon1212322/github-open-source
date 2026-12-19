@@ -1358,13 +1358,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5307055,
-      "finished_at": "2026-12-18T22:23:55.214580Z",
+      "devto_id": 5314998,
+      "finished_at": "2026-12-19T22:23:52.548877Z",
       "published": true,
-      "title": "NemoChonk Nano: Mistral 5 drops alongside local edge models and keyboard transformers",
-      "topic_key": "model-releases-and-edge-ai",
-      "url": "https://dev.to/githubopensource/nemochonk-nano-mistral-5-drops-alongside-local-edge-models-and-keyboard-transformers-4i7e",
-      "words": 1037
+      "title": "Navigating the New Wave: Gemini Helium, Rattle, and Muse Glimmer 1.5",
+      "topic_key": "model-releases",
+      "url": "https://dev.to/githubopensource/navigating-the-new-wave-gemini-helium-rattle-and-muse-glimmer-15-1ima",
+      "words": 1061
     },
     "poll-close": {
       "finished_at": "2026-12-17T18:53:50.431696Z",
@@ -6571,6 +6571,7 @@
         "Phonon"
       ],
       "narrative_hook": "Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.",
+      "news_cover_url": "https://i.ibb.co/0RB5x2dT/project-news-cover-e5c153192000.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.</b>\n\n🧬 <b>In this brief:</b> Gemini Helium · Hydrogen · Neon · Carbon · Muse Glimmer 1.5 · Qwen4-35B-A3B · GPT-Live 1.2 · Quip · Phonon\n\n<b>1/ Gemini Helium</b>\nGoogle released Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens.\nIt matches Hydrogen's intelligence index while using over 40% fewer output tokens.\nIt offers faster agent execution times at a lower median cost for everyday tasks.\n<i>the model card is up</i>\n\n<b>2/ Rattle Programming Language</b>\nAnthropic released Rattle, a Rust-based programming language for fully verifiable programs.\nIt uses function contracts and checks proofs to ensure correctness down to x86 bytes.\nIt removes the need for manual code verification, acting as an ideal reward loop for coding models.\n<i>the repository is public</i>\n\n<b>3/ Muse Glimmer 1.5</b>\nMuse Glimmer 1.5 launched as a 30-billion parameter open model for local execution.\nContext length expanded to one million tokens with support for INT4 and NVFP4 quantized formats.\nDevelopers can run local agentic coding workloads on consumer hardware with a full million-token context.\n<i>weights are on Hugging Face</i>\n\n<b>4/ GPT-Live 1.2</b>\nOpenAI rolled out GPT-Live 1.2 with simultaneous vision, hearing, and speech capabilities.\nThe model continuously analyzes camera feeds to provide real-time interactive assistance.\nReal-time multimodal streaming opens up reactive assistant use cases on mobile devices.\n<i>the announcement post is live</i>\n\n<b>5/ Phonon Speech Models</b>\nNew open speech synthesis models were released starting at 11.5 megabytes.\nThe 13-million parameter voice cloning variant reduced the word error rate to 1.83%.\nExtremely small footprints enable fully offline voice cloning on embedded devices and wearables.\n<i>the technical blog is published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini 4 Helium has started rolling out on Gemini apps</i>\n◻️ <i>Muse Glimmer 1.5 is now available on Meta APIs</i>\n◻️ <i>Astra broke Vending-Bench 2 in simulation</i>\n\n<i>Which of these model updates or developer tools are you integrating into your stack first?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-19T12:49:23.009521Z",
