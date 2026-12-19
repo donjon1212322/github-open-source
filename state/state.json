@@ -1215,6 +1215,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-19T20:23:55.810251+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 11,
+        "likes": 88,
+        "missing": 0,
+        "ok": true,
+        "posts": 65,
+        "replies": 3,
+        "reposts": 1
+      },
+      "date": "2026-12-19",
+      "devto": {
+        "articles": 59,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 7,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 1059
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Four Model Releases and New Context Controls Hit the Wire This Week",
+            "views": 80
+          }
+        ],
+        "views": 2106,
+        "views_available": true,
+        "views_per_article": 35.7,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1292,7 +1343,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-18T20:24:10.191510Z",
+      "finished_at": "2026-12-19T20:23:55.810251Z",
       "reason": "measured",
       "updated": 12
     },
@@ -6108,9 +6159,9 @@
       "topic_key": "hardware-and-engineering-workarounds",
       "video_id": "tg-20261216-93b788551b",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 120,
-      "views_age_hours": 61.6,
-      "views_at_24h": 82,
+      "views": 126,
+      "views_age_hours": 79.6,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-16T20:23:52.408906Z",
@@ -6141,6 +6192,11 @@
           "at": "2026-12-19T02:23:56.129053Z",
           "reactions": 0,
           "views": 120
+        },
+        {
+          "at": "2026-12-19T20:24:04.034344Z",
+          "reactions": 0,
+          "views": 126
         }
       ],
       "views_measured_24h": 99,
@@ -6250,9 +6306,9 @@
       "topic_key": "browser-ai-and-local-models",
       "video_id": "tg-20261217-4045829dd1",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 96,
-      "views_age_hours": 37.6,
-      "views_at_24h": 79,
+      "views": 106,
+      "views_age_hours": 55.6,
+      "views_at_24h": 74,
       "views_history": [
         {
           "at": "2026-12-17T20:23:53.118939Z",
@@ -6273,6 +6329,11 @@
           "at": "2026-12-19T02:23:55.818442Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-19T20:24:03.540445Z",
+          "reactions": 0,
+          "views": 106
         }
       ],
       "views_measured_24h": 92,
@@ -6390,9 +6451,9 @@
       "topic_key": "model-releases-and-edge-ai",
       "video_id": "tg-20261218-0075094ee6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 58,
-      "views_age_hours": 13.6,
-      "views_at_24h": 84,
+      "views": 82,
+      "views_age_hours": 31.6,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-18T20:24:17.068493Z",
@@ -6403,8 +6464,15 @@
           "at": "2026-12-19T02:23:55.491137Z",
           "reactions": 0,
           "views": 58
+        },
+        {
+          "at": "2026-12-19T20:24:02.993749Z",
+          "reactions": 0,
+          "views": 82
         }
-      ]
+      ],
+      "views_measured_24h": 82,
+      "views_measured_24h_age": 31.6
     },
     {
       "Gemini_video_input": false,
@@ -6507,6 +6575,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six major model drops hit the feeds this week, and the thing I can't stop thinking about is a programming language built specifically to eliminate manual code verification.</b>\n\n🧬 <b>In this brief:</b> Gemini Helium · Hydrogen · Neon · Carbon · Muse Glimmer 1.5 · Qwen4-35B-A3B · GPT-Live 1.2 · Quip · Phonon\n\n<b>1/ Gemini Helium</b>\nGoogle released Gemini Helium at $1.50 per million input tokens and $7.50 per million output tokens.\nIt matches Hydrogen's intelligence index while using over 40% fewer output tokens.\nIt offers faster agent execution times at a lower median cost for everyday tasks.\n<i>the model card is up</i>\n\n<b>2/ Rattle Programming Language</b>\nAnthropic released Rattle, a Rust-based programming language for fully verifiable programs.\nIt uses function contracts and checks proofs to ensure correctness down to x86 bytes.\nIt removes the need for manual code verification, acting as an ideal reward loop for coding models.\n<i>the repository is public</i>\n\n<b>3/ Muse Glimmer 1.5</b>\nMuse Glimmer 1.5 launched as a 30-billion parameter open model for local execution.\nContext length expanded to one million tokens with support for INT4 and NVFP4 quantized formats.\nDevelopers can run local agentic coding workloads on consumer hardware with a full million-token context.\n<i>weights are on Hugging Face</i>\n\n<b>4/ GPT-Live 1.2</b>\nOpenAI rolled out GPT-Live 1.2 with simultaneous vision, hearing, and speech capabilities.\nThe model continuously analyzes camera feeds to provide real-time interactive assistance.\nReal-time multimodal streaming opens up reactive assistant use cases on mobile devices.\n<i>the announcement post is live</i>\n\n<b>5/ Phonon Speech Models</b>\nNew open speech synthesis models were released starting at 11.5 megabytes.\nThe 13-million parameter voice cloning variant reduced the word error rate to 1.83%.\nExtremely small footprints enable fully offline voice cloning on embedded devices and wearables.\n<i>the technical blog is published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Gemini 4 Helium has started rolling out on Gemini apps</i>\n◻️ <i>Muse Glimmer 1.5 is now available on Meta APIs</i>\n◻️ <i>Astra broke Vending-Bench 2 in simulation</i>\n\n<i>Which of these model updates or developer tools are you integrating into your stack first?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-19T12:49:23.009521Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -6518,7 +6587,17 @@
       "telegram_message_id": 3739,
       "topic_key": "model-releases",
       "video_id": "tg-20261219-2502e9bd39",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 57,
+      "views_age_hours": 7.6,
+      "views_at_24h": 114,
+      "views_history": [
+        {
+          "at": "2026-12-19T20:24:02.510953Z",
+          "reactions": 0,
+          "views": 57
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -6891,10 +6970,10 @@
       ],
       "updated_at": "2026-12-16T15:13:10Z",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "value_score": 33.16,
-      "views": 113,
-      "views_age_hours": 59.2,
-      "views_at_24h": 78,
+      "value_score": 31.82,
+      "views": 119,
+      "views_age_hours": 77.2,
+      "views_at_24h": 76,
       "views_history": [
         {
           "at": "2026-12-16T20:23:48.100694Z",
@@ -6925,6 +7004,11 @@
           "at": "2026-12-19T02:23:54.167240Z",
           "reactions": 0,
           "views": 113
+        },
+        {
+          "at": "2026-12-19T20:24:01.485029Z",
+          "reactions": 0,
+          "views": 119
         }
       ],
       "views_measured_24h": 91,
@@ -7938,10 +8022,10 @@
       "topics": [],
       "updated_at": "2026-12-18T15:07:34Z",
       "url": "https://github.com/azakhary/humanoit",
-      "value_score": 43.85,
-      "views": 63,
-      "views_age_hours": 11.2,
-      "views_at_24h": 102,
+      "value_score": 35.92,
+      "views": 91,
+      "views_age_hours": 29.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-18T20:24:11.256108Z",
@@ -7952,8 +8036,15 @@
           "at": "2026-12-19T02:23:52.105184Z",
           "reactions": 0,
           "views": 63
+        },
+        {
+          "at": "2026-12-19T20:23:58.409963Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
+      "views_measured_24h": 91,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -13082,10 +13173,10 @@
       "topics": [],
       "updated_at": "2026-12-17T18:06:25Z",
       "url": "https://github.com/jesdga95/basalt",
-      "value_score": 36.28,
-      "views": 96,
-      "views_age_hours": 32.2,
-      "views_at_24h": 85,
+      "value_score": 33.31,
+      "views": 109,
+      "views_age_hours": 50.2,
+      "views_at_24h": 78,
       "views_history": [
         {
           "at": "2026-12-17T20:23:48.795326Z",
@@ -13106,6 +13197,11 @@
           "at": "2026-12-19T02:23:52.767124Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-19T20:23:59.437905Z",
+          "reactions": 0,
+          "views": 109
         }
       ],
       "views_measured_24h": 92,
@@ -16542,10 +16638,10 @@
       "topics": [],
       "updated_at": "2026-12-18T18:02:36Z",
       "url": "https://github.com/lostfnm/hotd0g",
-      "value_score": 37.13,
-      "views": 45,
-      "views_age_hours": 8.2,
-      "views_at_24h": 87,
+      "value_score": 33.04,
+      "views": 80,
+      "views_age_hours": 26.2,
+      "views_at_24h": 77,
       "views_history": [
         {
           "at": "2026-12-18T20:24:10.730126Z",
@@ -16556,8 +16652,15 @@
           "at": "2026-12-19T02:23:51.704201Z",
           "reactions": 0,
           "views": 45
+        },
+        {
+          "at": "2026-12-19T20:23:57.878889Z",
+          "reactions": 0,
+          "views": 80
         }
       ],
+      "views_measured_24h": 80,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -17492,15 +17595,20 @@
       ],
       "updated_at": "2026-12-19T01:13:38Z",
       "url": "https://github.com/lymvista/DeskDive",
-      "value_score": 25.29,
-      "views": 12,
-      "views_age_hours": 1.2,
-      "views_at_24h": 58,
+      "value_score": 38.74,
+      "views": 78,
+      "views_age_hours": 19.2,
+      "views_at_24h": 91,
       "views_history": [
         {
           "at": "2026-12-19T02:23:51.322889Z",
           "reactions": 0,
           "views": 12
+        },
+        {
+          "at": "2026-12-19T20:23:57.373520Z",
+          "reactions": 0,
+          "views": 78
         }
       ],
       "visual_host": "imgbb",
@@ -18920,6 +19028,7 @@
       "open_issues": 10,
       "published_at": "2026-12-19T18:14:09.582873Z",
       "pushed_at": "2026-12-16T03:03:22Z",
+      "reactions": 0,
       "readme_fp": "19ea6ecab48407a0",
       "repo_id": 1498578373,
       "revisit_of": "",
@@ -18937,6 +19046,17 @@
       "topics": [],
       "updated_at": "2026-12-19T16:48:30Z",
       "url": "https://github.com/naklecha/caramel-2",
+      "value_score": 28.58,
+      "views": 18,
+      "views_age_hours": 2.2,
+      "views_at_24h": 67,
+      "views_history": [
+        {
+          "at": "2026-12-19T20:23:56.348001Z",
+          "reactions": 0,
+          "views": 18
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -19870,6 +19990,7 @@
       "open_issues": 35,
       "published_at": "2026-12-19T15:14:08.263667Z",
       "pushed_at": "2026-12-17T01:39:55Z",
+      "reactions": 0,
       "readme_fp": "67f579028e60b1d7",
       "repo_id": 1465096154,
       "revisit_of": "",
@@ -19887,6 +20008,17 @@
       "topics": [],
       "updated_at": "2026-12-19T14:49:19Z",
       "url": "https://github.com/onekb/OpenUU",
+      "value_score": 40.52,
+      "views": 40,
+      "views_age_hours": 5.2,
+      "views_at_24h": 95,
+      "views_history": [
+        {
+          "at": "2026-12-19T20:23:56.836683Z",
+          "reactions": 0,
+          "views": 40
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -20738,9 +20870,9 @@
       "topics": [],
       "updated_at": "2026-12-16T17:40:38Z",
       "url": "https://github.com/petergpt/cpp-3d-styles",
-      "value_score": 31.82,
-      "views": 107,
-      "views_age_hours": 56.2,
+      "value_score": 31.66,
+      "views": 115,
+      "views_age_hours": 74.2,
       "views_at_24h": 74,
       "views_history": [
         {
@@ -20772,6 +20904,11 @@
           "at": "2026-12-19T02:23:53.817694Z",
           "reactions": 0,
           "views": 107
+        },
+        {
+          "at": "2026-12-19T20:24:00.964997Z",
+          "reactions": 0,
+          "views": 115
         }
       ],
       "views_measured_24h": 85,
@@ -22690,10 +22827,10 @@
       ],
       "updated_at": "2026-12-17T01:13:21Z",
       "url": "https://github.com/saadkamal/opensky",
-      "value_score": 36.84,
-      "views": 120,
-      "views_age_hours": 49.2,
-      "views_at_24h": 86,
+      "value_score": 35.15,
+      "views": 124,
+      "views_age_hours": 67.2,
+      "views_at_24h": 82,
       "views_history": [
         {
           "at": "2026-12-17T02:24:08.875612Z",
@@ -22719,6 +22856,11 @@
           "at": "2026-12-19T02:23:53.461703Z",
           "reactions": 0,
           "views": 120
+        },
+        {
+          "at": "2026-12-19T20:24:00.454974Z",
+          "reactions": 0,
+          "views": 124
         }
       ],
       "views_measured_24h": 95,
@@ -23582,10 +23724,10 @@
       "topics": [],
       "updated_at": "2026-12-16T01:13:53Z",
       "url": "https://github.com/skuza-oss/vodka",
-      "value_score": 36.77,
-      "views": 133,
-      "views_age_hours": 73.2,
-      "views_at_24h": 86,
+      "value_score": 35.91,
+      "views": 142,
+      "views_age_hours": 91.2,
+      "views_at_24h": 85,
       "views_history": [
         {
           "at": "2026-12-16T02:23:51.681828Z",
@@ -23621,6 +23763,11 @@
           "at": "2026-12-19T02:23:54.518750Z",
           "reactions": 0,
           "views": 133
+        },
+        {
+          "at": "2026-12-19T20:24:02.025911Z",
+          "reactions": 0,
+          "views": 142
         }
       ],
       "views_measured_24h": 98,
@@ -24353,10 +24500,10 @@
       ],
       "updated_at": "2026-12-17T15:13:44Z",
       "url": "https://github.com/sudiptacmd/homedroid",
-      "value_score": 33.71,
-      "views": 93,
-      "views_age_hours": 35.2,
-      "views_at_24h": 79,
+      "value_score": 31.35,
+      "views": 104,
+      "views_age_hours": 53.2,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-17T20:23:49.158610Z",
@@ -24377,6 +24524,11 @@
           "at": "2026-12-19T02:23:53.119200Z",
           "reactions": 0,
           "views": 93
+        },
+        {
+          "at": "2026-12-19T20:23:59.930305Z",
+          "reactions": 0,
+          "views": 104
         }
       ],
       "views_measured_24h": 89,
@@ -24814,10 +24966,10 @@
       ],
       "updated_at": "2026-12-18T01:13:57Z",
       "url": "https://github.com/tiann/iDroid",
-      "value_score": 41.86,
-      "views": 95,
-      "views_age_hours": 25.2,
-      "views_at_24h": 93,
+      "value_score": 38.62,
+      "views": 112,
+      "views_age_hours": 43.2,
+      "views_at_24h": 86,
       "views_history": [
         {
           "at": "2026-12-18T02:23:53.459853Z",
@@ -24833,6 +24985,11 @@
           "at": "2026-12-19T02:23:52.442115Z",
           "reactions": 1,
           "views": 95
+        },
+        {
+          "at": "2026-12-19T20:23:58.904003Z",
+          "reactions": 1,
+          "views": 112
         }
       ],
       "views_measured_24h": 95,
