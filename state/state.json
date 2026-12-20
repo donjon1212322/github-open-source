@@ -1428,13 +1428,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5314998,
-      "finished_at": "2026-12-19T22:23:52.548877Z",
+      "devto_id": 5322241,
+      "finished_at": "2026-12-20T22:24:14.958866Z",
       "published": true,
-      "title": "Navigating the New Wave: Gemini Helium, Rattle, and Muse Glimmer 1.5",
-      "topic_key": "model-releases",
-      "url": "https://dev.to/githubopensource/navigating-the-new-wave-gemini-helium-rattle-and-muse-glimmer-15-1ima",
-      "words": 1061
+      "title": "Skydive arrives on Windows, NVIDIA opens up NOCA, and AI tackles advanced math",
+      "topic_key": "desktop-agents-and-tools",
+      "url": "https://dev.to/githubopensource/skydive-arrives-on-windows-nvidia-opens-up-noca-and-ai-tackles-advanced-math-3ll7",
+      "words": 1141
     },
     "poll-close": {
       "finished_at": "2026-12-17T18:53:50.431696Z",
@@ -6787,6 +6787,7 @@
         "Internal Model"
       ],
       "narrative_hook": "Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.",
+      "news_cover_url": "https://i.ibb.co/cKmvZVvp/project-news-cover-d00b7482c40f.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.</b>\n\n🧬 <b>In this brief:</b> Skydive · ChatGPT · NOCA · AutoFA · Internal Model\n\n<b>1/ OpenAI Skydive on Windows</b>\nSkydive arrived in the ChatGPT app for Windows with live screen viewing and voice control.\nPlus and Business Standard subscribers received one free hour of Skydive per week until January 2.\nBringing live desktop agents to Windows broadens real-time UI automation beyond macOS.\n<i>the OpenAI help article is up</i>\n\n<b>2/ Nvidia NOCA Agent</b>\nNVIDIA open-sourced NOCA under the Apache 2.0 license.\nThe agent can run 8 tasks simultaneously across 8 isolated virtual machines.\nIt gives developers a fully open framework for complex multi-app desktop orchestration.\n<i>the GitHub repository is public</i>\n\n<b>3/ Nvidia AutoFA Debugger</b>\nNVIDIA released AutoFA, an automated failure analysis tool for AI agents.\nThe tool analyzed 4,110 failed executions to surface 31 distinct error types.\nDebugging agent loops manually is painful, and automated root-cause analysis cuts down hours of log parsing.\n<i>the repository and analysis stats are published</i>\n\n<b>4/ OpenAI Math Papers</b>\nOpenAI published four scientific papers on GitHub authored by an internal model.\nThe papers include a proposed proof for the Birch and Swinnerton-Dyer conjecture.\nUsing frontier models to crack decades-old math problems moves LLMs from text generation to genuine mathematical discovery.\n<i>the papers are on GitHub</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Mistral develops Bytes proactive AI agents for Vibe</i>\n◻️ <i>Google officially rolled out Gemini Helium replacing Hydrogen</i>\n\n<i>What is the most frustrating failure mode you keep hitting when building autonomous agent loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-20T12:49:37.868854Z",
