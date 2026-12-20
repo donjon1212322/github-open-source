@@ -1,5 +1,25 @@
 {
-  "active_poll": {},
+  "active_poll": {
+    "axis": "friction",
+    "chat_id": "@GitHub_Open_Source",
+    "clusters": [],
+    "gemini_fallback": true,
+    "message_id": 3746,
+    "opened_at": "2026-12-20T18:14:43.093145Z",
+    "option_keys": [
+      "no_docker",
+      "license",
+      "paid_api",
+      "deps"
+    ],
+    "option_map": {},
+    "option_topics": {},
+    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3730\">opensky</a></b>\n   ⭐ 2 944 — Open-source alternative to OpenAI Skydive that controls your desktop by voice or text across macOS, Windows and Linux\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3738\">DeskDive</a></b>\n   ⭐ 3 326 — Open-source alternative to OpenAI Skydive that runs as a 17 MB Rust binary across Linux, macOS, and Windows.\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3742\">hyperframes</a></b>\n   ⭐ 110 601 — Open-source AI video editor for TypeScript that lets you write HTML and render deterministic MP4 videos\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3728\">ACE-Music-V1-Flash</a></b>\n   ⭐ 2 862 — Open-source text-to-music tool that runs locally on consumer GPUs to generate songs faster than they play.\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3721\">ARTEX</a></b>\n   ⭐ 41 332 — Go penetration testing CLI and platform that automates multi-agent offensive security and evidence gathering\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ Which tools we filter out — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #javascript #rust #weekly",
+    "question": "What most often stops you from trying a new tool?",
+    "repos": {},
+    "simplified": false,
+    "type": "friction"
+  },
   "audience_profile": {
     "axes": {
       "depth": {
@@ -1323,12 +1343,12 @@
       "started_at": "2026-12-20T00:23:57.996962Z"
     },
     "digest": {
-      "finished_at": "2026-12-13T18:14:26.540851Z",
+      "finished_at": "2026-12-20T18:14:43.317768Z",
       "gemini_fallback": true,
-      "poll_message_id": 3716,
-      "poll_type": "depth",
-      "telegram_message_id": 3715,
-      "week": "2026-W50"
+      "poll_message_id": 3746,
+      "poll_type": "friction",
+      "telegram_message_id": 3745,
+      "week": "2026-W51"
     },
     "facebook-handoff": {
       "finished_at": "2026-12-19T18:31:41.385479Z",
