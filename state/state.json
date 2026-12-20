@@ -1288,6 +1288,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-20T20:23:50.237558+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 92,
+        "missing": 0,
+        "ok": true,
+        "posts": 67,
+        "replies": 4,
+        "reposts": 1
+      },
+      "date": "2026-12-20",
+      "devto": {
+        "articles": 59,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 7,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 1079
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Four Model Releases and New Context Controls Hit the Wire This Week",
+            "views": 80
+          }
+        ],
+        "views": 2060,
+        "views_available": true,
+        "views_per_article": 34.9,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1362,7 +1413,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-19T20:23:55.810251Z",
+      "finished_at": "2026-12-20T20:23:50.237558Z",
       "reason": "measured",
       "updated": 12
     },
@@ -6332,9 +6383,9 @@
       "topic_key": "browser-ai-and-local-models",
       "video_id": "tg-20261217-4045829dd1",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 108,
-      "views_age_hours": 61.6,
-      "views_at_24h": 73,
+      "views": 114,
+      "views_age_hours": 79.6,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-17T20:23:53.118939Z",
@@ -6365,6 +6416,11 @@
           "at": "2026-12-20T02:24:02.788339Z",
           "reactions": 0,
           "views": 108
+        },
+        {
+          "at": "2026-12-20T20:23:56.532263Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 92,
@@ -6482,9 +6538,9 @@
       "topic_key": "model-releases-and-edge-ai",
       "video_id": "tg-20261218-0075094ee6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 86,
-      "views_age_hours": 37.6,
-      "views_at_24h": 71,
+      "views": 94,
+      "views_age_hours": 55.6,
+      "views_at_24h": 66,
       "views_history": [
         {
           "at": "2026-12-18T20:24:17.068493Z",
@@ -6505,6 +6561,11 @@
           "at": "2026-12-20T02:24:02.340448Z",
           "reactions": 0,
           "views": 86
+        },
+        {
+          "at": "2026-12-20T20:23:56.152719Z",
+          "reactions": 0,
+          "views": 94
         }
       ],
       "views_measured_24h": 82,
@@ -6625,9 +6686,9 @@
       "topic_key": "model-releases",
       "video_id": "tg-20261219-2502e9bd39",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 68,
-      "views_age_hours": 13.6,
-      "views_at_24h": 98,
+      "views": 93,
+      "views_age_hours": 31.6,
+      "views_at_24h": 83,
       "views_history": [
         {
           "at": "2026-12-19T20:24:02.510953Z",
@@ -6638,8 +6699,15 @@
           "at": "2026-12-20T02:24:01.903018Z",
           "reactions": 0,
           "views": 68
+        },
+        {
+          "at": "2026-12-20T20:23:55.770307Z",
+          "reactions": 0,
+          "views": 93
         }
-      ]
+      ],
+      "views_measured_24h": 93,
+      "views_measured_24h_age": 31.6
     },
     {
       "Gemini_video_input": false,
@@ -6723,6 +6791,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.</b>\n\n🧬 <b>In this brief:</b> Skydive · ChatGPT · NOCA · AutoFA · Internal Model\n\n<b>1/ OpenAI Skydive on Windows</b>\nSkydive arrived in the ChatGPT app for Windows with live screen viewing and voice control.\nPlus and Business Standard subscribers received one free hour of Skydive per week until January 2.\nBringing live desktop agents to Windows broadens real-time UI automation beyond macOS.\n<i>the OpenAI help article is up</i>\n\n<b>2/ Nvidia NOCA Agent</b>\nNVIDIA open-sourced NOCA under the Apache 2.0 license.\nThe agent can run 8 tasks simultaneously across 8 isolated virtual machines.\nIt gives developers a fully open framework for complex multi-app desktop orchestration.\n<i>the GitHub repository is public</i>\n\n<b>3/ Nvidia AutoFA Debugger</b>\nNVIDIA released AutoFA, an automated failure analysis tool for AI agents.\nThe tool analyzed 4,110 failed executions to surface 31 distinct error types.\nDebugging agent loops manually is painful, and automated root-cause analysis cuts down hours of log parsing.\n<i>the repository and analysis stats are published</i>\n\n<b>4/ OpenAI Math Papers</b>\nOpenAI published four scientific papers on GitHub authored by an internal model.\nThe papers include a proposed proof for the Birch and Swinnerton-Dyer conjecture.\nUsing frontier models to crack decades-old math problems moves LLMs from text generation to genuine mathematical discovery.\n<i>the papers are on GitHub</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Mistral develops Bytes proactive AI agents for Vibe</i>\n◻️ <i>Google officially rolled out Gemini Helium replacing Hydrogen</i>\n\n<i>What is the most frustrating failure mode you keep hitting when building autonomous agent loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-20T12:49:37.868854Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -6733,7 +6802,17 @@
       "telegram_message_id": 3743,
       "topic_key": "desktop-agents-and-tools",
       "video_id": "tg-20261220-a968303260",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 36,
+      "views_age_hours": 7.6,
+      "views_at_24h": 72,
+      "views_history": [
+        {
+          "at": "2026-12-20T20:23:55.379474Z",
+          "reactions": 0,
+          "views": 36
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -7788,6 +7867,7 @@
       "open_issues": 120,
       "published_at": "2026-12-20T15:14:24.634733Z",
       "pushed_at": "2026-12-20T15:13:52Z",
+      "reactions": 0,
       "readme_fp": "5196ceb8449a8fc8",
       "repo_id": 1429303647,
       "revisit_of": "",
@@ -7805,6 +7885,17 @@
       "topics": [],
       "updated_at": "2026-12-20T15:08:38Z",
       "url": "https://github.com/anomalyco/rune",
+      "value_score": 31.15,
+      "views": 31,
+      "views_age_hours": 5.2,
+      "views_at_24h": 73,
+      "views_history": [
+        {
+          "at": "2026-12-20T20:23:50.678194Z",
+          "reactions": 0,
+          "views": 31
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -8284,10 +8375,10 @@
       "topics": [],
       "updated_at": "2026-12-18T15:07:34Z",
       "url": "https://github.com/azakhary/humanoit",
-      "value_score": 33.79,
-      "views": 94,
-      "views_age_hours": 35.2,
-      "views_at_24h": 80,
+      "value_score": 31.68,
+      "views": 106,
+      "views_age_hours": 53.2,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-18T20:24:11.256108Z",
@@ -8308,6 +8399,11 @@
           "at": "2026-12-20T02:23:58.733672Z",
           "reactions": 0,
           "views": 94
+        },
+        {
+          "at": "2026-12-20T20:23:53.029971Z",
+          "reactions": 0,
+          "views": 106
         }
       ],
       "views_measured_24h": 91,
@@ -12042,15 +12138,20 @@
       ],
       "updated_at": "2026-12-20T01:00:12Z",
       "url": "https://github.com/heygen-com/hyperframes",
-      "value_score": 18.84,
-      "views": 9,
-      "views_age_hours": 1.2,
-      "views_at_24h": 44,
+      "value_score": 35.96,
+      "views": 73,
+      "views_age_hours": 19.2,
+      "views_at_24h": 85,
       "views_history": [
         {
           "at": "2026-12-20T02:23:56.429428Z",
           "reactions": 0,
           "views": 9
+        },
+        {
+          "at": "2026-12-20T20:23:51.077987Z",
+          "reactions": 0,
+          "views": 73
         }
       ],
       "visual_host": "imgbb",
@@ -13608,10 +13709,10 @@
       "topics": [],
       "updated_at": "2026-12-17T18:06:25Z",
       "url": "https://github.com/jesdga95/basalt",
-      "value_score": 32.73,
-      "views": 111,
-      "views_age_hours": 56.2,
-      "views_at_24h": 77,
+      "value_score": 33.02,
+      "views": 122,
+      "views_age_hours": 74.2,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-17T20:23:48.795326Z",
@@ -13642,6 +13743,11 @@
           "at": "2026-12-20T02:23:59.661197Z",
           "reactions": 0,
           "views": 111
+        },
+        {
+          "at": "2026-12-20T20:23:53.807801Z",
+          "reactions": 0,
+          "views": 122
         }
       ],
       "views_measured_24h": 92,
@@ -17078,10 +17184,10 @@
       "topics": [],
       "updated_at": "2026-12-18T18:02:36Z",
       "url": "https://github.com/lostfnm/hotd0g",
-      "value_score": 31.48,
-      "views": 84,
-      "views_age_hours": 32.2,
-      "views_at_24h": 74,
+      "value_score": 28.78,
+      "views": 95,
+      "views_age_hours": 50.2,
+      "views_at_24h": 68,
       "views_history": [
         {
           "at": "2026-12-18T20:24:10.730126Z",
@@ -17102,6 +17208,11 @@
           "at": "2026-12-20T02:23:58.281910Z",
           "reactions": 0,
           "views": 84
+        },
+        {
+          "at": "2026-12-20T20:23:52.659241Z",
+          "reactions": 0,
+          "views": 95
         }
       ],
       "views_measured_24h": 80,
@@ -18040,10 +18151,10 @@
       ],
       "updated_at": "2026-12-19T01:13:38Z",
       "url": "https://github.com/lymvista/DeskDive",
-      "value_score": 35.36,
-      "views": 85,
-      "views_age_hours": 25.2,
-      "views_at_24h": 83,
+      "value_score": 33.07,
+      "views": 102,
+      "views_age_hours": 43.2,
+      "views_at_24h": 78,
       "views_history": [
         {
           "at": "2026-12-19T02:23:51.322889Z",
@@ -18059,6 +18170,11 @@
           "at": "2026-12-20T02:23:57.831886Z",
           "reactions": 0,
           "views": 85
+        },
+        {
+          "at": "2026-12-20T20:23:52.276042Z",
+          "reactions": 0,
+          "views": 102
         }
       ],
       "views_measured_24h": 85,
@@ -19498,10 +19614,10 @@
       "topics": [],
       "updated_at": "2026-12-19T16:48:30Z",
       "url": "https://github.com/naklecha/caramel-2",
-      "value_score": 35.17,
-      "views": 43,
-      "views_age_hours": 8.2,
-      "views_at_24h": 83,
+      "value_score": 31.13,
+      "views": 76,
+      "views_age_hours": 26.2,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-19T20:23:56.348001Z",
@@ -19512,8 +19628,15 @@
           "at": "2026-12-20T02:23:56.933683Z",
           "reactions": 0,
           "views": 43
+        },
+        {
+          "at": "2026-12-20T20:23:51.465629Z",
+          "reactions": 0,
+          "views": 76
         }
       ],
+      "views_measured_24h": 76,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -20465,10 +20588,10 @@
       "topics": [],
       "updated_at": "2026-12-19T14:49:19Z",
       "url": "https://github.com/onekb/OpenUU",
-      "value_score": 37.25,
-      "views": 54,
-      "views_age_hours": 11.2,
-      "views_at_24h": 88,
+      "value_score": 30.92,
+      "views": 79,
+      "views_age_hours": 29.2,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-19T20:23:56.836683Z",
@@ -20479,8 +20602,15 @@
           "at": "2026-12-20T02:23:57.390932Z",
           "reactions": 0,
           "views": 54
+        },
+        {
+          "at": "2026-12-20T20:23:51.862247Z",
+          "reactions": 0,
+          "views": 79
         }
       ],
+      "views_measured_24h": 79,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -21332,16 +21462,11 @@
       "topics": [],
       "updated_at": "2026-12-16T17:40:38Z",
       "url": "https://github.com/petergpt/cpp-3d-styles",
-      "value_score": 31.3,
-      "views": 118,
-      "views_age_hours": 80.2,
-      "views_at_24h": 74,
+      "value_score": 31.99,
+      "views": 131,
+      "views_age_hours": 98.2,
+      "views_at_24h": 77,
       "views_history": [
-        {
-          "at": "2026-12-16T20:23:47.722598Z",
-          "reactions": 0,
-          "views": 23
-        },
         {
           "at": "2026-12-17T02:24:09.171773Z",
           "reactions": 0,
@@ -21376,6 +21501,11 @@
           "at": "2026-12-20T02:24:01.013131Z",
           "reactions": 0,
           "views": 118
+        },
+        {
+          "at": "2026-12-20T20:23:54.984321Z",
+          "reactions": 0,
+          "views": 131
         }
       ],
       "views_measured_24h": 85,
@@ -23294,10 +23424,10 @@
       ],
       "updated_at": "2026-12-17T01:13:21Z",
       "url": "https://github.com/saadkamal/opensky",
-      "value_score": 35.36,
-      "views": 129,
-      "views_age_hours": 73.2,
-      "views_at_24h": 83,
+      "value_score": 35.41,
+      "views": 140,
+      "views_age_hours": 91.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-17T02:24:08.875612Z",
@@ -23333,6 +23463,11 @@
           "at": "2026-12-20T02:24:00.561905Z",
           "reactions": 0,
           "views": 129
+        },
+        {
+          "at": "2026-12-20T20:23:54.585558Z",
+          "reactions": 0,
+          "views": 140
         }
       ],
       "views_measured_24h": 95,
@@ -24972,10 +25107,10 @@
       ],
       "updated_at": "2026-12-17T15:13:44Z",
       "url": "https://github.com/sudiptacmd/homedroid",
-      "value_score": 30.55,
-      "views": 105,
-      "views_age_hours": 59.2,
-      "views_at_24h": 72,
+      "value_score": 29.94,
+      "views": 112,
+      "views_age_hours": 77.2,
+      "views_at_24h": 71,
       "views_history": [
         {
           "at": "2026-12-17T20:23:49.158610Z",
@@ -25006,6 +25141,11 @@
           "at": "2026-12-20T02:24:00.112821Z",
           "reactions": 0,
           "views": 105
+        },
+        {
+          "at": "2026-12-20T20:23:54.214320Z",
+          "reactions": 0,
+          "views": 112
         }
       ],
       "views_measured_24h": 89,
@@ -25443,10 +25583,10 @@
       ],
       "updated_at": "2026-12-18T01:13:57Z",
       "url": "https://github.com/tiann/iDroid",
-      "value_score": 37.31,
-      "views": 116,
-      "views_age_hours": 49.2,
-      "views_at_24h": 83,
+      "value_score": 37.12,
+      "views": 126,
+      "views_age_hours": 67.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-18T02:23:53.459853Z",
@@ -25472,6 +25612,11 @@
           "at": "2026-12-20T02:23:59.184809Z",
           "reactions": 1,
           "views": 116
+        },
+        {
+          "at": "2026-12-20T20:23:53.407514Z",
+          "reactions": 1,
+          "views": 126
         }
       ],
       "views_measured_24h": 95,
