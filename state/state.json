@@ -1270,16 +1270,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-19",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1797704034.5647676,
-      3972
+      1797729231.0246353,
+      4120
     ],
     [
-      1797704043.2016764,
-      1467
+      1797729235.0311112,
+      1520
     ]
   ],
   "last_runs": {
@@ -1380,9 +1380,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-19T01:14:02.372453Z",
-      "repo": "lymvista/deskdive",
-      "telegram_message_id": 3738
+      "finished_at": "2026-12-20T01:14:30.354924Z",
+      "repo": "heygen-com/hyperframes",
+      "telegram_message_id": 3742
     },
     "publish:us_midday": {
       "finished_at": "2026-12-19T18:14:09.583268Z",
@@ -11602,6 +11602,147 @@
       ],
       "views_measured_24h": 78,
       "views_measured_24h_age": 29.1,
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "heygen-com/hyperframes": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 193,
+      "created_at": "2026-03-10T01:51:06Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-20T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-20T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "description_fp": "a8df50cea0ea063b",
+      "forks": 10328,
+      "full_name": "heygen-com/hyperframes",
+      "generated": {
+        "article_markdown": "## What it is\n\nHyperFrames is an open-source framework and AI video editor designed for developers and coding agents. Instead of manipulating proprietary timeline blocks in a heavy desktop application, you write HTML, CSS, JavaScript, and animations. The engine then processes these inputs into deterministic MP4 files. It bridges the gap between web development and video production, offering both a standalone desktop/web studio and direct command-line utility.\n\n## Why it matters\n\nCreating automated video pipelines has traditionally required brittle browser automation or heavy programmatic wrappers around FFmpeg. HyperFrames provides a native interface for coding agents like Claude Code, Codex, and Cursor to reason about video compositions, allowing precise frame-level edits via standard web code rather than guessing prompt modifications.\n\n## Key features\n\n- Render deterministic MP4 videos directly from HTML, CSS, and JavaScript without requiring React.\n- Integrate with coding agents like Claude Code, Codex, and Cursor using skills.\n- Edit existing footage or generate new motion graphics via the open-source CLI.\n- Use the browser-based Studio app or local desktop applications for point-and-click edits.\n- Connect through MCP to chat interfaces like ChatGPT and Claude.\n\n## Quick start\n\nTo add the HyperFrames skill to your coding agent environment, run:\n\n```bash\nnpx skills add heygen-com/hyperframes\n```\n\n## Who should try it\n\nFrontend developers, technical content creators, and engineers building automated video generation pipelines will find this tool immensely powerful. If you prefer writing code or utilizing AI agents over dragging clips across a timeline, this fits your workflow.\n\n## Verdict\n\nHyperFrames delivers a practical tool for code-driven video synthesis. While non-technical users can utilize the hosted web studio, its true strength lies in letting developers script and automate complex motion graphics effortlessly.",
+        "article_title": "HyperFrames: Open-Source AI Video Editor for Developers",
+        "card_hook": "Write HTML. Render video. Built for agents",
+        "card_subline": "An open-source AI video editor for creating and editing footage through coding agents or the browser",
+        "category": "AI",
+        "discussion_question": "Which coding agent do you plan to use with HyperFrames for video generation?",
+        "hook": "Open-source AI video editor for TypeScript that lets you write HTML and render deterministic MP4 videos",
+        "key_features": [
+          "Render deterministic MP4 videos directly from HTML, CSS, and JavaScript without requiring React",
+          "Integrate with coding agents like Claude Code, Codex, and Cursor using skills",
+          "Edit existing footage or generate new motion graphics via the open-source CLI",
+          "Use the browser-based Studio app or local desktop applications for point-and-click edits",
+          "Connect through MCP to chat interfaces like ChatGPT and Claude"
+        ],
+        "llm_used": true,
+        "quick_start": "npx skills add heygen-com/hyperframes",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source AI video editing framework and developer tool.",
+        "scene": "You ask an AI video generator for a product launch clip, receive a static MP4 file, and realize you need to change a single subtitle font size without rewriting the entire generation prompt.",
+        "social_text": "An open-source AI video editor that turns HTML and JavaScript into deterministic MP4 videos via coding agents.",
+        "summary": "HyperFrames acts as a rendering core that translates HTML, CSS, JavaScript, media, and animations into MP4 files. It operates via local CLIs, integrated coding agent skills, or hosted studio environments. By bypassing traditional timeline tools, it allows developers to programmatically generate and modify video content frame by frame.",
+        "surfaces": {
+          "Facebook_body": "Stop wrestling with complicated timeline software when you need to make videos. A new open-source tool lets you turn standard web pages, designs, and animations directly into video files using simple code.\n\nInstead of dragging clips on a screen, you write ordinary web instructions or use AI chat tools to build and edit video content frame by frame. It handles everything locally on your computer or through a visual studio app.\n\nThis is built for creators, designers, and developers who want to automate repetitive video tasks or generate custom motion graphics without opening a traditional editor.",
+          "Facebook_headline": "Make and edit videos using simple web code",
+          "Facebook_lead": "Turn web pages and animations into video files automatically. Perfect for creators and developers who want to skip traditional video editors.",
+          "bluesky_headline": "Create videos using code and web technologies",
+          "bluesky_lead": "A rendering engine that translates HTML, CSS, and JavaScript directly into MP4 files without timeline tools.",
+          "devto_body": "## What it is\n\nHyperFrames is an open-source TypeScript rendering framework that translates HTML, CSS, JavaScript, media, and animations directly into MP4 files. By bypassing traditional timeline tools, it allows developers to programmatically generate and modify video content frame by frame.\n\n## How it works\n\nIt operates via local command-line tools, integrated coding agent skills, or hosted studio environments. The core engine drives browser-based video composition, making it viable to script and automate complex video generation workflows using standard web technologies.\n\n## Key features\n\n- Render deterministic MP4 videos directly from HTML, CSS, and JavaScript without requiring React\n- Integrate with coding agents like Claude Code, Codex, and Cursor using skills\n- Edit existing footage or generate new motion graphics via the open-source CLI\n- Use the browser-based Studio app or local desktop applications for point-and-click edits\n- Connect through chat interfaces using standard integrations\n\n## Getting started\n\nClone the repository from GitHub and use the local CLI or the web-based Studio application to start rendering your web-based video projects.\n\n## When not to use it\n\nIf you prefer traditional timeline-based video editors and do not want a code-first approach to video creation, this tool will feel overly technical.",
+          "devto_requirements": [
+            "TypeScript runtime environment",
+            "Node.js or local CLI setup"
+          ],
+          "seo_description": "Turn HTML, CSS, and JavaScript into MP4 videos programmatically. An open-source tool for developers and creators automating video generation.",
+          "seo_query": "open source programmatic video editor",
+          "seo_title": "Open-source programmatic video editor - HyperFrames",
+          "telegraph_angle": "Explain the architectural shift from timeline-based video editing to programmatic web-based rendering, highlighting trade-offs for developers."
+        },
+        "tension": "Traditional video editors lock your assets into proprietary timelines and opaque project files, making automated programmatic edits or precise agent-driven tweaks nearly impossible.",
+        "turn": "HyperFrames replaces closed timeline formats with standard HTML and CSS, letting your coding agent modify specific layers or words down to the exact frame.",
+        "verdict": "An essential framework for developers wanting programmatic video rendering, though casual editors might find the code-first approach overly technical.",
+        "who_for": "Developers and creators looking to automate or programmatically generate and edit videos using code and AI agents.",
+        "why_now": "The rise of coding agents like Claude Code and Codex makes browser-driven video composition viable entirely through standard web technologies and CLI workflows."
+      },
+      "homepage": "https://hyperframes.studio",
+      "id": 1177402105,
+      "image_url": "https://i.ibb.co/6RMzSqQb/heygen-com-hyperframes-readme-preview-b13bc6eb6d9e.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "TypeScript",
+      "languages": {
+        "CSS": 115335,
+        "JavaScript": 5575612,
+        "Python": 63146,
+        "Shell": 70599,
+        "TypeScript": 58141004
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+        "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
+        "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/download-app.svg",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
+      ],
+      "name": "hyperframes",
+      "open_issues": 286,
+      "published_at": "2026-12-20T01:14:30.354600Z",
+      "pushed_at": "2026-12-20T01:11:28Z",
+      "readme_fp": "02d4558a9fbe46cb",
+      "repo_id": 1177402105,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 74.04,
+      "slot": "us_evening",
+      "sources": [
+        "telegram:open_source_friend"
+      ],
+      "stars": 110601,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3742",
+      "telegram_message_id": 3742,
+      "telegraph_url": "https://telegra.ph/HyperFrames-Open-Source-AI-Video-Editor-for-Developers-12-20",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "updated_at": "2026-12-20T01:00:12Z",
+      "url": "https://github.com/heygen-com/hyperframes",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -27392,117 +27533,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 193,
-      "created_at": "2026-03-10T01:51:06Z",
-      "default_branch": "main",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "disabled": false,
-      "fork": false,
-      "forks": 10327,
-      "forks_count": 10327,
-      "full_name": "heygen-com/hyperframes",
-      "has_readme": true,
-      "homepage": "https://hyperframes.studio",
-      "id": 1177402105,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "languages": {
-        "CSS": 115335,
-        "JavaScript": 5575612,
-        "Python": 63146,
-        "Shell": 70599,
-        "TypeScript": 58122435
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
-        "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg",
-        "https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/download-app.svg",
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
-        "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp"
-      ],
-      "name": "hyperframes",
-      "non_software_reason": "",
-      "open_issues": 288,
-      "open_issues_count": 288,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-20T00:23:24Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/logo/dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"docs/logo/light.svg\">\n    <img alt=\"HyperFrames\" src=\"docs/logo/light.svg\" width=\"300\">\n  </picture>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://skills.sh/heygen-com/hyperframes\"><img src=\"https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes\" alt=\"Skills downloads\"></a>\n  <a href=\"https://www.star-history.com/heygen-com/hyperframes\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=heygen-com/hyperframes&type=rank&theme=dark\"><img alt=\"GitHub top repository global rank\" src=\"https://api.star-history.com/badge?repo=heygen-com/hyperframes&type=rank\" height=\"36\"></picture></a>\n  <a href=\"https://www.npmjs.com/package/hyperframes\"><img src=\"https://img.shields.io/npm/v/hyperframes.svg?style=flat\" alt=\"npm version\"></a>\n  <a href=\"https://www.npmjs.com/package/hyperframes\"><img src=\"https://img.shields.io/npm/dm/hyperframes.svg?style=flat\" alt=\"npm downloads\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.",
-      "readme_len": 38970,
-      "repo_id": 1177402105,
-      "score": 74.04,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 284.9,
-        "appeal": 0.944,
-        "burst": 0.111,
-        "community": 0.926,
-        "content": 0.833,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 36.24,
-        "forks_rate": 0.963,
-        "freshness": 1.0,
-        "growth": 0.87,
-        "growth_measured": 0,
-        "popularity": 1.0,
-        "reliability": 0.5,
-        "stars_per_day": 388.14
-      },
-      "source_name": "telegram:open_source_friend",
-      "sources": [
-        "telegram:open_source_friend"
-      ],
-      "star_history": [
-        [
-          "2026-12-19",
-          110149,
-          10262
-        ]
-      ],
-      "stargazers_count": 110597,
-      "stars": 110597,
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "updated_at": "2026-12-20T00:23:33Z",
-      "url": "https://github.com/heygen-com/hyperframes"
-    },
     {
       "archived": false,
       "contributors_count": 56,
@@ -45092,8 +45122,8 @@
     "heygen-com/hyperframes": {
       "first_seen_at": "2026-12-19T00:25:46.348881Z",
       "full_name": "heygen-com/hyperframes",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-20T00:26:01.782383Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-20T01:14:30.354897Z",
       "repo_id": 1177402105,
       "sources": [
         "telegram:open_source_friend"
@@ -45106,8 +45136,8 @@
         ],
         [
           "2026-12-20",
-          110597,
-          10327
+          110601,
+          10328
         ]
       ]
     },
