@@ -1272,16 +1272,20 @@
   ],
   "gemini_daily": {
     "day": "2026-12-20",
-    "units": 15
+    "units": 24
   },
   "gemini_window": [
     [
-      1797729231.0246353,
-      4120
+      1797779647.0499427,
+      2847
     ],
     [
-      1797729235.0311112,
-      1520
+      1797779651.4232194,
+      1480
+    ],
+    [
+      1797779656.135214,
+      194
     ]
   ],
   "last_runs": {
@@ -1393,9 +1397,9 @@
       "telegram_message_id": 3741
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-19T15:14:08.264029Z",
-      "repo": "onekb/openuu",
-      "telegram_message_id": 3740
+      "finished_at": "2026-12-20T15:14:24.635084Z",
+      "repo": "anomalyco/rune",
+      "telegram_message_id": 3744
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -7649,6 +7653,124 @@
           "views": 102
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "anomalyco/rune": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 17,
+      "created_at": "2026-10-22T05:51:40Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-20T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-20T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Rune: Native UI framework",
+      "description_fp": "",
+      "forks": 591,
+      "full_name": "anomalyco/rune",
+      "generated": {
+        "article_markdown": "## What it is\n\nRune is a native GPU-rendered UI framework written in Rust. It targets macOS, Windows, Linux, iOS, Android, and the web while utilizing its own custom renderer, text layout engine, and spring physics system. Instead of relying on traditional web view wrappers or heavy runtimes, Rune provides a lightweight alternative designed for performance.\n\n## Why it matters\n\nCross-platform UI development often forces developers to choose between heavy resource usage or platform-specific rewrites. Rune addresses this by offering a unified Rust codebase that compiles down to native GPU outputs. Crucially, every application built with Rune can run completely headless. This allows coding agents or automated test suites to render views to PNG, inspect element trees, and verify layouts without manual intervention.\n\n## Key features\n\n- Renders natively via GPU across desktop, mobile, and web targets.\n- Runs completely headless to enable agent-driven PNG rendering and element tree inspection.\n- Features built-in typography, custom layout handling, and motion springs.\n- Includes a dedicated CLI for project scaffolding, hot-reload development loops, and bundling.\n- Avoids vendored crate bloat and complex workspace patching requirements.\n\n## Quick start\n\nTo install the Rune CLI and start a new project, use the following commands:\n\n```sh\ncargo install --git https://github.com/anomalyco/rune --rev <dev rev> rune-cli\nrune new my-app\ncd my-app\nrune dev\n```\n\n## Who should try it\n\nRust developers building high-performance native desktop or mobile applications will find Rune compelling. It is particularly well-suited for engineers experimenting with AI coding agents that need to visually verify their own frontend work.\n\n## Verdict\n\nRune offers an intriguing architectural approach to cross-platform Rust UI development with standout headless capabilities. Because it remains pre-release software requiring pinned git revisions, production adoption requires careful dependency management, but it is an exceptional tool for experimental and agent-driven workflows.",
+        "article_title": "Rune: A Native GPU-Rendered Rust UI Framework with Headless Agent Support",
+        "card_hook": "Native GPU-rendered Rust UI framework",
+        "card_subline": "Build cross-platform applications with headless rendering support for AI agents",
+        "category": "DevTools",
+        "discussion_question": "Would you use headless UI rendering for your coding agents?",
+        "hook": "Rust UI framework that renders natively on GPU across macOS, Windows, Linux, iOS, Android, and web with its own text, layout, and springs",
+        "key_features": [
+          "Renders natively via GPU across desktop, mobile, and web targets",
+          "Supports headless execution for agent-driven PNG rendering and element tree inspection",
+          "Includes built-in layout engines, typography handling, and motion springs",
+          "Provides a cross-platform CLI for scaffolding, hot-reload development, and bundling",
+          "Ships zero vendored crates and requires no complex workspace patching"
+        ],
+        "llm_used": true,
+        "quick_start": "cargo install --git https://github.com/anomalyco/rune --rev <dev rev> rune-cli",
+        "safety": "ok",
+        "safety_reason": "Safe open-source UI framework for Rust.",
+        "scene": "You spend hours configuring heavy cross-platform wrappers just to get a desktop application rendering consistently across operating systems.",
+        "social_text": "Native GPU-rendered Rust UI framework with headless execution support for testing and cross-platform desktop, mobile, and web targets.",
+        "summary": "Rune bypasses traditional heavy web wrappers by providing a custom GPU-rendered UI pipeline written entirely in Rust. It integrates its own layout engine, typography, and motion springs to drive desktop, mobile, and web targets uniformly. Because every app runs headless out of the box, automated tools can render output to PNG and inspect element trees directly.",
+        "surfaces": {
+          "Facebook_body": "Building software that runs smoothly on every device and operating system usually requires learning multiple different tools and writing separate codebases for each platform. This new open-source framework lets you build native applications for computers, phones, and the web using a single codebase.\n\nThe system works by bypassing heavy web wrappers and rendering everything directly through the graphics processor. It includes its own layout engine, typography handling, and motion springs so your interfaces look and feel natural everywhere. Because the app can also run without a visual screen, automated tools can test and inspect the interface directly.\n\nIt is designed for software developers who want to build high-performance, cross-platform native applications without the bloat of traditional toolkits.",
+          "Facebook_headline": "Build apps for every device with one tool",
+          "Facebook_lead": "Create fast native applications for phones, computers, and the web using a lightweight system that runs everywhere.",
+          "bluesky_headline": "Build smooth, native apps using Rust",
+          "bluesky_lead": "A cross-platform framework for desktop, mobile, and web with built-in layout engines and motion springs.",
+          "devto_body": "## What it is\n\nRune is a cross-platform user interface framework written entirely in Rust. It allows developers to build native applications that render directly via the GPU across macOS, Windows, Linux, iOS, Android, and web targets. By bypassing traditional heavy web wrappers, it provides a custom rendering pipeline complete with its own layout engine, typography, and motion springs.\n\n## How it works\n\nThe framework operates by driving desktop, mobile, and web targets uniformly from a single Rust codebase. A notable capability is its headless execution mode. Because every app runs headless out of the box, automated tools and coding agents can render outputs to PNG images and inspect element trees directly without needing a physical display.\n\n## Key features\n\n- Native GPU rendering across desktop, mobile, and web platforms.\n- Headless execution for automated testing, screenshot rendering, and element inspection.\n- Integrated layout engines, typography handling, and physics-based motion springs.\n- Cross-platform command-line interface for scaffolding, hot-reload development, and final bundling.\n- Ships with zero vendored crates and requires no complex workspace patching.\n\n## Getting started\n\nTo use Rune in your project, add it to your Rust workspace dependencies according to the repository documentation. Because the project is currently in a pre-release state, remember to pin your git revisions carefully to avoid breaking changes during development.\n\n## When not to use it\n\nDo not use this framework if your team does not write Rust or if you cannot manage the stability risks associated with pre-release software dependencies.",
+          "devto_requirements": [
+            "Rust programming language toolchain",
+            "Git for dependency management and version pinning"
+          ],
+          "seo_description": "Build cross-platform native user interfaces for desktop, mobile, and web using a GPU-rendered Rust framework with headless testing support.",
+          "seo_query": "rust gpu ui framework",
+          "seo_title": "Rune - Rust GPU-rendered UI framework",
+          "telegraph_angle": "Explain the architectural shift of moving UI rendering directly to the GPU in Rust and the implications of headless execution for autonomous agents."
+        },
+        "tension": "Standard UI toolkits bloat your binary size and lack native headless support, making it nearly impossible for automated agents to visually verify layout changes without heavy browser automation.",
+        "turn": "Rune gives you a native GPU-rendered Rust framework that runs completely headless so agents can verify their own UI work by dumping element trees and rendering PNGs.",
+        "verdict": "An ambitious choice for Rust teams targeting multi-platform native UI, though pre-release status means you must pin your git revisions carefully.",
+        "who_for": "Rust developers building cross-platform native applications or agent-driven desktop tools.",
+        "why_now": "The rise of autonomous coding agents demands first-class headless UI testing capabilities, which standard desktop frameworks fail to provide natively."
+      },
+      "homepage": "",
+      "id": 1429303647,
+      "image_url": "https://i.ibb.co/5WJ4W97L/anomalyco-rune-readme-preview-41880494dfa3.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "C++": 7704187,
+        "JavaScript": 2801377,
+        "Kotlin": 473549,
+        "Python": 763533,
+        "Rust": 188623886
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/kit/diff-split-dark.png",
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/fx/liquid-metal.png",
+        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/settings-dark.png"
+      ],
+      "name": "rune",
+      "open_issues": 120,
+      "published_at": "2026-12-20T15:14:24.634733Z",
+      "pushed_at": "2026-12-20T15:13:52Z",
+      "readme_fp": "5196ceb8449a8fc8",
+      "repo_id": 1429303647,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 59.48,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 13287,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3744",
+      "telegram_message_id": 3744,
+      "telegraph_url": "https://telegra.ph/Rune-A-Native-GPU-Rendered-Rust-UI-Framework-with-Headless-Agent-Support-12-20",
+      "topics": [],
+      "updated_at": "2026-12-20T15:08:38Z",
+      "url": "https://github.com/anomalyco/rune",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -28200,124 +28322,6 @@
     {
       "archived": false,
       "contributors_count": 17,
-      "created_at": "2026-10-22T05:51:40Z",
-      "default_branch": "dev",
-      "description": "Rune: Native UI framework",
-      "disabled": false,
-      "fork": false,
-      "forks": 580,
-      "forks_count": 580,
-      "full_name": "anomalyco/rune",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1429303647,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "C++": 7698789,
-        "JavaScript": 2764210,
-        "Python": 747975,
-        "Rust": 184424393,
-        "WGSL": 464637
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/kit/diff-split-dark.png",
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/fx/liquid-metal.png",
-        "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/settings-dark.png"
-      ],
-      "name": "rune",
-      "non_software_reason": "",
-      "open_issues": 89,
-      "open_issues_count": 89,
-      "owner_repo_count": 3,
-      "pushed_at": "2026-12-20T00:13:34Z",
-      "readme": "",
-      "readme_excerpt": "# Rune\n\nA native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\n\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.\n\n<p align=\"center\">\n  <a href=\"demo/rune.mp4\">\n    <img src=\"demo/rune-poster.png\" alt=\"Rune in motion: real apps, rune-kit components and GPU effects\" width=\"100%\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <img src=\"demo/opencode/session-top.png\" alt=\"A coding agent app built with Rune\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <img src=\"demo/light/chat.png\" alt=\"Lit chat interface\" width=\"49%\">\n  <img src=\"demo/kit/diff-split-dark.png\" alt=\"Split diff component\" width=\"49%\">\n</p>\n<p align=\"center\">\n  <img src=\"demo/fx/liquid-metal.png\" alt=\"Liquid metal effect\" width=\"49%\">\n  <img src=\"demo/settings-dark.png\" alt=\"Settings window\" width=\"49%\">\n</p>\n\n```rust\nfn view(s: &State, _: &mut Cx<State>) -> El {\n    let t = tok::theme(true);\n    let label = text(if s.on { \"Lights on\" } else { \"Lights off\" })\n        .font(type_::TITLE).color(t.text);\n    let knob = el().key(\"knob\").size(18.0, 18.0).radius(9.0).fill(t.knob)\n        .abso",
-      "readme_len": 5496,
-      "repo_id": 1429303647,
-      "score": 59.48,
-      "score_parts": {
-        "acceleration": 0.929,
-        "acceleration_known": 1,
-        "acceleration_ratio": 2.0,
-        "age_days": 58.8,
-        "appeal": 0.241,
-        "burst": 0.111,
-        "community": 0.407,
-        "content": 0.111,
-        "corroboration": 0.426,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 10.52,
-        "forks_rate": 0.407,
-        "freshness": 0.778,
-        "growth": 0.87,
-        "growth_measured": 1,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 219.78
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-23",
-          7837,
-          338
-        ],
-        [
-          "2026-11-27",
-          8175,
-          372
-        ],
-        [
-          "2026-11-30",
-          8813,
-          398
-        ],
-        [
-          "2026-12-04",
-          9427,
-          438
-        ],
-        [
-          "2026-12-08",
-          9844,
-          468
-        ],
-        [
-          "2026-12-12",
-          10359,
-          495
-        ],
-        [
-          "2026-12-16",
-          10801,
-          518
-        ]
-      ],
-      "stargazers_count": 12892,
-      "stars": 12892,
-      "topics": [],
-      "updated_at": "2026-12-20T00:17:50Z",
-      "url": "https://github.com/anomalyco/rune"
-    },
-    {
-      "archived": false,
-      "contributors_count": 17,
       "created_at": "2026-12-15T05:01:15Z",
       "default_branch": "main",
       "description": "Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.",
@@ -33439,8 +33443,8 @@
     "anomalyco/rune": {
       "first_seen_at": "2026-11-08T04:25:24.764068Z",
       "full_name": "anomalyco/rune",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-20T00:26:01.749378Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-20T15:14:24.635052Z",
       "repo_id": 1429303647,
       "sources": [
         "github_search",
@@ -33484,8 +33488,8 @@
         ],
         [
           "2026-12-20",
-          12892,
-          580
+          13287,
+          591
         ]
       ]
     },
