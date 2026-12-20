@@ -154,15 +154,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-11-26",
-      "fingerprint": "2026-11-26|True|published|0|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-11-27",
       "fingerprint": "2026-11-27|True|published|0|0.0000|5",
       "kept": 5,
@@ -422,6 +413,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-20",
+      "fingerprint": "2026-12-20|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -438,7 +438,10 @@
       "https://github.com/meta-models/muse-inference": "2026-12-19",
       "https://github.com/nextron-labs/lasr": "2026-12-17",
       "https://github.com/niko1221/strata": "2026-12-18",
-      "https://github.com/walidboulanouar/freefall": "2026-12-15",
+      "https://github.com/nvidia/autofa": "2026-12-20",
+      "https://github.com/nvidia/noca": "2026-12-20",
+      "https://github.com/nvidia/noca/issues/67": "2026-12-20",
+      "https://github.com/openai/math/blob/main/history.md": "2026-12-20",
       "https://huggingface.co/blog/diffusersjs": "2026-12-17",
       "https://huggingface.co/blog/phonon-small": "2026-12-19",
       "https://huggingface.co/edgeinstant/edgein-omni-2b": "2026-12-18",
@@ -447,57 +450,56 @@
       "https://mistral.ai/news/mistral-5": "2026-12-18",
       "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-18",
       "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
-      "https://openai.com/index/meet-skydive": "2026-12-15",
-      "https://www.anthropic.com/claude-corps/fellow": "2026-12-15",
+      "https://openai.com/index/meet-skydive": "2026-12-20",
       "https://www.anthropic.com/institute/scaling-agents": "2026-12-18",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
       "text:astra-сломала-бенчмарк-vendingbench-2-в-нем": "2026-12-19",
       "text:breaking-gemini-4-helium-has-started-rolling": "2026-12-19",
-      "text:claude-builds-custom-home-screen-widgets-on": "2026-12-15",
       "text:deepseek-обновила-v41-flash-цена-прежняя-а": "2026-12-16",
       "text:google-geminilive1-went-live-in-the-gemini": "2026-12-17",
-      "text:google-prepares-immersive-audio-overviews-on-gemini": "2026-12-15",
-      "text:grok-bot-can-now-build-and-deploy": "2026-12-15",
+      "text:google-официально-выкатили-gemini-helium-заменив-hydrogen": "2026-12-20",
       "text:meta-muse-glimmer-15-is-now-available": "2026-12-19",
       "text:meta-releases-muse-image-2-and-muse": "2026-12-17",
+      "text:mistral-develops-bytes-new-proactive-ai-agents": "2026-12-20",
       "text:openai-works-on-new-social-features-for": "2026-12-17",
+      "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
+      "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
       "text:perplexity-launched-perplexity-for-engineering-a-coding": "2026-12-18",
       "text:youtubecomwatchvsuihohnhgao-стрим-openai-с-какойто-новинкой-начинается": "2026-12-16",
-      "text:админы-сегодня-всю-ночь": "2026-12-15",
-      "text:в-mws-gpt-model-hub-потребление-токенов": "2026-12-15",
       "text:вышел-новый-чекпоинт-deepseekv41flash-разбирайте-httpshuggingfacecodeepseekaideepseekv41flash1214-на": "2026-12-16",
       "text:выяснилось-как-на-самом-деле-работает-skydive": "2026-12-16",
       "text:и-самым-популярным-запросом-к-skydive-на": "2026-12-16",
       "text:иианализ-выявил-500-научных-статей-в-том": "2026-12-16",
       "text:математики-обвиняют-anthropic-в-антинаучном-подходе-к": "2026-12-16",
       "text:ок-меня-рутит-на-новый-fable-попросил": "2026-12-18",
-      "text:оказывается-у-новой-skydive-занятный-лор-который": "2026-12-15",
-      "text:пока-американцы-используют-термин-rsi-чтобы-запугивать": "2026-12-15",
+      "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
       "text:студент-стэнфорда-благодаря-gpt63-astra-восстановил-182": "2026-12-18",
       "text:там-стало-известно-о-новых-любовницах-хуанга": "2026-12-17",
       "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18"
     },
     "stories": {
-      "120b enterprise glm gpt growth oss token": "2026-12-15",
       "across communication different direct gpu vendors vram": "2026-12-16",
       "aggressive antigravity fixing google loop ssd write": "2026-12-16",
       "analysis flags generators number papers pseudorandom published": "2026-12-16",
       "anclav": "2026-12-17",
       "anthropic controversy formal math obfuscated proofs spark": "2026-12-16",
       "astra gpt understanding video": "2026-12-18",
+      "autofa debugger nvidia": "2026-12-20",
       "booting directly gpu hardware qwen without": "2026-12-16",
       "decision gemini": "2026-12-17",
       "diffusers": "2026-12-17",
       "edge edgein omni": "2026-12-18",
       "engine inference strata": "2026-12-18",
       "firmware keyboard llm": "2026-12-18",
-      "freefall openai skydive": "2026-12-15",
       "gemini helium": "2026-12-19",
       "glimmer muse": "2026-12-19",
       "gpt live": "2026-12-19",
       "language programming rattle": "2026-12-19",
+      "math openai papers": "2026-12-20",
       "mistral": "2026-12-18",
+      "noca nvidia": "2026-12-20",
       "noema": "2026-12-17",
+      "openai skydive windows": "2026-12-20",
       "phonon speech": "2026-12-19"
     }
   },
@@ -1269,8 +1271,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-19",
-    "units": 24
+    "day": "2026-12-20",
+    "units": 15
   },
   "gemini_window": [
     [
@@ -1347,8 +1349,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-19T21:48:52.694785Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-20T12:49:37.869018Z",
+      "reason": "published",
+      "telegram_message_id": 3743
     },
     "news-article": {
       "devto_id": 5314998,
@@ -6602,6 +6605,100 @@
           "views": 68
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** OpenAI brought its Skydive computer-using agent to Windows alongside a holiday usage promotion, NVIDIA open-sourced the NOCA multi-app agent framework and the AutoFA debugging tool, and an internal OpenAI model authored four scientific papers tackling major mathematical conjectures.\n\n## What actually moved today\n\nSoftware engineering workflows often balance between writing deterministic logic and managing probabilistic models that orchestrate them. Today brings concrete updates that shift how we interact with desktop applications and debug complex multi-step pipelines. Instead of high-level roadmaps or speculative announcements, we have actual codebases, official help articles, and research preprints to examine. Let us look at what changed across these releases and how they fit into our daily tooling.\n\n## The model watch\n\n### OpenAI Skydive on Windows\n\nOpenAI has officially expanded the reach of its computer-using agent. Skydive is now integrated directly into the ChatGPT app for Windows, bringing live screen viewing and voice control capabilities to Microsoft's operating system. Previously restricted or less accessible on Windows, this rollout means developers using Windows environments can test desktop automation workflows natively. Alongside this launch, OpenAI introduced a holiday promotion granting Plus and Business Standard subscribers one free hour of Skydive usage per week until January 2. If you have been waiting to test how a multimodal agent interacts with local IDEs, terminal windows, and browser apps on a Windows machine, the barrier to entry just dropped.\n\n### NVIDIA NOCA and AutoFA\n\nNVIDIA made a significant contribution to the open-source agent ecosystem by releasing NOCA under the Apache 2.0 license. The NOCA agent is built to handle heavy orchestration, capable of running eight tasks simultaneously across eight isolated virtual machines. This architecture addresses a major bottleneck in local automation: keeping tasks isolated so that one failing script or rogue command does not corrupt the entire workspace. Alongside NOCA, NVIDIA also published AutoFA, an automated failure analysis tool designed specifically for AI agents. By analyzing 4,110 failed executions, AutoFA surfaced 31 distinct error types, giving developers a clearer taxonomy of why agent loops fail. Instead of manually grepping through gigabytes of logs, AutoFA aims to pinpoint root causes automatically, making the trial-and-error phase of building autonomous loops considerably less painful.\n\n### Internal Model Math Papers\n\nMoving from local execution to theoretical computer science, OpenAI published four scientific papers on GitHub authored by an internal model. Most notably, these papers include a proposed proof for the Birch and Swinnerton-Dyer conjecture, a famous unsolved problem in mathematics. While peer review and formal verification will take time, using frontier models to tackle high-level mathematical conjectures marks a shift from typical text generation toward genuine analytical exploration. For developers interested in automated theorem proving, these papers provide a fascinating look at how transformer architectures can reason through deeply abstract mathematical structures.\n\n| Item | Status | Basis |\n| :--- | :--- | :--- |\n| Skydive on Windows | Confirmed | Official OpenAI help article |\n| NVIDIA NOCA Agent | Confirmed | Public GitHub repository (Apache 2.0) |\n| NVIDIA AutoFA Debugger | Confirmed | Published analysis and repository |\n| OpenAI Math Papers | Confirmed | Four papers published on GitHub |\n| Mistral Bytes Vibe Agents | Unconfirmed | Rumour / unverified report |\n| Google Gemini Helium | Unconfirmed | Rumour / unverified report |\n\n## Rumours, clearly labelled\n\nIt is worth keeping a clear boundary between shipped software and unverified chatter. Whispers are circulating that Mistral is developing Bytes proactive AI agents for Vibe, though no official documentation or repository exists to back this up yet. Similarly, claims have popped up suggesting that Google officially rolled out Gemini Helium to replace a hypothetical Hydrogen version. These items remain strictly in the rumour category today. They lack the reproducible evidence, commit histories, or official release notes required to treat them as actual developer tooling.\n\n## Odd finds and small tools\n\nBeyond the headline releases, smaller repositories often provide immediate utility for day-to-string tasks. Developers frequently waste time writing custom parsers for legacy configuration formats or spinning up temporary mock servers when testing webhook integrations. Keep an eye on community-driven command-line utilities that handle local schema validation without requiring heavy cloud dependencies. These micro-tools rarely make the front page of tech news sites, but they tend to save hours of boilerplate maintenance during routine feature development.\n\n## What I would try this weekend\n\nIf you have a few hours to spare this weekend, grab your Windows machine and test the free weekly hour of Skydive inside the ChatGPT app. Set up a contained, non-destructive task—like organizing a messy local directory of messy screenshots or automating a repetitive form-filling sequence—and observe where the agent loses its context or misinterprets UI elements. Afterward, clone the NOCA repository to experiment with running parallel tasks in isolated virtual environments. Comparing how Skydive handles direct UI interaction versus how NOCA manages multi-task orchestration will give you a very practical sense of where current agentic frameworks excel and where they still require strict guardrails.\n\n## Where this leaves us\n\nToday's updates demonstrate a clear push toward making agents more practical and easier to debug, rather than just faster at generating text. We have native Windows integration for visual automation, robust open-source primitives for multi-VM orchestration, and automated failure analysis that cuts through noisy execution logs. Yet, significant unknowns remain. We still need to see how well these desktop agents scale under production loads, how reliably automated theorem provers can verify their own mathematical outputs, and how teams can secure local environments against unexpected agent behavior. What is the single most repetitive task in your current workflow that you wish an autonomous agent could handle reliably without breaking a sweat?\n\n## Migration and evaluation checklist\n\nTransitioning workloads to leverage these new frameworks requires a systematic migration and eval checklist tailored to the exact identifiers mentioned in the release notes. First, evaluate your current desktop automation scripts before integrating Skydive and ChatGPT into your Windows pipelines. Verify that your local execution permissions support live screen viewing and voice control without tripping security alerts. Second, audit your multi-process infrastructure when adopting NOCA. Ensure your hosting setup can securely spin up and manage multiple isolated virtual machines simultaneously without resource exhaustion. Third, incorporate AutoFA into your testing pipelines to automatically parse execution logs and track the identified error categories. Establish baseline metrics for failure rates before running your automated loops. Fourth, review your analytical workflows if you plan to experiment with outputs generated by the Internal Model. Implement rigorous verification protocols to cross-check any complex proofs or theoretical claims against established standards. Following these structured evaluation steps ensures that your team can safely adopt these advanced capabilities while maintaining strict control over local system stability and output accuracy.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Skydive arrives on Windows, NVIDIA opens up NOCA, and AI tackles advanced math",
+      "brief": {
+        "card_hook": "Desktop agents land on Windows while open-source runners tackle multi-VM tasks",
+        "card_hook_alt": "NVIDIA open sources a multi-terminal agent framework alongside automated debugging",
+        "card_hook_alt_raw": "NVIDIA open sources a multi-terminal agent framework alongside automated debugging",
+        "card_hook_raw": "Desktop agents land on Windows while open-source runners tackle multi-VM tasks",
+        "discussion_question": "What is the most frustrating failure mode you keep hitting when building autonomous agent loops?",
+        "headline": "Skydive · ChatGPT · NOCA lead the model watch",
+        "hook": "5 exact names, 3 official launches, 0 only announced, 1 unverified claim. Skydive leads the watch — what would you actually re-run first?",
+        "models": [
+          "Skydive",
+          "ChatGPT",
+          "NOCA",
+          "AutoFA",
+          "Internal Model"
+        ],
+        "narrative_hook": "Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.",
+        "stories": [
+          {
+            "basis": "the OpenAI help article is up",
+            "bullets": [
+              "Skydive arrived in the ChatGPT app for Windows with live screen viewing and voice control.",
+              "Plus and Business Standard subscribers received one free hour of Skydive per week until January 2."
+            ],
+            "status": "official_release",
+            "title": "OpenAI Skydive on Windows",
+            "why": "Bringing live desktop agents to Windows broadens real-time UI automation beyond macOS."
+          },
+          {
+            "basis": "the GitHub repository is public",
+            "bullets": [
+              "NVIDIA open-sourced NOCA under the Apache 2.0 license.",
+              "The agent can run 8 tasks simultaneously across 8 isolated virtual machines."
+            ],
+            "status": "official_release",
+            "title": "NVIDIA NOCA Agent",
+            "why": "It gives developers a fully open framework for complex multi-app desktop orchestration."
+          },
+          {
+            "basis": "the repository and analysis stats are published",
+            "bullets": [
+              "NVIDIA released AutoFA, an automated failure analysis tool for AI agents.",
+              "The tool analyzed 4,110 failed executions to surface 31 distinct error types."
+            ],
+            "status": "official_release",
+            "title": "NVIDIA AutoFA Debugger",
+            "why": "Debugging agent loops manually is painful, and automated root-cause analysis cuts down hours of log parsing."
+          },
+          {
+            "basis": "the papers are on GitHub",
+            "bullets": [
+              "OpenAI published four scientific papers on GitHub authored by an internal model.",
+              "The papers include a proposed proof for the Birch and Swinnerton-Dyer conjecture."
+            ],
+            "status": "research_report",
+            "title": "OpenAI Math Papers",
+            "why": "Using frontier models to crack decades-old math problems moves LLMs from text generation to genuine mathematical discovery."
+          }
+        ],
+        "summary": "OpenAI brought its Skydive computer-using agent to Windows with a holiday promo, NVIDIA open-sourced the NOCA agent and the AutoFA debugging tool, and internal models tackled high-level mathematical conjectures.",
+        "unconfirmed_claims": [
+          "Mistral develops Bytes proactive AI agents for Vibe",
+          "Google officially rolled out Gemini Helium replacing Hydrogen"
+        ],
+        "why_devs": "These releases give you immediate tools to test agentic desktop workflows and automate error logging."
+      },
+      "headline": "Skydive · ChatGPT · NOCA lead the model watch",
+      "image_url": "https://i.ibb.co/35gkvfRB/ai-brief-05625a2fca51.png",
+      "models": [
+        "Skydive",
+        "ChatGPT",
+        "NOCA",
+        "AutoFA",
+        "Internal Model"
+      ],
+      "narrative_hook": "Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different autonomous systems hit developer feeds in a single morning, but the one I can't stop testing is an open-source framework that runs 8 virtual machines from a single terminal.</b>\n\n🧬 <b>In this brief:</b> Skydive · ChatGPT · NOCA · AutoFA · Internal Model\n\n<b>1/ OpenAI Skydive on Windows</b>\nSkydive arrived in the ChatGPT app for Windows with live screen viewing and voice control.\nPlus and Business Standard subscribers received one free hour of Skydive per week until January 2.\nBringing live desktop agents to Windows broadens real-time UI automation beyond macOS.\n<i>the OpenAI help article is up</i>\n\n<b>2/ Nvidia NOCA Agent</b>\nNVIDIA open-sourced NOCA under the Apache 2.0 license.\nThe agent can run 8 tasks simultaneously across 8 isolated virtual machines.\nIt gives developers a fully open framework for complex multi-app desktop orchestration.\n<i>the GitHub repository is public</i>\n\n<b>3/ Nvidia AutoFA Debugger</b>\nNVIDIA released AutoFA, an automated failure analysis tool for AI agents.\nThe tool analyzed 4,110 failed executions to surface 31 distinct error types.\nDebugging agent loops manually is painful, and automated root-cause analysis cuts down hours of log parsing.\n<i>the repository and analysis stats are published</i>\n\n<b>4/ OpenAI Math Papers</b>\nOpenAI published four scientific papers on GitHub authored by an internal model.\nThe papers include a proposed proof for the Birch and Swinnerton-Dyer conjecture.\nUsing frontier models to crack decades-old math problems moves LLMs from text generation to genuine mathematical discovery.\n<i>the papers are on GitHub</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Mistral develops Bytes proactive AI agents for Vibe</i>\n◻️ <i>Google officially rolled out Gemini Helium replacing Hydrogen</i>\n\n<i>What is the most frustrating failure mode you keep hitting when building autonomous agent loops?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-20T12:49:37.868854Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "research_report"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3743,
+      "topic_key": "desktop-agents-and-tools",
+      "video_id": "tg-20261220-a968303260",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -30569,15 +30666,14 @@
   "rumour_memory": {
     "182 astra documents gpt restored shredded stanford student using": "2026-12-18",
     "agent coding engineering launched perplexity": "2026-12-18",
-    "api benchmark claims deepseek flash performance updates": "2026-12-16",
+    "agents bytes develops mistral proactive vibe": "2026-12-20",
     "api gemini live went": "2026-12-17",
     "apis available glimmer meta muse": "2026-12-19",
     "apis image meta muse releases video": "2026-12-17",
     "apps gemini helium rolling started": "2026-12-19",
     "astra bench broke simulation vending": "2026-12-19",
     "chatgpt features openai profiles social works": "2026-12-17",
-    "checkpoint deepseek flash huggingface released": "2026-12-16",
-    "launch openai product streaming unannounced": "2026-12-16"
+    "gemini google helium hydrogen officially replacing rolled": "2026-12-20"
   },
   "schedule_health": {
     "2026-12-06": {
