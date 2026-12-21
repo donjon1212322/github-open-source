@@ -1355,11 +1355,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-20T13:33:50.967290Z",
+      "finished_at": "2026-12-21T13:33:56.383447Z",
       "published": true,
       "reason": "published",
-      "repo": "heygen-com/hyperframes",
-      "url": "https://dev.to/githubopensource/open-source-programmatic-video-editor-hyperframes-p"
+      "repo": "bndrwe/bob",
+      "url": "https://dev.to/githubopensource/open-source-3d-modeling-engine-for-ai-bob-347h"
     },
     "collect": {
       "discovered": 456,
@@ -8863,7 +8863,13 @@
       "visual_kind": "readme"
     },
     "bndrwe/bob": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5329265,
+          "published_at": "2026-12-21T13:33:56.383298Z",
+          "url": "https://dev.to/githubopensource/open-source-3d-modeling-engine-for-ai-bob-347h"
+        }
+      },
       "card_style": "",
       "category": "AI",
       "contributors_count": 21,
@@ -8882,6 +8888,7 @@
       },
       "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
       "description_fp": "cbf9d7734d60a8f4",
+      "devto_cover_url": "https://i.ibb.co/9mnf2KP7/bndrwe-bob-devto-cover-e691ea6c406b.png",
       "forks": 207,
       "full_name": "Bndrwe/bob",
       "generated": {
