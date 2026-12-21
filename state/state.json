@@ -1343,20 +1343,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-20",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1797779647.0499427,
-      2847
+      1797815629.798641,
+      4056
     ],
     [
-      1797779651.4232194,
-      1480
-    ],
-    [
-      1797779656.135214,
-      194
+      1797815633.4388757,
+      1509
     ]
   ],
   "last_runs": {
@@ -1456,9 +1452,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-20T01:14:30.354924Z",
-      "repo": "heygen-com/hyperframes",
-      "telegram_message_id": 3742
+      "finished_at": "2026-12-21T01:13:58.915666Z",
+      "repo": "bndrwe/bob",
+      "telegram_message_id": 3747
     },
     "publish:us_midday": {
       "finished_at": "2026-12-20T18:13:53.656899Z",
@@ -8750,6 +8746,130 @@
       "views_measured_24h": 96,
       "views_measured_24h_age": 29.1,
       "visual_host": "github-raw",
+      "visual_kind": "readme"
+    },
+    "bndrwe/bob": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 21,
+      "created_at": "2026-12-18T20:56:48Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
+      "description_fp": "cbf9d7734d60a8f4",
+      "forks": 207,
+      "full_name": "Bndrwe/bob",
+      "generated": {
+        "article_markdown": "## What it is\n\nBob is a 3D modeling, lighting, and rendering engine built specifically for AI agents. Distributed as a single 1.15 MB static binary with zero dependencies, it provides a compact procedural language that fits easily within an LLM context window. Instead of relying on traditional heavy CAD software, agents use Bob to write short scripts, evaluate geometric validity, and render photorealistic outputs.\n\n## Why it matters\n\nGenerating valid 3D assets programmatically has historically been difficult due to complex toolchains, missing dependencies, and silent failure modes like non-manifold meshes. Bob removes these hurdles by combining fast Boolean operations with instant feedback on watertightness, volume, and bounding boxes. This tight feedback loop allows coding agents to inspect their own output and correct mistakes before handing assets off to the user.\n\n## Key features\n\n- Packaged as a single 1.15 MB static binary with no external runtime dependencies.\n- Built-in CPU path tracer supporting physical skies, HDRI, subsurface scattering, and depth of field.\n- Comprehensive geometric checks that report watertightness, non-manifold edges, and near-collisions.\n- Native support for MCP servers and shell integration across popular developer environments.\n- Direct export to standard formats including GLB, STL, OBJ, and animated video.\n\n## Quick start\n\nTo install Bob on Linux or macOS, run the installation script:\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh\n```\n\n## Who should try it\n\nThis project is ideal for developers experimenting with autonomous AI agents that need to generate 3D models, technical parts, or rendered scenes programmatically.\n\n## Verdict\n\nBob is a focused utility that bridges the gap between text-based AI agents and 3D graphics pipelines. While its scripting language is tailored for machines rather than manual artisan modeling, it succeeds brilliantly at what it sets out to do.",
+        "article_title": "Bob: A 3D Modeling and Path Tracing Engine for AI Agents",
+        "card_hook": "3D modeling for AI agents",
+        "card_subline": "One small binary for fast 3D generation, lighting, and path tracing",
+        "category": "AI",
+        "discussion_question": "Which coding agent are you using Bob with for 3D generation?",
+        "hook": "Open-source 3D modeling and rendering engine that lets AI agents build and render scenes from simple scripts",
+        "key_features": [
+          "One 1.15 MB static binary with no runtime dependencies",
+          "Built-in CPU path tracer supporting HDRI, physical skies, metals, and glass",
+          "Detailed geometric error reporting with volume, watertightness, and collision detection",
+          "MCP server and shell support for Claude Code, Cursor, and other coding agents",
+          "Exports to GLB, STL, OBJ, PNG, and animated GIFs or video formats"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh",
+        "safety": "ok",
+        "safety_reason": "Legitimate 3D rendering and modeling tool for AI agents.",
+        "scene": "You ask your coding agent to generate a 3D model, only to watch it struggle through a heavyweight CAD UI or output broken, non-watertight geometry.",
+        "social_text": "A tiny 3D modeling and path tracing engine built for AI agents to generate, verify, and render models autonomously.",
+        "summary": "Bob provides a dedicated procedural script environment designed specifically to let LLMs generate, test, and render 3D models autonomously. Operating as a single static binary with no external dependencies, it combines exact local booleans with a built-in CPU path tracer. The engine evaluates scripts rapidly and feeds precise geometric feedback back to the agent so it can correct its own mistakes before export.",
+        "surfaces": {
+          "Facebook_body": "Building three-dimensional graphics usually requires careful manual work with complex software. A new open-source project changes that by letting artificial intelligence generate and test 3D models on its own. It handles the heavy lifting of creating shapes and producing realistic lighting, then checks its own work to fix errors before export. This tool operates as a single lightweight file that runs entirely on your computer without needing extra installations or external libraries. It is built for developers and creators who want to automate the creation of three-dimensional assets without manual intervention.",
+          "Facebook_headline": "Let artificial intelligence design 3D models for you",
+          "Facebook_lead": "A tiny open-source engine allows automated assistants to generate, test, and render 3D scenes completely on their own.",
+          "bluesky_headline": "AI agents can now build and render 3D scenes",
+          "bluesky_lead": "An open-source engine lets artificial intelligence generate 3D models with built-in visual rendering.",
+          "devto_body": "## What it is\n\nBob is an open-source 3D modeling and rendering engine written in Python, distributed as a single 1.15 MB static binary with no external dependencies. It provides a procedural script environment tailored specifically for AI agents to generate, test, and render 3D models autonomously.\n\n## How it works\n\nThe engine evaluates scripts rapidly and feeds precise geometric feedback back to the agent. This allows the AI to self-diagnose and correct mistakes before final export. It combines exact local booleans with a built-in CPU path tracer to evaluate geometry and produce realistic lighting.\n\n## Key features\n\n- Single 1.15 MB static binary with zero runtime dependencies\n- Built-in CPU path tracer supporting HDRI, physical skies, metals, and glass\n- Detailed geometric error reporting including volume, watertightness, and collision detection\n- MCP server and shell support for Claude Code and Cursor\n- Exports to GLB, STL, OBJ, PNG, and animated GIFs or video formats\n\n## Getting started\n\nClone the repository from GitHub and utilize the single binary to begin integrating procedural 3D generation into your coding agent workflows.\n\n## When not to use it\n\nBob is specifically designed for automated AI workflows rather than human-first modeling. If you are looking for a traditional interactive 3D modeling GUI for manual sculpting, this custom script language is not meant for you.",
+          "devto_requirements": [
+            "Python"
+          ],
+          "seo_description": "An open-source 3D modeling and rendering engine designed for AI agents to build and render scenes programmatically. Built for developers.",
+          "seo_query": "open source 3d modeling engine for ai",
+          "seo_title": "Open-Source 3D Modeling Engine for AI - Bob",
+          "telegraph_angle": "Explain the technical architecture of self-correcting 3D pipelines for autonomous agents and the trade-offs of using a custom script language."
+        },
+        "tension": "Traditional 3D pipelines require heavy dependencies and manual inspection, forcing you to step in constantly to fix overlapping meshes and broken booleans.",
+        "turn": "Bob gives AI agents a tiny, scriptable engine with built-in geometry checks and fast path tracing so they can spot and fix their own design errors.",
+        "verdict": "An exceptionally clever tool for AI-driven 3D pipelines, though its custom script language is meant for agents rather than human-first modeling.",
+        "who_for": "Developers building autonomous AI workflows that require programmatic 3D asset generation.",
+        "why_now": "The rise of capable coding agents has created a demand for programmatic 3D tools that can self-diagnose and fix geometric errors without human intervention."
+      },
+      "homepage": "https://github.com/bndrwe/bob/releases/latest",
+      "id": 1502548912,
+      "image_url": "https://i.ibb.co/4nnfBNXy/bndrwe-bob-readme-preview-c0c8344923ad.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "C++": 103286,
+        "Cuda": 98606,
+        "Metal": 64957,
+        "Objective-C": 16641,
+        "Python": 587769
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Bndrwe/bob/main/bench/results/figures/summary.png"
+      ],
+      "name": "bob",
+      "open_issues": 30,
+      "published_at": "2026-12-21T01:13:58.915384Z",
+      "pushed_at": "2026-12-21T00:10:59Z",
+      "readme_fp": "716fc24abf85d5a2",
+      "repo_id": 1502548912,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 70.89,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 2386,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3747",
+      "telegram_message_id": 3747,
+      "telegraph_url": "https://telegra.ph/Bob-A-3D-Modeling-and-Path-Tracing-Engine-for-AI-Agents-12-21",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "updated_at": "2026-12-21T01:13:07Z",
+      "url": "https://github.com/Bndrwe/bob",
+      "visual_host": "imgbb",
       "visual_kind": "readme"
     },
     "chromedevtools/chrome-devtools-mcp": {
@@ -28027,101 +28147,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 21,
-      "created_at": "2026-12-18T20:56:48Z",
-      "default_branch": "main",
-      "description": "3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.",
-      "disabled": false,
-      "fork": false,
-      "forks": 205,
-      "forks_count": 205,
-      "full_name": "Bndrwe/bob",
-      "has_readme": true,
-      "homepage": "https://github.com/bndrwe/bob/releases/latest",
-      "id": 1502548912,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "C++": 103286,
-        "Cuda": 98606,
-        "Metal": 64957,
-        "Objective-C": 16641,
-        "Python": 574313
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Bndrwe/bob/main/bench/results/figures/summary.png"
-      ],
-      "name": "bob",
-      "non_software_reason": "",
-      "open_issues": 30,
-      "open_issues_count": 30,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T00:10:59Z",
-      "readme": "",
-      "readme_excerpt": "# Bob\n\n**A 3D modeling, lighting and rendering engine for AI agents.** One 1.15 MB file, no dependencies.\n\n> **Bob is built for AI agents.** You tell your agent what you want; it writes a short Bob script,\n> reads the checks Bob sends back, fixes its own mistakes and hands you the model, picture or video.\n> To edit by hand, open Bob's files in Blender or any 3D tool.\n\n**[Download the latest release](https://github.com/bndrwe/bob/releases/latest)** or [install in one\nline](#how-to-use-it). If you want to support future work on Bob,\n[buy me a coffee](https://buymeacoffee.com/bndrw88). Setup and capability questions: [FAQ](docs/FAQ.md).\n\n- **Small:** one static binary of 1,150,624 bytes, no dependencies.\n- **Fast:** on Bob's 31-part benchmark set, up to 652x faster than Blender (218x on average) and\n  up to 2.8x faster than Sculta (1.9x on average) ([numbers and limits](#benchmarks)). Many cuts\n  on one big part stay fast: a 384x192 sphere with 268 overlapping crater cuts builds in about 2 s,\n  every part watertight.\n- **Photoreal:** a CPU path tracer with HDRI and physical skies, real metals, glass, subsurface\n  scattering, photo textures, depth of field and lens effects.\n- **Made fo",
-      "readme_len": 16288,
-      "repo_id": 1502548912,
-      "score": 70.89,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.1,
-        "appeal": 0.481,
-        "burst": 0.704,
-        "community": 0.593,
-        "content": 0.741,
-        "corroboration": 0.944,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 95.56,
-        "forks_rate": 0.963,
-        "freshness": 0.815,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.63,
-        "reliability": 0.5,
-        "stars_per_day": 1105.23
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-21",
-          2371,
-          205
-        ]
-      ],
-      "stargazers_count": 2371,
-      "stars": 2371,
-      "topics": [
-        "3d",
-        "agents",
-        "ai-agents",
-        "cad",
-        "llm-tools",
-        "mcp",
-        "path-tracing",
-        "rattle",
-        "render",
-        "rendering"
-      ],
-      "updated_at": "2026-12-21T00:24:24Z",
-      "url": "https://github.com/Bndrwe/bob"
-    },
-    {
-      "archived": false,
       "contributors_count": 5,
       "created_at": "2026-12-03T19:02:01Z",
       "default_branch": "main",
@@ -35995,8 +36020,8 @@
     "bndrwe/bob": {
       "first_seen_at": "2026-12-21T00:25:57.698087Z",
       "full_name": "Bndrwe/bob",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-21T00:25:57.698089Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-21T01:13:58.915642Z",
       "repo_id": 1502548912,
       "sources": [
         "github_search",
@@ -36005,8 +36030,8 @@
       "star_history": [
         [
           "2026-12-21",
-          2371,
-          205
+          2386,
+          207
         ]
       ]
     },
