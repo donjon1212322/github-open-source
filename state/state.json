@@ -1341,16 +1341,12 @@
   ],
   "gemini_daily": {
     "day": "2026-12-21",
-    "units": 21
+    "units": 30
   },
   "gemini_window": [
     [
-      1797866037.7328086,
-      4090
-    ],
-    [
-      1797866051.8990335,
-      1512
+      1797876917.0693197,
+      1556
     ]
   ],
   "last_runs": {
@@ -1456,11 +1452,9 @@
       "telegram_message_id": 3747
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-20T18:13:53.656899Z",
-      "published": false,
-      "published_today": "",
-      "reason": "sunday_digest_slot",
-      "repo": ""
+      "finished_at": "2026-12-21T18:15:26.910104Z",
+      "repo": "mahmud0808/teledrive",
+      "telegram_message_id": 3750
     },
     "publish:us_morning": {
       "finished_at": "2026-12-21T15:14:26.273955Z",
@@ -18447,6 +18441,139 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "mahmud0808/teledrive": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 17,
+      "created_at": "2026-08-21T16:10:36Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:45:26.909631+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:45:26.909631+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
+      "description_fp": "eb56278fe495d706",
+      "forks": 133,
+      "full_name": "Mahmud0808/TeleDrive",
+      "generated": {
+        "article_markdown": "## What it is\n\nTeleDrive is an open-source cloud storage client that turns a private Telegram channel on your own account into a personal cloud drive. Built using Kotlin and Compose Multiplatform, it delivers native applications for Android, Windows, Linux x86_64, and Apple Silicon macOS from a single codebase. Rather than relying on a centralized proprietary service, the application connects directly to Telegram using TDLib, keeping your data accessible across all your devices without a middleman server.\n\n## Why it matters\n\nCloud storage options usually force a compromise between recurring subscription costs or the overhead of managing a dedicated self-hosted server. TeleDrive sidesteps this by leveraging Telegram's infrastructure as an invisible backend while retaining local control. With optional client-side AES-256-GCM encryption, a local index for offline browsing, and built-in streaming, it provides the convenience of a modern commercial cloud app backed entirely by your own account.\n\n## Key features\n\n- Optional AES-256-GCM encryption covering file bodies, names, captions, and the entire folder tree.\n- Parallel transfer queue with pause and resume capabilities that survive system reboots.\n- Built-in streaming for video and audio straight from Telegram storage with seeking support.\n- Automatic folder backup supporting custom schedules, exclusion patterns, and Wi-Fi rules.\n- Content deduplication ensuring identical bytes are never uploaded twice to the channel.\n\n## Quick start\n\nTo build and run the desktop application locally, clone the repository and execute the Gradle run task:\n\n```bash\ngit clone https://github.com/Mahmud0808/TeleDrive.git\ncd TeleDrive\n./gradlew :desktop:run\n```\n\n## Who should try it\n\nTeleDrive is ideal for developers and tech-savvy users who already rely on Telegram and want a free, multi-platform file manager and backup solution. It requires your own free API credentials from my.telegram.org, making it best suited for users comfortable with basic setup.\n\n## Verdict\n\nTeleDrive is a remarkably polished implementation of an unconventional idea. If you want a zero-cost personal cloud backed by your own Telegram channel with strong optional encryption, it is well worth deploying.",
+        "article_title": "TeleDrive: Open-source cloud drive using a private Telegram channel",
+        "card_hook": "Your personal cloud drive on Telegram",
+        "card_subline": "Cross-platform backup and file manager powered by TDLib and Compose Multiplatform",
+        "category": "DevTools",
+        "discussion_question": "Would you trust a Telegram channel as your primary encrypted cloud backup, or do you prefer traditional object storage?",
+        "hook": "Kotlin Multiplatform cloud drive that turns a private Telegram channel into storage for Android, Windows, Linux, and macOS.",
+        "key_features": [
+          "Optional AES-256-GCM encryption covering file bodies, names, captions, and the entire folder tree",
+          "Parallel transfer queue with pause and resume capabilities that survive system reboots",
+          "Built-in streaming for video and audio straight from Telegram storage with seeking support",
+          "Automatic folder backup supporting custom schedules, exclusion patterns, and Wi-Fi rules",
+          "Deduplication ensuring identical file bytes are never uploaded twice to the channel"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/Mahmud0808/TeleDrive.git\ncd TeleDrive\n./gradlew :desktop:run",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source cloud storage client built on official Telegram libraries.",
+        "scene": "You are looking for a reliable personal cloud storage option without paying monthly subscription fees or trusting a third-party server with your private files.",
+        "social_text": "Turn a private Telegram channel into your personal encrypted cloud drive with this Kotlin Multiplatform file manager.",
+        "summary": "TeleDrive uses TDLib to connect directly to a private Telegram channel on your own account, eliminating the need for a separate cloud server or account signup. The application maintains an encrypted local cache and file index so that searches, folder browsing, and media streaming remain fast and function offline. A single Compose Multiplatform codebase compiles into native desktop and mobile binaries sharing the exact same storage and encryption engine.",
+        "surfaces": {
+          "Facebook_body": "If you are tired of monthly subscription fees for cloud storage, there is a new way to manage your files using a private messaging account you likely already have. Instead of paying a tech giant to host your documents and photos, this tool turns your private channel into a personal storage drive that works on your phone and computer.\n\nThe system works by connecting to your account and using it as a secure holding space for your data. Because it uses your own account, you do not need to sign up for any new services or manage extra passwords. It handles the heavy lifting of moving files back and forth, and it even includes a built-in player so you can stream your videos or music directly from your storage without needing to download them first.\n\nThis is designed for anyone who wants a free, private way to keep their files synced across multiple devices. It includes optional security features to scramble your files, ensuring that only you can read them. It is a practical solution for power users who want to take control of their own digital storage.",
+          "Facebook_headline": "Turn your private messages into a personal cloud drive",
+          "Facebook_lead": "Stop paying for cloud storage. This free tool lets you use your own private messaging account to store, sync, and stream your files across all your devices.",
+          "bluesky_headline": "Turn your private Telegram channel into a cloud drive",
+          "bluesky_lead": "Sync files across Android, Windows, Linux, and macOS using your own account as the storage backend.",
+          "devto_body": "## What it is\n\nTeleDrive is a Kotlin Multiplatform application that repurposes a private Telegram channel as a personal cloud storage backend. By leveraging TDLib, it allows users to upload, manage, and stream files across Android, Windows, Linux, and macOS without relying on traditional cloud providers like Google Drive or Dropbox.\n\n## How it works\n\nAt its core, TeleDrive acts as a file manager interface that communicates with Telegram’s servers. Because it utilizes the Telegram infrastructure, it bypasses the need for a dedicated cloud server or a separate database. The application maintains an encrypted local cache and a file index, which enables offline browsing and fast searching. The project is built with Compose Multiplatform, allowing the same logic for the storage engine and encryption to run natively across both desktop and mobile environments.\n\n## Key features\n\n- **End-to-End Encryption:** Optional AES-256-GCM encryption protects file bodies, filenames, captions, and the entire folder structure.\n- **Media Streaming:** Built-in support for streaming audio and video directly from your storage, including seeking capabilities.\n- **Transfer Management:** A parallel transfer queue that supports pausing and resuming, even after system reboots.\n- **Smart Backups:** Automatic folder backup with support for custom schedules, Wi-Fi-only rules, and file exclusion patterns.\n- **Deduplication:** The system ensures identical file bytes are never uploaded twice, optimizing storage usage.\n\n## Getting started\n\nTo run TeleDrive, you will need to obtain your own Telegram API credentials.\n\n1. Clone the repository from GitHub.\n2. Register your application at the official Telegram developer portal to get your `api_id` and `api_hash`.\n3. Configure these credentials within the application settings.\n4. Build the project using the standard Kotlin/Compose Multiplatform toolchain.\n\nSince this is a Kotlin project, ensure you have the appropriate JDK and Android SDK installed if you are targeting mobile builds.\n\n## When not to use it\n\nTeleDrive is not a replacement for enterprise-grade storage solutions with strict compliance requirements. Because it relies on your personal Telegram account, you are subject to Telegram's file size limits and terms of service. If you require massive, multi-terabyte storage or need to share files with a large team, this self-hosted approach may become cumbersome to manage compared to dedicated cloud storage platforms.",
+          "devto_requirements": [
+            "Telegram API credentials (api_id and api_hash)",
+            "Kotlin/Compose Multiplatform toolchain",
+            "JDK and Android SDK (for mobile builds)"
+          ],
+          "seo_description": "TeleDrive is an open-source tool that lets you use a private Telegram channel as a cloud drive for Android, Windows, Linux, and macOS.",
+          "seo_query": "how to use telegram as cloud storage",
+          "seo_title": "Free cloud storage using Telegram - TeleDrive",
+          "telegraph_angle": "Explain the trade-offs of using messaging infrastructure for file storage, specifically focusing on the balance between privacy, convenience, and platform dependency."
+        },
+        "tension": "Public cloud providers lock your data behind proprietary apps and tiered pricing, while setting up a traditional self-hosted NAS or VPS requires continuous maintenance and infrastructure cost.",
+        "turn": "TeleDrive repurposes your existing private Telegram channel as an infinite cloud backend with client-side encryption and a local cache, though you still rely on Telegram's API and file handling limits.",
+        "verdict": "An exceptional tool for anyone comfortable generating their own Telegram API credentials who wants free, encrypted multi-device storage.",
+        "who_for": "Developers and power users who want a self-hosted cloud drive backed by their own Telegram storage.",
+        "why_now": "The maturity of Compose Multiplatform and TDLib bindings makes it practical to ship a full desktop and mobile file manager from a single codebase."
+      },
+      "homepage": "https://mahmud0808.github.io/TeleDrive/",
+      "id": 1341997485,
+      "image_url": "https://i.ibb.co/VphX10TG/mahmud0808-teledrive-readme-preview-3505ea70853c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Kotlin",
+      "languages": {
+        "CSS": 31940,
+        "HTML": 35130,
+        "JavaScript": 18320,
+        "Kotlin": 3299210,
+        "Shell": 3262
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/1.png",
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/2.png",
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/3.png",
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/4.png",
+        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/android/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+        "https://raw.githubusercontent.com/Mahmud0808/ColorBlendr/master/.github/resources/bmc-button.png"
+      ],
+      "name": "TeleDrive",
+      "open_issues": 46,
+      "published_at": "2026-12-21T18:15:26.909656Z",
+      "pushed_at": "2026-12-21T12:09:03Z",
+      "readme_fp": "a488cecd6d432f2d",
+      "repo_id": 1341997485,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 46.7,
+      "slot": "us_midday",
+      "sources": [
+        "telegram:open_source_friend"
+      ],
+      "stars": 1252,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3750",
+      "telegram_message_id": 3750,
+      "telegraph_url": "https://telegra.ph/TeleDrive-Open-source-cloud-drive-using-a-private-Telegram-channel-12-21",
+      "topics": [
+        "android",
+        "backup",
+        "cloud-storage",
+        "compose-multiplatform",
+        "encryption",
+        "file-manager",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "material-you",
+        "tdlib",
+        "telegram",
+        "windows-app"
+      ],
+      "updated_at": "2026-12-21T17:48:12Z",
+      "url": "https://github.com/Mahmud0808/TeleDrive",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "mdiri-ai/soduwork": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -29995,118 +30122,6 @@
       ],
       "updated_at": "2026-12-21T00:07:43Z",
       "url": "https://github.com/HyunSeob/droidpod"
-    },
-    {
-      "archived": false,
-      "contributors_count": 16,
-      "created_at": "2026-08-21T16:10:36Z",
-      "default_branch": "master",
-      "description": "Turn a private Telegram channel into your personal cloud drive. Android, Windows, Linux and macOS, auto backup, optional E2E encryption, built-in file manager and player.",
-      "disabled": false,
-      "fork": false,
-      "forks": 131,
-      "forks_count": 131,
-      "full_name": "Mahmud0808/TeleDrive",
-      "has_readme": true,
-      "homepage": "https://mahmud0808.github.io/TeleDrive/",
-      "id": 1341997485,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Kotlin",
-      "languages": {
-        "CSS": 31940,
-        "HTML": 35130,
-        "JavaScript": 18320,
-        "Kotlin": 3213097,
-        "Shell": 3262
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/1.png",
-        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/2.png",
-        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/3.png",
-        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/.github/screenshots/4.png",
-        "https://raw.githubusercontent.com/Mahmud0808/TeleDrive/master/android/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-        "https://raw.githubusercontent.com/Mahmud0808/ColorBlendr/master/.github/resources/bmc-button.png"
-      ],
-      "name": "TeleDrive",
-      "non_software_reason": "",
-      "open_issues": 56,
-      "open_issues_count": 56,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-16T07:08:15Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"right\">English · <a href=\"docs/README.id.md\">Bahasa Indonesia</a> · <a href=\"docs/README.de.md\">Deutsch</a> · <a href=\"docs/README.es.md\">Español</a> · <a href=\"docs/README.fr.md\">Français</a> · <a href=\"docs/README.it.md\">Italiano</a> · <a href=\"docs/README.pl.md\">Polski</a> · <a href=\"docs/README.pt-BR.md\">Português (Brasil)</a> · <a href=\"docs/README.vi.md\">Tiếng Việt</a> · <a href=\"docs/README.tr.md\">Türkçe</a> · <a href=\"docs/README.ru.md\">Русский</a> · <a href=\"docs/README.uk.md\">Українська</a> · <a href=\"docs/README.ar.md\">العربية</a> · <a href=\"docs/README.fa.md\">فارسی</a> · <a href=\"docs/README.hi.md\">हिन्दी</a> · <a href=\"docs/README.ja.md\">日本語</a> · <a href=\"docs/README.zh-CN.md\">简体中文</a> · <a href=\"docs/README.ko.md\">한국어</a></p>\n\n<div align=\"center\">\n\n<img src=\"android/src/main/res/mipmap-xxxhdpi/ic_launcher.webp\" width=\"120\" alt=\"TeleDrive icon\">\n\n# TeleDrive\n\nBack up and browse your files using a private Telegram channel as storage.\n\n[![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#requirements)\n[![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=for-the-badge&logo=data:image/s",
-      "readme_len": 17210,
-      "repo_id": 1341997485,
-      "score": 46.7,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 121.3,
-        "appeal": 0.889,
-        "burst": 0.13,
-        "community": 0.556,
-        "content": 0.741,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 15.0,
-        "forks_rate": 0.481,
-        "freshness": 0.037,
-        "growth": 0.481,
-        "growth_measured": 1,
-        "popularity": 0.259,
-        "reliability": 0.5,
-        "stars_per_day": 157.0
-      },
-      "source_name": "telegram:open_source_friend",
-      "sources": [
-        "telegram:open_source_friend"
-      ],
-      "star_history": [
-        [
-          "2026-12-18",
-          894,
-          101
-        ],
-        [
-          "2026-12-19",
-          908,
-          103
-        ],
-        [
-          "2026-12-20",
-          1094,
-          116
-        ]
-      ],
-      "stargazers_count": 1208,
-      "stars": 1208,
-      "topics": [
-        "android",
-        "backup",
-        "cloud-storage",
-        "compose-multiplatform",
-        "encryption",
-        "file-manager",
-        "jetpack-compose",
-        "kotlin",
-        "kotlin-multiplatform",
-        "material-you",
-        "tdlib",
-        "telegram",
-        "windows-app"
-      ],
-      "updated_at": "2026-12-20T23:03:48Z",
-      "url": "https://github.com/Mahmud0808/TeleDrive"
     },
     {
       "archived": false,
@@ -53520,8 +53535,8 @@
     "mahmud0808/teledrive": {
       "first_seen_at": "2026-12-18T00:25:56.065745Z",
       "full_name": "Mahmud0808/TeleDrive",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-21T00:25:57.731363Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-21T18:15:26.910063Z",
       "repo_id": 1341997485,
       "sources": [
         "telegram:open_source_friend"
@@ -53544,8 +53559,8 @@
         ],
         [
           "2026-12-21",
-          1208,
-          131
+          1252,
+          133
         ]
       ]
     },
