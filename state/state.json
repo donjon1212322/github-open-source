@@ -1341,16 +1341,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-21",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1797815629.798641,
-      4056
+      1797866037.7328086,
+      4090
     ],
     [
-      1797815633.4388757,
-      1509
+      1797866051.8990335,
+      1512
     ]
   ],
   "last_runs": {
@@ -1463,9 +1463,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-20T15:14:24.635084Z",
-      "repo": "anomalyco/rune",
-      "telegram_message_id": 3744
+      "finished_at": "2026-12-21T15:14:26.273955Z",
+      "repo": "rover1218/pixelperch",
+      "telegram_message_id": 3749
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -23412,6 +23412,141 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "rover1218/pixelperch": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 24,
+      "created_at": "2026-12-07T09:36:26Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-21T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "description_fp": "8d18651a2726f16f",
+      "forks": 163,
+      "full_name": "Rover1218/PixelPerch",
+      "generated": {
+        "article_markdown": "## What it is\n\nPixelPerch is a utility for Windows 11 that brings a 'Dynamic Island' style interface to the desktop. Written in Rust, it creates a small, pill-shaped overlay at the top of your screen that serves as a command center. Instead of relying on the standard Windows taskbar or hunting through multiple open windows, you can interact with music controls, calendar reminders, clipboard history, and file previews directly from this pill. It also includes an optional glass dock that can replace or augment your existing taskbar.\n\n## Why it matters\n\nFor many developers, the Windows taskbar often becomes a graveyard of open windows and background icons. When you are deep in a coding session, minimizing your IDE to check a notification or switch a music track is a context switch that costs time. PixelPerch attempts to solve this by centralizing these interactions into a single, unobtrusive UI element. Because it is written in Rust and uses Direct2D, it is remarkably lightweight, typically consuming between 15 and 40 MB of RAM, making it a viable option even on machines where you want to keep background processes to a minimum.\n\n## Key features\n\n*   **Low Resource Footprint:** The entire application is roughly 3 MB and stays out of the way, hiding during full-screen games or videos.\n*   **Built-in File Shelf:** You can drag and drop files onto the island to hold them temporarily, making it easier to move items between folders without keeping two Explorer windows open.\n*   **Local File Conversion:** It handles common conversions (like PDF to Word, or video to audio) locally on your machine, so you don't need to upload files to a third-party service.\n*   **Unified Search:** Pressing Alt+Space opens a command palette that lets you search for apps, settings, and recently opened files.\n*   **Calendar Integration:** It can pull events from Google Calendar, Outlook, or Todoist, displaying them directly in the island.\n\n## Quick start\n\nTo get started, download the executable from the project's GitHub releases page:\n\n```bash\n# Download the latest PixelPerch-Setup.exe from the GitHub releases page and run it to install.\n```\n\nNote that because the project is a small, independent utility, Windows may prompt you with a security warning during installation. You can bypass this by clicking 'More info' and then 'Run anyway'.\n\n## Who should try it\n\nPixelPerch is for power users who enjoy customizing their desktop environment and want a more unified way to manage system tasks. If you are someone who keeps a dozen windows open and hates the clutter of the standard Windows taskbar, this will likely improve your workflow. However, if you prefer the standard Windows UI and are uncomfortable with third-party overlays that require their own permission management, you might want to stick with the default experience.\n\n## Verdict\n\nPixelPerch is a well-executed, performant tool that does exactly what it promises without adding bloat. It is a great example of how Rust can be used to create efficient desktop utilities. While it requires a bit of setup to get the permissions right, the payoff is a cleaner, more focused desktop environment.",
+        "article_title": "PixelPerch: A Rust-based Dynamic Island for Windows 11",
+        "card_hook": "Add a Dynamic Island to Windows 11",
+        "card_subline": "A lightweight Rust-based utility for music control, file management, and system widgets",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer a minimalist desktop with hidden taskbars, or do you like having all your system info visible at a glance?",
+        "hook": "Rust desktop-app that adds a Dynamic Island and glass dock to Windows 11.",
+        "key_features": [
+          "Consumes 15-40 MB of RAM while running in the background.",
+          "Includes a file shelf for dragging and dropping files between folders.",
+          "Converts file formats locally (e.g., PDF to Word, video to audio) without external APIs.",
+          "Supports native Windows notification integration and clipboard history.",
+          "Provides a searchable command palette for apps, settings, and recent files via Alt+Space."
+        ],
+        "llm_used": true,
+        "quick_start": "Download the latest PixelPerch-Setup.exe from the GitHub releases page and run it to install.",
+        "safety": "ok",
+        "safety_reason": "Legitimate desktop customization utility.",
+        "scene": "You are juggling three different windows—a file explorer, a music player, and a calendar—while trying to keep track of a download and a quick note.",
+        "social_text": "Tired of hunting through the Windows taskbar? PixelPerch adds a lightweight, Rust-powered Dynamic Island to Windows 11 for music, file management, and system controls.",
+        "summary": "PixelPerch injects a pill-shaped overlay at the top of the Windows 11 desktop that acts as a central hub for system interactions. It operates as a lightweight background process, hooking into system APIs to manage notifications, clipboard history, and file previews without requiring external dependencies. The interface is built using Rust and Direct2D, replacing standard taskbar clutter with a unified, skinnable dock and island.",
+        "surfaces": {
+          "Facebook_body": "If you feel like your Windows desktop is getting too crowded with icons and menus, there is a new way to clean things up. Instead of having windows scattered everywhere, you can now use a single, slim bar at the top of your screen to handle your daily tasks.\n\nThis tool acts as a central control center for your computer. It keeps your recent clipboard items, file previews, and system notifications in one consistent spot. It even includes a handy shelf where you can temporarily hold files while you move them between folders, which is much faster than opening multiple windows side-by-side.\n\nBecause it is built to be efficient, it runs quietly in the background without slowing down your computer. It is designed specifically for people who want a more organized, minimalist workspace without needing to install heavy software suites. If you are comfortable with your current setup, you might not need it, but for anyone tired of taskbar clutter, it offers a refreshing, streamlined alternative.",
+          "Facebook_headline": "Declutter your Windows desktop with this simple tool",
+          "Facebook_lead": "Stop digging through folders and messy taskbars. This new utility adds a clean, central hub to your screen for managing files, music, and your clipboard history in one place.",
+          "bluesky_headline": "Add a dynamic island and glass dock to Windows 11",
+          "bluesky_lead": "This lightweight tool centralizes your notifications, clipboard, and file management into one clean interface.",
+          "devto_body": "## What it is\nPixelPerch is a desktop utility written in Rust that brings a Dynamic Island-style overlay and a glass-style dock to Windows 11. It aims to replace fragmented system UI elements with a unified, minimalist interface for managing notifications, clipboard history, and file operations.\n\n## How it works\nThe application operates as a lightweight background process. It hooks into native system interfaces to intercept and display information, utilizing Direct2D for rendering the overlay. By handling tasks locally, it avoids the overhead of external dependencies or cloud-based APIs.\n\n## Key features\n- **Unified Hub:** A pill-shaped overlay that acts as a central point for system interactions.\n- **File Management:** Includes a file shelf for drag-and-drop operations, simplifying file transfers.\n- **Local Conversion:** Performs file format conversions (e.g., PDF to Word, video to audio) locally on your machine.\n- **Searchable Palette:** Access apps, settings, and recent files via an Alt+Space command palette.\n- **System Integration:** Native support for Windows notifications and clipboard history.\n\n## Getting started\nPixelPerch is open-source and written in Rust. You can clone the repository from GitHub (Rover1218/PixelPerch) and build it using the standard Cargo toolchain. Ensure you have the Rust compiler installed on your Windows 11 machine.\n\n## When not to use it\nIf you prefer the standard Windows UI or are satisfied with the native taskbar experience, PixelPerch may introduce unnecessary complexity. It is a third-party overlay, so users who prioritize a stock Windows environment or who are hesitant to run custom background processes should skip it.",
+          "devto_requirements": [
+            "Windows 11",
+            "Rust toolchain (Cargo) for building from source"
+          ],
+          "seo_description": "PixelPerch adds a Dynamic Island and glass dock to Windows 11, providing a unified hub for notifications, file management, and clipboard history.",
+          "seo_query": "how to add dynamic island to windows 11",
+          "seo_title": "PixelPerch - Minimalist Windows 11 Desktop Dock",
+          "telegraph_angle": "Focus on the design philosophy of bringing mobile-first UI concepts like the Dynamic Island to the Windows desktop environment."
+        },
+        "tension": "Every time you need to check a notification or switch tracks, you have to hunt through the taskbar or minimize your workspace, breaking your flow for a few seconds each time.",
+        "turn": "PixelPerch consolidates these disparate system interactions into a single, persistent pill at the top of your screen, though it still requires you to manage its specific settings separately from Windows defaults.",
+        "verdict": "It’s a clean, efficient utility for power users who want to declutter their desktop, but skip it if you prefer the standard Windows UI and don't want to manage a third-party overlay.",
+        "who_for": "Windows 11 users who want a unified, minimalist interface for system tasks.",
+        "why_now": "Windows 11 users are increasingly looking for lightweight, non-bloated alternatives to native system UI elements."
+      },
+      "homepage": "https://apps.microsoft.com/detail/9P2959VB9726",
+      "id": 1486826869,
+      "image_url": "https://i.ibb.co/GfCKVzyP/rover1218-pixelperch-readme-preview-d3bef8bb1de2.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "PowerShell": 15140,
+        "Python": 19833,
+        "Rust": 2633454
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/screentime.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/film.webp",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/closed.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/music.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/search.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/ai.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/calendar.png",
+        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/notes.png"
+      ],
+      "name": "PixelPerch",
+      "open_issues": 17,
+      "published_at": "2026-12-21T15:14:26.273516Z",
+      "pushed_at": "2026-12-21T14:48:55Z",
+      "readme_fp": "cec4e6eedfe98a48",
+      "repo_id": 1486826869,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 54.01,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1822,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3749",
+      "telegram_message_id": 3749,
+      "telegraph_url": "https://telegra.ph/PixelPerch-A-Rust-based-Dynamic-Island-for-Windows-11-12-21",
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source",
+        "productivity",
+        "ricing",
+        "rust",
+        "taskbar",
+        "taskbar-replacement",
+        "windows",
+        "windows-11",
+        "windows-customization"
+      ],
+      "updated_at": "2026-12-21T15:06:13Z",
+      "url": "https://github.com/Rover1218/PixelPerch",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "s1dashu/quiet-md": {
       "articles": {},
       "card_style": "",
@@ -29364,141 +29499,6 @@
       ],
       "updated_at": "2026-12-21T00:22:32Z",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
-    },
-    {
-      "archived": false,
-      "contributors_count": 24,
-      "created_at": "2026-12-07T09:36:26Z",
-      "default_branch": "main",
-      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 160,
-      "forks_count": 160,
-      "full_name": "Rover1218/PixelPerch",
-      "has_readme": true,
-      "homepage": "https://apps.microsoft.com/detail/9P2959VB9726",
-      "id": 1486826869,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "PowerShell": 15140,
-        "Python": 19833,
-        "Rust": 2633454
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/screentime.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/film.webp",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/closed.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/music.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/search.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/ai.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/calendar.png",
-        "https://raw.githubusercontent.com/Rover1218/PixelPerch/main/docs/pictures/notes.png"
-      ],
-      "name": "PixelPerch",
-      "non_software_reason": "",
-      "open_issues": 21,
-      "open_issues_count": 21,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-19T15:23:28Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"package/content/Assets/logo.png\" width=\"88\" alt=\"PixelPerch's logo\">\n\n# PixelPerch\n\n**A Dynamic Island and a glass dock for Windows 11. One small file, written in Rust.**\n\n[![Latest release](https://img.shields.io/github/v/release/Rover1218/PixelPerch)](https://github.com/Rover1218/PixelPerch/releases/latest)\n[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)\n![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)\n\n<a href=\"https://apps.microsoft.com/detail/9P2959VB9726\"><img src=\"https://get.microsoft.com/images/en-us%20dark.svg\" width=\"220\" alt=\"Get it from Microsoft\"></a>\n\n### [⬇ Download PixelPerch-Setup.exe](https://github.com/Rover1218/PixelPerch/releases/latest/download/PixelPerch-Setup.exe)\n\n> **PixelPerch 1.3.0 is the most stable version so far**, and the smallest in a\n> while: about 3 MB. If you have an older one, please update.\n>\n> **Free here on GitHub, forever.** The Microsoft Store version is changing to\n> a one-time price of **1.99 USD**. It is the same app with the same features\n> and the same updates. The price is for the convenience: Microsoft checks\n> and signs it, so Windows shows no warning, and the S",
-      "readme_len": 18033,
-      "repo_id": 1486826869,
-      "score": 54.01,
-      "score_parts": {
-        "acceleration": 0.3,
-        "acceleration_known": 1,
-        "acceleration_ratio": 0.66,
-        "age_days": 13.6,
-        "appeal": 0.889,
-        "burst": 0.704,
-        "community": 0.778,
-        "content": 0.741,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 14.88,
-        "forks_rate": 0.444,
-        "freshness": 0.333,
-        "growth": 0.556,
-        "growth_measured": 1,
-        "popularity": 0.519,
-        "reliability": 0.5,
-        "stars_per_day": 161.25
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-12",
-          448,
-          41
-        ],
-        [
-          "2026-12-14",
-          815,
-          62
-        ],
-        [
-          "2026-12-16",
-          1175,
-          104
-        ],
-        [
-          "2026-12-17",
-          1372,
-          116
-        ],
-        [
-          "2026-12-18",
-          1474,
-          131
-        ],
-        [
-          "2026-12-19",
-          1578,
-          147
-        ],
-        [
-          "2026-12-20",
-          1662,
-          151
-        ]
-      ],
-      "stargazers_count": 1738,
-      "stars": 1738,
-      "topics": [
-        "customization",
-        "desktop-app",
-        "direct2d",
-        "dock",
-        "dynamic-island",
-        "notch",
-        "notch-app",
-        "open-source",
-        "productivity",
-        "ricing",
-        "rust",
-        "taskbar",
-        "taskbar-replacement",
-        "windows",
-        "windows-11",
-        "windows-customization"
-      ],
-      "updated_at": "2026-12-21T00:01:27Z",
-      "url": "https://github.com/Rover1218/PixelPerch"
     },
     {
       "archived": false,
@@ -62567,8 +62567,8 @@
     "rover1218/pixelperch": {
       "first_seen_at": "2026-12-12T00:25:53.301885Z",
       "full_name": "Rover1218/PixelPerch",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-21T00:25:57.701689Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-21T15:14:26.273919Z",
       "repo_id": 1486826869,
       "sources": [
         "github_search",
@@ -62612,8 +62612,8 @@
         ],
         [
           "2026-12-21",
-          1738,
-          160
+          1822,
+          163
         ]
       ]
     },
