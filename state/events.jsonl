@@ -2012,3 +2012,4 @@
 {"deleted": 0, "ts": "2026-12-22T09:48:08.796074Z", "type": "moderation_completed", "updates": 0}
 {"minutes_late": 64.1, "schedule": "47 */3 * * *", "ts": "2026-12-22T10:51:05.081465Z", "type": "late_schedule_ignored"}
 {"deleted": 0, "ts": "2026-12-22T12:48:11.566160Z", "type": "moderation_completed", "updates": 0}
+{"error": "Gemini generateContent failed: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "reason": "brief_gemini_unavailable", "ts": "2026-12-22T12:49:39.051739Z", "type": "news_skipped"}
