@@ -1374,6 +1374,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-22T20:23:52.429889+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 97,
+        "missing": 0,
+        "ok": true,
+        "posts": 71,
+        "replies": 4,
+        "reposts": 1
+      },
+      "date": "2026-12-22",
+      "devto": {
+        "articles": 60,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 7,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 1099
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Train LLMs on Consumer GPUs - Lyra Project",
+            "views": 80
+          }
+        ],
+        "views": 2050,
+        "views_available": true,
+        "views_per_article": 34.2,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1445,7 +1496,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-21T20:23:52.401230Z",
+      "finished_at": "2026-12-22T20:23:52.429889Z",
       "reason": "measured",
       "updated": 12
     },
@@ -6572,15 +6623,10 @@
       "topic_key": "model-releases-and-edge-ai",
       "video_id": "tg-20261218-0075094ee6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 108,
-      "views_age_hours": 85.6,
-      "views_at_24h": 66,
+      "views": 117,
+      "views_age_hours": 103.6,
+      "views_at_24h": 67,
       "views_history": [
-        {
-          "at": "2026-12-18T20:24:17.068493Z",
-          "reactions": 0,
-          "views": 53
-        },
         {
           "at": "2026-12-19T02:23:55.491137Z",
           "reactions": 0,
@@ -6615,6 +6661,11 @@
           "at": "2026-12-22T02:23:57.529514Z",
           "reactions": 0,
           "views": 108
+        },
+        {
+          "at": "2026-12-22T20:23:59.595813Z",
+          "reactions": 0,
+          "views": 117
         }
       ],
       "views_measured_24h": 82,
@@ -6735,9 +6786,9 @@
       "topic_key": "model-releases",
       "video_id": "tg-20261219-2502e9bd39",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 113,
-      "views_age_hours": 61.6,
-      "views_at_24h": 77,
+      "views": 126,
+      "views_age_hours": 79.6,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-19T20:24:02.510953Z",
@@ -6768,6 +6819,11 @@
           "at": "2026-12-22T02:23:57.217128Z",
           "reactions": 0,
           "views": 113
+        },
+        {
+          "at": "2026-12-22T20:23:59.171616Z",
+          "reactions": 0,
+          "views": 126
         }
       ],
       "views_measured_24h": 93,
@@ -6868,9 +6924,9 @@
       "topic_key": "desktop-agents-and-tools",
       "video_id": "tg-20261220-a968303260",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 73,
-      "views_age_hours": 37.6,
-      "views_at_24h": 60,
+      "views": 87,
+      "views_age_hours": 55.6,
+      "views_at_24h": 61,
       "views_history": [
         {
           "at": "2026-12-20T20:23:55.379474Z",
@@ -6891,6 +6947,11 @@
           "at": "2026-12-22T02:23:56.894916Z",
           "reactions": 0,
           "views": 73
+        },
+        {
+          "at": "2026-12-22T20:23:58.685698Z",
+          "reactions": 0,
+          "views": 87
         }
       ],
       "views_measured_24h": 70,
@@ -6982,9 +7043,9 @@
       "topic_key": "ai-model-releases-and-agent-behavior",
       "video_id": "tg-20261221-ab137e35a6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 57,
-      "views_age_hours": 13.6,
-      "views_at_24h": 82,
+      "views": 85,
+      "views_age_hours": 31.6,
+      "views_at_24h": 76,
       "views_history": [
         {
           "at": "2026-12-21T20:23:56.630645Z",
@@ -6995,8 +7056,15 @@
           "at": "2026-12-22T02:23:56.595387Z",
           "reactions": 0,
           "views": 57
+        },
+        {
+          "at": "2026-12-22T20:23:58.137269Z",
+          "reactions": 0,
+          "views": 85
         }
-      ]
+      ],
+      "views_measured_24h": 85,
+      "views_measured_24h_age": 31.6
     }
   ],
   "poll_history": [
@@ -8069,9 +8137,9 @@
       "topics": [],
       "updated_at": "2026-12-20T15:08:38Z",
       "url": "https://github.com/anomalyco/rune",
-      "value_score": 23.52,
-      "views": 66,
-      "views_age_hours": 35.2,
+      "value_score": 23.41,
+      "views": 79,
+      "views_age_hours": 53.2,
       "views_at_24h": 56,
       "views_history": [
         {
@@ -8093,6 +8161,11 @@
           "at": "2026-12-22T02:23:54.100126Z",
           "reactions": 0,
           "views": 66
+        },
+        {
+          "at": "2026-12-22T20:23:55.422491Z",
+          "reactions": 0,
+          "views": 79
         }
       ],
       "views_measured_24h": 65,
@@ -9115,10 +9188,10 @@
       ],
       "updated_at": "2026-12-21T01:13:07Z",
       "url": "https://github.com/Bndrwe/bob",
-      "value_score": 38.36,
-      "views": 93,
-      "views_age_hours": 25.2,
-      "views_at_24h": 91,
+      "value_score": 36.64,
+      "views": 114,
+      "views_age_hours": 43.2,
+      "views_at_24h": 87,
       "views_history": [
         {
           "at": "2026-12-21T02:23:48.282252Z",
@@ -9134,6 +9207,11 @@
           "at": "2026-12-22T02:23:53.776153Z",
           "reactions": 0,
           "views": 93
+        },
+        {
+          "at": "2026-12-22T20:23:55.024214Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 93,
@@ -12454,6 +12532,7 @@
       "open_issues": 5,
       "published_at": "2026-12-22T18:14:18.924016Z",
       "pushed_at": "2026-12-18T15:01:16Z",
+      "reactions": 0,
       "readme_fp": "ca651281a742ecbd",
       "repo_id": 1438623288,
       "revisit_of": "",
@@ -12471,6 +12550,17 @@
       "topics": [],
       "updated_at": "2026-12-22T18:12:28Z",
       "url": "https://github.com/heydamir/unslop",
+      "value_score": 31.39,
+      "views": 20,
+      "views_age_hours": 2.2,
+      "views_at_24h": 74,
+      "views_history": [
+        {
+          "at": "2026-12-22T20:23:52.893445Z",
+          "reactions": 0,
+          "views": 20
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -12628,10 +12718,10 @@
       ],
       "updated_at": "2026-12-20T01:00:12Z",
       "url": "https://github.com/heygen-com/hyperframes",
-      "value_score": 29.88,
-      "views": 99,
-      "views_age_hours": 49.2,
-      "views_at_24h": 71,
+      "value_score": 32.05,
+      "views": 115,
+      "views_age_hours": 67.2,
+      "views_at_24h": 76,
       "views_history": [
         {
           "at": "2026-12-20T02:23:56.429428Z",
@@ -12657,6 +12747,11 @@
           "at": "2026-12-22T02:23:54.403838Z",
           "reactions": 0,
           "views": 99
+        },
+        {
+          "at": "2026-12-22T20:23:56.032901Z",
+          "reactions": 0,
+          "views": 115
         }
       ],
       "views_measured_24h": 81,
@@ -14854,15 +14949,20 @@
       "topics": [],
       "updated_at": "2026-12-22T01:12:33Z",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "value_score": 14.51,
-      "views": 7,
-      "views_age_hours": 1.2,
-      "views_at_24h": 34,
+      "value_score": 44.44,
+      "views": 91,
+      "views_age_hours": 19.2,
+      "views_at_24h": 106,
       "views_history": [
         {
           "at": "2026-12-22T02:23:52.862190Z",
           "reactions": 0,
           "views": 7
+        },
+        {
+          "at": "2026-12-22T20:23:53.764783Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "visual_host": "imgbb",
@@ -17836,16 +17936,11 @@
       "topics": [],
       "updated_at": "2026-12-18T18:02:36Z",
       "url": "https://github.com/lostfnm/hotd0g",
-      "value_score": 28.29,
-      "views": 108,
-      "views_age_hours": 80.2,
-      "views_at_24h": 68,
+      "value_score": 29.55,
+      "views": 121,
+      "views_age_hours": 98.2,
+      "views_at_24h": 71,
       "views_history": [
-        {
-          "at": "2026-12-18T20:24:10.730126Z",
-          "reactions": 0,
-          "views": 23
-        },
         {
           "at": "2026-12-19T02:23:51.704201Z",
           "reactions": 0,
@@ -17880,6 +17975,11 @@
           "at": "2026-12-22T02:23:55.689566Z",
           "reactions": 0,
           "views": 108
+        },
+        {
+          "at": "2026-12-22T20:23:57.688297Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
       "views_measured_24h": 80,
@@ -18818,10 +18918,10 @@
       ],
       "updated_at": "2026-12-19T01:13:38Z",
       "url": "https://github.com/lymvista/DeskDive",
-      "value_score": 32.34,
-      "views": 120,
-      "views_age_hours": 73.2,
-      "views_at_24h": 78,
+      "value_score": 33.89,
+      "views": 134,
+      "views_age_hours": 91.2,
+      "views_at_24h": 81,
       "views_history": [
         {
           "at": "2026-12-19T02:23:51.322889Z",
@@ -18857,6 +18957,11 @@
           "at": "2026-12-22T02:23:55.382841Z",
           "reactions": 0,
           "views": 120
+        },
+        {
+          "at": "2026-12-22T20:23:57.275662Z",
+          "reactions": 0,
+          "views": 134
         }
       ],
       "views_measured_24h": 85,
@@ -18996,10 +19101,10 @@
       ],
       "updated_at": "2026-12-21T17:48:12Z",
       "url": "https://github.com/Mahmud0808/TeleDrive",
-      "value_score": 37.36,
-      "views": 46,
-      "views_age_hours": 8.1,
-      "views_at_24h": 89,
+      "value_score": 35.34,
+      "views": 87,
+      "views_age_hours": 26.1,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-21T20:23:52.759508Z",
@@ -19010,8 +19115,15 @@
           "at": "2026-12-22T02:23:53.156538Z",
           "reactions": 0,
           "views": 46
+        },
+        {
+          "at": "2026-12-22T20:23:54.155159Z",
+          "reactions": 0,
+          "views": 87
         }
       ],
+      "views_measured_24h": 87,
+      "views_measured_24h_age": 26.1,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -20447,10 +20559,10 @@
       "topics": [],
       "updated_at": "2026-12-19T16:48:30Z",
       "url": "https://github.com/naklecha/caramel-2",
-      "value_score": 27.49,
-      "views": 94,
-      "views_age_hours": 56.2,
-      "views_at_24h": 65,
+      "value_score": 28.96,
+      "views": 107,
+      "views_age_hours": 74.2,
+      "views_at_24h": 69,
       "views_history": [
         {
           "at": "2026-12-19T20:23:56.348001Z",
@@ -20481,6 +20593,11 @@
           "at": "2026-12-22T02:23:54.727556Z",
           "reactions": 0,
           "views": 94
+        },
+        {
+          "at": "2026-12-22T20:23:56.432701Z",
+          "reactions": 0,
+          "views": 107
         }
       ],
       "views_measured_24h": 76,
@@ -21436,10 +21553,10 @@
       "topics": [],
       "updated_at": "2026-12-19T14:49:19Z",
       "url": "https://github.com/onekb/OpenUU",
-      "value_score": 28.28,
-      "views": 98,
-      "views_age_hours": 59.2,
-      "views_at_24h": 67,
+      "value_score": 29.68,
+      "views": 111,
+      "views_age_hours": 77.2,
+      "views_at_24h": 71,
       "views_history": [
         {
           "at": "2026-12-19T20:23:56.836683Z",
@@ -21470,6 +21587,11 @@
           "at": "2026-12-22T02:23:55.046789Z",
           "reactions": 0,
           "views": 98
+        },
+        {
+          "at": "2026-12-22T20:23:56.841134Z",
+          "reactions": 0,
+          "views": 111
         }
       ],
       "views_measured_24h": 79,
@@ -23466,6 +23588,7 @@
       "open_issues": 225,
       "published_at": "2026-12-22T15:15:39.756725Z",
       "pushed_at": "2026-12-22T10:39:53Z",
+      "reactions": 1,
       "readme_fp": "013ee7e47cff30da",
       "repo_id": 1415551131,
       "revisit_of": "",
@@ -23491,6 +23614,17 @@
       ],
       "updated_at": "2026-12-22T15:13:35Z",
       "url": "https://github.com/Ray-lea/Argus",
+      "value_score": 47.9,
+      "views": 46,
+      "views_age_hours": 5.1,
+      "views_at_24h": 110,
+      "views_history": [
+        {
+          "at": "2026-12-22T20:23:53.305717Z",
+          "reactions": 1,
+          "views": 46
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -24272,10 +24406,10 @@
       ],
       "updated_at": "2026-12-21T15:06:13Z",
       "url": "https://github.com/Rover1218/PixelPerch",
-      "value_score": 32.85,
-      "views": 48,
-      "views_age_hours": 11.2,
-      "views_at_24h": 78,
+      "value_score": 28.33,
+      "views": 73,
+      "views_age_hours": 29.2,
+      "views_at_24h": 67,
       "views_history": [
         {
           "at": "2026-12-21T20:23:53.084716Z",
@@ -24286,8 +24420,15 @@
           "at": "2026-12-22T02:23:53.471910Z",
           "reactions": 0,
           "views": 48
+        },
+        {
+          "at": "2026-12-22T20:23:54.600263Z",
+          "reactions": 0,
+          "views": 73
         }
       ],
+      "views_measured_24h": 73,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
