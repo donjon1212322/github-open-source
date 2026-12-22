@@ -12373,7 +12373,8 @@
         "bluesky": {
           "attempts": 0,
           "due_at": "2026-12-22T18:44:18.923995+00:00",
-          "status": "pending"
+          "held_reason": "not_best_of_day",
+          "status": "held"
         },
         "mastodon": {
           "attempts": 0,
