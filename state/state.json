@@ -174,15 +174,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-01",
-      "fingerprint": "2026-12-01|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-02",
       "fingerprint": "2026-12-02|True|published|0|0.0000|4",
       "kept": 4,
@@ -442,12 +433,22 @@
       "ratio": 0.0,
       "reason": "brief_gemini_unavailable",
       "removed": 0
+    },
+    {
+      "date": "2026-12-22",
+      "fingerprint": "2026-12-22|True|published|0|0.0000|3",
+      "kept": 3,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-19",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": "2026-12-19",
+      "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": "2026-12-22",
       "https://github.com/anthropics/rattle": "2026-12-19",
       "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
       "https://github.com/meta-models/muse-inference": "2026-12-19",
@@ -464,12 +465,18 @@
       "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
       "https://huggingface.co/spaces/makes-sense/keyboard": "2026-12-18",
       "https://mistral.ai/news/mistral-5": "2026-12-18",
+      "https://openai.com/form/voyager": "2026-12-22",
       "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-18",
       "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
       "https://openai.com/index/meet-skydive": "2026-12-20",
+      "https://openai.com/index/voyager": "2026-12-22",
+      "https://openai.com/ru-ru/index/voyager": "2026-12-22",
       "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21",
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
       "https://www.anthropic.com/institute/scaling-agents": "2026-12-18",
+      "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
+      "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
       "text:astra-сломала-бенчмарк-vendingbench-2-в-нем": "2026-12-19",
       "text:breaking-gemini-4-helium-has-started-rolling": "2026-12-19",
       "text:chatgpt-usage-quota-has-been-reset-as": "2026-12-21",
@@ -477,21 +484,27 @@
       "text:google-официально-выкатили-gemini-helium-заменив-hydrogen": "2026-12-20",
       "text:meta-muse-glimmer-15-is-now-available": "2026-12-19",
       "text:mistral-develops-bytes-new-proactive-ai-agents": "2026-12-20",
+      "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
       "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
       "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
       "text:perplexity-launched-perplexity-for-engineering-a-coding": "2026-12-18",
       "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
+      "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
       "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
       "text:ок-меня-рутит-на-новый-fable-попросил": "2026-12-18",
       "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
       "text:студент-стэнфорда-благодаря-gpt63-astra-восстановил-182": "2026-12-18",
+      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
       "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18"
     },
     "stories": {
       "6gb compression loyal qwen": "2026-12-21",
+      "ada gpt openai": "2026-12-22",
+      "anthropic claude opus sonnet": "2026-12-22",
       "astra gpt understanding video": "2026-12-18",
       "autofa debugger nvidia": "2026-12-20",
       "cascade nvidia": "2026-12-21",
+      "claude cli code codex coding harness updates": "2026-12-22",
       "edge edgein omni": "2026-12-18",
       "engine inference strata": "2026-12-18",
       "firmware keyboard llm": "2026-12-18",
@@ -1429,7 +1442,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-22",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
@@ -1507,8 +1520,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-21T21:48:53.713164Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-22T21:49:17.874735Z",
+      "reason": "published",
+      "telegram_message_id": 3754
     },
     "news-article": {
       "devto_id": 5332584,
@@ -7065,6 +7079,100 @@
       ],
       "views_measured_24h": 85,
       "views_measured_24h_age": 31.6
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "",
+      "article_title": "",
+      "brief": {
+        "card_hook": "Claude Opus 5.6 claims the top intelligence index spot",
+        "card_hook_alt": "OpenAI GPT-Ada designs custom hardware from text prompts",
+        "card_hook_alt_raw": "OpenAI GPT-Ada designs custom hardware from text prompts",
+        "card_hook_raw": "Claude Opus 5.6 claims the top intelligence index spot",
+        "discussion_question": "How are you planning to adjust your agent workflows now that subagent limits and context optimization have jumped this month?",
+        "headline": "Claude Opus 5.6 · Sonnet 5.6 · GPT-Ada lead the model watch",
+        "hook": "9 exact names, 3 official launches, 0 only announced, 0 unverified claims. Claude Opus 5.6 leads the watch — what would you actually re-run first?",
+        "models": [
+          "Claude Opus 5.6",
+          "Sonnet 5.6",
+          "GPT-Ada",
+          "Fable 5.2",
+          "GPT-6.3 Astra",
+          "Kimi K3.1-Pro",
+          "Claude Code 2.1.354",
+          "Codex CLI 0.178",
+          "OpenCode 2.6"
+        ],
+        "narrative_hook": "Three major model drops hit the feeds this week, but the thing I can't stop thinking about is a 64-bit RISC-V core designed entirely from a text prompt in two days.",
+        "stories": [
+          {
+            "basis": "official blog post and model benchmarks",
+            "bullets": [
+              "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with a 1 million token context window.",
+              "Opus 5.6 scored 65 on the Artificial Analysis intelligence index, beating Fable 5.2 at 62 and GPT-6.3 Astra at 61.",
+              "Sonnet 5.6 outperformed competitors on FrontierCode 2.0 programming benchmarks."
+            ],
+            "status": "official_release",
+            "title": "Anthropic Claude Opus 5.6 and Sonnet 5.6",
+            "why": "Higher reasoning tiers offer better code generation performance at lower relative costs compared to previous generations."
+          },
+          {
+            "basis": "OpenAI official release notes",
+            "bullets": [
+              "OpenAI announced GPT-Ada, available through the Voyager program.",
+              "The model accelerated GPT-6.3 Astra throughput in Codex by over 30% by rewriting low-level kernels.",
+              "Ada designed a 64-bit RISC-V core and generated code to optimize hardware performance."
+            ],
+            "status": "official_release",
+            "title": "OpenAI GPT-Ada Preview",
+            "why": "It demonstrates autonomous architectural design and low-level code optimization that rivals months of human engineering."
+          },
+          {
+            "basis": "official GitHub repository release tags",
+            "bullets": [
+              "Claude Code 2.1.354 upgraded default models to Opus 5.6 and Sonnet 5.6 and raised the concurrent subagent limit to 64.",
+              "Codex CLI 0.178 added a /persistent command for long-running tasks.",
+              "OpenCode 2.6 migrated its desktop app from Electron to Rust."
+            ],
+            "status": "official_release",
+            "title": "Coding Harness Updates: Claude Code and Codex CLI",
+            "why": "Developer tools are rapidly adapting to higher-context models and larger multi-agent workflows."
+          }
+        ],
+        "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, claiming top spots on Artificial Analysis, while OpenAI introduced GPT-Ada via the Voyager program for advanced code and chip generation.",
+        "unconfirmed_claims": [
+          "Mistral launches Voxtral 3.1 transcription and voice models",
+          "Thibault shared growth charts for token usage"
+        ],
+        "why_devs": "These releases give you significantly cheaper high-tier reasoning and autonomous agents capable of writing complex hardware and software architectures."
+      },
+      "headline": "Claude Opus 5.6 · Sonnet 5.6 · GPT-Ada lead the model watch",
+      "image_url": "https://i.ibb.co/gZ1qqB4g/ai-brief-abc01bee1bb1.png",
+      "models": [
+        "Claude Opus 5.6",
+        "Sonnet 5.6",
+        "GPT-Ada",
+        "Fable 5.2",
+        "GPT-6.3 Astra",
+        "Kimi K3.1-Pro",
+        "Claude Code 2.1.354",
+        "Codex CLI 0.178",
+        "OpenCode 2.6"
+      ],
+      "narrative_hook": "Three major model drops hit the feeds this week, but the thing I can't stop thinking about is a 64-bit RISC-V core designed entirely from a text prompt in two days.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three major model drops hit the feeds this week, but the thing I can't stop thinking about is a 64-bit RISC-V core designed entirely from a text prompt in two days.</b>\n\n🧬 <b>In this brief:</b> Claude Opus 5.6 · Sonnet 5.6 · GPT-Ada · Fable 5.2 · GPT-6.3 Astra · Kimi K3.1-Pro · Claude Code 2.1.354 · Codex CLI 0.178 · OpenCode 2.6\n\n<b>1/ Anthropic Claude Opus 5.6 and Sonnet 5.6</b>\nAnthropic released Claude Opus 5.6 and Sonnet 5.6 with a 1 million token context window.\nOpus 5.6 scored 65 on the Artificial Analysis intelligence index, beating Fable 5.2 at 62 and GPT-6.3 Astra at 61.\nSonnet 5.6 outperformed competitors on FrontierCode 2.0 programming benchmarks.\nHigher reasoning tiers offer better code generation performance at lower relative costs compared to previous generations.\n<i>official blog post and model benchmarks</i>\n\n<b>2/ OpenAI GPT-Ada Preview</b>\nOpenAI announced GPT-Ada, available through the Voyager program.\nThe model accelerated GPT-6.3 Astra throughput in Codex by over 30% by rewriting low-level kernels.\nAda designed a 64-bit RISC-V core and generated code to optimize hardware performance.\nIt demonstrates autonomous architectural design and low-level code optimization that rivals months of human engineering.\n<i>OpenAI official release notes</i>\n\n<b>3/ Coding Harness Updates: Claude Code and Codex CLI</b>\nClaude Code 2.1.354 upgraded default models to Opus 5.6 and Sonnet 5.6 and raised the concurrent subagent limit to 64.\nCodex CLI 0.178 added a /persistent command for long-running tasks.\nOpenCode 2.6 migrated its desktop app from Electron to Rust.\nDeveloper tools are rapidly adapting to higher-context models and larger multi-agent workflows.\n<i>official GitHub repository release tags</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Mistral launches Voxtral 3.1 transcription and voice models</i>\n◻️ <i>Thibault shared growth charts for token usage</i>\n\n<i>How are you planning to adjust your agent workflows now that subagent limits and context optimization have jumped this month?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-22T21:49:17.874554Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 3,
+      "telegram_message_id": 3754,
+      "topic_key": "frontier-models-and-harnesses",
+      "video_id": "tg-20261222-e89c5e43ce",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -31923,16 +32031,16 @@
     }
   ],
   "rumour_memory": {
-    "182 astra documents gpt restored shredded stanford student using": "2026-12-18",
-    "agent coding engineering launched perplexity": "2026-12-18",
     "agents antigravity free google opened plus pro remote trial users": "2026-12-21",
     "agents bytes develops mistral proactive vibe": "2026-12-20",
     "apis available glimmer meta muse": "2026-12-19",
     "apps gemini helium rolling started": "2026-12-19",
     "astra bench broke simulation vending": "2026-12-19",
     "benchmark doubled nearly performance rattle rust test": "2026-12-21",
+    "charts growth shared thibault token usage": "2026-12-22",
     "chatgpt quota reset usage": "2026-12-21",
-    "gemini google helium hydrogen officially replacing rolled": "2026-12-20"
+    "gemini google helium hydrogen officially replacing rolled": "2026-12-20",
+    "launches mistral models transcription voice voxtral": "2026-12-22"
   },
   "schedule_health": {
     "2026-12-08": {
