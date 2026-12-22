@@ -1378,16 +1378,12 @@
   ],
   "gemini_daily": {
     "day": "2026-12-22",
-    "units": 3
+    "units": 12
   },
   "gemini_window": [
     [
-      1797902032.323406,
-      4036
-    ],
-    [
-      1797902041.6118402,
-      1509
+      1797952527.525099,
+      1449
     ]
   ],
   "last_runs": {
@@ -1499,9 +1495,9 @@
       "telegram_message_id": 3750
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-21T15:14:26.273955Z",
-      "repo": "rover1218/pixelperch",
-      "telegram_message_id": 3749
+      "finished_at": "2026-12-22T15:15:39.757202Z",
+      "repo": "ray-lea/argus",
+      "telegram_message_id": 3752
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -23235,6 +23231,134 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "ray-lea/argus": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 44,
+      "created_at": "2026-10-12T12:11:07Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description_fp": "4c77b26db55d4fa3",
+      "forks": 1078,
+      "full_name": "Ray-lea/Argus",
+      "generated": {
+        "article_markdown": "## What it is\n\nArgus is a modern task manager for Windows built using Rust and the GPUI Kit. Designed to replace the native Windows Task Manager, it interfaces directly with system APIs to provide snappy process management, hardware telemetry, and diagnostics without cloud telemetry or background tracking.\n\n## Why it matters\n\nDefault system tools often lag under heavy load precisely when you need them to be responsive. Argus leverages GPU-accelerated rendering and a lightweight Rust backend to drop cold-start times below a second and keep sorting snappy even when your system is struggling.\n\n## Key features\n\n- Render performance and sorting speeds up to 10x faster than the default task manager\n- Track 30 days of resource usage history to inspect past peak loads\n- Inspect file locks by dragging any file or folder directly into the window\n- Query system metrics locally via a Model Context Protocol (MCP) server for AI assistants\n- Monitor per-core CPU frequency, temperatures, and power consumption\n\n## Quick start\n\nTo get started with the source code, clone the repository:\n\n```bash\ngit clone https://github.com/Ray-lea/Argus\n```\n\n## Who should try it\n\nPower users, developers, and system administrators running Windows 10 or 11 who want detailed hardware stats, file locking diagnostics, and a responsive process list.\n\n## Verdict\n\nArgus is a stellar upgrade over the default Windows monitoring tools. While advanced telemetry like kernel sensors require extra setup steps, its speed and history tracking make it a daily driver for power users.",
+        "article_title": "Argus: A Modern, Rust-Built Task Manager for Windows",
+        "card_hook": "Modern task manager for Windows",
+        "card_subline": "Fast, feature-rich process monitor built with Rust and GPUI",
+        "category": "DevTools",
+        "discussion_question": "Which native Windows tool do you wish had a modern open-source replacement first?",
+        "hook": "Open-source alternative to Windows Task Manager built with Rust and GPUI Kit for instant process monitoring",
+        "key_features": [
+          "Render performance and sorting speeds up to 10x faster than the default task manager",
+          "Track 30 days of resource usage history to inspect past peak loads",
+          "Inspect file locks by dragging any file or folder directly into the window",
+          "Query system metrics locally via a Model Context Protocol (MCP) server for AI assistants",
+          "Monitor per-core CPU frequency, temperatures, and power consumption"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/Ray-lea/Argus",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source system monitoring and task management software for Windows.",
+        "scene": "You hit Ctrl+Shift+Esc to investigate a frozen app, and watch the native task manager freeze up right alongside it.",
+        "social_text": "A fast, modern open-source task manager for Windows built in Rust with historical telemetry and deep process inspection.",
+        "summary": "Argus replaces the native Windows Task Manager by directly querying system interfaces through a high-performance Rust backend and GPUI UI kit. It provides long-term resource history, hardware temperature tracking, and built-in file locking diagnostics without relying on telemetry.",
+        "surfaces": {
+          "Facebook_body": "If you have ever felt like your computer is running slowly but cannot figure out why, you are not alone. The built-in tools for checking system health can be clunky and often fail to show you the full picture of what is happening behind the scenes.\n\nArgus is a new, lightweight tool designed to replace the standard system monitor on Windows. It is built to be incredibly fast, allowing you to switch between views almost instantly. Instead of just seeing what is happening right now, it keeps a record of your system usage for the past 30 days. This makes it much easier to spot patterns or identify exactly when a performance spike occurred.\n\nBeyond just showing you how much memory or processor power is being used, it also tracks hardware temperatures and power consumption. A particularly helpful feature allows you to drag any file or folder into the window to see if it is currently locked by another program, which is often the cause of those frustrating \"file in use\" errors. It is a practical utility for anyone who wants a clearer, more responsive view of their computer's health.",
+          "Facebook_headline": "A faster way to monitor your computer",
+          "Facebook_lead": "Stop guessing why your computer is slowing down. This tool gives you a clear history of your system performance and helps you find exactly what is locking your files.",
+          "bluesky_headline": "See your PC performance in real-time",
+          "bluesky_lead": "Argus tracks CPU temps, file locks, and 30-day resource history with a faster, smoother interface.",
+          "devto_body": "## What it is\n\nArgus is a high-performance system monitoring tool for Windows, written in Rust and built using the GPUI framework. It serves as a drop-in replacement for the native Windows Task Manager, focusing on speed and deeper diagnostic capabilities that the default tool lacks.\n\n## How it works\n\nArgus interacts directly with Windows system interfaces to gather metrics. By leveraging the GPUI UI kit, it achieves rendering speeds and sorting performance up to 10x faster than the native Task Manager. The backend is written in Rust, ensuring that the overhead of monitoring your system remains minimal even when tracking multiple hardware sensors.\n\n## Key features\n\n- **Resource History:** Maintains up to 30 days of resource usage data, allowing for post-mortem analysis of performance bottlenecks.\n- **File Lock Diagnostics:** Drag-and-drop file inspection to identify processes locking specific files or folders.\n- **Hardware Monitoring:** Tracks per-core CPU frequency, temperatures, and power consumption.\n- **Extensibility:** Includes an MCP server implementation, allowing AI assistants to query system metrics locally.\n\n## Getting started\n\nArgus is open-source and available on GitHub. To get started, ensure you are running a compatible version of Windows. You can find the latest release binaries on the project repository. Clone the repository if you wish to build from source:\n\n```bash\ngit clone https://github.com/Ray-lea/Argus\ncargo build --release\n```\n\n## When not to use it\n\nArgus is designed specifically for Windows. If you are on macOS or Linux, this tool will not function. Additionally, while it provides excellent diagnostic data, it is not intended to replace specialized enterprise-grade server monitoring suites that require remote network reporting.",
+          "devto_requirements": [
+            "Operating System: Windows",
+            "Rust toolchain (if building from source)"
+          ],
+          "seo_description": "A high-performance Windows Task Manager replacement that tracks 30 days of resource history, hardware temperatures, and file locks for better diagnostics.",
+          "seo_query": "open source windows task manager replacement",
+          "seo_title": "Windows Task Manager Alternative - Faster Performance Monitor",
+          "telegraph_angle": "Focus on the shift from reactive to historical system monitoring and why modern UI frameworks are changing how we interact with OS utilities."
+        },
+        "tension": "Waiting seconds for process lists to sort while you have no historical record of what spiked your CPU five minutes ago.",
+        "turn": "Argus cuts cold starts to under a second and keeps thirty days of resource history on hand, though kernel sensors require manual activation for full temperature data.",
+        "verdict": "An essential replacement for anyone spending their day diagnosing Windows performance bottlenecks.",
+        "who_for": "Windows developers and power users looking for a fast, detailed task manager",
+        "why_now": "Built with modern Rust and GPU-accelerated UI kits, it delivers sub-50ms page switching that makes native monitoring tools feel sluggish."
+      },
+      "homepage": "https://argustask.com",
+      "id": 1415551131,
+      "image_url": "https://i.ibb.co/5X34qcKN/ray-lea-argus-readme-preview-f9772b2d7ddf.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "C++": 127883,
+        "CSS": 365767,
+        "JavaScript": 1714546,
+        "Rust": 14082725,
+        "TypeScript": 1538506
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/zh-CN-active-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/zh-TW-inactive-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/en-inactive-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/es-inactive-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/de-inactive-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/ja-inactive-light.svg",
+        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/ko-inactive-light.svg"
+      ],
+      "name": "Argus",
+      "open_issues": 225,
+      "published_at": "2026-12-22T15:15:39.756725Z",
+      "pushed_at": "2026-12-22T10:39:53Z",
+      "readme_fp": "013ee7e47cff30da",
+      "repo_id": 1415551131,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 63.69,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 32474,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3752",
+      "telegram_message_id": 3752,
+      "telegraph_url": "https://telegra.ph/Argus-A-Modern-Rust-Built-Task-Manager-for-Windows-12-22",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "updated_at": "2026-12-22T15:13:35Z",
+      "url": "https://github.com/Ray-lea/Argus",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "readmet3xt-lab/foxhound": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -28945,114 +29069,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 44,
-      "created_at": "2026-10-12T12:11:07Z",
-      "default_branch": "main",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1028,
-      "forks_count": 1028,
-      "full_name": "Ray-lea/Argus",
-      "has_readme": true,
-      "homepage": "https://argustask.com",
-      "id": 1415551131,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "C++": 127883,
-        "CSS": 365767,
-        "JavaScript": 1714506,
-        "Rust": 14077860,
-        "TypeScript": 1538407
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/zh-CN-active-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/zh-TW-inactive-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/en-inactive-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/es-inactive-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/de-inactive-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/ja-inactive-light.svg",
-        "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/languages/ko-inactive-light.svg"
-      ],
-      "name": "Argus",
-      "non_software_reason": "",
-      "open_issues": 210,
-      "open_issues_count": 210,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T15:50:55Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"resources/logo.svg\" width=\"112\" height=\"112\" alt=\"Argus 标志\">\n\n# Argus\n\n**快速、现代、信息丰富的 Windows 任务管理器**\n\n<!-- languages:start · node scripts/lang-bar.mjs -->\n<p align=\"center\">\n  <a href=\"#argus\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-CN-active-dark.svg\"><img src=\"docs/images/languages/zh-CN-active-light.svg\" alt=\"简体中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.zh-TW.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-TW-inactive-dark.svg\"><img src=\"docs/images/languages/zh-TW-inactive-light.svg\" alt=\"繁體中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.en.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/en-inactive-dark.svg\"><img src=\"docs/images/languages/en-inactive-light.svg\" alt=\"English\" height=\"32\"></picture></a>\n  <a href=\"readme/README.es.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/es-inactive-dark.svg\"><img src=\"docs/images/languages/es-inactive-light.svg\" alt=\"Español\" height=\"32\"></picture></a>\n  <a href=\"readme/README.de.md\"><picture><source media=\"(prefers-c",
-      "readme_len": 15857,
-      "repo_id": 1415551131,
-      "score": 63.69,
-      "score_parts": {
-        "acceleration": 0.818,
-        "acceleration_known": 1,
-        "acceleration_ratio": 2.15,
-        "age_days": 70.5,
-        "appeal": 0.704,
-        "burst": 0.13,
-        "community": 0.556,
-        "content": 0.556,
-        "corroboration": 0.407,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 86.29,
-        "forks_rate": 0.889,
-        "freshness": 0.519,
-        "growth": 0.722,
-        "growth_measured": 1,
-        "popularity": 0.889,
-        "reliability": 0.5,
-        "stars_per_day": 2587.57
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-11",
-          12865,
-          424
-        ],
-        [
-          "2026-12-15",
-          19799,
-          659
-        ],
-        [
-          "2026-12-18",
-          24354,
-          821
-        ]
-      ],
-      "stargazers_count": 30978,
-      "stars": 30978,
-      "topics": [
-        "gpui",
-        "process-manager",
-        "rust",
-        "system-monitor",
-        "task-manager",
-        "windows",
-        "windows-11"
-      ],
-      "updated_at": "2026-12-22T00:23:29Z",
-      "url": "https://github.com/Ray-lea/Argus"
-    },
     {
       "archived": false,
       "contributors_count": 3,
@@ -62216,8 +62232,8 @@
     "ray-lea/argus": {
       "first_seen_at": "2026-12-11T00:26:06.779895Z",
       "full_name": "Ray-lea/Argus",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-22T00:25:57.901200Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-22T15:15:39.757155Z",
       "repo_id": 1415551131,
       "sources": [
         "github_search"
@@ -62240,8 +62256,8 @@
         ],
         [
           "2026-12-22",
-          30978,
-          1028
+          32474,
+          1078
         ]
       ]
     },
