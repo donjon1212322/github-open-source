@@ -1378,12 +1378,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-22",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1797952527.525099,
-      1449
+      1797963235.9880166,
+      2709
+    ],
+    [
+      1797963245.232453,
+      1431
     ]
   ],
   "last_runs": {
@@ -1490,9 +1494,9 @@
       "telegram_message_id": 3751
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-21T18:15:26.910104Z",
-      "repo": "mahmud0808/teledrive",
-      "telegram_message_id": 3750
+      "finished_at": "2026-12-22T18:14:18.924265Z",
+      "repo": "heydamir/unslop",
+      "telegram_message_id": 3753
     },
     "publish:us_morning": {
       "finished_at": "2026-12-22T15:15:39.757202Z",
@@ -12347,6 +12351,116 @@
       ],
       "views_measured_24h": 78,
       "views_measured_24h_age": 29.1,
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "heydamir/unslop": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 19,
+      "created_at": "2026-10-29T15:41:21Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:44:18.923995+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:44:18.923995+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "description_fp": "8c1923d73555cb9f",
+      "forks": 2216,
+      "full_name": "heydamir/unslop",
+      "generated": {
+        "article_markdown": "## What it is\n\nunslop is a skill for Claude Code, Codex, and Google Antigravity that transforms AI-generated interfaces into designed applications. Instead of leaving generic styling, purple gradients, and emoji labels in your codebase, it audits the screen and applies structured design passes.\n\n## Why it matters\n\nWhen building applications with AI coding assistants, interfaces often converge on a recognizable, uniform aesthetic. Fixing these details manually consumes valuable development time. This tool automates the redline review process directly inside your coding workflow.\n\n## Key features\n\n- Audits screens to flag generic visual patterns and uneven spacing.\n- Proposes a design direction tailored to your product before editing code.\n- Executes systematic passes across color, typography, icons, and layout.\n- Generates story videos of your interface unslopping itself using Playwright and ffmpeg.\n\n## Quick start\n\nTo install the skill in Claude Code as a global plugin, run:\n\n```bash\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n\n## Who should try it\n\nDevelopers who rely heavily on AI coding assistants for frontend work and want to eliminate repetitive manual interface cleanup.\n\n## Verdict\n\nIt bridges the gap between raw AI output and a polished product interface, saving hours of manual CSS tweaking.",
+        "article_title": "unslop: Clean Up AI-Generated UI With a Claude Design Skill",
+        "card_hook": "Turn AI UI into a designed interface",
+        "card_subline": "A Claude skill that sweeps away purple gradients, glows, and emoji labels",
+        "category": "AI",
+        "discussion_question": "Which AI-generated UI trope do you delete first from your codebase?",
+        "hook": "Open-source JavaScript AI tool — Claude skill to turn AI-generated UI into a designed interface",
+        "key_features": [
+          "Audits screens to list signs of AI-generated slop",
+          "Establishes a design direction and signature details",
+          "Executes sequential passes across spacing, color, and type",
+          "Generates visuals and story videos via Playwright and ffmpeg",
+          "Supports Claude Code, Codex, and Google Antigravity"
+        ],
+        "llm_used": true,
+        "quick_start": "claude plugin install unslop --marketplace heydamir/unslop",
+        "safety": "ok",
+        "safety_reason": "",
+        "scene": "You look at the dashboard your coding assistant just generated, and every card features the exact same glowing purple gradient and emoji label.",
+        "social_text": "Turn AI-generated UI into a designed interface using a Claude skill that targets purple gradients and generic layouts.",
+        "summary": "This project acts as an interactive design review layer for AI coding assistants. It detects visual patterns typical of language model output, establishes a product-specific direction, and refines the interface through structured design passes.",
+        "surfaces": {
+          "Facebook_body": "Building web interfaces with the help of artificial intelligence can save a lot of time, but it often results in layouts that look repetitive and generic. Fixing these uniform aesthetic patterns has become a common maintenance task for anyone building frontends.\n\nThis open-source tool acts as an interactive design review layer for your coding assistant. Instead of accepting the default output, it detects visual patterns typical of automated generation, establishes a unique product direction, and refines the interface through structured passes.\n\nIt audits screens, sets signature details, and executes sequential improvements across spacing, color, and type. It even generates visuals and story videos using standard automation and media tools.\n\nThis workflow addition is built for developers who use AI coding agents to build frontends and want polished, custom-looking interfaces instead of generic layouts.",
+          "Facebook_headline": "Make your AI-generated websites look properly designed",
+          "Facebook_lead": "If you use AI to build web pages, you know they often look repetitive and generic. This open-source tool runs structured design passes to clean up spacing, color, and typography.",
+          "bluesky_headline": "Turn generic AI interfaces into custom designs",
+          "bluesky_lead": "A design review layer that refines spacing, color, and typography for developers building with AI.",
+          "devto_body": "## What it is\n\nunslop is an open-source JavaScript tool designed to act as an interactive design review layer for AI coding assistants. Built to address the aesthetic homogenization of AI-generated frontends, it audits screens, establishes a product-specific design direction, and executes structured passes to refine spacing, color, and typography.\n\n## How it works\n\nThe tool integrates as a skill within environments like Claude Code, Codex, and Google Antigravity. When invoked, it inspects the generated frontend code, flags visual patterns typical of language model output, and applies sequential refinement passes. It relies on Playwright and ffmpeg under the hood to generate supporting visuals and story videos.\n\n## Key features\n\n- Audits screens to list signs of AI-generated slop\n- Establishes a design direction and signature details\n- Executes sequential passes across spacing, color, and type\n- Generates visuals and story videos via Playwright and ffmpeg\n- Supports Claude Code, Codex, and Google Antigravity\n\n## Getting started\n\nTo use unslop, ensure you have an active setup in Claude Code or a compatible agent that supports custom skills. Clone the repository from GitHub and follow the configuration instructions to integrate the review layer into your frontend development workflow.\n\n## When not to use it\n\nIf you are not using AI coding agents for frontend development, or if your workflow does not involve Claude Code or compatible agents, this tool will not provide any benefit to your current process.",
+          "devto_requirements": [
+            "JavaScript runtime",
+            "Claude Code, Codex, or Google Antigravity",
+            "Playwright and ffmpeg"
+          ],
+          "seo_description": "An open-source JavaScript design review layer that turns generic AI-generated frontend code into polished, custom-designed user interfaces.",
+          "seo_query": "fix generic AI generated UI",
+          "seo_title": "Fix generic AI-generated frontend UI - unslop",
+          "telegraph_angle": "Explain the aesthetic homogenization problem caused by AI frontend generation and how structured design review layers solve it."
+        },
+        "tension": "You spend twenty minutes manually overriding Tailwind classes to strip out generic AI aesthetics and fix uneven spacing.",
+        "turn": "This skill reviews your frontend code like a designer doing a redline pass, replacing generic patterns with intentional styling across your existing stack.",
+        "verdict": "An essential workflow addition if you use AI coding agents for frontends, though it requires an active setup in Claude Code or compatible agents.",
+        "who_for": "Developers building frontends with AI assistants who want polished interfaces instead of generic layouts.",
+        "why_now": "As AI coding agents generate increasing volumes of frontend code, cleaning up uniform aesthetic patterns has become a widespread maintenance bottleneck."
+      },
+      "homepage": "",
+      "id": 1438623288,
+      "image_url": "https://i.ibb.co/mFHn3Hkc/heydamir-unslop-readme-preview-dfe673fe5111.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 56086
+      },
+      "license": {
+        "key": "cc-by-4.0",
+        "name": "Creative Commons Attribution 4.0 International",
+        "node_id": "MDc6TGljZW5zZTI1",
+        "spdx_id": "CC-BY-4.0",
+        "url": "https://api.github.com/licenses/cc-by-4.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/refs/story-dashboard-frames.webp"
+      ],
+      "name": "unslop",
+      "open_issues": 5,
+      "published_at": "2026-12-22T18:14:18.924016Z",
+      "pushed_at": "2026-12-18T15:01:16Z",
+      "readme_fp": "ca651281a742ecbd",
+      "repo_id": 1438623288,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 48.71,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 32919,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3753",
+      "telegram_message_id": 3753,
+      "telegraph_url": "https://telegra.ph/unslop-Clean-Up-AI-Generated-UI-With-a-Claude-Design-Skill-12-22",
+      "topics": [],
+      "updated_at": "2026-12-22T18:12:28Z",
+      "url": "https://github.com/heydamir/unslop",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -29502,94 +29616,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 24,
-      "created_at": "2026-10-11T04:00:54Z",
-      "default_branch": "main",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "disabled": false,
-      "fork": false,
-      "forks": 2316,
-      "forks_count": 2316,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1413906275,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "languages": {
-        "C#": 1527577,
-        "JavaScript": 1962058,
-        "Kotlin": 1890267,
-        "Rust": 2177825,
-        "TypeScript": 2493459
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/images/banner.svg"
-      ],
-      "name": "Hentai-Park",
-      "non_software_reason": "",
-      "open_issues": 41,
-      "open_issues_count": 41,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T17:55:19Z",
-      "readme": "",
-      "readme_excerpt": "[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)\n\n<p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark · 18+\" width=\"100%\"></p>\n\n<p align=\"center\"><strong>成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>\n\n<p align=\"center\">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\"><img src=\"https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442\" alt=\"Download\"></a>\n  <img src=\"https://img.shields.io/badge/18%2B-Adult_content-C96442\" alt=\"18+\">\n  <img src=\"https://img.shields.io/badge/Android_7.0%2B-333333\" alt=\"Android 7.0+\">\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\">下载</a> · <a href=\"#screenshots\">产品演示</a> · <a href=\"#features\">功能</a> · <a href=\"#faq\">常见问题</a> · <a href=\"https://github.com/twobirdsfly/Hentai-Park/issues\">反馈</a></p>\n\n> **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。\n\n#",
-      "readme_len": 4866,
-      "repo_id": 1413906275,
-      "score": 54.56,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 71.9,
-        "appeal": 0.389,
-        "burst": 0.13,
-        "community": 0.815,
-        "content": 0.037,
-        "corroboration": 0.407,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 125.75,
-        "forks_rate": 0.889,
-        "freshness": 0.556,
-        "growth": 0.722,
-        "growth_measured": 1,
-        "popularity": 0.778,
-        "reliability": 0.5,
-        "stars_per_day": 2172.75
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          14913,
-          1813
-        ],
-        [
-          "2026-12-19",
-          20310,
-          2061
-        ]
-      ],
-      "stargazers_count": 23604,
-      "stars": 23604,
-      "topics": [],
-      "updated_at": "2026-12-22T00:23:39Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
-    },
-    {
-      "archived": false,
       "contributors_count": 1,
       "created_at": "2026-12-19T18:23:00Z",
       "default_branch": "main",
@@ -30073,99 +30099,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 5,
-      "created_at": "2026-12-16T07:40:07Z",
-      "default_branch": "main",
-      "description": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "disabled": false,
-      "fork": false,
-      "forks": 96,
-      "forks_count": 96,
-      "full_name": "yushu-ing/MacOverseas",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1498891528,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "languages": {
-        "Python": 122459,
-        "Shell": 13379,
-        "Swift": 1613091
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-home.png",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-purity.png",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-rollback.png",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/preview-macgps.png",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/btn-download.png",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/studio/yushu.svg",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/studio/wechat.svg",
-        "https://raw.githubusercontent.com/yushu-ing/MacOverseas/main/assets/studio/bilibili.svg"
-      ],
-      "name": "MacOverseas",
-      "non_software_reason": "",
-      "open_issues": 10,
-      "open_issues_count": 10,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T19:06:10Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/icon.png\" alt=\"Mac解锁助手 (MacOverseas) — macOS Apple Ecosystem Unlock App Icon\" width=\"96\" />\n\n# Mac解锁助手（MacOverseas）\n\n<p>\n  <b>简体中文</b> · <a href=\"README.ja.md\">日本語</a> · <a href=\"README.en.md\">English</a>\n</p>\n\n**原生 macOS 跨区 Apple 生态体检与解锁启动台。**  \n<sub>Native macOS unlock tool to diagnose &amp; **unlock** Apple Intelligence, ChatGPT Extension, Siri Any-Model Bridge, Apple News, Global Maps &amp; iCloud+ Private Relay.</sub>\n\n开机免密码只读体检 · 内置跨区定位与硬件区码解锁 · 原生 Liquid Glass 质感 · 支持简体中文 / 日本語 / English  \n支持 Apple Silicon（M 系列）与 Intel 芯片 · 需 macOS 13 及以上（macOS 26+ 自动启用液态玻璃）  \n<sub>※ <b>Siri AI / Apple 智能</b>、<b>ChatGPT 扩展</b>与 <b>Siri 使用任何模型</b>受苹果硬件限制仅支持 <b>Apple Silicon（M 系列）</b>，Intel 芯片无法解锁，仅支持 Apple News / 国际版地图等其余 5 项免 SIP 外区功能。</sub>\n\n<p>\n  <img src=\"https://img.shields.io/badge/macOS-13%2B%20%7C%20Liquid%20Glass%2026%2B-111827?style=flat-square&logo=apple&logoColor=white\" alt=\"macOS 13+\" />\n  <img src=\"https://img.shields.io/badge/Arch-Apple%20Silicon%20%26%20Intel-2563EB?style=flat-square\" alt=\"Universal 2\" />\n  <img src=\"https://img.shields.io/badge/Version-v1.3.3-EA580C?style=flat-square\" alt=\"Version v1.3.3\" />\n  <img src=\"https://img.shiel",
-      "readme_len": 19620,
-      "repo_id": 1498891528,
-      "score": 52.11,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.7,
-        "appeal": 0.389,
-        "burst": 0.722,
-        "community": 0.259,
-        "content": 0.259,
-        "corroboration": 0.407,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 16.85,
-        "forks_rate": 0.481,
-        "freshness": 0.593,
-        "growth": 0.722,
-        "growth_measured": 0,
-        "popularity": 0.37,
-        "reliability": 0.5,
-        "stars_per_day": 222.51
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-22",
-          1268,
-          96
-        ]
-      ],
-      "stargazers_count": 1268,
-      "stars": 1268,
-      "topics": [
-        "cat-app",
-        "liquid-glass",
-        "macos",
-        "swiftui"
-      ],
-      "updated_at": "2026-12-22T00:20:45Z",
-      "url": "https://github.com/yushu-ing/MacOverseas"
-    },
-    {
-      "archived": false,
       "contributors_count": 1,
       "created_at": "2026-12-19T10:07:18Z",
       "default_branch": "main",
@@ -30593,100 +30526,6 @@
       ],
       "updated_at": "2026-12-22T00:19:47Z",
       "url": "https://github.com/rustyardorg/rustyard"
-    },
-    {
-      "archived": false,
-      "contributors_count": 19,
-      "created_at": "2026-10-29T15:41:21Z",
-      "default_branch": "main",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "disabled": false,
-      "fork": false,
-      "forks": 2203,
-      "forks_count": 2203,
-      "full_name": "heydamir/unslop",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1438623288,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "JavaScript": 56086
-      },
-      "license": {
-        "key": "cc-by-4.0",
-        "name": "Creative Commons Attribution 4.0 International",
-        "node_id": "MDc6TGljZW5zZTI1",
-        "spdx_id": "CC-BY-4.0",
-        "url": "https://api.github.com/licenses/cc-by-4.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/heydamir/unslop/main/skills/unslop/references/refs/story-dashboard-frames.webp"
-      ],
-      "name": "unslop",
-      "non_software_reason": "",
-      "open_issues": 5,
-      "open_issues_count": 5,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-18T15:01:16Z",
-      "readme": "",
-      "readme_excerpt": "# unslop\n\nCreated by Damir Sokolovsky ([@heydamir](https://x.com/heydamir)), who started the [Unslopping series](https://x.com/heydamir/status/2115063463063998736) on X. More of his work lives at [heydamir.design](https://heydamir.design).\n\n![A vibecoded dashboard unslopping itself, frame by frame](skills/unslop/references/refs/story-dashboard-frames.webp)\n\nunslop is a skill for Claude Code, Codex and Google Antigravity that turns vibecoded, AI-looking UI into a designed interface with its own character. It finds the slop first, the purple gradients, glows, emoji labels, shouty copy and uneven spacing, then sets a direction from your product and fixes the screen pass by pass like a designer doing a redline review. It works in whatever your screen is built with, like Next.js, React, Vue, Svelte, Tailwind or plain HTML and CSS, on dashboards, apps and landing pages, and even on a live site when all you have is a link.\n\n## Install\n\nFor Claude Code, install it as a plugin. Run this in a terminal to get it in every project:\n\n```bash\nclaude plugin install unslop --marketplace heydamir/unslop\n```\n\nOn an older Claude Code without `--marketplace`, the same in two steps:\n\n```bash\nclaude plug",
-      "readme_len": 4949,
-      "repo_id": 1438623288,
-      "score": 48.71,
-      "score_parts": {
-        "acceleration": 0.636,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.55,
-        "age_days": 53.4,
-        "appeal": 0.093,
-        "burst": 0.13,
-        "community": 0.593,
-        "content": 0.074,
-        "corroboration": 0.407,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 38.38,
-        "forks_rate": 0.704,
-        "freshness": 0.074,
-        "growth": 0.722,
-        "growth_measured": 1,
-        "popularity": 0.926,
-        "reliability": 0.5,
-        "stars_per_day": 492.38
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-24",
-          20834,
-          1282
-        ],
-        [
-          "2026-12-06",
-          26555,
-          1731
-        ],
-        [
-          "2026-12-14",
-          29860,
-          2008
-        ],
-        [
-          "2026-12-18",
-          31309,
-          2108
-        ]
-      ],
-      "stargazers_count": 32651,
-      "stars": 32651,
-      "topics": [],
-      "updated_at": "2026-12-22T00:21:23Z",
-      "url": "https://github.com/heydamir/unslop"
     },
     {
       "archived": false,
@@ -47268,8 +47107,8 @@
     "heydamir/unslop": {
       "first_seen_at": "2026-11-03T11:59:59.678161Z",
       "full_name": "heydamir/unslop",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-22T00:25:57.919568Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-22T18:14:18.924242Z",
       "repo_id": 1438623288,
       "sources": [
         "github_search",
@@ -47299,8 +47138,8 @@
         ],
         [
           "2026-12-22",
-          32651,
-          2203
+          32919,
+          2216
         ]
       ]
     },
@@ -70093,8 +69932,8 @@
     "twobirdsfly/hentai-park": {
       "first_seen_at": "2026-12-15T00:26:04.070620Z",
       "full_name": "twobirdsfly/Hentai-Park",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-22T00:25:57.917704Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-22T18:13:53.682299Z",
       "repo_id": 1413906275,
       "sources": [
         "github_search"
@@ -70112,8 +69951,8 @@
         ],
         [
           "2026-12-22",
-          23604,
-          2316
+          24314,
+          2368
         ]
       ]
     },
@@ -74109,8 +73948,8 @@
     "yushu-ing/macoverseas": {
       "first_seen_at": "2026-12-22T00:25:57.909424Z",
       "full_name": "yushu-ing/MacOverseas",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-22T00:25:57.909426Z",
+      "last_decision": "rejected:lookalike_installer:topic:unlock",
+      "last_seen_at": "2026-12-22T18:13:54.870391Z",
       "repo_id": 1498891528,
       "sources": [
         "github_search"
@@ -74118,8 +73957,8 @@
       "star_history": [
         [
           "2026-12-22",
-          1268,
-          96
+          1357,
+          104
         ]
       ]
     },
