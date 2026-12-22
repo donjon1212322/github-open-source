@@ -1392,12 +1392,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-21",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1797876917.0693197,
-      1556
+      1797902032.323406,
+      4036
+    ],
+    [
+      1797902041.6118402,
+      1509
     ]
   ],
   "last_runs": {
@@ -1499,9 +1503,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-21T01:13:58.915666Z",
-      "repo": "bndrwe/bob",
-      "telegram_message_id": 3747
+      "finished_at": "2026-12-22T01:14:09.759091Z",
+      "repo": "jonathanmuller/nomodem",
+      "telegram_message_id": 3751
     },
     "publish:us_midday": {
       "finished_at": "2026-12-21T18:15:26.910104Z",
@@ -14573,6 +14577,124 @@
           "views": 107
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "jonathanmuller/nomodem": {
+      "articles": {},
+      "card_style": "",
+      "category": "Embedded",
+      "contributors_count": 8,
+      "created_at": "2026-12-17T08:51:46Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-22T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "description_fp": "2fdcb95dc8488d36",
+      "forks": 1200,
+      "full_name": "jonathanmuller/NoModem",
+      "generated": {
+        "article_markdown": "## What it is\n\nNoModem is an open-source project that turns the Wi-Fi radio of a standard ESP32-S3 microcontroller into a software-defined 4G LTE network interface. Instead of relying on a dedicated external modem chip or a physical SIM card, the system processes raw I/O radio waves directly on the microcontroller's CPU cores and uses a software-based SoftSIM profile for authentication.\n\n## Why it matters\n\nTraditional IoT cellular deployments require expensive modem modules and physical SIM card slots, increasing both bill-of-materials costs and hardware footprint. By moving the physical layer, protocol stack, and SIM authentication entirely into software on a cheap chip, this project opens up new possibilities for low-cost connected hardware, provided developers operate within legal testing constraints.\n\n## Key features\n\n- Processes raw I/O samples directly on the S3's dual 240 MHz cores.\n- Runs an internal cell scanner that measures crystal offsets and signal strength.\n- Integrates with file-based SoftSIM profiles for real network authentication.\n- Exposes a standard lwIP network interface for unmodified socket code.\n- Includes a built-in test mode for safe, receive-only operation.\n\n## Quick start\n\nTo build and flash the cell scanner on an ESP32-S3 development board:\n\n```sh\ncd apps/cell_scan\nidf.py set-target esp32s3\nidf.py build flash monitor\n```\n\n## Who should try it\n\nEmbedded engineers, communications researchers, and developers interested in software-defined radio and low-level network protocol implementation will find this project fascinating for lab experiments.\n\n## Verdict\n\nIt is a remarkable technical achievement that brings cellular networking to commodity microcontrollers. However, because transmitting on cellular frequencies requires strict adherence to licensing laws, its practical use remains tied to shielded lab environments.",
+        "article_title": "NoModem: LTE on a $5 ESP32-S3 Without a Modem Chip",
+        "card_hook": "LTE on a $5 ESP32-S3 without a modem",
+        "card_subline": "Turn a standard microcontroller radio into a 4G mobile network endpoint using raw I/O and a SoftSIM profile",
+        "category": "Embedded",
+        "discussion_question": "Have you ever tried running a software-defined radio stack on a low-cost microcontroller?",
+        "hook": "C ESP32-S3 library that implements a 4G LTE phone stack and SoftSIM on Wi-Fi hardware without a modem chip.",
+        "key_features": [
+          "Processes raw I/O samples directly on the S3's dual 240 MHz cores",
+          "Runs an internal cell scanner that measures crystal offsets and signals",
+          "Integrates with file-based SoftSIM profiles for real network authentication",
+          "Exposes a standard lwIP network interface for unmodified socket code",
+          "Includes a built-in test mode for safe, receive-only operation"
+        ],
+        "llm_used": true,
+        "quick_start": "idf.py set-target esp32s3 && idf.py build flash monitor",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate research implementation of an LTE stack for educational and lab use, with transmission disabled by default.",
+        "scene": "You are trying to add cellular connectivity to a remote microcontroller, but traditional LTE modem modules add unwanted hardware cost and board complexity.",
+        "social_text": "Run a 4G LTE phone stack and SoftSIM on a $5 ESP32-S3 microcontroller using raw I/O instead of a dedicated modem chip.",
+        "summary": "This project re-purposes the Wi-Fi radio on a standard ESP32-S3 microcontroller into a software-defined 4G LTE modem. By processing raw I/O samples directly through the CPU and pairing the stack with a file-based SoftSIM, the device signs into mobile networks, acquires a real IP address, and handles standard TCP and UDP sockets using standard network interfaces.",
+        "surfaces": {
+          "Facebook_body": "Connecting low-cost hardware to mobile networks usually requires expensive specialized components, but a new open-source approach changes how small microcontrollers handle wireless signals. By utilizing the processor cores on a standard internet-connected chip, this project turns the built-in radio into a software-defined cellular modem.\n\nInstead of relying on dedicated hardware modules, the system processes raw radio frequency samples directly through the main processor. Combined with a file-based digital SIM profile for network authentication, the device can scan nearby cellular towers, acquire a real internet protocol address, and manage standard network connections using ordinary software interfaces.\n\nThis project is designed for embedded systems engineers and hobbyists exploring software-defined radio and custom networking stacks. While it represents a remarkable engineering achievement for lab experimentation and research, operating cellular signals on consumer hardware is strictly subject to legal transmission regulations.",
+          "Facebook_headline": "Connect a cheap chip to a mobile network",
+          "Facebook_lead": "Transform an inexpensive internet-connected microcontroller into a cellular device without needing a physical modem chip or a traditional SIM card.",
+          "bluesky_headline": "Turn a cheap microcontroller into a 4G phone",
+          "bluesky_lead": "Process raw radio signals directly on a standard chip to connect mobile networks without dedicated hardware.",
+          "devto_body": "## What it is\n\nNoModem is an open-source C library designed for the ESP32-S3 microcontroller that implements a software-defined 4G LTE phone stack and SoftSIM entirely on Wi-Fi hardware, eliminating the need for a physical modem chip.\n\n## How it works\n\nThe library processes raw I/O samples directly on the ESP32-S3 dual 240 MHz cores. By handling baseband processing in software, the Wi-Fi radio is re-purposed to transmit and receive LTE signals. It pairs this stack with a file-based SoftSIM to authenticate with real mobile networks, acquiring a standard IP address and exposing a regular lwIP network interface for unmodified TCP and UDP socket code.\n\n## Key features\n\n- Processes raw I/O samples directly on dual 240 MHz CPU cores\n- Internal cell scanner measuring crystal offsets and signals\n- File-based SoftSIM profile integration for authentication\n- Standard lwIP network interface exposure for socket applications\n- Built-in test mode for safe, receive-only operation\n\n## Getting started\n\nClone the repository and integrate the C library into your ESP32-S3 project using standard embedded toolchains, ensuring you configure the SoftSIM profile correctly for your target network testing environment.\n\n## When not to use it\n\nThis project is strictly limited by legal transmission rules on public airwaves. It is not suitable for commercial telecommunications deployments or live production use without appropriate regulatory compliance and licensing.",
+          "devto_requirements": [
+            "ESP32-S3 microcontroller",
+            "C development toolchain"
+          ],
+          "seo_description": "Learn how the NoModem C library turns an ESP32-S3 microcontroller into a 4G LTE phone stack using software-defined radio without a physical modem.",
+          "seo_query": "software-defined LTE on ESP32-S3",
+          "seo_title": "Software-Defined 4G LTE on ESP32-S3 - NoModem",
+          "telegraph_angle": "Explain the technical feat of software-defined cellular stacks on low-cost microcontrollers and the legal realities of transmitting on public airwaves."
+        },
+        "tension": "Using standard cellular hardware locks you into expensive proprietary modules that consume extra power and require dedicated physical SIM cards.",
+        "turn": "This firmware runs the entire LTE protocol stack directly on a basic ESP32-S3 chip, though transmitting requires a licensed test lab.",
+        "verdict": "A brilliant technical feat for lab research and experimentation, but strictly limited by legal transmission rules on public airwaves.",
+        "who_for": "Embedded developers and systems engineers exploring software-defined radio and custom networking stacks.",
+        "why_now": "Low-cost microcontrollers with fast enough cores and flexible peripherals finally make software-defined cellular stacks practical outside dedicated hardware."
+      },
+      "hn_points": 726,
+      "homepage": "",
+      "id": 1500399727,
+      "image_url": "https://i.ibb.co/S7yJjQxv/jonathanmuller-nomodem-readme-preview-a01a019880dc.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C",
+      "languages": {
+        "Assembly": 11369,
+        "C": 1243690,
+        "CMake": 19764,
+        "Python": 21616,
+        "Shell": 14456
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/devkitc-1.jpg",
+        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/s3-board.jpg",
+        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/s3-antenna.jpg"
+      ],
+      "name": "NoModem",
+      "open_issues": 11,
+      "published_at": "2026-12-22T01:14:09.758683Z",
+      "pushed_at": "2026-12-21T20:29:29Z",
+      "readme_fp": "89193ce0b7db792b",
+      "repo_id": 1500399727,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 62.59,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 9560,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3751",
+      "telegram_message_id": 3751,
+      "telegraph_url": "https://telegra.ph/NoModem-LTE-on-a-5-ESP32-S3-Without-a-Modem-Chip-12-22",
+      "topics": [],
+      "updated_at": "2026-12-22T01:12:33Z",
+      "url": "https://github.com/jonathanmuller/NoModem",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -28853,94 +28975,6 @@
       ],
       "updated_at": "2026-12-22T00:23:29Z",
       "url": "https://github.com/Ray-lea/Argus"
-    },
-    {
-      "archived": false,
-      "contributors_count": 8,
-      "created_at": "2026-12-17T08:51:46Z",
-      "default_branch": "main",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1194,
-      "forks_count": 1194,
-      "full_name": "jonathanmuller/NoModem",
-      "has_readme": true,
-      "hn_points": 726,
-      "homepage": "",
-      "id": 1500399727,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C",
-      "languages": {
-        "Assembly": 11369,
-        "C": 1243690,
-        "CMake": 19764,
-        "Python": 21616,
-        "Shell": 14456
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/devkitc-1.jpg",
-        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/s3-board.jpg",
-        "https://raw.githubusercontent.com/jonathanmuller/NoModem/main/docs/img/s3-antenna.jpg"
-      ],
-      "name": "NoModem",
-      "non_software_reason": "",
-      "open_issues": 10,
-      "open_issues_count": 10,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T20:29:29Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n# NoModem: LTE on a $5 ESP32-S3\n\n**No modem chip. No SIM card. A real mobile network and real data.**\n\n![chip](https://img.shields.io/badge/chip-any_ESP32--S3-blue)\n![framework](https://img.shields.io/badge/ESP--IDF-6.1.1-blue)\n![10 MHz](https://img.shields.io/badge/10_MHz-working-brightgreen)\n![20 MHz](https://img.shields.io/badge/20_MHz-experimental-orange)\n![licence](https://img.shields.io/badge/licence-AGPL--3.0-lightgrey)\n\n<img src=\"docs/img/devkitc-1.jpg\" alt=\"ESP32-S3-DevKitC-1, a simple ESP32-S3 dev board\" height=\"260\">&nbsp;&nbsp;&nbsp;<img src=\"docs/img/s3-board.jpg\" alt=\"Our development board, built around an ESP32-S3-WROOM-1U module\" height=\"260\">\n\n<sub><b>Any ESP32-S3 should do.</b> Left: a plain dev kit (photo: Espressif). Right: our own board, built around an\nESP32-S3-WROOM-1U;<br>its extra parts only helped debugging. Tried another board? [Tell us](../../issues/new?template=board-report.yml).</sub>\n\n</div>\n\n## In one minute\n\nAn ESP32-S3 normally does Wi-Fi and Bluetooth. This project turns its radio into a **4G LTE phone**:\n\n1. **The radio:** the S3's Wi-Fi radio is used as a software-defined radio (SDR), based on\n   [esp-sdr](https://github.co",
-      "readme_len": 19361,
-      "repo_id": 1500399727,
-      "score": 62.59,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.6,
-        "appeal": 0.093,
-        "burst": 0.722,
-        "community": 0.519,
-        "content": 0.167,
-        "corroboration": 1.0,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 256.84,
-        "forks_rate": 0.889,
-        "freshness": 0.63,
-        "growth": 0.722,
-        "growth_measured": 0,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 2047.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-22",
-          9516,
-          1194
-        ]
-      ],
-      "stargazers_count": 9516,
-      "stars": 9516,
-      "topics": [],
-      "updated_at": "2026-12-22T00:23:35Z",
-      "url": "https://github.com/jonathanmuller/NoModem"
     },
     {
       "archived": false,
@@ -50541,8 +50575,8 @@
     "jonathanmuller/nomodem": {
       "first_seen_at": "2026-12-22T00:25:57.901824Z",
       "full_name": "jonathanmuller/NoModem",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-22T00:25:57.901826Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-22T01:14:09.759062Z",
       "repo_id": 1500399727,
       "sources": [
         "github_search",
@@ -50552,8 +50586,8 @@
       "star_history": [
         [
           "2026-12-22",
-          9516,
-          1194
+          9560,
+          1200
         ]
       ]
     },
