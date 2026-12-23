@@ -1580,13 +1580,13 @@
       "telegram_message_id": 3758
     },
     "news-article": {
-      "devto_id": 5342800,
-      "finished_at": "2026-12-22T22:24:18.101626Z",
+      "devto_id": 5352578,
+      "finished_at": "2026-12-23T22:23:52.184050Z",
       "published": true,
-      "title": "Claude Opus 5.6, Sonnet 5.6, and GPT-Ada Lead the New Model Watch",
-      "topic_key": "frontier-models-and-harnesses",
-      "url": "https://dev.to/githubopensource/claude-opus-56-sonnet-56-and-gpt-ada-lead-the-new-model-watch-1g4b",
-      "words": 1299
+      "title": "GLM-5.4's Loop Transformer Weights and Voxtral 3.1 Audio Transcription",
+      "topic_key": "ai-model-releases-and-tools",
+      "url": "https://dev.to/githubopensource/glm-54s-loop-transformer-weights-and-voxtral-31-audio-transcription-45k2",
+      "words": 1175
     },
     "poll-close": {
       "finished_at": "2026-12-17T18:53:50.431696Z",
@@ -7391,6 +7391,7 @@
         "Gemini Titanium"
       ],
       "narrative_hook": "Three new model drops hit feeds this week, but the one I can't stop thinking about is a heavy open architecture running on eight B300s.",
+      "news_cover_url": "https://i.ibb.co/DHBgTZ59/project-news-cover-56d9fb2c9eda.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three new model drops hit feeds this week, but the one I can't stop thinking about is a heavy open architecture running on eight B300s.</b>\n\n🧬 <b>In this brief:</b> GLM-5.4 · GLM-5.3 · Voxtral 3.1 · Scribe v3 · Whisper large v3 · MAI-Transcribe-2.5 · Nemotron 3 Diarization · Vidu S3\n\n<b>1/ GLM-5.4</b>\nZ.ai released open weights for GLM-5.4, utilizing a Loop Transformer where 28 middle layers out of 78 run twice with the same weights.\nThe full model requires massive server hardware like eight B300s for its 780 GB weights, while a compressed version weighs 466 GB.\nIt scored 42 on Artificial Analysis, a 10-point jump over GLM-5.3.\nIt introduces double-pass layer computation to open weights, pushing hardware requirements up while increasing reasoning depth without adding parameters.\n<i>the model weights and Hugging Face card are up</i>\n\n<b>2/ Voxtral 3.1</b>\nMistral released Voxtral 3.1 for audio transcription, achieving 7.8 errors per 100 words in the DAIS-2 Russian benchmark.\nIt is priced at 21 cents per hour for Mini and 24 cents for Small.\nIt drastically cuts transcription error rates for Russian audio compared to several established commercial alternatives.\n<i>official Mistral release notes are up</i>\n\n<b>3/ LocAvatar</b>\nLocAvatar enabled fully local interactive talking AI avatar generation running entirely on a single RTX 5090.\nIt achieves 40.66 FPS at a 768x1280 resolution.\nReal-time generative video pipelines can now run locally on consumer-grade high-end workstation hardware.\n<i>the GitHub repository and benchmark are live</i>\n\n<b>4/ DBHub</b>\nDBHub launched as an open-source Model Context Protocol server enabling AI agents to interact with PostgreSQL, MySQL, SQL Server, Oracle, MariaDB, SQLite, and ClickHouse.\nIt lets agents explore database schemas and execute queries safely without dumping entire databases into the context window.\n<i>the open-source repository is public</i>\n\n<b>5/ WSM</b>\nWSM updated its QEMU-based virtualization tool to run macOS applications like Safari and Xcode directly on Windows desktops at around 60 FPS.\nIt bridges desktop operating systems by streaming native Mac apps into isolated Windows window frames.\n<i>the project repository is available</i>\n\n<b>6/ Tenuo</b>\nTenuo released an open-source authorization tool that issues cryptographically signed warrants to restrict AI agent tool usage.\nIt prevents prompt injection exploits from executing unauthorized actions like invalid monetary refunds.\nIt moves safety enforcement to a cryptographic tool-boundary layer where the LLM has no direct control.\n<i>the open-source code is published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI and Anthropic presented new cybersecurity models including GPT-6.2 Cyber, Claude Opus 5.6, and Sonnet 5.6.</i>\n◻️ <i>GPT-6.2 Cyber scored 82.7% on ExploitBench PLUS.</i>\n\n<i>Are you willing to run massive server-heavy open models like GLM-5.4 locally, or do you stick entirely to API providers?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-23T21:49:39.323186Z",
