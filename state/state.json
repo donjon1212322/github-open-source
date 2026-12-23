@@ -1427,16 +1427,12 @@
   ],
   "gemini_daily": {
     "day": "2026-12-23",
-    "units": 9
+    "units": 18
   },
   "gemini_window": [
     [
-      1798038851.7226143,
-      3879
-    ],
-    [
-      1798038864.364271,
-      1479
+      1798040011.0722291,
+      1516
     ]
   ],
   "last_runs": {
@@ -1552,9 +1548,9 @@
       "telegram_message_id": 3753
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-22T15:15:39.757202Z",
-      "repo": "ray-lea/argus",
-      "telegram_message_id": 3752
+      "finished_at": "2026-12-23T15:33:37.209444Z",
+      "repo": "khanhduytran0/3ufpsync",
+      "telegram_message_id": 3756
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -15757,6 +15753,113 @@
           "views": 125
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
+    "khanhduytran0/3ufpsync": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Security",
+      "contributors_count": 1,
+      "created_at": "2026-12-19T10:07:18Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "description_fp": "ea92b5f0e3591e65",
+      "forks": 355,
+      "full_name": "khanhduytran0/3uFPSync",
+      "generated": {
+        "article_markdown": "## What it is\n\n3uFPSync is a Python-based utility designed to replicate the FairPlay sync process that 3uTools uses to authorize and install iOS applications. At its core, the tool automates the interaction with the `com.apple.atc` (AirTraffic) service on an iOS device. By mimicking the handshake that 3uTools performs, it allows you to generate the necessary `afsync.rq` and `afsync.rs` files required to validate an IPA against a specific device's FairPlay keybag.\n\nNormally, when you try to install an IPA that wasn't signed for your specific device, iOS rejects it because the SINF (Security Information) blobs don't match your device's keybag selectors. 3uFPSync provides a path to re-personalize these blobs, effectively allowing you to \"permasign\" delisted or legacy apps so they can be installed and launched on your device.\n\n## Why it matters\n\nFor developers and researchers, the FairPlay sync process has historically been a black box. Proprietary tools like 3uTools handle this handshake, but they are closed-source and often limited to Windows. This creates a dependency on a tool you cannot audit or easily integrate into a Linux or macOS development workflow.\n\n3uFPSync demystifies this process. It demonstrates how to interact with 3uTools' own authentication servers (`a1-s.3u.com`) and how to handle the binary `PackType` structures required for the sync. By moving this logic into a Python script, it allows for a more transparent and reproducible way to handle IPA installation, which is essential for anyone working with legacy software or conducting security research on iOS app distribution.\n\n## Key features\n\n- **ATC Protocol Automation:** It implements the `com.apple.atc` sync handshake, including the necessary little-endian length framing that often trips up custom implementations.\n- **Endpoint Interaction:** The tool handles the POST requests to 3uTools' auth servers, managing the binary packs and CRC-16/XMODEM calculations required for valid communication.\n- **SINF Re-personalization:** It provides the logic to unwrap and re-wrap SINF records, allowing you to modify the buyer name and selectors to match your target device.\n- **Integration:** It uses `pymobiledevice3` as a backend, ensuring compatibility with modern iOS versions and network-connected devices.\n\n## Quick start\n\nAfter setting up your virtual environment and installing dependencies, you can target a device by its UDID:\n\n```sh\npython run.py [UDID]\n```\n\nIf you omit the UDID, the script defaults to the first USB-connected device.\n\n## Who should try it\n\nThis tool is intended for iOS security researchers, reverse engineers, and developers who need to manage legacy IPA installations. If you are comfortable with concepts like keybags, SINF blobs, and `usbmuxd`, this will be a valuable addition to your toolkit. If you are looking for a \"one-click\" solution for sideloading apps for general use, this is likely overkill and may be more complex than necessary.\n\n## Verdict\n\n3uFPSync is a significant step forward in transparency for iOS FairPlay research. It replaces a proprietary, opaque process with a clear, scriptable workflow. It is not a tool for the faint of heart, but for those who need to understand how iOS validates app ownership, it is an excellent resource.",
+        "article_title": "3uFPSync: Automating iOS FairPlay Sync for IPA Installation",
+        "card_hook": "Permasign delisted iOS apps",
+        "card_subline": "Automate the FairPlay sync process to install custom IPAs without 3uTools",
+        "category": "Security",
+        "discussion_question": "Have you ever had to re-personalize SINF blobs for an IPA, or do you prefer other methods for sideloading?",
+        "hook": "Open-source 3uTools FairPlay sync script for installing delisted iOS apps",
+        "key_features": [
+          "Automates the com.apple.atc sync handshake for FairPlay authorization",
+          "Interacts directly with 3uTools auth endpoints to generate valid sync responses",
+          "Handles little-endian length framing for ATC communication",
+          "Re-personalizes IPA SINF blobs to match specific device keybag selectors",
+          "Integrates with pymobiledevice3 for device communication and IPA installation"
+        ],
+        "llm_used": true,
+        "quick_start": "python run.py [UDID]",
+        "safety": "dual_use",
+        "safety_reason": "This is a security research tool that automates iOS FairPlay sync protocols. While it enables sideloading, it is a legitimate tool for reverse engineering and understanding iOS app installation mechanisms.",
+        "scene": "You are trying to install a legacy IPA on your device, but the FairPlay SINF blobs don't match your device's keybag, so iOS rejects the installation.",
+        "social_text": "Need to install delisted iOS apps? 3uFPSync automates the FairPlay sync process, letting you re-personalize SINF blobs and install IPAs without relying on proprietary Windows software.",
+        "summary": "This tool automates the FairPlay sync protocol used by 3uTools to authorize and install iOS applications. It mimics the com.apple.atc service handshake, interacts with 3uTools' authentication endpoints, and handles the AFC file transfers required to generate valid FairPlay afsync.rs files. By re-personalizing the SINF blobs within an IPA to match your device's keybag selectors, it allows for the installation of delisted apps that would otherwise be rejected.",
+        "surfaces": {
+          "Facebook_body": "Have you ever wanted to run an older iPhone application that is no longer available in the official store? A new open-source tool makes it possible for developers and security researchers to install those hard-to-find programs by handling the complex authorization steps automatically.\n\nUsually, getting these applications onto a device requires proprietary software to manage security certificates and device handshakes. This script automates that exact process in Python, communicating with device services and updating the application files so the phone accepts them without error.\n\nIt is built specifically for iOS developers, hobbyists, and security researchers who work with legacy software and need a programmatic way to handle device authorization without relying on closed-source desktop clients.",
+          "Facebook_headline": "Install delisted iPhone apps easily",
+          "Facebook_lead": "A new open-source tool helps iOS security researchers and developers install older or delisted apps by handling the authorization handshake automatically.",
+          "bluesky_headline": "Install delisted iOS apps on your phone",
+          "bluesky_lead": "An open-source Python script automates the FairPlay sync protocol to authorize and install older apps.",
+          "devto_body": "## What it is\n\n3uFPSync is an open-source Python script designed to automate the FairPlay sync protocol. It replicates the behavior of the com.apple.atc service handshake and interacts with authentication endpoints to generate valid afsync.rs files, enabling the installation of delisted iOS apps.\n\n## How it works\n\nThe tool mimics device communication protocols to authorize and install applications. It handles little-endian length framing for ATC communication, communicates with authentication endpoints, and integrates with pymobiledevice3 to push files and install IPAs. By re-personalizing the SINF blobs within an IPA to match your target device's keybag selectors, it bypasses standard installation rejections.\n\n## Key features\n\n- Automates the com.apple.atc sync handshake.\n- Interacts with authentication endpoints for valid sync responses.\n- Manages little-endian length framing for ATC communication.\n- Re-personalizes IPA SINF blobs to match device keybags.\n- Integrates with pymobiledevice3 for device management.\n\n## Getting started\n\nClone the repository from GitHub and ensure you have Python and pymobiledevice3 installed. Review the script parameters to target your connected iOS device and IPA file.\n\n## When not to use it\n\nThis tool requires a strong understanding of iOS internals, FairPlay mechanics, and keybags. It is not suitable for casual users or anyone looking for a one-click graphical application.",
+          "devto_requirements": [
+            "Python",
+            "pymobiledevice3"
+          ],
+          "seo_description": "Learn how the 3uFPSync open-source Python script automates the FairPlay sync protocol to help iOS security researchers install delisted applications.",
+          "seo_query": "open source fairplay sync script ios",
+          "seo_title": "Open-Source FairPlay Sync Script for iOS - 3uFPSync",
+          "telegraph_angle": "Explain the technical details of the FairPlay sync protocol and how the script replicates the device handshake."
+        },
+        "tension": "You are stuck relying on proprietary Windows-only tools like 3uTools to handle the FairPlay handshake, which is a black box that forces you to trust binary blobs you cannot audit.",
+        "turn": "3uFPSync reverses that handshake, allowing you to trigger the FairPlay sync via Python and re-personalize the SINF blobs yourself, giving you control over the installation process.",
+        "verdict": "A powerful, specialized tool for those who need to understand or bypass FairPlay restrictions on iOS, but it requires a solid grasp of iOS internals and is not for casual users.",
+        "who_for": "iOS security researchers and developers working with legacy or delisted IPA files.",
+        "why_now": "Recent progress in reversing com.apple.atc and the 3uTools sync protocol has finally made it possible to replicate this flow outside of the proprietary 3uTools client."
+      },
+      "homepage": "",
+      "id": 1503106147,
+      "image_url": "https://i.ibb.co/zVhn9HwY/khanhduytran0-3u-FPSync-preview-9c14fd77cdee.jpg",
+      "is_dual_use": true,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "Python": 13857
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "3uFPSync",
+      "open_issues": 1,
+      "published_at": "2026-12-23T15:33:37.209105Z",
+      "pushed_at": "2026-12-19T10:30:45Z",
+      "readme_fp": "9e8e7579e86a371b",
+      "repo_id": 1503106147,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 52.24,
+      "slot": "us_morning",
+      "sources": [
+        "telegram:github_repos"
+      ],
+      "stars": 2074,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3756",
+      "telegram_message_id": 3756,
+      "telegraph_url": "https://telegra.ph/3uFPSync-Automating-iOS-FairPlay-Sync-for-IPA-Installation-12-23",
+      "topics": [],
+      "updated_at": "2026-12-23T15:20:54Z",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -30546,93 +30649,6 @@
       ],
       "updated_at": "2026-12-22T16:06:47Z",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-19T10:07:18Z",
-      "default_branch": "main",
-      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "disabled": false,
-      "fork": false,
-      "forks": 349,
-      "forks_count": 349,
-      "full_name": "khanhduytran0/3uFPSync",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1503106147,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "Python": 13857
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "3uFPSync",
-      "non_software_reason": "",
-      "open_issues": 1,
-      "open_issues_count": 1,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-19T10:30:45Z",
-      "readme": "",
-      "readme_excerpt": "# 3uFPSync\n\nGoal: reuse 3uTools' own device-registration/AirFair sync service to allow\npermasigning of delisted apps (for example, LocalDevVPN) by moving a\nre-personalized IPA onto an iOS device, instead of reversing `afsync.rq`.\n\n## Files\n\n- `run.py` — runtime sync flow.\n- `requirements.txt` — Python dependencies.\n- `apps/LocalDevVPN_1.3.0.c1f2.ipa` — re-personalized test IPA (c1f2 credential,\n  `Runner.app` selectors `e3cfae50`/`00000002`, `Anonymous`).\n- Reverse-engineering extracts, ATC probes, and lldb helpers are kept outside\n  this repository in sibling `../3uFairPlaySyncResearch/`.\n- Local-only working data (`.venv/`, `artifacts/`) is gitignored and not\n  included in the repository.\n\n## Setup\n\nRequires Python 3.10+ (tested with Python 3.13).\n\n```sh\npython3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\n```\n\n## Usage\n\nRun with an optional device UDID; if omitted, the first USB-connected device is used (pass the UDID explicitly to target a network device):\n\n```sh\npython run.py [UDID]\n```\n\nThe UDID may be dashed or 24-character hex; dashes are removed for the 3u cloud request.\n\n## c1f2 credential and re-personalized IPA\n\nThe `c1f2` shorthand ",
-      "readme_len": 10454,
-      "repo_id": 1503106147,
-      "score": 52.24,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.6,
-        "appeal": 0.111,
-        "burst": 0.648,
-        "community": 0.37,
-        "content": 0.056,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 125.0,
-        "forks_rate": 0.944,
-        "freshness": 0.111,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.556,
-        "reliability": 0.5,
-        "stars_per_day": 797.5
-      },
-      "source_name": "telegram:github_repos",
-      "sources": [
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-20",
-          445,
-          99
-        ],
-        [
-          "2026-12-21",
-          1593,
-          281
-        ],
-        [
-          "2026-12-22",
-          1963,
-          336
-        ]
-      ],
-      "stargazers_count": 2040,
-      "stars": 2040,
-      "topics": [],
-      "updated_at": "2026-12-22T23:28:01Z",
-      "url": "https://github.com/khanhduytran0/3uFPSync"
     },
     {
       "archived": false,
@@ -52751,8 +52767,8 @@
     "khanhduytran0/3ufpsync": {
       "first_seen_at": "2026-12-20T00:26:01.759073Z",
       "full_name": "khanhduytran0/3uFPSync",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-23T00:25:53.809370Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-23T15:33:37.209416Z",
       "repo_id": 1503106147,
       "sources": [
         "github_search",
@@ -52776,8 +52792,8 @@
         ],
         [
           "2026-12-23",
-          2040,
-          349
+          2074,
+          355
         ]
       ]
     },
