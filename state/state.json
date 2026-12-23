@@ -174,15 +174,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-02",
-      "fingerprint": "2026-12-02|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-03",
       "fingerprint": "2026-12-03|True|published|0|0.0000|5",
       "kept": 5,
@@ -442,6 +433,15 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-23",
+      "fingerprint": "2026-12-23|False|brief_gemini_unavailable|0|0.0000|0",
+      "kept": 0,
+      "published": false,
+      "ratio": 0.0,
+      "reason": "brief_gemini_unavailable",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -452,7 +452,6 @@
       "https://github.com/anthropics/rattle": "2026-12-19",
       "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
       "https://github.com/meta-models/muse-inference": "2026-12-19",
-      "https://github.com/niko1221/strata": "2026-12-18",
       "https://github.com/nvidia/autofa": "2026-12-20",
       "https://github.com/nvidia/noca": "2026-12-20",
       "https://github.com/nvidia/noca/issues/67": "2026-12-20",
@@ -461,19 +460,14 @@
       "https://github.com/vuilabsai/luna-translator": "2026-12-21",
       "https://github.com/yuj1r0/claude-conjecture-01": "2026-12-21",
       "https://huggingface.co/blog/phonon-small": "2026-12-19",
-      "https://huggingface.co/edgeinstant/edgein-omni-2b": "2026-12-18",
       "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
-      "https://huggingface.co/spaces/makes-sense/keyboard": "2026-12-18",
-      "https://mistral.ai/news/mistral-5": "2026-12-18",
       "https://openai.com/form/voyager": "2026-12-22",
-      "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-18",
       "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
       "https://openai.com/index/meet-skydive": "2026-12-20",
       "https://openai.com/index/voyager": "2026-12-22",
       "https://openai.com/ru-ru/index/voyager": "2026-12-22",
       "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21",
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
-      "https://www.anthropic.com/institute/scaling-agents": "2026-12-18",
       "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
       "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
@@ -487,34 +481,25 @@
       "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
       "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
       "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
-      "text:perplexity-launched-perplexity-for-engineering-a-coding": "2026-12-18",
       "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
       "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
       "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
-      "text:ок-меня-рутит-на-новый-fable-попросил": "2026-12-18",
       "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
-      "text:студент-стэнфорда-благодаря-gpt63-astra-восстановил-182": "2026-12-18",
-      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
-      "text:ушла-эпоха-закрылся-annas-archive-это-была": "2026-12-18"
+      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22"
     },
     "stories": {
       "6gb compression loyal qwen": "2026-12-21",
       "ada gpt openai": "2026-12-22",
       "anthropic claude opus sonnet": "2026-12-22",
-      "astra gpt understanding video": "2026-12-18",
       "autofa debugger nvidia": "2026-12-20",
       "cascade nvidia": "2026-12-21",
       "claude cli code codex coding harness updates": "2026-12-22",
-      "edge edgein omni": "2026-12-18",
-      "engine inference strata": "2026-12-18",
-      "firmware keyboard llm": "2026-12-18",
       "gemini helium": "2026-12-19",
       "glimmer muse": "2026-12-19",
       "gpt live": "2026-12-19",
       "internal openai report": "2026-12-21",
       "language programming rattle": "2026-12-19",
       "math openai papers": "2026-12-20",
-      "mistral": "2026-12-18",
       "noca nvidia": "2026-12-20",
       "openai skydive windows": "2026-12-20",
       "phonon speech": "2026-12-19"
@@ -1441,8 +1426,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-22",
-    "units": 39
+    "day": "2026-12-23",
+    "units": 3
   },
   "gemini_window": [
     [
@@ -76480,7 +76465,7 @@
   "suppressed": {},
   "transient_skips": {
     "news": {
-      "at": "2026-12-22T12:49:39.051717Z",
+      "at": "2026-12-23T12:49:09.969858Z",
       "reason": "brief_gemini_unavailable"
     }
   },
