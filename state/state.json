@@ -1441,11 +1441,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-22T13:34:15.755392Z",
+      "finished_at": "2026-12-23T13:34:10.082445Z",
       "published": true,
       "reason": "published",
-      "repo": "jonathanmuller/nomodem",
-      "url": "https://dev.to/githubopensource/software-defined-4g-lte-on-esp32-s3-nomodem-open-source-4ag9"
+      "repo": "ruvnet/ruview",
+      "url": "https://dev.to/githubopensource/open-source-wifi-sensing-platform-ruview-3fd9"
     },
     "collect": {
       "discovered": 406,
@@ -24599,7 +24599,13 @@
       "visual_kind": "readme"
     },
     "ruvnet/ruview": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5349343,
+          "published_at": "2026-12-23T13:34:10.082289Z",
+          "url": "https://dev.to/githubopensource/open-source-wifi-sensing-platform-ruview-3fd9"
+        }
+      },
       "card_style": "",
       "category": "IoT",
       "contributors_count": 58,
@@ -24618,6 +24624,7 @@
       },
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "description_fp": "92abbcf61fd8b8d0",
+      "devto_cover_url": "https://i.ibb.co/9kHFhXYw/ruvnet-ruview-devto-cover-769cae72e301.png",
       "forks": 14150,
       "full_name": "ruvnet/RuView",
       "generated": {
