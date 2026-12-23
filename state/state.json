@@ -1427,16 +1427,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-23",
-    "units": 3
+    "units": 9
   },
   "gemini_window": [
     [
-      1797988432.594315,
-      4098
+      1798038851.7226143,
+      3879
     ],
     [
-      1797988437.4375327,
-      1501
+      1798038864.364271,
+      1479
     ]
   ],
   "last_runs": {
@@ -76469,7 +76469,13 @@
       ]
     }
   },
-  "suppressed": {},
+  "suppressed": {
+    "anomalyco/blood": {
+      "at": "2026-12-23T15:14:30.860211Z",
+      "error": "Telegram sendMessage network failure: ConnectionError",
+      "reason": "telegram_uncertain"
+    }
+  },
   "transient_skips": {
     "news": {
       "at": "2026-12-23T12:49:09.969858Z",
