@@ -2067,3 +2067,4 @@
 {"error": "Gemini generateContent failed: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.", "reason": "brief_gemini_unavailable", "ts": "2026-12-23T12:49:09.969873Z", "type": "news_skipped"}
 {"platform": "devto", "repo": "ruvnet/ruview", "ts": "2026-12-23T13:34:10.082314Z", "type": "article_published", "url": "https://dev.to/githubopensource/open-source-wifi-sensing-platform-ruview-3fd9"}
 {"candidate_kept": true, "error": "Telegram sendMessage network failure: ConnectionError", "fatal": true, "repo": "anomalyco/blood", "ts": "2026-12-23T15:14:30.860241Z", "type": "publish_failed"}
+{"attempts": 1, "detail": "HTTP 204", "slot": "publish:us_morning", "ts": "2026-12-23T15:30:54.229134Z", "type": "watchdog_recovered", "verified": false}
