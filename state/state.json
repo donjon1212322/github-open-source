@@ -1442,16 +1442,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-22",
-    "units": 33
+    "units": 39
   },
   "gemini_window": [
     [
-      1797963235.9880166,
-      2709
+      1797988432.594315,
+      4098
     ],
     [
-      1797963245.232453,
-      1431
+      1797988437.4375327,
+      1501
     ]
   ],
   "last_runs": {
@@ -1557,9 +1557,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-22T01:14:09.759091Z",
-      "repo": "jonathanmuller/nomodem",
-      "telegram_message_id": 3751
+      "finished_at": "2026-12-23T01:14:04.181084Z",
+      "repo": "ruvnet/ruview",
+      "telegram_message_id": 3755
     },
     "publish:us_midday": {
       "finished_at": "2026-12-22T18:14:18.924265Z",
@@ -24535,6 +24535,147 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "ruvnet/ruview": {
+      "articles": {},
+      "card_style": "",
+      "category": "IoT",
+      "contributors_count": 58,
+      "created_at": "2025-06-07T04:32:30Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "description_fp": "92abbcf61fd8b8d0",
+      "forks": 14150,
+      "full_name": "ruvnet/RuView",
+      "generated": {
+        "article_markdown": "## What it is\n\nRuView is a Rust-based platform that transforms ordinary WiFi router signals into real-time spatial intelligence and vital sign monitoring. Instead of relying on video cameras or wearable devices, it captures Channel State Information (CSI) using low-cost ESP32 sensor nodes. When people move, breathe, or sit still in a room, they disturb local radio waves in measurable ways. RuView records these disturbances to detect presence, track movement, and monitor breathing rates entirely through physics and local processing.\n\n## Why it matters\n\nTraditional smart home automation often forces a choice between granular presence detection and personal privacy. Cameras provide rich data but introduce significant privacy risks, cloud dependencies, and high hardware costs. Passive infrared sensors, on the other hand, fail to detect stationary occupants or subtle movements like breathing. RuView bridges this gap by extracting high-frequency spatial data from existing wireless infrastructure without capturing a single pixel of video.\n\n## Key features\n\n- Capture Channel State Information from low-cost ESP32 hardware nodes.\n- Monitor contactless breathing and heart rates during sleep or sitting.\n- Expose 21 distinct entities per node directly to Home Assistant via MQTT.\n- Estimate 17 body keypoints using camera-free WiFi pose inference.\n- Run local state tracking and signed Wasm plugins through HOMECORE.\n\n## Quick start\n\nYou can check your local setup and run diagnostic guidance using the npm package:\n\n```bash\nnpx @ruvnet/ruview@0.9.1 doctor\n```\n\n## Who should try it\n\nThis project fits home automation developers, privacy-conscious engineers, and IoT tinkerers who want room-level occupancy tracking and vital sign monitoring without deploying cameras or relying on cloud services.\n\n## Verdict\n\nRuView offers a compelling alternative to video-based monitoring for smart homes. While raw RF pose estimation and signal calibration require patience, its native Home Assistant integration and local-first architecture make it a powerful toolkit for developers exploring spatial computing.",
+        "article_title": "RuView: Open-Source WiFi Spatial Intelligence and Vitals Monitoring",
+        "card_hook": "See through walls with WiFi",
+        "card_subline": "Turn commodity WiFi signals into real-time spatial intelligence and vital sign monitoring without cameras",
+        "category": "IoT",
+        "discussion_question": "Would you deploy ESP32 nodes for room-level presence detection over traditional PIR sensors?",
+        "hook": "Rust WiFi sensing platform that turns router signals into spatial intelligence",
+        "key_features": [
+          "Capture Channel State Information from low-cost ESP32 hardware nodes",
+          "Monitor contactless breathing and heart rates during sleep or sitting",
+          "Expose 21 distinct entities per node directly to Home Assistant via MQTT",
+          "Estimate 17 body keypoints using camera-free WiFi pose inference",
+          "Run local state tracking and signed Wasm plugins through HOMECORE"
+        ],
+        "llm_used": true,
+        "quick_start": "npx @ruvnet/ruview@0.9.1 doctor",
+        "safety": "ok",
+        "safety_reason": "Legitimate IoT and spatial intelligence sensing platform utilizing standard WiFi channel state information.",
+        "scene": "You want to automate room lighting and HVAC based on actual presence, but placing cameras in every private space crosses a privacy line.",
+        "social_text": "Turn commodity WiFi signals into real-time spatial intelligence and vital monitoring without video cameras using cheap ESP32 nodes.",
+        "summary": "RuView uses Channel State Information captured from low-cost ESP32 sensor nodes to track presence, breathing rates, and movements through walls. By analyzing how bodies disturb ordinary router radio waves, the platform maps environments locally without video feeds or cloud processing. It integrates natively with Home Assistant and major smart home ecosystems as a Matter bridge.",
+        "surfaces": {
+          "Facebook_body": "Turning your home into a smart space no longer requires putting cameras in every room or sending private data to corporate cloud servers. A new open-source platform makes it possible to detect human presence, movement, and even vital signs like breathing rates simply by analyzing how bodies disturb ordinary Wi-Fi router signals.\n\nThe system works by capturing channel state information from inexpensive sensor nodes placed around your house. As people move or breathe, they subtly alter the surrounding radio waves. The software processes these microscopic disturbances locally to map environments, track poses, and monitor health metrics without recording a single pixel of video.\n\nThis setup integrates directly with popular home automation systems, bringing dozens of new data points straight to your smart home dashboard. It is built specifically for home automation developers, privacy-conscious engineers, and tinkerers who want reliable room-level presence detection without sacrificing personal privacy or relying on external cloud services.",
+          "Facebook_headline": "Detect movement and breathing through walls without cameras",
+          "Facebook_lead": "Monitor room presence and sleep vitals entirely locally using your existing Wi-Fi signals and cheap sensor nodes, keeping your home completely private.",
+          "bluesky_headline": "Track presence and breathing using ordinary Wi-Fi signals",
+          "bluesky_lead": "Turn low-cost ESP32 nodes into camera-free spatial intelligence and vital monitoring for your home.",
+          "devto_body": "## What it is\n\nRuView is a Rust-based WiFi sensing platform that turns commodity router and ESP32 signals into real-time spatial intelligence, vital sign monitoring, and presence detection. It operates locally without video feeds or cloud processing.\n\n## How it works\n\nBy capturing Channel State Information (CSI) from low-cost ESP32 sensor nodes, the platform analyzes how human bodies disturb ordinary radio waves. It runs local state tracking and signed Wasm plugins through HOMECORE to interpret spatial data and monitor vitals.\n\n## Key features\n\n- Capture Channel State Information from low-cost ESP32 hardware nodes\n- Monitor contactless breathing and heart rates during sleep or sitting\n- Expose 21 distinct entities per node directly to Home Assistant via MQTT\n- Estimate 17 body keypoints using camera-free WiFi pose inference\n- Run local state tracking and signed Wasm plugins through HOMECORE\n\n## Getting started\n\nClone the repository from GitHub, configure your ESP32 sensor nodes to capture CSI data, set up your Rust environment, and connect the platform to your Home Assistant instance using MQTT or the Matter bridge.\n\n## When not to use it\n\nAvoid this platform if you are not willing to manually calibrate the hardware nodes or if you require out-of-the-box plug-and-play setup without any tuning.",
+          "devto_requirements": [
+            "Low-cost ESP32 hardware nodes",
+            "Rust runtime environment",
+            "Home Assistant setup for MQTT integration"
+          ],
+          "seo_description": "Turn commodity WiFi signals into local spatial intelligence and vital sign monitoring without cameras. Ideal for privacy-focused smart home developers.",
+          "seo_query": "open source wifi presence detection esp32",
+          "seo_title": "Open-Source WiFi Sensing Platform - RuView",
+          "telegraph_angle": "Explain the privacy implications and technical mechanics of using Wi-Fi radio waves for camera-free spatial intelligence and vital monitoring."
+        },
+        "tension": "Infrared motion sensors miss stationary occupants, while video solutions demand heavy compute, cloud roundtrips, and constant privacy trade-offs.",
+        "turn": "RuView turns standard router radio waves into local spatial data using cheap ESP32 nodes, though raw RF pose estimation still requires careful calibration.",
+        "verdict": "An impressive local sensing platform for smart home tinkerers who want camera-free presence detection, provided you are willing to calibrate the hardware.",
+        "who_for": "Home automation developers and privacy-focused engineers building camera-free presence and vital monitoring systems.",
+        "why_now": "Low-cost ESP32 nodes can now capture Channel State Information reliably enough to run local spatial intelligence models without cloud dependencies."
+      },
+      "homepage": "https://cognitum.one",
+      "id": 997737944,
+      "image_url": "https://i.ibb.co/kVZm1SfL/ruvnet-ruview-readme-preview-93a7c25c728c.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "C": 916078,
+        "JavaScript": 3051040,
+        "Python": 3080256,
+        "Rust": 13097263,
+        "TypeScript": 1031180
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/ruview-hero-h3-v3.gif",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/hero-spatial-v6.svg",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/v2-screen.png",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-features-spatial-v4.svg",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-evidence-spatial-v4.svg",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-edge-spatial-v4.svg",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/overview-spatial-v4.svg",
+        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-learning-spatial-v4.svg"
+      ],
+      "name": "RuView",
+      "open_issues": 452,
+      "published_at": "2026-12-23T01:14:04.180702Z",
+      "pushed_at": "2026-12-23T00:21:49Z",
+      "readme_fp": "e0939afba8d3d36b",
+      "repo_id": 997737944,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 72.52,
+      "slot": "us_evening",
+      "sources": [
+        "telegram:open_source_friend"
+      ],
+      "stars": 109714,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3755",
+      "telegram_message_id": 3755,
+      "telegraph_url": "https://telegra.ph/RuView-Open-Source-WiFi-Spatial-Intelligence-and-Vitals-Monitoring-12-23",
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "mcp",
+        "monitoring",
+        "networking",
+        "pose-estimation",
+        "react",
+        "rf",
+        "self-learning",
+        "spatial-intelligence",
+        "typescript",
+        "webassembly",
+        "wifi",
+        "wifi-security"
+      ],
+      "updated_at": "2026-12-23T01:12:31Z",
+      "url": "https://github.com/ruvnet/RuView",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "s1dashu/quiet-md": {
       "articles": {},
       "card_style": "",
@@ -29448,266 +29589,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 192,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1131,
-      "forks_count": 1131,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "HLSL": 33261,
-        "PowerShell": 26822,
-        "Python": 63843,
-        "Rust": 24565240,
-        "Swift": 1351946
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/compare-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/copy-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 1375,
-      "open_issues_count": 1375,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-22T21:55:47Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.hi.md\">हिंदी</a> ·\n  <a href=\"README.ml.md\">മലയാളം</a> ·\n  <a href=\"README.gu.md\">ગુજરાતી</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.ar.md\">العربية</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a preview on <kbd>Space</kbd>.<br>\n  Written from scratch in Rust, for Windows and now macOS.\n</p>\n\n<table align=\"center\">\n  <tr>\n    <td align=\"center\" width=\"25%\"><h3>0.1 s</h3>to open a folder of 100,000 files<br><sub>File Explorer: 1.15 s</sub></td>\n    <td align=\"center\" width=\"25%\"><h3>17",
-      "readme_len": 43896,
-      "repo_id": 1449695486,
-      "score": 73.65,
-      "score_parts": {
-        "acceleration": 1.0,
-        "acceleration_known": 1,
-        "acceleration_ratio": 3.22,
-        "age_days": 45.2,
-        "appeal": 0.963,
-        "burst": 0.093,
-        "community": 0.63,
-        "content": 0.796,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 57.39,
-        "forks_rate": 0.852,
-        "freshness": 0.667,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.926,
-        "reliability": 0.5,
-        "stars_per_day": 940.67
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-01",
-          2024,
-          98
-        ],
-        [
-          "2026-12-03",
-          3063,
-          182
-        ],
-        [
-          "2026-12-05",
-          3602,
-          228
-        ],
-        [
-          "2026-12-06",
-          3778,
-          241
-        ],
-        [
-          "2026-12-07",
-          4298,
-          268
-        ],
-        [
-          "2026-12-13",
-          8363,
-          507
-        ],
-        [
-          "2026-12-16",
-          12734,
-          747
-        ],
-        [
-          "2026-12-19",
-          14909,
-          899
-        ]
-      ],
-      "stargazers_count": 18956,
-      "stars": 18956,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-23T00:22:10Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
-      "contributors_count": 58,
-      "created_at": "2025-06-07T04:32:30Z",
-      "default_branch": "main",
-      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "disabled": false,
-      "fork": false,
-      "forks": 14148,
-      "forks_count": 14148,
-      "full_name": "ruvnet/RuView",
-      "has_readme": true,
-      "homepage": "https://cognitum.one",
-      "id": 997737944,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "C": 916078,
-        "JavaScript": 3051040,
-        "Python": 3080256,
-        "Rust": 13097263,
-        "TypeScript": 1031180
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/ruview-hero-h3-v3.gif",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/hero-spatial-v6.svg",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/v2-screen.png",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-features-spatial-v4.svg",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-evidence-spatial-v4.svg",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-edge-spatial-v4.svg",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/overview-spatial-v4.svg",
-        "https://raw.githubusercontent.com/ruvnet/RuView/main/assets/readme/header-learning-spatial-v4.svg"
-      ],
-      "name": "RuView",
-      "non_software_reason": "",
-      "open_issues": 452,
-      "open_issues_count": 452,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-23T00:21:49Z",
-      "readme": "",
-      "readme_excerpt": "# π RuView\n\n<p align=\"center\">\n  <a href=\"https://cognitum.one/seed\">\n    <img src=\"assets/ruview-hero-h3-v3.gif\" alt=\"RuView - WiFi DensePose — animated visualization of real-time pose estimation, breathing, and heart-rate sensing through WiFi\" width=\"100%\">\n  </a>\n</p>\n\n[![RuView: spaces become signals, with an animated conceptual RF field](assets/readme/hero-spatial-v6.svg)](docs/user-guide.md)\n\n<table>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"docs/user-guide.md\"><img src=\"assets/readme/nav-start-spatial-v4.svg\" width=\"180\" alt=\"Start here\" /></a><br/><a href=\"docs/user-guide.md\">Start here</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"firmware/esp32-csi-node/README.md\"><img src=\"assets/readme/nav-hardware-spatial-v4.svg\" width=\"180\" alt=\"Hardware\" /></a><br/><a href=\"firmware/esp32-csi-node/README.md\">Hardware</a></td>\n<td align=\"center\" width=\"33%\"><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\"><img src=\"assets/readme/nav-models-spatial-v4.svg\" width=\"180\" alt=\"Models\" /></a><br/><a href=\"https://huggingface.co/ruvnet/wifi-densepose-pretrained\">Models</a></td>\n</tr>\n<tr>\n<td align=\"center\" width=\"33%\"><a href=\"harness/ruview/README.md\"><img src=\"asset",
-      "readme_len": 76349,
-      "repo_id": 997737944,
-      "score": 72.52,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 563.8,
-        "appeal": 0.963,
-        "burst": 0.093,
-        "community": 0.907,
-        "content": 0.796,
-        "corroboration": 0.463,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 97.0,
-        "forks_rate": 0.944,
-        "freshness": 0.963,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 1.0,
-        "reliability": 0.5,
-        "stars_per_day": 1817.0
-      },
-      "source_name": "telegram:open_source_friend",
-      "sources": [
-        "telegram:open_source_friend"
-      ],
-      "star_history": [
-        [
-          "2026-12-21",
-          107876,
-          14051
-        ],
-        [
-          "2026-12-22",
-          108421,
-          14039
-        ]
-      ],
-      "stargazers_count": 109693,
-      "stars": 109693,
-      "topics": [
-        "claude",
-        "claude-code",
-        "esp32",
-        "firmware",
-        "home-assistant",
-        "home-automation",
-        "iot",
-        "mcp",
-        "monitoring",
-        "networking",
-        "pose-estimation",
-        "react",
-        "rf",
-        "self-learning",
-        "spatial-intelligence",
-        "typescript",
-        "webassembly",
-        "wifi",
-        "wifi-security"
-      ],
-      "updated_at": "2026-12-23T00:22:59Z",
-      "url": "https://github.com/ruvnet/RuView"
-    },
     {
       "archived": false,
       "contributors_count": 19,
@@ -45975,8 +45856,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-23T00:25:53.774778Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-23T01:13:51.667883Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -46019,8 +45900,8 @@
         ],
         [
           "2026-12-23",
-          18956,
-          1131
+          19000,
+          1132
         ]
       ]
     },
@@ -65456,8 +65337,8 @@
     "ruvnet/ruview": {
       "first_seen_at": "2026-12-21T00:25:57.735527Z",
       "full_name": "ruvnet/RuView",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-23T00:25:53.804154Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-23T01:14:04.181057Z",
       "repo_id": 997737944,
       "sources": [
         "telegram:open_source_friend"
@@ -65475,8 +65356,8 @@
         ],
         [
           "2026-12-23",
-          109693,
-          14148
+          109714,
+          14150
         ]
       ]
     },
