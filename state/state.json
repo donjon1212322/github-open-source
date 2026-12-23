@@ -174,15 +174,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-03",
-      "fingerprint": "2026-12-03|True|published|0|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-04",
       "fingerprint": "2026-12-04|True|published|1|0.0000|2",
       "kept": 2,
@@ -442,25 +433,41 @@
       "ratio": 0.0,
       "reason": "brief_gemini_unavailable",
       "removed": 0
+    },
+    {
+      "date": "2026-12-23",
+      "fingerprint": "2026-12-23|True|published|0|0.0000|6",
+      "kept": 6,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-19",
+      "https://docs.mistral.ai/resources/release-notes": "2026-12-23",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": "2026-12-19",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": "2026-12-22",
+      "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
       "https://github.com/anthropics/rattle": "2026-12-19",
       "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
+      "https://github.com/bytebase/dbhub": "2026-12-23",
+      "https://github.com/locraftapp/locavatar": "2026-12-23",
       "https://github.com/meta-models/muse-inference": "2026-12-19",
+      "https://github.com/mxhm11cr/wsm": "2026-12-23",
       "https://github.com/nvidia/autofa": "2026-12-20",
       "https://github.com/nvidia/noca": "2026-12-20",
       "https://github.com/nvidia/noca/issues/67": "2026-12-20",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-20",
+      "https://github.com/tenuo-ai/tenuo": "2026-12-23",
       "https://github.com/the-shop/mitnc": "2026-12-21",
       "https://github.com/vuilabsai/luna-translator": "2026-12-21",
       "https://github.com/yuj1r0/claude-conjecture-01": "2026-12-21",
       "https://huggingface.co/blog/phonon-small": "2026-12-19",
       "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
+      "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
       "https://openai.com/form/voyager": "2026-12-22",
       "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
       "https://openai.com/index/meet-skydive": "2026-12-20",
@@ -479,13 +486,16 @@
       "text:meta-muse-glimmer-15-is-now-available": "2026-12-19",
       "text:mistral-develops-bytes-new-proactive-ai-agents": "2026-12-20",
       "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
+      "text:openai-и-anthropic-представили-новые-иимодели-с": "2026-12-23",
       "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
       "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
+      "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
       "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
       "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
       "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
       "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
-      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22"
+      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
+      "text:тут-собрали-с-opus-56-игру-про": "2026-12-23"
     },
     "stories": {
       "6gb compression loyal qwen": "2026-12-21",
@@ -494,15 +504,21 @@
       "autofa debugger nvidia": "2026-12-20",
       "cascade nvidia": "2026-12-21",
       "claude cli code codex coding harness updates": "2026-12-22",
+      "dbhub": "2026-12-23",
       "gemini helium": "2026-12-19",
       "glimmer muse": "2026-12-19",
+      "glm": "2026-12-23",
       "gpt live": "2026-12-19",
       "internal openai report": "2026-12-21",
       "language programming rattle": "2026-12-19",
+      "locavatar": "2026-12-23",
       "math openai papers": "2026-12-20",
       "noca nvidia": "2026-12-20",
       "openai skydive windows": "2026-12-20",
-      "phonon speech": "2026-12-19"
+      "phonon speech": "2026-12-19",
+      "tenuo": "2026-12-23",
+      "voxtral": "2026-12-23",
+      "wsm": "2026-12-23"
     }
   },
   "dead_letters": [],
@@ -1478,7 +1494,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-23",
-    "units": 24
+    "units": 39
   },
   "gemini_window": [
     [
@@ -1559,9 +1575,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-22T21:49:17.874735Z",
+      "finished_at": "2026-12-23T21:49:39.323334Z",
       "reason": "published",
-      "telegram_message_id": 3754
+      "telegram_message_id": 3758
     },
     "news-article": {
       "devto_id": 5342800,
@@ -7262,6 +7278,135 @@
           "views": 80
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Z.ai dropped open weights for GLM-5.4 with a Loop Transformer architecture that runs middle layers twice, Mistral released Voxtral 3.1 for low-error Russian audio transcription, and LocAvatar enabled local interactive talking avatars on a single RTX 5090. These updates give developers immediate access to high-performance open weights and precise audio models.\n\n## What actually moved today\n\nThe architectural landscape of open weights shifted again with Z.ai releasing **GLM-5.4**, utilizing a novel Loop Transformer approach where 28 middle layers out of 78 run twice with identical weights. Meanwhile, Mistral expanded its audio footprint with **Voxtral 3.1**, targeting high-precision multilingual transcription. On the tooling side, local workstation capabilities jumped forward with **LocAvatar** running real-time video generation on consumer hardware, and new protocol servers like **DBHub** and security primitives like **Tenuo** addressed agent integration risks.\n\n## The model watch\n\n### GLM-5.4\n\nZ.ai published the open weights and Hugging Face card for **GLM-5.4**, introducing a structural departure from standard sequential stacks. By feeding 28 of its 78 middle layers through a double-pass loop using the same weights, the model deepens its reasoning capacity without bloating the total parameter count. Benchmarked at 42 on **Artificial Analysis**, it marks a substantial ten-point jump over **GLM-5.3**. For local deployment, however, the engineering reality is stark: the full model weighs 780 GB and demands heavy enterprise hardware like eight **B300** accelerators, though a compressed 466 GB variant is available for teams willing to manage quantization trade-offs.\n\n### Voxtral 3.1\n\nMistral's official release notes for **Voxtral 3.1** highlight its performance on the DAIS-2 Russian benchmark, where it achieved an error rate of just 7.8 errors per 100 words. This positions it favourably against alternative transcription engines such as **Scribe v3**, **Whisper large v3**, **MAI-Transcribe-2.5**, and **Nemotron 3 Diarization**. Priced commercially at 21 cents per hour for the Mini tier and 24 cents for Small, the model provides an economical and accurate backend for pipelines processing dense conversational audio.\n\n### LocAvatar\n\nInteractive talking avatar generation has largely lived in cloud-backed video APIs, but the release of **LocAvatar** changes that baseline by running entirely on a single **RTX 5090**. Operating at a resolution of 768x1280 pixels, the repository's benchmark demonstrates a sustained 40.66 FPS. For developers building real-time companion applications, this removes network latency and recurring API fees, bringing generative video pipelines down to local workstation hardware.\n\n| Item | Status | Basis | Notes |\n| :--- | :--- | :--- | :--- |\n| **GLM-5.4** | Confirmed | Hugging Face weights live | 780 GB full / 466 GB compressed |\n| **Voxtral 3.1** | Confirmed | Official release notes | DAIS-2 Russian 7.8 errors/100w |\n| **LocAvatar** | Confirmed | GitHub repository live | 40.66 FPS at 768x1280 on RTX 5090 |\n| **DBHub** | Confirmed | Open-source repository | Multi-database MCP server |\n| **WSM** | Confirmed | Project repository | macOS apps on Windows at 60 FPS |\n| **Tenuo** | Confirmed | Open-source code | Cryptographic warrants for agents |\n| **GPT-6.2 Cyber** | Unclaimed / Rumour | Executive leak | 82.7% on ExploitBench PLUS |\n| **Claude Opus 5.6** | Unclaimed / Rumour | Partner screenshot | Unconfirmed unannounced build |\n\n## Rumours, clearly labelled\n\nOutside of verified open and commercial releases, unconfirmed claims circulated regarding upcoming enterprise security models. Reports suggested that OpenAI and Anthropic presented new cybersecurity-focused builds, including **GPT-6.2 Cyber**, **Claude Opus 5.6**, and **Sonnet 5.6**. Specifically, **GPT-6.2 Cyber** was rumoured to have scored 82.7% on ExploitBench PLUS. None of these items have official release notes, public weights, or accessible API endpoints, and they remain entirely unverified.\n\n## Odd finds and small tools\n\nInfrastructure tooling for agents and desktop environments saw practical additions today. **DBHub** launched as an open-source Model Context Protocol server designed to let AI agents safely interact with major relational databases including PostgreSQL, MySQL, SQL Server, Oracle, MariaDB, SQLite, and ClickHouse. Instead of dumping entire schemas or raw tables into limited context windows, agents can explore structures and execute targeted queries securely. Meanwhile, **WSM** updated its QEMU-based virtualization tool, allowing developers to run native macOS applications like Safari and Xcode directly inside Windows desktop window frames at roughly 60 FPS. Finally, **Tenuo** published an open-source authorization framework that issues cryptographically signed warrants to restrict agent tool usage, preventing prompt injection exploits from executing unauthorized commands such as invalid financial transactions.\n\n## What I would try this weekend\n\nIf I were setting up an experimental sandbox, I would clone the **DBHub** repository and wire it up to a local SQLite database to test how cleanly an MCP-compatible agent explores table relationships without flooding the context window. Next, I would inspect the **Tenuo** authorization code to see how difficult it is to wrap custom tool definitions in cryptographic warrants, testing whether a deliberate prompt injection can bypass the signed boundary layer. For audio workloads, testing **Voxtral 3.1** against an existing **Whisper large v3** pipeline on a noisy multilingual dataset would provide a clear baseline on whether the 21-cent pricing tier delivers noticeable error reductions in production.\n\n## Where this leaves us\n\nToday's updates highlight a clear divergence in how developers access capability: massive, hardware-heavy open weights like **GLM-5.4** offer deep reasoning via innovative architectures like Loop Transformers, but price out smaller engineering teams who cannot provision enterprise clusters. Conversely, specialized tools like **Voxtral 3.1** and **LocAvatar** prove that high performance in specific domains is becoming increasingly accessible on consumer or moderately priced cloud hardware. What remains unknown is how these complex architectures will scale under sustained production traffic, and whether cryptographic security layers like **Tenuo** will see widespread adoption before agentic exploits become more sophisticated. What is your preferred strategy for balancing local model execution against managed API costs in your current stack?\n\n## Migration and eval checklist\n\nAdopting these new technologies requires a structured engineering evaluation plan across distinct layers of your infrastructure. For teams migrating toward high-precision audio pipelines, begin by benchmarking Voxtral 3.1 against legacy implementations using a standardized test suite of multilingual conversational clips. Track error rates carefully to confirm whether the stated pricing tiers align with your operational throughput requirements. When evaluating local generative video components like LocAvatar, establish performance monitors on your RTX 5090 hardware to measure frame rate consistency under continuous rendering loads. For heavy open-weight reasoning models such as GLM-5.4, first test the compressed 466 GB variant within a staging cluster before committing enterprise resources to full eight-node B300 configurations. Concurrently, integrate DBHub into your agentic database workflows by restricting initial permissions strictly to read-only replica connections, measuring how effectively the Model Context Protocol server reduces context window congestion during complex schema explorations. Finally, deploy Tenuo around your core agent tool definitions to validate that cryptographic warrants successfully intercept and block simulated prompt injection attempts prior to any production rollout. Document all latency metrics, hardware utilization spikes, and authorization failures systematically to refine your migration roadmap before scaling these disparate systems across broader enterprise environments.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "GLM-5.4's Loop Transformer Weights and Voxtral 3.1 Audio Transcription",
+      "brief": {
+        "card_hook": "Open weights meet double-pass loops in a massive 780 GB release",
+        "card_hook_alt": "Running real-time local avatars at 40 FPS on a single RTX 5090",
+        "card_hook_alt_raw": "Running real-time local avatars at 40 FPS on a single RTX 5090",
+        "card_hook_raw": "Open weights meet double-pass loops in a massive 780 GB release",
+        "discussion_question": "Are you willing to run massive server-heavy open models like GLM-5.4 locally, or do you stick entirely to API providers?",
+        "headline": "GLM-5.4 drops open weights with a Loop Transformer architecture alongside Voxtral 3.1",
+        "hook": "13 exact names, 6 official launches, 0 only announced, 0 unverified claims. GLM-5.4 leads the watch — what would you actually re-run first?",
+        "models": [
+          "GLM-5.4",
+          "GLM-5.3",
+          "Voxtral 3.1",
+          "Scribe v3",
+          "Whisper large v3",
+          "MAI-Transcribe-2.5",
+          "Nemotron 3 Diarization",
+          "Vidu S3",
+          "GPT-6.2 Cyber",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "Gemini Titanium"
+        ],
+        "narrative_hook": "Three new model drops hit feeds this week, but the one I can't stop thinking about is a heavy open architecture running on eight B300s.",
+        "stories": [
+          {
+            "basis": "the model weights and Hugging Face card are up",
+            "bullets": [
+              "Z.ai released open weights for GLM-5.4, utilizing a Loop Transformer where 28 middle layers out of 78 run twice with the same weights.",
+              "The full model requires massive server hardware like eight B300s for its 780 GB weights, while a compressed version weighs 466 GB.",
+              "It scored 42 on Artificial Analysis, a 10-point jump over GLM-5.3."
+            ],
+            "status": "official_release",
+            "title": "GLM-5.4",
+            "why": "It introduces double-pass layer computation to open weights, pushing hardware requirements up while increasing reasoning depth without adding parameters."
+          },
+          {
+            "basis": "official Mistral release notes are up",
+            "bullets": [
+              "Mistral released Voxtral 3.1 for audio transcription, achieving 7.8 errors per 100 words in the DAIS-2 Russian benchmark.",
+              "It is priced at 21 cents per hour for Mini and 24 cents for Small."
+            ],
+            "status": "official_release",
+            "title": "Voxtral 3.1",
+            "why": "It drastically cuts transcription error rates for Russian audio compared to several established commercial alternatives."
+          },
+          {
+            "basis": "the GitHub repository and benchmark are live",
+            "bullets": [
+              "LocAvatar enabled fully local interactive talking AI avatar generation running entirely on a single RTX 5090.",
+              "It achieves 40.66 FPS at a 768x1280 resolution."
+            ],
+            "status": "official_release",
+            "title": "LocAvatar",
+            "why": "Real-time generative video pipelines can now run locally on consumer-grade high-end workstation hardware."
+          },
+          {
+            "basis": "the open-source repository is public",
+            "bullets": [
+              "DBHub launched as an open-source Model Context Protocol server enabling AI agents to interact with PostgreSQL, MySQL, SQL Server, Oracle, MariaDB, SQLite, and ClickHouse."
+            ],
+            "status": "official_release",
+            "title": "DBHub",
+            "why": "It lets agents explore database schemas and execute queries safely without dumping entire databases into the context window."
+          },
+          {
+            "basis": "the project repository is available",
+            "bullets": [
+              "WSM updated its QEMU-based virtualization tool to run macOS applications like Safari and Xcode directly on Windows desktops at around 60 FPS."
+            ],
+            "status": "official_release",
+            "title": "WSM",
+            "why": "It bridges desktop operating systems by streaming native Mac apps into isolated Windows window frames."
+          },
+          {
+            "basis": "the open-source code is published",
+            "bullets": [
+              "Tenuo released an open-source authorization tool that issues cryptographically signed warrants to restrict AI agent tool usage.",
+              "It prevents prompt injection exploits from executing unauthorized actions like invalid monetary refunds."
+            ],
+            "status": "official_release",
+            "title": "Tenuo",
+            "why": "It moves safety enforcement to a cryptographic tool-boundary layer where the LLM has no direct control."
+          }
+        ],
+        "summary": "This digest covers the release of Z.ai GLM-5.4 with its double-pass loop transformer, Anthropic's updated Claude constitution with Opus 5.6, Mistral's Voxtral 3.1 transcription model, local avatar generation on an RTX 5090, and several developer tools including DBHub, WSM, and Tenuo.",
+        "unconfirmed_claims": [
+          "OpenAI and Anthropic presented new cybersecurity models including GPT-6.2 Cyber, Claude Opus 5.6, and Sonnet 5.6.",
+          "GPT-6.2 Cyber scored 82.7% on ExploitBench PLUS."
+        ],
+        "why_devs": "These updates give developers immediate access to high-performance open weights, precise audio models, and cryptographic agent security tools."
+      },
+      "headline": "GLM-5.4 drops open weights with a Loop Transformer architecture alongside Voxtral 3.1",
+      "image_url": "https://i.ibb.co/G4nkdDdT/ai-brief-d8f90b7e684b.png",
+      "models": [
+        "GLM-5.4",
+        "GLM-5.3",
+        "Voxtral 3.1",
+        "Scribe v3",
+        "Whisper large v3",
+        "MAI-Transcribe-2.5",
+        "Nemotron 3 Diarization",
+        "Vidu S3",
+        "GPT-6.2 Cyber",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Gemini Titanium"
+      ],
+      "narrative_hook": "Three new model drops hit feeds this week, but the one I can't stop thinking about is a heavy open architecture running on eight B300s.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three new model drops hit feeds this week, but the one I can't stop thinking about is a heavy open architecture running on eight B300s.</b>\n\n🧬 <b>In this brief:</b> GLM-5.4 · GLM-5.3 · Voxtral 3.1 · Scribe v3 · Whisper large v3 · MAI-Transcribe-2.5 · Nemotron 3 Diarization · Vidu S3\n\n<b>1/ GLM-5.4</b>\nZ.ai released open weights for GLM-5.4, utilizing a Loop Transformer where 28 middle layers out of 78 run twice with the same weights.\nThe full model requires massive server hardware like eight B300s for its 780 GB weights, while a compressed version weighs 466 GB.\nIt scored 42 on Artificial Analysis, a 10-point jump over GLM-5.3.\nIt introduces double-pass layer computation to open weights, pushing hardware requirements up while increasing reasoning depth without adding parameters.\n<i>the model weights and Hugging Face card are up</i>\n\n<b>2/ Voxtral 3.1</b>\nMistral released Voxtral 3.1 for audio transcription, achieving 7.8 errors per 100 words in the DAIS-2 Russian benchmark.\nIt is priced at 21 cents per hour for Mini and 24 cents for Small.\nIt drastically cuts transcription error rates for Russian audio compared to several established commercial alternatives.\n<i>official Mistral release notes are up</i>\n\n<b>3/ LocAvatar</b>\nLocAvatar enabled fully local interactive talking AI avatar generation running entirely on a single RTX 5090.\nIt achieves 40.66 FPS at a 768x1280 resolution.\nReal-time generative video pipelines can now run locally on consumer-grade high-end workstation hardware.\n<i>the GitHub repository and benchmark are live</i>\n\n<b>4/ DBHub</b>\nDBHub launched as an open-source Model Context Protocol server enabling AI agents to interact with PostgreSQL, MySQL, SQL Server, Oracle, MariaDB, SQLite, and ClickHouse.\nIt lets agents explore database schemas and execute queries safely without dumping entire databases into the context window.\n<i>the open-source repository is public</i>\n\n<b>5/ WSM</b>\nWSM updated its QEMU-based virtualization tool to run macOS applications like Safari and Xcode directly on Windows desktops at around 60 FPS.\nIt bridges desktop operating systems by streaming native Mac apps into isolated Windows window frames.\n<i>the project repository is available</i>\n\n<b>6/ Tenuo</b>\nTenuo released an open-source authorization tool that issues cryptographically signed warrants to restrict AI agent tool usage.\nIt prevents prompt injection exploits from executing unauthorized actions like invalid monetary refunds.\nIt moves safety enforcement to a cryptographic tool-boundary layer where the LLM has no direct control.\n<i>the open-source code is published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>OpenAI and Anthropic presented new cybersecurity models including GPT-6.2 Cyber, Claude Opus 5.6, and Sonnet 5.6.</i>\n◻️ <i>GPT-6.2 Cyber scored 82.7% on ExploitBench PLUS.</i>\n\n<i>Are you willing to run massive server-heavy open models like GLM-5.4 locally, or do you stick entirely to API providers?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-23T21:49:39.323186Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 6,
+      "telegram_message_id": 3758,
+      "topic_key": "ai-model-releases-and-tools",
+      "video_id": "tg-20261223-2c0fd20642",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -32547,12 +32692,11 @@
   "rumour_memory": {
     "agents antigravity free google opened plus pro remote trial users": "2026-12-21",
     "agents bytes develops mistral proactive vibe": "2026-12-20",
-    "apis available glimmer meta muse": "2026-12-19",
-    "apps gemini helium rolling started": "2026-12-19",
-    "astra bench broke simulation vending": "2026-12-19",
+    "anthropic claude cyber cybersecurity gpt including models openai opus presented sonnet": "2026-12-23",
     "benchmark doubled nearly performance rattle rust test": "2026-12-21",
     "charts growth shared thibault token usage": "2026-12-22",
     "chatgpt quota reset usage": "2026-12-21",
+    "cyber exploitbench gpt plus scored": "2026-12-23",
     "gemini google helium hydrogen officially replacing rolled": "2026-12-20",
     "launches mistral models transcription voice voxtral": "2026-12-22"
   },
