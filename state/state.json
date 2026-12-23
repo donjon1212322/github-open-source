@@ -1427,12 +1427,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-23",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1798040011.0722291,
-      1516
+      1798049636.3165097,
+      3879
+    ],
+    [
+      1798049647.1041698,
+      1472
     ]
   ],
   "last_runs": {
@@ -1543,9 +1547,9 @@
       "telegram_message_id": 3755
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-22T18:14:18.924265Z",
-      "repo": "heydamir/unslop",
-      "telegram_message_id": 3753
+      "finished_at": "2026-12-23T18:14:16.820838Z",
+      "repo": "anomalyco/blood",
+      "telegram_message_id": 3757
     },
     "publish:us_morning": {
       "finished_at": "2026-12-23T15:33:37.209444Z",
@@ -8134,6 +8138,125 @@
           "views": 102
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "anomalyco/blood": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 7,
+      "created_at": "2026-12-12T01:26:58Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:44:16.820457+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-23T18:44:16.820457+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A stupidly fast language for building anything.",
+      "description_fp": "7770c874d1b805b1",
+      "forks": 186,
+      "full_name": "anomalyco/blood",
+      "generated": {
+        "article_markdown": "## What it is\n\nBlood is a systems programming language that compiles to native code and WebAssembly. It provides compile-time memory safety without a garbage collector or lifetime parameters, utilizing explicit service declarations to handle system interactions.\n\n## Why it matters\n\nTesting systems code often involves complex mocking frameworks or fragile integration environments. Blood integrates service substitution and property-based testing directly into the compiler, allowing developers to isolate components and shrink failing test inputs automatically.\n\n## Key features\n\n- Incremental checks that skip unchanged tests and reuses prior results\n- Compile-time resolution of declared services like file systems and clocks\n- Built-in property-based testing and model checking libraries\n- Structured concurrency constructs that enforce task boundaries\n- Comprehensive standard library including UI, SQL, and networking modules\n\n## Quick start\n\nRun these commands in your terminal to install Blood and create a new project:\n\n```sh\ncurl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh &&\n  sh install.sh\nexport PATH=\"$HOME/.blood/bin:$PATH\"\n\nblood new hello && cd hello\nblood test\nblood run\n```\n\n## Who should try it\n\nDevelopers experimenting with modern systems languages who want native WebAssembly support and clean abstractions for testing network and disk operations.\n\n## Verdict\n\nBlood introduces compelling compile-time guarantees and test ergonomics, but its pre-alpha status means it is not yet ready for production workloads.",
+        "article_title": "Blood: A Systems Programming Language with Built-in Service Mocking",
+        "card_hook": "Systems programming language with built-in testing",
+        "card_subline": "Compile-time memory safety and incremental checks without a garbage collector",
+        "category": "DevTools",
+        "discussion_question": "Which external mocking library do you wish was built into your language's standard library?",
+        "hook": "Open-source C CLI — Systems programming language that compiles to native code and WebAssembly with built-in service mocking and compile-time ownership",
+        "key_features": [
+          "Incremental checks reuse earlier results and skip unmodified tests",
+          "Functions declare used services so tests can swap them at compile time",
+          "Property-based testing automatically shrinks failing inputs",
+          "Structured concurrency enforces scope-bound task completion",
+          "Batteries-included standard library covers UI, SQL, HTTP, and compression"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSLO https://github.com/anomalyco/blood/raw/HEAD/tools/install/install.sh && sh install.sh",
+        "safety": "ok",
+        "safety_reason": "Legitimate systems programming language and compiler.",
+        "scene": "You write a systems component, wire up external file systems and databases, and then spend hours trying to spin up reliable integration tests.",
+        "social_text": "A systems programming language with built-in service mocking, property-based testing, and native code or WebAssembly compilation.",
+        "summary": "Blood compiles directly to native code and WebAssembly while resolving service dependencies at compile time. It combines explicit service declarations with property-based testing and model checking inside the compiler. The standard library and built-in tooling cover tasks ranging from UI rendering to database queries without external packages.",
+        "surfaces": {
+          "Facebook_body": "Building high-performance software usually requires juggling dozens of external packages, setting up complex testing frameworks, and configuring build tools from scratch. A new open-source systems language aims to simplify this by bundling everything you need directly into the compiler.\n\nDesigned for developers building software that runs directly on hardware or in web browsers, this language handles tasks ranging from database queries to user interfaces using a comprehensive standard library. It features built-in service mocking that lets you swap dependencies during compilation, making it easier to test complex logic without third-party libraries. Property-based testing automatically finds edge cases and shrinks failing inputs to help you debug faster.\n\nWhile it offers fast incremental builds and memory safety without a garbage collector, it is still in a pre-alpha stage of development. It is best suited for adventurous systems programmers who want to experiment with integrated testing ergonomics and native compilation.",
+          "Facebook_headline": "Build fast native apps with a new programming language",
+          "Facebook_lead": "Write high-performance software for computers and the web using a language featuring built-in testing and standard tools right out of the box.",
+          "bluesky_headline": "Compile native code and web apps with built-in tests",
+          "bluesky_lead": "An open-source systems language with compile-time service mocking and property-based testing.",
+          "devto_body": "## What it is\n\nBlood is an open-source systems programming language written in C that compiles directly to native machine code and WebAssembly. With over 6,500 stars on GitHub, it targets developers building high-performance applications who want modern language features like compile-time ownership, integrated testing primitives, and a comprehensive standard library without relying on a massive ecosystem of external packages.\n\n## How it works\n\nThe compiler handles more than just translation to machine code; it integrates service dependency resolution and testing semantics directly into the build process. Functions explicitly declare the services they use, allowing the compiler to swap them out at compile time for testing purposes. It also includes built-in model checking and property-based testing that automatically shrinks failing inputs to isolate edge cases.\n\n## Key features\n\n- Incremental checks that reuse earlier results and skip unmodified tests\n- Compile-time service mocking for cleaner unit tests\n- Property-based testing with automatic input shrinking\n- Structured concurrency that enforces scope-bound task completion\n- A batteries-included standard library covering UI, SQL, HTTP, and compression\n\n## Getting started\n\nAs a pre-alpha project, getting started involves cloning the anomalyco/blood repository from GitHub and following the build instructions for your local C toolchain. Consult the repository documentation for the exact compilation steps.\n\n## When not to use it\n\nDo not use Blood for production systems or mission-critical applications yet. The project is currently in a pre-alpha state with known instability, making it ideal for experimentation and hobby projects rather than enterprise deployments.",
+          "seo_description": "Explore Blood, an open-source C systems programming language that compiles to native code and WebAssembly with built-in service mocking.",
+          "seo_query": "open source systems programming language webassembly",
+          "seo_title": "Blood - Open-Source Systems Language with Native WebAssembly",
+          "telegraph_angle": "Explain the architectural trade-offs of combining a standard library, model checking, and service mocking directly into a systems programming language compiler."
+        },
+        "tension": "Mocking out global state and I/O requires boilerplate frameworks, while traditional test suites slow down as the codebase grows.",
+        "turn": "Blood resolves service calls at compile time so you can substitute mock implementations directly in tests, though the language is still pre-alpha.",
+        "verdict": "An ambitious systems language worth exploring for its test ergonomics, provided you can tolerate pre-alpha instability.",
+        "who_for": "Systems developers building native or WebAssembly applications who want deterministic test mocking and fast incremental builds.",
+        "why_now": "Growing interest in languages that enforce memory safety without garbage collection while providing native testing primitives out of the box."
+      },
+      "hn_points": 273,
+      "homepage": "https://blood-lang.org",
+      "id": 1493371032,
+      "image_url": "https://i.ibb.co/gFTQkdVF/anomalyco-blood-readme-preview-833be51bab9a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C",
+      "languages": {
+        "C": 3215366,
+        "C++": 454418,
+        "JavaScript": 522061,
+        "Objective-C": 1069326,
+        "Shell": 1918073
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/anomalyco/blood/dev/docs/assets/blood.svg",
+        "https://raw.githubusercontent.com/anomalyco/blood/dev/docs/assets/ui.png"
+      ],
+      "name": "blood",
+      "open_issues": 1131,
+      "published_at": "2026-12-23T18:14:16.820482Z",
+      "pushed_at": "2026-12-23T18:13:40Z",
+      "readme_fp": "6ef27f3024193761",
+      "repo_id": 1493371032,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.37,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 6503,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3757",
+      "telegram_message_id": 3757,
+      "telegraph_url": "https://telegra.ph/Blood-A-Systems-Programming-Language-with-Built-in-Service-Mocking-12-23",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "updated_at": "2026-12-23T18:13:27Z",
+      "url": "https://github.com/anomalyco/blood",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -29995,115 +30118,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 5,
-      "created_at": "2026-12-12T01:26:58Z",
-      "default_branch": "dev",
-      "description": "A stupidly fast language for building anything.",
-      "disabled": false,
-      "fork": false,
-      "forks": 68,
-      "forks_count": 68,
-      "full_name": "anomalyco/blood",
-      "has_readme": true,
-      "hn_points": 273,
-      "homepage": "https://blood-lang.org",
-      "id": 1493371032,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C",
-      "languages": {
-        "C": 3081190,
-        "C++": 451958,
-        "JavaScript": 518727,
-        "Objective-C": 1043467,
-        "Shell": 1875721
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/anomalyco/blood/dev/docs/assets/blood.svg",
-        "https://raw.githubusercontent.com/anomalyco/blood/dev/docs/assets/ui.png"
-      ],
-      "name": "blood",
-      "non_software_reason": "",
-      "open_issues": 457,
-      "open_issues_count": 457,
-      "owner_repo_count": 3,
-      "pushed_at": "2026-12-23T00:23:45Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"docs/assets/blood.svg\" alt=\"Blood\" width=\"320\">\n\n**A stupidly fast language for building anything.**\n\n[Website](https://blood-lang.org) · [Get started](#get-started) · [Guide](docs/guide/README.md) · [Examples](examples/README.md)\n\n</div>\n\n> [!WARNING]\n> **Blood is early pre-alpha and will change a lot, with no backward compatibility before 1.0.**\n> The ownership checker has [known gaps](.github/SECURITY.md#what-blood-does-and-doesnt-protect). The cryptography and TLS are unaudited. **Do not use them in production.**\n\nBlood is a systems programming language. It compiles to native code and WebAssembly.\n\n- **Incremental checks.** `blood check` reuses earlier results, and `blood test` skips tests whose results can't have changed. In Blood's own 3.6 million lines, checking a one-line change to a compiler function took about 0.2 seconds.\n- **Easy to test.** Functions list the services they use, such as the file system or the clock, so tests can replace them. The compiler resolves service calls at compile time.\n  - **Property-based testing** runs a test with generated input and shrinks failures to small examples.\n  - **Model checking** tests a condition in",
-      "readme_len": 9237,
-      "repo_id": 1493371032,
-      "score": 64.37,
-      "score_parts": {
-        "acceleration": 0.667,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.65,
-        "age_days": 11.0,
-        "appeal": 0.111,
-        "burst": 0.648,
-        "community": 0.037,
-        "content": 0.556,
-        "corroboration": 0.981,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 6.0,
-        "forks_rate": 0.074,
-        "freshness": 1.0,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 279.62
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-14",
-          1543,
-          20
-        ],
-        [
-          "2026-12-16",
-          2077,
-          26
-        ],
-        [
-          "2026-12-18",
-          2388,
-          32
-        ],
-        [
-          "2026-12-22",
-          2789,
-          35
-        ]
-      ],
-      "stargazers_count": 3780,
-      "stars": 3780,
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "updated_at": "2026-12-23T00:23:43Z",
-      "url": "https://github.com/anomalyco/blood"
-    },
-    {
-      "archived": false,
       "contributors_count": 3,
       "created_at": "2026-12-16T12:56:18Z",
       "default_branch": "main",
@@ -35217,8 +35231,8 @@
     "anomalyco/blood": {
       "first_seen_at": "2026-12-14T00:25:36.011730Z",
       "full_name": "anomalyco/blood",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-23T00:25:53.774351Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-23T18:14:16.820805Z",
       "repo_id": 1493371032,
       "sources": [
         "github_search",
@@ -35247,8 +35261,8 @@
         ],
         [
           "2026-12-23",
-          3780,
-          68
+          6503,
+          186
         ]
       ]
     },
