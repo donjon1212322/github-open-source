@@ -1508,11 +1508,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-23T13:34:10.082445Z",
+      "finished_at": "2026-12-24T13:34:00.389236Z",
       "published": true,
       "reason": "published",
-      "repo": "ruvnet/ruview",
-      "url": "https://dev.to/githubopensource/open-source-wifi-sensing-platform-ruview-3fd9"
+      "repo": "huhdept/winrust",
+      "url": "https://dev.to/githubopensource/lightweight-windows-shell-replacement-in-rust-winrust-open-source-1blo"
     },
     "collect": {
       "discovered": 460,
@@ -14178,7 +14178,13 @@
       "visual_kind": "readme"
     },
     "huhdept/winrust": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5359084,
+          "published_at": "2026-12-24T13:34:00.389091Z",
+          "url": "https://dev.to/githubopensource/lightweight-windows-shell-replacement-in-rust-winrust-open-source-1blo"
+        }
+      },
       "card_style": "",
       "category": "DevTools",
       "contributors_count": 57,
@@ -14197,6 +14203,7 @@
       },
       "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
       "description_fp": "5c4fd9eda54c8b10",
+      "devto_cover_url": "https://i.ibb.co/3mYRxggn/huhdept-winrust-devto-cover-15e8b7d32ed5.png",
       "forks": 682,
       "full_name": "HuhDept/WinRust",
       "generated": {
