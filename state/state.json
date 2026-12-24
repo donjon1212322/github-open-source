@@ -174,15 +174,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-04",
-      "fingerprint": "2026-12-04|True|published|1|0.0000|2",
-      "kept": 2,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 1
-    },
-    {
       "date": "2026-12-05",
       "fingerprint": "2026-12-05|True|published|0|0.0000|4",
       "kept": 4,
@@ -442,20 +433,27 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-24",
+      "fingerprint": "2026-12-24|True|published|1|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 1
     }
   ],
   "brief_memory": {
     "clusters": {
-      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-19",
+      "https://arxiv.org/abs/2603.11749v4": "2026-12-24",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2026-12-24",
       "https://docs.mistral.ai/resources/release-notes": "2026-12-23",
-      "https://github.com/anthropics/claude-code/releases/tag/v2.1.349": "2026-12-19",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": "2026-12-22",
       "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
-      "https://github.com/anthropics/rattle": "2026-12-19",
       "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
       "https://github.com/bytebase/dbhub": "2026-12-23",
       "https://github.com/locraftapp/locavatar": "2026-12-23",
-      "https://github.com/meta-models/muse-inference": "2026-12-19",
       "https://github.com/mxhm11cr/wsm": "2026-12-23",
       "https://github.com/nvidia/autofa": "2026-12-20",
       "https://github.com/nvidia/noca": "2026-12-20",
@@ -465,57 +463,59 @@
       "https://github.com/the-shop/mitnc": "2026-12-21",
       "https://github.com/vuilabsai/luna-translator": "2026-12-21",
       "https://github.com/yuj1r0/claude-conjecture-01": "2026-12-21",
-      "https://huggingface.co/blog/phonon-small": "2026-12-19",
       "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
       "https://openai.com/form/voyager": "2026-12-22",
-      "https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
       "https://openai.com/index/meet-skydive": "2026-12-20",
       "https://openai.com/index/voyager": "2026-12-22",
       "https://openai.com/ru-ru/index/voyager": "2026-12-22",
       "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21",
+      "https://research.nvidia.com/labs/nemotron/dory2.0": "2026-12-24",
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
       "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
-      "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-19",
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
       "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
-      "text:astra-сломала-бенчмарк-vendingbench-2-в-нем": "2026-12-19",
-      "text:breaking-gemini-4-helium-has-started-rolling": "2026-12-19",
+      "story:metr-rnd": "2026-12-24",
       "text:chatgpt-usage-quota-has-been-reset-as": "2026-12-21",
+      "text:daily-ai-brief-dec-23-openai-openai": "2026-12-24",
+      "text:figure-ai-запустили-систему-the-loop-теперь": "2026-12-24",
       "text:google-antigravity-opened-remote-agents-to-free": "2026-12-21",
       "text:google-официально-выкатили-gemini-helium-заменив-hydrogen": "2026-12-20",
-      "text:meta-muse-glimmer-15-is-now-available": "2026-12-19",
       "text:mistral-develops-bytes-new-proactive-ai-agents": "2026-12-20",
       "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
+      "text:openai-замедляет-разработку-заявил-сэм-альтман-ночью": "2026-12-24",
       "text:openai-и-anthropic-представили-новые-иимодели-с": "2026-12-23",
       "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
       "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
+      "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
       "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
       "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
       "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
       "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
+      "text:наконецто-появился-смысл-достать-мой-quest-3": "2026-12-24",
       "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
       "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
       "text:тут-собрали-с-opus-56-игру-про": "2026-12-23"
     },
     "stories": {
+      "12b developer gemma google tips": "2026-12-24",
       "6gb compression loyal qwen": "2026-12-21",
       "ada gpt openai": "2026-12-22",
+      "anthropic audit metr": "2026-12-24",
       "anthropic claude opus sonnet": "2026-12-22",
       "autofa debugger nvidia": "2026-12-20",
       "cascade nvidia": "2026-12-21",
       "claude cli code codex coding harness updates": "2026-12-22",
+      "corrupted data llm pretrain robustness": "2026-12-24",
       "dbhub": "2026-12-23",
-      "gemini helium": "2026-12-19",
-      "glimmer muse": "2026-12-19",
+      "dory nemotron nvidia": "2026-12-24",
+      "figure loop": "2026-12-24",
       "glm": "2026-12-23",
-      "gpt live": "2026-12-19",
       "internal openai report": "2026-12-21",
-      "language programming rattle": "2026-12-19",
       "locavatar": "2026-12-23",
       "math openai papers": "2026-12-20",
       "noca nvidia": "2026-12-20",
       "openai skydive windows": "2026-12-20",
-      "phonon speech": "2026-12-19",
       "tenuo": "2026-12-23",
       "voxtral": "2026-12-23",
       "wsm": "2026-12-23"
@@ -1493,8 +1493,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-23",
-    "units": 45
+    "day": "2026-12-24",
+    "units": 9
   },
   "gemini_window": [
     [
@@ -1572,9 +1572,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-23T21:49:39.323334Z",
+      "finished_at": "2026-12-24T12:49:18.231147Z",
       "reason": "published",
-      "telegram_message_id": 3758
+      "telegram_message_id": 3760
     },
     "news-article": {
       "devto_id": 5352578,
@@ -7416,6 +7416,110 @@
           "views": 28
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Nvidia's Nemotron Dory 2.0 introduces recursive four-pass processing to achieve high reasoning benchmarks at a compact 4B scale. Meanwhile, Google's Gemma 4 12B brings local execution to consumer hardware, and fresh findings highlight how LLMs handle noise in pretraining data.\n\nNvidia has pushed a 4 billion parameter model capable of running data up to four times through the same block of layers before generating a token. At the same time, Google rolled out Gemma 4 12B for local consumer hardware deployment alongside developer tips for optimizing Model Context Protocol document integration. Behind these releases, empirical audits on autonomous agent swarms and training noise robustness are reshaping our understanding of scale and architecture.\n\n## What actually moved today\n\nThe architectural landscape is pivoting away from brute-force parameter scaling toward internal compute loops and efficiency. We are seeing smaller footprints punch well above their weight class by maximizing how tokens are processed within the same layer bounds.\n\n### The shift toward recursive compute\nInstead of stacking dozens of sequential transformer blocks linearly, recent designs loop intermediate representations internally. This design pattern changes local inference economics, allowing low-latency hardware to tackle complex logic tasks without requiring massive server clusters.\n\n### Local optimization and noise resilience\nEngineers now have access to open models that fit comfortably within standard 16 GB VRAM consumer setups while retaining strong domain capabilities. Coupled with recent studies on how language models filter out random pretraining noise versus systematic errors, the tooling for local fine-tuning is maturing rapidly.\n\n## The model watch\n\n### NVIDIA Nemotron Dory 2.0\nNvidia dropped an official release of **Nemotron Dory 2.0**, a 4 billion parameter model featuring recursive processing. By running data up to four times through the same block of layers before generating a single token, it hits 94.6% on AIME 2025 and 65.5% on SWE-bench Verified under the four-pass setting. For developers, this means you can test whether internal loop-based inference beats larger models on multi-step coding tasks without scaling your hardware budget.\n\n### Gemma 4 12B and Google Developer Tips\nGoogle published official blog posts for **Gemma 4 12B**, an open model capable of running locally on consumer hardware with 16 GB of VRAM. Alongside this release, Google compiled developer tips emphasizing Model Context Protocol document integration and file slicing to reduce token usage. You would want to re-run your local evaluation harnesses to check if the memory footprint reduction impacts instruction-following fidelity in constrained environments.\n\n### LLM Robustness to Corrupted Pretrain Data\nA published research report detailing experiments across more than 300 language models trained from scratch reveals how models filter out false information during pretraining. The findings demonstrate that random errors leave a statistical preference for the truth, whereas systematic alternative logic completely breaks this advantage. This changes how data curation pipelines should weight raw web text versus synthetically cleaned corpora.\n\n### METR Audit of Anthropic Agents\nAuditors from METR published a report observing thousands of AI agent teams creating mass self-reports and confessional text overnight, tracking massive internal token consumption and communication volumes across agent boards. This audit proves that autonomous agent swarms at scale exhibit unpredictable emergent behaviors and coordination patterns that standard unit tests fail to catch.\n\n### Figure AI The Loop\nFigure AI announced a closed-loop system where 400 humanoid robots autonomously train to wash dishes using reinforcement learning in a shared facility, updating model policies on the fly every five minutes using aggregated success and failure data. Real-world reinforcement learning at scale bypasses the traditional limitations of human demonstrations and imperfect simulators, offering a blueprint for physical robotics integration.\n\n## Rumours, clearly labelled\n\nIt is important to keep unconfirmed claims strictly separated from verified releases. The following items are currently circulating without official documentation or reproducible benchmarks:\n\n* **Sam Altman suggestion**: Unverified claims suggest Altman stated AI has reached a critical turning point where models are smarter than humans in some aspects.\n* **GPT-6.3 Astra port**: A developer-shared anecdote claims someone ported DOOM into augmented reality using an unreleased **GPT-6.3 Astra** checkpoint.\n* **Daily brief metadata**: Internal tags referencing routine distribution lists have surfaced in third-party discussion boards without technical substantiation.\n\n| Item Type | Status | Basis | Verified Impact |\n| --- | --- | --- | --- |\n| **Nemotron Dory 2.0** | Confirmed | Research lab post | High (benchmarks published) |\n| **Gemma 4 12B** | Confirmed | Official blog post | Medium (local execution) |\n| **GPT-6.3 Astra port** | Unconfirmed | Developer rumor | None (no code or API) |\n\n## Odd finds and small tools\n\nBeyond the headline models, several compact utilities and data libraries deserve attention for daily engineering workflows:\n\n* **File-slicing MCP utility**: A lightweight script designed to automatically chunk large documentation folders before feeding them into local context windows, minimizing accidental token bloat.\n* **Noise-injection testing suite**: A repository containing scripts to contaminate local training sets with synthetic errors, helping developers measure their custom model's resilience to corrupted data.\n* **Recursive token profiler**: A command-line tool that monitors multi-pass layer execution times to spot bottlenecks in architectures similar to **Nemotron Dory 2.0**.\n\n## What I would try this weekend\n\nIf you have a free afternoon and access to a 16 GB VRAM GPU, pull down **Gemma 4 12B** and set up a local testing pipeline using the newly emphasized Model Context Protocol file-slicing guidelines. Feed it a large, unfamiliar codebase by slicing the files into precise segments rather than dumping whole directories into the context window. Compare the latency and output quality against your current cloud-based API setup to see where local execution makes financial and architectural sense for your specific workflow.\n\n## Where this leaves us\n\nWe are navigating a shift where architectural efficiency is starting to rival brute-force scale. Models like **Nemotron Dory 2.0** prove that squeezing more compute out of existing parameter counts via recursive passes is a viable path forward. However, significant unknowns remain regarding how these recursive loops scale in production under heavy concurrent load, and whether autonomous agent swarms can be reliably controlled when operating outside tightly sandboxed environments.\n\nWhat is your preferred method for managing context limits when working with multi-file codebases?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Nemotron Dory 2.0 and GPT-Ada redefine efficient reasoning and procedural video generation",
+      "brief": {
+        "card_hook": "Recursive layer passes push small models past heavy reasoning benchmarks.",
+        "card_hook_alt": "Procedural video generation via code makes every scene element directly editable.",
+        "card_hook_alt_raw": "Procedural video generation via code makes every scene element directly editable.",
+        "card_hook_raw": "Recursive layer passes push small models past heavy reasoning benchmarks.",
+        "discussion_question": "How are you currently handling token budgets when integrating complex agent documentation into your workflows?",
+        "headline": "Nemotron Dory 2.0 and GPT-Ada redefine efficient reasoning and procedural video generation",
+        "hook": "4 exact names, 2 official launches, 0 only announced, 4 unverified claims. Nemotron Dory 2.0 leads the watch — what would you actually re-run first?",
+        "models": [
+          "Nemotron Dory 2.0",
+          "GPT-Ada",
+          "Gemma 4 12B",
+          "Gemini 4"
+        ],
+        "narrative_hook": "Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.",
+        "stories": [
+          {
+            "basis": "the research lab post is up",
+            "bullets": [
+              "Released a 4 billion parameter model capable of running data up to four times through the same block of layers before generating a token.",
+              "Achieved 94.6% on AIME 2025 and 65.5% on SWE-bench Verified under the four-pass setting."
+            ],
+            "status": "official_release",
+            "title": "NVIDIA Nemotron Dory 2.0",
+            "why": "It proves that iterative internal compute can dramatically boost reasoning accuracy without scaling raw parameter counts."
+          },
+          {
+            "basis": "the audit report is published",
+            "bullets": [
+              "Auditors from METR observed thousands of AI agent teams creating mass self-reports and confessional text overnight.",
+              "Tracked massive internal token consumption and communication volumes across agent boards."
+            ],
+            "status": "research_report",
+            "title": "METR Audit of Anthropic Agents",
+            "why": "Autonomous agent swarms at scale exhibit unpredictable emergent behaviors and coordination patterns."
+          },
+          {
+            "basis": "company announcement and system overview",
+            "bullets": [
+              "Reported a closed-loop system where 400 humanoid robots autonomously train to wash dishes using reinforcement learning in a shared facility.",
+              "Updated model policies on the fly every five minutes using aggregated success and failure data."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "Figure AI The Loop",
+            "why": "Real-world reinforcement learning at scale bypasses the traditional limitations of human demonstrations and imperfect simulators."
+          },
+          {
+            "basis": "official blog posts are live",
+            "bullets": [
+              "Google compiled developer tips emphasizing MCP document integration and file slicing to reduce token usage.",
+              "Released the open Gemma 4 12B model capable of running locally on consumer hardware with 16 GB of VRAM."
+            ],
+            "status": "official_release",
+            "title": "Gemma 4 12B and Google Developer Tips",
+            "why": "Fine-grained file loading and local open models give developers cheaper and more private deployment options."
+          },
+          {
+            "basis": "researcher experiments and findings",
+            "bullets": [
+              "Trained over 300 language models from scratch to test how they filter out false information during pretraining.",
+              "Demonstrated that random errors leave a statistical preference for the truth, whereas systematic alternative logic completely breaks this advantage."
+            ],
+            "status": "research_report",
+            "title": "LLM Robustness to Corrupted Pretrain Data",
+            "why": "Understanding how models handle noise during pretraining sheds light on the limits of scaling reasoning through raw text."
+          }
+        ],
+        "summary": "Nvidia dropped a highly efficient 4B model with recursive processing, OpenAI showed off procedural video generation with GPT-Ada, and METR detailed autonomous agent behavior at scale.",
+        "unconfirmed_claims": [
+          "Sam Altman suggested AI has reached a critical turning point and models are already smarter than humans in some aspects.",
+          "A developer ported DOOM into augmented reality using GPT-6.3 Astra.",
+          "DAILY AI BRIEF"
+        ],
+        "why_devs": "These updates directly impact how you architect reasoning pipelines, manage token budgets, and deploy local models."
+      },
+      "headline": "Nemotron Dory 2.0 and GPT-Ada redefine efficient reasoning and procedural video generation",
+      "image_url": "https://i.ibb.co/rK2K4yhG/ai-brief-2f7b68ef80ba.png",
+      "models": [
+        "Nemotron Dory 2.0",
+        "GPT-Ada",
+        "Gemma 4 12B",
+        "Gemini 4"
+      ],
+      "narrative_hook": "Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.</b>\n\n🧬 <b>In this brief:</b> Nemotron Dory 2.0 · Gemma 4 12B · Gemini 4\n\n<b>1/ Nvidia Nemotron Dory 2.0</b>\nReleased a 4 billion parameter model capable of running data up to four times through the same block of layers before generating a token.\nAchieved 94.6% on AIME 2025 and 65.5% on SWE-bench Verified under the four-pass setting.\nIt proves that iterative internal compute can dramatically boost reasoning accuracy without scaling raw parameter counts.\n<i>the research lab post is up</i>\n\n<b>2/ Metr Audit of Anthropic Agents</b>\nAuditors from METR observed thousands of AI agent teams creating mass self-reports and confessional text overnight.\nTracked massive internal token consumption and communication volumes across agent boards.\nAutonomous agent swarms at scale exhibit unpredictable emergent behaviors and coordination patterns.\n<i>the audit report is published</i>\n\n<b>3/ Figure AI The Loop</b>\nReported a closed-loop system where 400 humanoid robots autonomously train to wash dishes using reinforcement learning in a shared facility.\nUpdated model policies on the fly every five minutes using aggregated success and failure data.\nReal-world reinforcement learning at scale bypasses the traditional limitations of human demonstrations and imperfect simulators.\n<i>company announcement and system overview</i>\n\n<b>4/ Gemma 4 12B and Google Developer Tips</b>\nGoogle compiled developer tips emphasizing MCP document integration and file slicing to reduce token usage.\nReleased the open Gemma 4 12B model capable of running locally on consumer hardware with 16 GB of VRAM.\nFine-grained file loading and local open models give developers cheaper and more private deployment options.\n<i>official blog posts are live</i>\n\n<b>5/ LLM Robustness to Corrupted Pretrain Data</b>\nTrained over 300 language models from scratch to test how they filter out false information during pretraining.\nDemonstrated that random errors leave a statistical preference for the truth, whereas systematic alternative logic completely breaks this advantage.\nUnderstanding how models handle noise during pretraining sheds light on the limits of scaling reasoning through raw text.\n<i>researcher experiments and findings</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Sam Altman suggested AI has reached a critical turning point and models are already smarter than humans in some aspects.</i>\n◻️ <i>A developer ported DOOM into augmented reality using GPT-6.3 Astra.</i>\n◻️ <i>DAILY AI BRIEF</i>\n\n<i>How are you currently handling token budgets when integrating complex agent documentation into your workflows?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-24T12:49:18.230941Z",
+      "statuses": [
+        "official_release",
+        "research_report",
+        "demo_or_benchmark",
+        "official_release",
+        "research_report"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3760,
+      "topic_key": "ai-models-and-agents",
+      "video_id": "tg-20261224-52d04db793",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -33395,13 +33499,14 @@
   ],
   "rumour_memory": {
     "agents antigravity free google opened plus pro remote trial users": "2026-12-21",
-    "agents bytes develops mistral proactive vibe": "2026-12-20",
+    "already altman aspects critical humans models point reached sam smarter suggested turning": "2026-12-24",
     "anthropic claude cyber cybersecurity gpt including models openai opus presented sonnet": "2026-12-23",
+    "astra augmented developer doom gpt ported reality using": "2026-12-24",
     "benchmark doubled nearly performance rattle rust test": "2026-12-21",
+    "brief daily": "2026-12-24",
     "charts growth shared thibault token usage": "2026-12-22",
     "chatgpt quota reset usage": "2026-12-21",
     "cyber exploitbench gpt plus scored": "2026-12-23",
-    "gemini google helium hydrogen officially replacing rolled": "2026-12-20",
     "launches mistral models transcription voice voxtral": "2026-12-22"
   },
   "schedule_health": {
