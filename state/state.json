@@ -1,25 +1,5 @@
 {
-  "active_poll": {
-    "axis": "friction",
-    "chat_id": "@GitHub_Open_Source",
-    "clusters": [],
-    "gemini_fallback": true,
-    "message_id": 3746,
-    "opened_at": "2026-12-20T18:14:43.093145Z",
-    "option_keys": [
-      "no_docker",
-      "license",
-      "paid_api",
-      "deps"
-    ],
-    "option_map": {},
-    "option_topics": {},
-    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3730\">opensky</a></b>\n   ⭐ 2 944 — Open-source alternative to OpenAI Skydive that controls your desktop by voice or text across macOS, Windows and Linux\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3738\">DeskDive</a></b>\n   ⭐ 3 326 — Open-source alternative to OpenAI Skydive that runs as a 17 MB Rust binary across Linux, macOS, and Windows.\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3742\">hyperframes</a></b>\n   ⭐ 110 601 — Open-source AI video editor for TypeScript that lets you write HTML and render deterministic MP4 videos\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3728\">ACE-Music-V1-Flash</a></b>\n   ⭐ 2 862 — Open-source text-to-music tool that runs locally on consumer GPUs to generate songs faster than they play.\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3721\">ARTEX</a></b>\n   ⭐ 41 332 — Go penetration testing CLI and platform that automates multi-agent offensive security and evidence gathering\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ Which tools we filter out — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #javascript #rust #weekly",
-    "question": "What most often stops you from trying a new tool?",
-    "repos": {},
-    "simplified": false,
-    "type": "friction"
-  },
+  "active_poll": {},
   "audience_profile": {
     "axes": {
       "depth": {
@@ -120,9 +100,9 @@
       "selfhost": [],
       "setup": []
     },
-    "last_result": "Last week: 8 votes picked “A runnable example I can copy”. We are leaning into that this week.",
+    "last_result": "Last week: not enough votes to change the mix — asking a simpler question this time.",
     "type_history": [],
-    "updated_at": "2026-12-17T18:53:50.431512Z",
+    "updated_at": "2026-12-24T18:54:16.306751Z",
     "version": 1,
     "weeks": [
       {
@@ -169,6 +149,15 @@
         "votes": 8,
         "week": "2026-W51",
         "winner_key": "runnable"
+      },
+      {
+        "axis": "friction",
+        "gemini_fallback": true,
+        "low_confidence": true,
+        "type": "friction",
+        "votes": 4,
+        "week": "2026-W52",
+        "winner_key": "paid_api"
       }
     ]
   },
@@ -1586,9 +1575,9 @@
       "words": 1175
     },
     "poll-close": {
-      "finished_at": "2026-12-17T18:53:50.431696Z",
-      "total_voters": 8,
-      "week": "2026-W51"
+      "finished_at": "2026-12-24T18:54:16.306939Z",
+      "total_voters": 4,
+      "week": "2026-W52"
     },
     "publish:europe_midday": {
       "finished_at": "2026-11-11T12:43:59.103591Z",
@@ -7747,16 +7736,55 @@
       "question": "What is missing from our write-ups?",
       "total_voters": 8,
       "type": "depth"
+    },
+    {
+      "axis": "friction",
+      "closed_at": "2026-12-24T18:54:16.306763Z",
+      "low_confidence": true,
+      "options": [
+        {
+          "key": "no_docker",
+          "label": "There is no Docker image",
+          "repo": "",
+          "share": 0.0,
+          "votes": 0
+        },
+        {
+          "key": "license",
+          "label": "The license is unclear",
+          "repo": "",
+          "share": 0.0,
+          "votes": 0
+        },
+        {
+          "key": "paid_api",
+          "label": "It needs a paid API key",
+          "repo": "",
+          "share": 0.75,
+          "votes": 3
+        },
+        {
+          "key": "deps",
+          "label": "Too many dependencies to install",
+          "repo": "",
+          "share": 0.25,
+          "votes": 1
+        }
+      ],
+      "profile_result": "Last week: not enough votes to change the mix — asking a simpler question this time.",
+      "question": "What most often stops you from trying a new tool?",
+      "total_voters": 4,
+      "type": "friction"
     }
   ],
   "poll_obligation": {
-    "created_at": "2026-12-17T18:53:50.431545Z",
+    "created_at": "2026-12-24T18:54:16.306783Z",
     "kind": "none",
     "note": "this poll promised no project",
-    "poll_type": "depth",
+    "poll_type": "friction",
     "status": "none",
-    "winner_key": "runnable",
-    "winner_label": "A runnable example I can copy"
+    "winner_key": "paid_api",
+    "winner_label": "It needs a paid API key"
   },
   "publish_failures": {},
   "published": {
