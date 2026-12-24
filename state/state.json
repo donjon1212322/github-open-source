@@ -1494,16 +1494,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-24",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1798074836.3056035,
-      4007
+      1798125235.9733286,
+      4127
     ],
     [
-      1798074839.6428378,
-      1455
+      1798125243.670613,
+      1523
     ]
   ],
   "last_runs": {
@@ -1616,9 +1616,9 @@
       "telegram_message_id": 3757
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-23T15:33:37.209444Z",
-      "repo": "khanhduytran0/3ufpsync",
-      "telegram_message_id": 3756
+      "finished_at": "2026-12-24T15:14:23.363750Z",
+      "repo": "web-casa/divemakeup",
+      "telegram_message_id": 3761
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -29080,6 +29080,149 @@
       "visual_host": "opengraph",
       "visual_kind": "opengraph"
     },
+    "web-casa/divemakeup": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 2,
+      "created_at": "2026-12-17T04:27:51Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "description_fp": "850571cb486ab7ba",
+      "forks": 102,
+      "full_name": "web-casa/divemakeup",
+      "generated": {
+        "article_markdown": "## What it is\n\nDive Makeup is an open-source, cross-platform visual desktop AI tutor and controllable computer use companion. Built in 100% pure Go and MyGo Native GPU, it maintains a lightweight footprint of approximately 30 MB of RAM without relying on Electron or heavy browser runtimes. It is designed to act as a desktop assistant that listens, watches, and executes tasks while keeping you in control.\n\n## Why it matters\n\nMany desktop AI companions are tied to single-vendor cloud subscriptions and consume excessive system resources. Dive Makeup addresses this by providing a modular architecture that supports bring-your-own-key (BYOK) cloud models as well as local engines like Ollama and LM Studio. This gives developers complete control over their data privacy and model choices across macOS, Windows, and Linux environments.\n\n## Key features\n\n- Operates in a ~30 MB RAM footprint with zero Electron dependencies.\n- Supports multi-model platforms and 5-backend local engines including Ollama and LM Studio.\n- Features four safety modes from read-only to full auto, plus a 0-LLM deterministic LIFO undo.\n- Integrates MCP 2.0 with both stdio and HTTP/SSE support.\n- Ships with 13 official Ed25519-signed visual skills for common workflows.\n\n## Quick start\n\nTo build and launch the project from source using Go 1.27.5, run the following commands:\n\n```bash\ngo build -o bin/ ./cmd/...\n./bin/dive-launcher --lang en\n```\n\n## Who should try it\n\nThis tool fits developers and power users who want an open-source desktop automation assistant that runs locally or with custom API keys, and who prefer a native binary over resource-heavy web wrappers.\n\n## Verdict\n\nDive Makeup delivers a remarkably efficient, transparent approach to desktop AI companions. While you still need to manage system permissions carefully for screen capture and input simulation, its clean-room Apache 2.0 design and minimal resource usage make it a standout choice.",
+        "article_title": "Dive Makeup: An Open-Source Go Alternative for Visual Desktop AI and Automation",
+        "card_hook": "Open-source visual desktop agent in Go",
+        "card_subline": "Cross-platform AI tutor with real-time voice, BYOK models, and MCP support",
+        "category": "AI",
+        "discussion_question": "Which local LLM backend do you plan to pair with your desktop agent?",
+        "hook": "Go CLI server that provides an open-source alternative to OpenAI Skydive with real-time voice and desktop automation.",
+        "key_features": [
+          "Operates in a ~30 MB RAM footprint with zero Electron dependencies",
+          "Supports multiple backends including Ollama, LM Studio, Qwen, and Gemini Live",
+          "Provides 4 security modes ranging from read-only to full automation with LIFO undo",
+          "Includes 13 Ed25519-signed read-only visual skills and MCP 2.0 integration",
+          "Runs natively on macOS 14+, Windows 10/11, and Linux across Wayland and X11"
+        ],
+        "llm_used": true,
+        "quick_start": "go build -o bin/ ./cmd/... && ./bin/dive-launcher --lang en",
+        "safety": "ok",
+        "safety_reason": "The repository is an open-source visual desktop AI assistant and automation tool with built-in safety controls, BYOK support, and read-only default modes.",
+        "scene": "You want to delegate a repetitive multi-app workflow to an AI agent, but existing desktop companions require heavy proprietary runtimes and lock you into a single cloud subscription.",
+        "social_text": "Explore a lightweight Go-based desktop AI assistant with real-time voice and multi-backend BYOK support.",
+        "summary": "Dive Makeup is built using pure Go and MyGo Native GPU to achieve a minimal ~30 MB footprint without using Electron. It relies on a floating island interface and a unified task panel to handle visual desktop interactions, connecting directly to local engines or cloud models via bring-your-own-key configurations.",
+        "surfaces": {
+          "Facebook_body": "If you have ever wished you could just tell your computer what to do instead of clicking through endless menus, this new tool might be the solution. It acts as a helpful assistant that lives right on your desktop, listening to your voice or watching your screen to help you get things done faster.\n\nUnlike many modern programs that take up a huge amount of memory and slow down your machine, this one is designed to be incredibly small and efficient. It takes up only about 30 megabytes of space, which is a tiny fraction of what most similar programs require. Because it is so lightweight, it runs smoothly in the background without hogging your system resources.\n\nYou can connect it to various AI models to handle the thinking, giving you full control over how your data is processed. It is built for people who want to automate their daily computer tasks—like organizing files or managing windows—without relying on heavy, resource-hungry software. Whether you are on a Mac, Windows, or Linux, it offers a simple way to bring automation to your daily workflow.",
+          "Facebook_headline": "Control your computer with voice and AI commands",
+          "Facebook_lead": "Give your computer instructions using your voice or simple visual cues. This lightweight tool helps you automate daily tasks without needing heavy software or complicated setups.",
+          "bluesky_headline": "Automate your desktop with a 30MB AI assistant",
+          "bluesky_lead": "A lightweight, open-source tool that lets you control your computer using voice and visual commands.",
+          "devto_body": "## What it is\n\nDive Makeup is a Go-based CLI server designed to provide desktop automation and visual interaction capabilities. It serves as an open-source alternative to proprietary solutions like OpenAI Skydive, focusing on a minimal footprint and local control. By leveraging native GPU acceleration and avoiding heavy web-based runtimes, it offers a performant way to integrate AI-driven desktop control into your workflow.\n\n## How it works\n\nThe project is built entirely in Go, which allows it to maintain a ~30 MB memory footprint. Instead of relying on Electron, it uses native UI libraries to create a floating island interface. This interface acts as a unified task panel, allowing the server to process visual desktop interactions. You can configure it to connect to local models (like Ollama or LM Studio) or cloud-based models via your own keys.\n\n## Key features\n\n- **Minimal Footprint:** Runs in ~30 MB of RAM with zero Electron dependencies.\n- **Backend Flexibility:** Supports multiple backends, including Ollama, LM Studio, Qwen, and Gemini Live.\n- **Security-First Design:** Includes 4 distinct security modes, ranging from read-only to full automation with LIFO undo capabilities.\n- **Visual Skills:** Ships with 13 Ed25519-signed read-only visual skills.\n- **Cross-Platform:** Native support for macOS 14+, Windows 10/11, and Linux (Wayland/X11).\n\n## Getting started\n\nTo get started, clone the repository and ensure you have the Go toolchain installed. Build the binary using standard Go commands. Once built, you will need to configure your model backend. The tool supports bring-your-own-key (BYOK) configurations, allowing you to point it at your local Ollama instance or cloud provider endpoints.\n\n## When not to use it\n\nIf your workflow relies on turnkey, closed-cloud enterprise integrations or if you require a GUI-first installation process without touching a terminal, this tool may not be the right fit. It is built for developers who prefer self-hosted control over convenience.",
+          "devto_requirements": [
+            "macOS 14+, Windows 10/11, or Linux (Wayland/X11)",
+            "Go toolchain for building from source"
+          ],
+          "seo_description": "A lightweight, open-source desktop automation tool for macOS, Windows, and Linux. Control your computer with voice and visual AI commands in 30MB.",
+          "seo_query": "open source desktop automation tool",
+          "seo_title": "Open-source desktop automation tool - lightweight AI",
+          "telegraph_angle": "Explain the architectural trade-offs of choosing Go over Electron for desktop automation and why a 30MB footprint is the critical differentiator for local AI tools."
+        },
+        "tension": "Using typical heavy desktop tools drains system memory with idle browser processes and forces you to compromise on privacy by locking your model choice and screen data to closed platforms.",
+        "turn": "Dive Makeup replaces heavy runtimes with a native Go binary and MyGo GPU rendering, though advanced OS-level automation limits still require careful permission management depending on your window server.",
+        "verdict": "An exceptionally lightweight option for developers who want local AI desktop control, though users needing turnkey closed-cloud features may miss native enterprise integrations.",
+        "who_for": "Developers seeking a lightweight, self-hosted visual desktop assistant with full model control.",
+        "why_now": "The combination of efficient Go-based UI libraries and accessible multimodal local LLMs makes lightweight native desktop automation practical without heavy browser runtimes."
+      },
+      "hn_points": 302,
+      "homepage": "https://dive.makeup",
+      "id": 1500150563,
+      "image_url": "https://i.ibb.co/fVv9JJsx/web-casa-divemakeup-readme-preview-cf7c2147b314.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Go",
+      "languages": {
+        "Go": 10825435,
+        "JavaScript": 12889,
+        "PowerShell": 31633,
+        "Python": 71374,
+        "Shell": 133898
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/task-panel-showcase.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/macos-real-desktop.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/onboarding-models.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/macos-dark-desktop.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/skills-practice.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/control-center-local-engine.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/isolated-approval.png",
+        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/replay-timeline.png"
+      ],
+      "name": "divemakeup",
+      "open_issues": 4,
+      "published_at": "2026-12-24T15:14:23.363320Z",
+      "pushed_at": "2026-12-24T10:26:44Z",
+      "readme_fp": "30347c3e54c0a4f0",
+      "repo_id": 1500150563,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 70.32,
+      "slot": "us_morning",
+      "sources": [
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 1421,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3761",
+      "telegram_message_id": 3761,
+      "telegraph_url": "https://telegra.ph/Dive-Makeup-An-Open-Source-Go-Alternative-for-Visual-Desktop-AI-and-Automation-12-24",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
+      ],
+      "updated_at": "2026-12-24T14:42:59Z",
+      "url": "https://github.com/web-casa/divemakeup",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "wheresryan22/anatomy": {
       "articles": {},
       "card_style": "",
@@ -30515,119 +30658,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 2,
-      "created_at": "2026-12-17T04:27:51Z",
-      "default_branch": "main",
-      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "disabled": false,
-      "fork": false,
-      "forks": 99,
-      "forks_count": 99,
-      "full_name": "web-casa/divemakeup",
-      "has_readme": true,
-      "hn_points": 302,
-      "homepage": "https://dive.makeup",
-      "id": 1500150563,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Go",
-      "languages": {
-        "Go": 10670697,
-        "JavaScript": 12889,
-        "PowerShell": 31633,
-        "Python": 71374,
-        "Shell": 133898
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/macos-real-desktop.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/windows-real-desktop.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/onboarding-models.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/skills-practice.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/control-center-cli-bridge.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/control-center-models.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/control-center-decision.png",
-        "https://raw.githubusercontent.com/web-casa/divemakeup/main/docs/screenshots/en/control-center-local-engine.png"
-      ],
-      "name": "divemakeup",
-      "non_software_reason": "",
-      "open_issues": 5,
-      "open_issues_count": 5,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-23T18:25:25Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<p>\n  <strong>English</strong> · <a href=\"./README.zh-CN.md\">简体中文</a> · <a href=\"./README.zh-TW.md\">繁體中文</a> · <a href=\"./README.ja.md\">日本語</a> · <a href=\"./README.ko.md\">한국어</a> · <a href=\"./README.de.md\">Deutsch</a> · <a href=\"./README.es.md\">Español</a> · <a href=\"./README.fr.md\">Français</a>\n</p>\n\n<p>\n  <img src=\"./docs/assets/readme/en/hero.svg\" width=\"100%\" alt=\"Dive Makeup — Open-source cross-platform Skydive alternative, real-time visual desktop tutor and controllable AI Computer Use companion in 100% Go and MyGo Native GPU\" />\n</p>\n\n<p>\n  <strong>Open-source, cross-platform Skydive alternative</strong> — a 100% Go + MyGo Native GPU real-time visual desktop tutor &amp; controllable AI Computer Use companion for macOS 14+, Windows 10/11, and Linux (Wayland &amp; X11).\n</p>\n\n<p>\n  <a href=\"https://dive.makeup\"><img src=\"https://img.shields.io/badge/Website-dive.makeup-2563EB?style=flat&labelColor=E8F3FF\" alt=\"Website dive.makeup\" /></a>\n  <a href=\"https://github.com/web-casa/divemakeup/releases\"><img src=\"https://img.shields.io/github/v/release/web-casa/divemakeup?style=flat&label=Release&labelColor=E8F3FF&color=2563EB\" alt=\"Latest Release\" /></a>\n  <a h",
-      "readme_len": 71146,
-      "repo_id": 1500150563,
-      "score": 70.32,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.8,
-        "appeal": 0.944,
-        "burst": 0.759,
-        "community": 0.333,
-        "content": 0.759,
-        "corroboration": 0.944,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 14.49,
-        "forks_rate": 0.654,
-        "freshness": 0.481,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.333,
-        "reliability": 0.5,
-        "stars_per_day": 203.6
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-22",
-          1273,
-          88
-        ]
-      ],
-      "stargazers_count": 1391,
-      "stars": 1391,
-      "topics": [
-        "ai-agent",
-        "byok",
-        "computer-use",
-        "computer-use-agent",
-        "desktop-agent",
-        "desktop-automation",
-        "gemini-live",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "mygo",
-        "ollama",
-        "openai-skydive",
-        "realtime-ai",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "updated_at": "2026-12-24T00:11:55Z",
-      "url": "https://github.com/web-casa/divemakeup"
-    },
     {
       "archived": false,
       "contributors_count": 34,
@@ -75507,8 +75537,8 @@
     "web-casa/divemakeup": {
       "first_seen_at": "2026-12-22T00:25:57.899362Z",
       "full_name": "web-casa/divemakeup",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-24T00:25:47.647813Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-24T15:14:23.363717Z",
       "repo_id": 1500150563,
       "sources": [
         "github_search",
@@ -75523,8 +75553,8 @@
         ],
         [
           "2026-12-24",
-          1391,
-          99
+          1421,
+          102
         ]
       ]
     },
