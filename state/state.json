@@ -1494,16 +1494,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-23",
-    "units": 39
+    "units": 45
   },
   "gemini_window": [
     [
-      1798049636.3165097,
-      3879
+      1798074836.3056035,
+      4007
     ],
     [
-      1798049647.1041698,
-      1472
+      1798074839.6428378,
+      1455
     ]
   ],
   "last_runs": {
@@ -1606,9 +1606,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-23T01:14:04.181084Z",
-      "repo": "ruvnet/ruview",
-      "telegram_message_id": 3755
+      "finished_at": "2026-12-24T01:14:05.738977Z",
+      "repo": "huhdept/winrust",
+      "telegram_message_id": 3759
     },
     "publish:us_midday": {
       "finished_at": "2026-12-23T18:14:16.820838Z",
@@ -14022,6 +14022,127 @@
           "views": 96
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "huhdept/winrust": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 57,
+      "created_at": "2026-11-17T14:27:06Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "description_fp": "5c4fd9eda54c8b10",
+      "forks": 682,
+      "full_name": "HuhDept/WinRust",
+      "generated": {
+        "article_markdown": "## What it is\n\nWinRust is an open-source Windows shell replacement written in Rust that provides native, lightweight alternatives to core desktop components. Instead of relying on heavy .NET or Electron runtimes, it uses small Win32 programs to power the taskbar, File Explorer, NTFS search, and Task Manager. It is designed to strip away operating system bloat while maintaining standard desktop functionality.\n\n## Why it matters\n\nStock Windows shell components often consume hundreds of megabytes of RAM and can introduce noticeable latency during routine file searches and folder navigation. WinRust addresses this by drastically reducing resource consumption—running the shell in just 46 MB of memory—and accelerating file search operations.\n\n## Key features\n\n- Replaces the Windows taskbar, file manager, NTFS search, and task manager with native Rust binaries.\n- Consumes significantly less memory than the default explorer.exe.\n- Offers a 15-minute trial mode to test the interface without making permanent system changes.\n- Includes a signed manifest update system to verify new releases safely.\n- Supports multiple interface languages and customizable themes.\n\n## Quick start\n\nTo try WinRust, download the installer executable from the official GitHub Releases page and run it with administrator privileges:\n\n```cmd\nWinRust.exe\n```\n\n## Who should try it\n\nThis project is ideal for developers and power users running Windows 10 or 11 who want to minimize resource overhead on development machines or virtual environments.\n\n## Verdict\n\nWinRust delivers impressive performance gains and a remarkably small memory footprint. However, because it modifies core shell behavior and lacks code signing, you should test it in a virtual machine or on a spare system before deploying it to your primary workstation.",
+        "article_title": "WinRust: A Lightweight Windows Shell Replacement Written in Rust",
+        "card_hook": "Windows shell in Rust",
+        "card_subline": "A native, tiny replacement for the taskbar, file manager, and task manager",
+        "category": "DevTools",
+        "discussion_question": "Which stock Windows component do you wish you could replace first?",
+        "hook": "Rust Windows shell replacement that replaces the taskbar and file manager in 46 MB",
+        "key_features": [
+          "Rebuilds the taskbar, File Explorer, NTFS search, and Task Manager in Rust",
+          "Consumes 46 MB of memory compared to explorer.exe's 366 MB",
+          "Provides a 15-minute trial mode running from a temporary folder without installation",
+          "Includes automated daily updates via a signed manifest check",
+          "Supports 13 interface languages and 9 visual styles"
+        ],
+        "llm_used": true,
+        "quick_start": "Download WinRust.exe from GitHub Releases and run it as administrator.",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source Windows shell replacement tool.",
+        "scene": "You watch Windows Explorer spike past 350 MB of RAM while opening a simple project folder.",
+        "social_text": "A native Windows shell replacement built in Rust. Taskbar, file manager, and task manager in 46 MB of RAM.",
+        "summary": "WinRust rebuilds core Windows shell components using native Win32 code and Rust, avoiding .NET and Electron entirely. It replaces explorer.exe, the taskbar, file search, and task manager with optimized binaries while preserving system stability. Original values are saved and restored upon uninstallation.",
+        "surfaces": {
+          "Facebook_body": "If your computer feels sluggish because background tools consume too much memory, there is now a way to replace the heaviest parts of the Windows interface with a much lighter alternative. By rebuilding the core desktop components from scratch, this tool slashes memory usage from hundreds of megabytes down to just 46 MB.\n\nThis project swaps out your standard taskbar, file manager, search tool, and task manager for optimized versions written in a modern systems language. It avoids heavy software frameworks completely, allowing your desktop to run faster and use fewer system resources while keeping your system stable.\n\nIt also includes a safe trial mode that runs from a temporary folder without making permanent changes, and it restores your original desktop settings if you decide to remove it.\n\nThis is designed for power users and developers who want a faster, cleaner Windows desktop experience without unnecessary bloat.",
+          "Facebook_headline": "Make your Windows desktop run on 46 MB of memory",
+          "Facebook_lead": "Replace the heavy Windows taskbar and file manager with a fast, lightweight alternative that uses a fraction of the memory.",
+          "bluesky_headline": "Cut Windows memory use by 320 MB",
+          "bluesky_lead": "A lightweight Rust shell replacement that runs in 46 MB instead of 366 MB.",
+          "devto_body": "## What it is\n\nWinRust is an open-source Windows shell replacement written in Rust. It rebuilds core desktop components—including the taskbar, File Explorer, NTFS search, and Task Manager—using native Win32 code to avoid the overhead of .NET and Electron.\n\n## How it works\n\nBy leveraging Rust and direct Win32 bindings, WinRust replaces explorer.exe with optimized binaries. It handles window management, file browsing, and system monitoring directly, resulting in a memory footprint of just 46 MB compared to the standard explorer.exe usage of around 366 MB.\n\n## Key features\n\n- Replaces taskbar, File Explorer, NTFS search, and Task Manager\n- Consumes 46 MB of memory\n- 15-minute trial mode running from a temporary folder\n- Automated daily updates via signed manifest check\n- Supports 13 interface languages and 9 visual styles\n\n## Getting started\n\nClone the repository from GitHub and compile the binaries using the Rust toolchain. Ensure you test the shell in a virtual machine first, as the binaries lack code signing.\n\n## When not to use it\n\nDo not use this on production machines without prior virtual machine testing, due to the lack of code signing.",
+          "devto_requirements": [
+            "Rust toolchain",
+            "Windows operating system"
+          ],
+          "seo_description": "Replace the Windows taskbar and file manager with WinRust, a fast open-source shell alternative written in Rust that uses only 46 MB of memory.",
+          "seo_query": "open source windows shell replacement rust",
+          "seo_title": "Lightweight Windows Shell Replacement in Rust - WinRust",
+          "telegraph_angle": "Explain the architectural trade-offs of replacing core Windows shell components with Rust and native Win32 code, including safety considerations."
+        },
+        "tension": "Stock Windows components bloat system memory and slow down file searches across large development drives.",
+        "turn": "WinRust swaps out the heavy Windows shell for tiny Rust binaries while keeping your existing setup reversible.",
+        "verdict": "An impressive lightweight shell alternative, though its lack of code signing requires careful testing in a VM first.",
+        "who_for": "Windows developers and power users wanting a fast, lightweight desktop environment without Electron bloat.",
+        "why_now": "The maturity of the Rust ecosystem and native Win32 bindings make it practical to build low-overhead desktop shell replacements."
+      },
+      "hn_points": 5,
+      "homepage": "",
+      "id": 1461522454,
+      "image_url": "https://i.ibb.co/9HgkqTqL/huhdept-winrust-readme-preview-6b6cde3443dc.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "JavaScript": 58220,
+        "PowerShell": 32058,
+        "Python": 15348,
+        "Rhai": 64988,
+        "Rust": 8098733
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/taskbar.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/explorer.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/task-manager.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/settings.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/notepad.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/benchmark.webp",
+        "https://raw.githubusercontent.com/HuhDept/WinRust/main/assets/logo.svg"
+      ],
+      "name": "WinRust",
+      "open_issues": 260,
+      "published_at": "2026-12-24T01:14:05.738638Z",
+      "pushed_at": "2026-12-24T00:03:29Z",
+      "readme_fp": "ea6b5dadc306276a",
+      "repo_id": 1461522454,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 68.07,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 11508,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3759",
+      "telegram_message_id": 3759,
+      "telegraph_url": "https://telegra.ph/WinRust-A-Lightweight-Windows-Shell-Replacement-Written-in-Rust-12-24",
+      "topics": [],
+      "updated_at": "2026-12-24T01:12:39Z",
+      "url": "https://github.com/HuhDept/WinRust",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -30419,97 +30540,6 @@
       ],
       "updated_at": "2026-12-24T00:20:37Z",
       "url": "https://github.com/nexu-io/opentv"
-    },
-    {
-      "archived": false,
-      "contributors_count": 57,
-      "created_at": "2026-11-17T14:27:06Z",
-      "default_branch": "main",
-      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
-      "disabled": false,
-      "fork": false,
-      "forks": 680,
-      "forks_count": 680,
-      "full_name": "HuhDept/WinRust",
-      "has_readme": true,
-      "hn_points": 5,
-      "homepage": "",
-      "id": 1461522454,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "JavaScript": 58220,
-        "PowerShell": 32058,
-        "Python": 15348,
-        "Rhai": 64988,
-        "Rust": 8097209
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/taskbar.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/explorer.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/task-manager.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/settings.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/notepad.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/docs/screenshots/benchmark.webp",
-        "https://raw.githubusercontent.com/HuhDept/WinRust/main/assets/logo.svg"
-      ],
-      "name": "WinRust",
-      "non_software_reason": "",
-      "open_issues": 223,
-      "open_issues_count": 223,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-24T00:03:29Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"assets/logo.svg\" alt=\"WinRust\" width=\"120\"></p>\n\n<h1 align=\"center\">WinRust</h1>\n\n<p align=\"center\"><b>Your Windows, minus the bloat.</b><br>The taskbar, File Explorer, file search and Task Manager rebuilt in Rust: native, tiny and fast.</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/HuhDept/WinRust/releases/latest\"><img src=\"https://img.shields.io/github/v/release/HuhDept/WinRust?style=for-the-badge&logo=github&label=release&color=B7410E\" alt=\"Latest release\"></a>\n  <a href=\"https://github.com/HuhDept/WinRust/releases\"><img src=\"https://img.shields.io/github/downloads/HuhDept/WinRust/total?style=for-the-badge&label=downloads&color=0078D4\" alt=\"Downloads\"></a>\n  <a href=\"https://trendshift.io/repositories/364300?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-364300\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendshift.io/api/badge/trendshift/repositories/364300/daily?language=Rust&amp;theme=dark\"><img src=\"https://trendshift.io/api/badge/trendshift/repositories/364300/daily?language=Rust\" alt=\"WinRust | Trendshift\" width=\"127\" height=\"28\"></picture></a>\n  <a href=\"https://github.com/H",
-      "readme_len": 38366,
-      "repo_id": 1461522454,
-      "score": 68.07,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 36.4,
-        "appeal": 0.944,
-        "burst": 0.148,
-        "community": 0.593,
-        "content": 0.019,
-        "corroboration": 0.944,
-        "external": 0.944,
-        "forks_measured": 1,
-        "forks_per_day": 18.67,
-        "forks_rate": 0.731,
-        "freshness": 0.815,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 314.78
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-24",
-          11463,
-          680
-        ]
-      ],
-      "stargazers_count": 11463,
-      "stars": 11463,
-      "topics": [],
-      "updated_at": "2026-12-24T00:22:08Z",
-      "url": "https://github.com/HuhDept/WinRust"
     },
     {
       "archived": false,
@@ -50140,8 +50170,8 @@
     "huhdept/winrust": {
       "first_seen_at": "2026-12-24T00:25:47.610418Z",
       "full_name": "HuhDept/WinRust",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-24T00:25:47.610421Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-24T01:14:05.738948Z",
       "repo_id": 1461522454,
       "sources": [
         "github_search",
@@ -50150,8 +50180,8 @@
       "star_history": [
         [
           "2026-12-24",
-          11463,
-          680
+          11508,
+          682
         ]
       ]
     },
