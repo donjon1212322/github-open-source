@@ -1494,16 +1494,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-24",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1798125235.9733286,
-      4127
+      1798136034.4091084,
+      4055
     ],
     [
-      1798125243.670613,
-      1523
+      1798136038.1352682,
+      1479
     ]
   ],
   "last_runs": {
@@ -1611,9 +1611,9 @@
       "telegram_message_id": 3759
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-23T18:14:16.820838Z",
-      "repo": "anomalyco/blood",
-      "telegram_message_id": 3757
+      "finished_at": "2026-12-24T18:14:04.321796Z",
+      "repo": "thtbee/nectarlink",
+      "telegram_message_id": 3762
     },
     "publish:us_morning": {
       "finished_at": "2026-12-24T15:14:23.363750Z",
@@ -27922,6 +27922,138 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "thtbee/nectarlink": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 60,
+      "created_at": "2026-10-04T21:12:31Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:44:04.321439+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-24T18:44:04.321439+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "description_fp": "a46c086dc0b013bd",
+      "forks": 837,
+      "full_name": "thtbee/nectarlink",
+      "generated": {
+        "article_markdown": "## What it is\n\nNectarLink is a local-first application built in Rust that connects your Android phone and your PC, allowing them to work as a single unified system. It runs on Windows, Linux, and macOS in preview, offering end-to-end encryption without requiring any cloud accounts.\n\n## Why it matters\n\nManaging a phone from a desktop often requires juggling multiple disparate tools for notifications, file transfers, and clipboard sharing. NectarLink consolidates these capabilities into a single codebase, keeping all data local to your machine and network.\n\n## Key features\n\n- Stream phone screens at up to 120 frames per second with device audio.\n- Open Android apps in native desktop windows with independent taskbar icons.\n- Sync clipboards and transfer files at full Wi-Fi speed.\n- Use your phone as a wireless webcam or microphone.\n- Control media playback, system volume, and power states.\n\n## Quick start\n\nRun the following command on Linux to install NectarLink and its dependencies:\n\n```bash\ncurl -fsSL https://github.com/thtbee/nectarlink/releases/latest/download/install.sh | sh\n```\n\n## Who should try it\n\nDevelopers and power users who want a unified, open-source bridge between Android and their desktop environment without sacrificing privacy or relying on cloud services.\n\n## Verdict\n\nNectarLink provides a comprehensive, local-first suite of device integration features. While some platforms like macOS are still in preview, it stands out as a robust alternative for local device synchronization.",
+        "article_title": "NectarLink: Open-Source Local-First Android and PC Integration",
+        "card_hook": "Your Android phone and PC working as one",
+        "card_subline": "Local-first, end-to-end encrypted device integration for Windows, Linux, and Mac",
+        "category": "DevTools",
+        "discussion_question": "Which cross-device feature do you rely on most: clipboard sync, file transfer, or notification mirroring?",
+        "hook": "Open-source alternative to Phone Link that connects your Android phone and PC locally with end-to-end encryption",
+        "key_features": [
+          "Stream phone screens at up to 120 frames per second with device audio",
+          "Access Android app windows natively on your desktop with dedicated taskbar icons",
+          "Sync clipboard history and share files and folders at full Wi-Fi speed",
+          "Use your Android phone as a high-definition webcam or wireless microphone",
+          "Control media playback, volume, and power states across devices"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://github.com/thtbee/nectarlink/releases/latest/download/install.sh | sh",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source productivity and device integration tool.",
+        "scene": "You are trying to copy a code snippet from your phone to your laptop, but your current tools either route your clipboard through the cloud or fail to connect across networks.",
+        "social_text": "Connect your Android phone and PC locally with NectarLink, an open-source tool for notifications, file transfer, and screen mirroring.",
+        "summary": "NectarLink is a local-first application built in Rust that bridges Android and desktop operating systems without relying on cloud accounts. It unifies notifications, file transfers, and screen streaming across devices by establishing a secure direct connection over the local network.",
+        "surfaces": {
+          "Facebook_body": "Tired of juggling cables and cloud accounts just to move a file or check a notification from your phone on your computer? Now you can bring your devices together into a single, seamless workspace right on your desk. This tool connects your Android phone and desktop over your local Wi-Fi network, giving you fast file transfers, clipboard syncing, and instant access to your phone screen and apps without storing your personal data on remote servers. You can even use your phone as a high-definition webcam or wireless microphone for your computer, and manage media playback across devices with zero fuss. Designed for anyone who wants complete privacy and control over how their devices communicate, it runs entirely on your local network using direct, encrypted connections. Whether you are working at your desk and want to keep an eye on phone notifications without picking up your device, or need a fast way to share folders between your phone and computer, this local-first bridge keeps your workflow fast, private, and entirely in your hands.",
+          "Facebook_headline": "Use your phone and computer together without a cloud account",
+          "Facebook_lead": "Bridge your Android phone and desktop to share files, stream your screen, and control your apps without sending data to the cloud.",
+          "bluesky_headline": "Connect your phone and PC locally with no cloud",
+          "bluesky_lead": "Stream your screen, share files, and sync your clipboard privately over your home network.",
+          "devto_body": "## What it is\n\nNectarLink is a local-first, open-source application written in Rust that connects Android devices and desktop operating systems over a secure local network. It provides an alternative to cloud-dependent device pairing tools by unifying notifications, file transfers, clipboard synchronization, and screen streaming into a single architecture.\n\n## How it works\n\nThe application establishes a direct, end-to-end encrypted connection between your Android phone and your PC over your local network. By bypassing cloud accounts entirely, it handles data exchange locally at full Wi-Fi speed.\n\n## Key features\n\n- Stream phone screens at up to 120 frames per second with device audio.\n- Access Android app windows natively on your desktop with dedicated taskbar icons.\n- Sync clipboard history and share files and folders at full Wi-Fi speed.\n- Use your Android phone as a high-definition webcam or wireless microphone.\n- Control media playback, volume, and power states across devices.\n\n## Getting started\n\nClone the repository from GitHub and ensure you have the Rust toolchain installed to build the project locally for your desktop operating system.\n\n## When not to use it\n\nIf you require device synchronization outside of your local network without setting up manual tunneling, or if you primarily use non-Android mobile operating systems, this tool will not meet your requirements.",
+          "devto_requirements": [
+            "Rust toolchain",
+            "Android device and desktop operating system (Windows, Mac, or Linux)"
+          ],
+          "seo_description": "Connect your Android phone and PC locally with this open-source alternative to Phone Link. Stream screens, share files, and sync clipboards securely.",
+          "seo_query": "open source alternative to phone link",
+          "seo_title": "Open-source alternative to Phone Link - NectarLink",
+          "telegraph_angle": "Explain the architectural shift from cloud-dependent phone integration to local-first Rust applications, focusing on privacy and network isolation trade-offs."
+        },
+        "tension": "Juggling separate utilities like Phone Link, KDE Connect, and LocalSend fragments your workflow and scatters your notifications across disconnected apps.",
+        "turn": "NectarLink combines notification mirroring, messaging, file sharing, and remote control into a single local-first application, though macOS support is still in preview.",
+        "verdict": "An exceptionally thorough tool for anyone who wants complete control over their cross-device workflow without cloud accounts.",
+        "who_for": "Developers and power users looking for a private, open-source bridge between their Android phone and desktop.",
+        "why_now": "The project combines features previously split across multiple utilities—such as notifications, file sharing, and clipboard sync—into a single local-first architecture."
+      },
+      "homepage": "https://nectarlink.org",
+      "id": 1404840859,
+      "image_url": "https://i.ibb.co/fzxV7nkV/thtbee-nectarlink-readme-preview-1996a47978be.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "C": 168972,
+        "C++": 384523,
+        "Kotlin": 7637523,
+        "QML": 4817351,
+        "Rust": 17411964
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-glass-home.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-hive-light.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-hive-dark.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-bloom-home.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-graphite-home.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-bloom-settings.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-glass-settings.png",
+        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-graphite-settings.png"
+      ],
+      "name": "nectarlink",
+      "open_issues": 62,
+      "published_at": "2026-12-24T18:14:04.321464Z",
+      "pushed_at": "2026-12-24T16:02:01Z",
+      "readme_fp": "8e001c9f7b910630",
+      "repo_id": 1404840859,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 57.93,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 10754,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3762",
+      "telegram_message_id": 3762,
+      "telegraph_url": "https://telegra.ph/NectarLink-Open-Source-Local-First-Android-and-PC-Integration-12-24",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kde-connect-features",
+        "kotlin",
+        "linux",
+        "localsend",
+        "macos",
+        "phone-link",
+        "qt",
+        "rust",
+        "windows"
+      ],
+      "updated_at": "2026-12-24T18:12:50Z",
+      "url": "https://github.com/thtbee/nectarlink",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "tiann/idroid": {
       "articles": {
         "devto": {
@@ -31198,133 +31330,6 @@
       ],
       "updated_at": "2026-12-24T00:01:32Z",
       "url": "https://github.com/TiElixir/blender-anything"
-    },
-    {
-      "archived": false,
-      "contributors_count": 60,
-      "created_at": "2026-10-04T21:12:31Z",
-      "default_branch": "main",
-      "description": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
-      "disabled": false,
-      "fork": false,
-      "forks": 834,
-      "forks_count": 834,
-      "full_name": "thtbee/nectarlink",
-      "has_readme": true,
-      "homepage": "https://nectarlink.org",
-      "id": 1404840859,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "C": 166731,
-        "C++": 384418,
-        "Kotlin": 7547177,
-        "QML": 4748210,
-        "Rust": 17160828
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-glass-home.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-hive-light.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-hive-dark.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-bloom-home.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-graphite-home.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-bloom-settings.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-glass-settings.png",
-        "https://raw.githubusercontent.com/thtbee/nectarlink/main/docs/screenshots/desktop-graphite-settings.png"
-      ],
-      "name": "nectarlink",
-      "non_software_reason": "",
-      "open_issues": 57,
-      "open_issues_count": 57,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-24T00:13:01Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><b>English</b> | <a href=\"docs/README.zh-CN.md\">简体中文</a></p>\n\n<div align=\"center\">\n\n<img src=\"assets/brand/icon.svg\" alt=\"\" width=\"96\" height=\"96\">\n\n# NectarLink\n\n**Your Android phone and your PC, working as one.**\n\n**[nectarlink.org](https://nectarlink.org)**\n\nNotifications, messages, calls, clipboard, files, photos, screen mirroring and\nphone apps in windows, between Android and Windows 10 (2004+), Windows 11, Linux or a Mac (preview). Free and open source.\nLocal-first, end-to-end encrypted, no account and no cloud.\n\nHi, I'm Bee, and yes, a bee built an app called NectarLink. I build cool stuff\nin the open on [𝕏 @thtbee_](https://x.com/thtbee_), so come see what's next.\nFeedback, bugs or ideas? DM me directly, or come hang out in the\n[Hive on Discord](https://nectarlink.org/discord).\n\n[![Website: nectarlink.org](https://img.shields.io/badge/website-nectarlink.org-F5A623)](https://nectarlink.org)\n[![Latest release](https://img.shields.io/github/v/release/thtbee/nectarlink?label=download)](https://github.com/thtbee/nectarlink/releases/latest)\n[![CI](https://github.com/thtbee/nectarlink/actions/workflows/ci.yml/badge.svg)](https://github.com/thtbee/nectarlink/actio",
-      "readme_len": 24614,
-      "repo_id": 1404840859,
-      "score": 57.93,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 1,
-        "acceleration_ratio": 0.99,
-        "age_days": 80.1,
-        "appeal": 0.463,
-        "burst": 0.148,
-        "community": 0.704,
-        "content": 0.759,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 11.74,
-        "forks_rate": 0.5,
-        "freshness": 0.852,
-        "growth": 0.63,
-        "growth_measured": 1,
-        "popularity": 0.889,
-        "reliability": 0.5,
-        "stars_per_day": 161.04
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-27",
-          6983,
-          564
-        ],
-        [
-          "2026-12-01",
-          7942,
-          637
-        ],
-        [
-          "2026-12-08",
-          9002,
-          709
-        ],
-        [
-          "2026-12-12",
-          9403,
-          743
-        ],
-        [
-          "2026-12-16",
-          9902,
-          779
-        ],
-        [
-          "2026-12-20",
-          10293,
-          811
-        ]
-      ],
-      "stargazers_count": 10687,
-      "stars": 10687,
-      "topics": [
-        "android",
-        "jetpack-compose",
-        "kde-connect-features",
-        "kotlin",
-        "linux",
-        "localsend",
-        "macos",
-        "phone-link",
-        "qt",
-        "rust",
-        "windows"
-      ],
-      "updated_at": "2026-12-24T00:05:30Z",
-      "url": "https://github.com/thtbee/nectarlink"
     },
     {
       "archived": false,
@@ -72815,8 +72820,8 @@
     "thtbee/nectarlink": {
       "first_seen_at": "2026-11-03T11:59:59.682733Z",
       "full_name": "thtbee/nectarlink",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-24T00:25:47.611378Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-24T18:14:04.321768Z",
       "repo_id": 1404840859,
       "sources": [
         "github_search"
@@ -72854,8 +72859,8 @@
         ],
         [
           "2026-12-24",
-          10687,
-          834
+          10754,
+          837
         ]
       ]
     },
