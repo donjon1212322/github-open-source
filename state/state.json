@@ -1616,13 +1616,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5352578,
-      "finished_at": "2026-12-23T22:23:52.184050Z",
+      "devto_id": 5362084,
+      "finished_at": "2026-12-24T22:23:58.424504Z",
       "published": true,
-      "title": "GLM-5.4's Loop Transformer Weights and Voxtral 3.1 Audio Transcription",
-      "topic_key": "ai-model-releases-and-tools",
-      "url": "https://dev.to/githubopensource/glm-54s-loop-transformer-weights-and-voxtral-31-audio-transcription-45k2",
-      "words": 1175
+      "title": "Nemotron Dory 2.0 and GPT-Ada redefine efficient reasoning and procedural video generation",
+      "topic_key": "ai-models-and-agents",
+      "url": "https://dev.to/githubopensource/nemotron-dory-20-and-gpt-ada-redefine-efficient-reasoning-and-procedural-video-generation-52fa",
+      "words": 1047
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -7568,6 +7568,7 @@
         "Gemini 4"
       ],
       "narrative_hook": "Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.",
+      "news_cover_url": "https://i.ibb.co/V0RHKK9R/project-news-cover-1446c58af1d3.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.</b>\n\n🧬 <b>In this brief:</b> Nemotron Dory 2.0 · Gemma 4 12B · Gemini 4\n\n<b>1/ Nvidia Nemotron Dory 2.0</b>\nReleased a 4 billion parameter model capable of running data up to four times through the same block of layers before generating a token.\nAchieved 94.6% on AIME 2025 and 65.5% on SWE-bench Verified under the four-pass setting.\nIt proves that iterative internal compute can dramatically boost reasoning accuracy without scaling raw parameter counts.\n<i>the research lab post is up</i>\n\n<b>2/ Metr Audit of Anthropic Agents</b>\nAuditors from METR observed thousands of AI agent teams creating mass self-reports and confessional text overnight.\nTracked massive internal token consumption and communication volumes across agent boards.\nAutonomous agent swarms at scale exhibit unpredictable emergent behaviors and coordination patterns.\n<i>the audit report is published</i>\n\n<b>3/ Figure AI The Loop</b>\nReported a closed-loop system where 400 humanoid robots autonomously train to wash dishes using reinforcement learning in a shared facility.\nUpdated model policies on the fly every five minutes using aggregated success and failure data.\nReal-world reinforcement learning at scale bypasses the traditional limitations of human demonstrations and imperfect simulators.\n<i>company announcement and system overview</i>\n\n<b>4/ Gemma 4 12B and Google Developer Tips</b>\nGoogle compiled developer tips emphasizing MCP document integration and file slicing to reduce token usage.\nReleased the open Gemma 4 12B model capable of running locally on consumer hardware with 16 GB of VRAM.\nFine-grained file loading and local open models give developers cheaper and more private deployment options.\n<i>official blog posts are live</i>\n\n<b>5/ LLM Robustness to Corrupted Pretrain Data</b>\nTrained over 300 language models from scratch to test how they filter out false information during pretraining.\nDemonstrated that random errors leave a statistical preference for the truth, whereas systematic alternative logic completely breaks this advantage.\nUnderstanding how models handle noise during pretraining sheds light on the limits of scaling reasoning through raw text.\n<i>researcher experiments and findings</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Sam Altman suggested AI has reached a critical turning point and models are already smarter than humans in some aspects.</i>\n◻️ <i>A developer ported DOOM into augmented reality using GPT-6.3 Astra.</i>\n◻️ <i>DAILY AI BRIEF</i>\n\n<i>How are you currently handling token budgets when integrating complex agent documentation into your workflows?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-24T12:49:18.230941Z",
