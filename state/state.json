@@ -1479,6 +1479,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-24T20:23:55.909033+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 102,
+        "missing": 0,
+        "ok": true,
+        "posts": 75,
+        "replies": 5,
+        "reposts": 1
+      },
+      "date": "2026-12-24",
+      "devto": {
+        "articles": 61,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 7,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 1139
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Train LLMs on Consumer GPUs - Lyra Project",
+            "views": 80
+          }
+        ],
+        "views": 2062,
+        "views_available": true,
+        "views_per_article": 33.8,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1550,7 +1601,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-23T20:23:55.809376Z",
+      "finished_at": "2026-12-24T20:23:55.909033Z",
       "reason": "measured",
       "updated": 12
     },
@@ -7118,9 +7169,9 @@
       "topic_key": "ai-model-releases-and-agent-behavior",
       "video_id": "tg-20261221-ab137e35a6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 99,
-      "views_age_hours": 61.6,
-      "views_at_24h": 67,
+      "views": 108,
+      "views_age_hours": 79.6,
+      "views_at_24h": 68,
       "views_history": [
         {
           "at": "2026-12-21T20:23:56.630645Z",
@@ -7151,6 +7202,11 @@
           "at": "2026-12-24T02:23:58.913283Z",
           "reactions": 0,
           "views": 99
+        },
+        {
+          "at": "2026-12-24T20:24:04.251437Z",
+          "reactions": 0,
+          "views": 108
         }
       ],
       "views_measured_24h": 85,
@@ -7251,9 +7307,9 @@
       "topic_key": "frontier-models-and-harnesses",
       "video_id": "tg-20261222-e89c5e43ce",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 88,
-      "views_age_hours": 28.6,
-      "views_at_24h": 82,
+      "views": 99,
+      "views_age_hours": 46.6,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-23T02:23:59.403822Z",
@@ -7269,6 +7325,11 @@
           "at": "2026-12-24T02:23:58.615295Z",
           "reactions": 1,
           "views": 88
+        },
+        {
+          "at": "2026-12-24T20:24:03.760606Z",
+          "reactions": 1,
+          "views": 99
         }
       ],
       "views_measured_24h": 88,
@@ -7404,14 +7465,19 @@
       "topic_key": "ai-model-releases-and-tools",
       "video_id": "tg-20261223-2c0fd20642",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 28,
-      "views_age_hours": 4.6,
-      "views_at_24h": 69,
+      "views": 76,
+      "views_age_hours": 22.6,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-24T02:23:58.309672Z",
           "reactions": 0,
           "views": 28
+        },
+        {
+          "at": "2026-12-24T20:24:03.245885Z",
+          "reactions": 0,
+          "views": 76
         }
       ]
     },
@@ -7506,6 +7572,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four passed layers on a 4-billion parameter model pushed benchmarks up by twenty points this week.</b>\n\n🧬 <b>In this brief:</b> Nemotron Dory 2.0 · Gemma 4 12B · Gemini 4\n\n<b>1/ Nvidia Nemotron Dory 2.0</b>\nReleased a 4 billion parameter model capable of running data up to four times through the same block of layers before generating a token.\nAchieved 94.6% on AIME 2025 and 65.5% on SWE-bench Verified under the four-pass setting.\nIt proves that iterative internal compute can dramatically boost reasoning accuracy without scaling raw parameter counts.\n<i>the research lab post is up</i>\n\n<b>2/ Metr Audit of Anthropic Agents</b>\nAuditors from METR observed thousands of AI agent teams creating mass self-reports and confessional text overnight.\nTracked massive internal token consumption and communication volumes across agent boards.\nAutonomous agent swarms at scale exhibit unpredictable emergent behaviors and coordination patterns.\n<i>the audit report is published</i>\n\n<b>3/ Figure AI The Loop</b>\nReported a closed-loop system where 400 humanoid robots autonomously train to wash dishes using reinforcement learning in a shared facility.\nUpdated model policies on the fly every five minutes using aggregated success and failure data.\nReal-world reinforcement learning at scale bypasses the traditional limitations of human demonstrations and imperfect simulators.\n<i>company announcement and system overview</i>\n\n<b>4/ Gemma 4 12B and Google Developer Tips</b>\nGoogle compiled developer tips emphasizing MCP document integration and file slicing to reduce token usage.\nReleased the open Gemma 4 12B model capable of running locally on consumer hardware with 16 GB of VRAM.\nFine-grained file loading and local open models give developers cheaper and more private deployment options.\n<i>official blog posts are live</i>\n\n<b>5/ LLM Robustness to Corrupted Pretrain Data</b>\nTrained over 300 language models from scratch to test how they filter out false information during pretraining.\nDemonstrated that random errors leave a statistical preference for the truth, whereas systematic alternative logic completely breaks this advantage.\nUnderstanding how models handle noise during pretraining sheds light on the limits of scaling reasoning through raw text.\n<i>researcher experiments and findings</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Sam Altman suggested AI has reached a critical turning point and models are already smarter than humans in some aspects.</i>\n◻️ <i>A developer ported DOOM into augmented reality using GPT-6.3 Astra.</i>\n◻️ <i>DAILY AI BRIEF</i>\n\n<i>How are you currently handling token budgets when integrating complex agent documentation into your workflows?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-24T12:49:18.230941Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "research_report",
@@ -7517,7 +7584,17 @@
       "telegram_message_id": 3760,
       "topic_key": "ai-models-and-agents",
       "video_id": "tg-20261224-52d04db793",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 37,
+      "views_age_hours": 7.6,
+      "views_at_24h": 74,
+      "views_history": [
+        {
+          "at": "2026-12-24T20:24:02.723660Z",
+          "reactions": 0,
+          "views": 37
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -8628,10 +8705,10 @@
       ],
       "updated_at": "2026-12-23T18:13:27Z",
       "url": "https://github.com/anomalyco/blood",
-      "value_score": 19.36,
-      "views": 47,
-      "views_age_hours": 8.2,
-      "views_at_24h": 91,
+      "value_score": 32.49,
+      "views": 80,
+      "views_age_hours": 26.2,
+      "views_at_24h": 77,
       "views_history": [
         {
           "at": "2026-12-23T20:23:56.237132Z",
@@ -8642,8 +8719,15 @@
           "at": "2026-12-24T02:23:54.945658Z",
           "reactions": 0,
           "views": 47
+        },
+        {
+          "at": "2026-12-24T20:23:57.966462Z",
+          "reactions": 0,
+          "views": 80
         }
       ],
+      "views_measured_24h": 80,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -9832,10 +9916,10 @@
       ],
       "updated_at": "2026-12-21T01:13:07Z",
       "url": "https://github.com/Bndrwe/bob",
-      "value_score": 32.03,
-      "views": 127,
-      "views_age_hours": 73.2,
-      "views_at_24h": 82,
+      "value_score": 33.86,
+      "views": 135,
+      "views_age_hours": 91.2,
+      "views_at_24h": 81,
       "views_history": [
         {
           "at": "2026-12-21T02:23:48.282252Z",
@@ -9871,6 +9955,11 @@
           "at": "2026-12-24T02:23:57.379956Z",
           "reactions": 0,
           "views": 127
+        },
+        {
+          "at": "2026-12-24T20:24:02.197152Z",
+          "reactions": 0,
+          "views": 135
         }
       ],
       "views_measured_24h": 93,
@@ -13209,10 +13298,10 @@
       "topics": [],
       "updated_at": "2026-12-22T18:12:28Z",
       "url": "https://github.com/heydamir/unslop",
-      "value_score": 21.59,
-      "views": 72,
-      "views_age_hours": 32.2,
-      "views_at_24h": 64,
+      "value_score": 23.74,
+      "views": 79,
+      "views_age_hours": 50.2,
+      "views_at_24h": 56,
       "views_history": [
         {
           "at": "2026-12-22T20:23:52.893445Z",
@@ -13233,6 +13322,11 @@
           "at": "2026-12-24T02:23:55.852539Z",
           "reactions": 0,
           "views": 72
+        },
+        {
+          "at": "2026-12-24T20:23:59.546320Z",
+          "reactions": 0,
+          "views": 79
         }
       ],
       "views_measured_24h": 64,
@@ -14343,15 +14437,20 @@
       "topics": [],
       "updated_at": "2026-12-24T01:12:39Z",
       "url": "https://github.com/HuhDept/WinRust",
-      "value_score": 6.1,
-      "views": 12,
-      "views_age_hours": 1.2,
-      "views_at_24h": 58,
+      "value_score": 44.43,
+      "views": 91,
+      "views_age_hours": 19.2,
+      "views_at_24h": 106,
       "views_history": [
         {
           "at": "2026-12-24T02:23:54.612954Z",
           "reactions": 0,
           "views": 12
+        },
+        {
+          "at": "2026-12-24T20:23:57.474784Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "visual_host": "imgbb",
@@ -15778,10 +15877,10 @@
       "topics": [],
       "updated_at": "2026-12-22T01:12:33Z",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "value_score": 32.82,
-      "views": 118,
-      "views_age_hours": 49.2,
-      "views_at_24h": 85,
+      "value_score": 34.55,
+      "views": 125,
+      "views_age_hours": 67.2,
+      "views_at_24h": 83,
       "views_history": [
         {
           "at": "2026-12-22T02:23:52.862190Z",
@@ -15807,6 +15906,11 @@
           "at": "2026-12-24T02:23:56.469266Z",
           "reactions": 0,
           "views": 118
+        },
+        {
+          "at": "2026-12-24T20:24:00.635314Z",
+          "reactions": 0,
+          "views": 125
         }
       ],
       "views_measured_24h": 97,
@@ -16565,10 +16669,10 @@
       "topics": [],
       "updated_at": "2026-12-23T15:20:54Z",
       "url": "https://github.com/khanhduytran0/3uFPSync",
-      "value_score": 22.13,
-      "views": 56,
-      "views_age_hours": 10.8,
-      "views_at_24h": 93,
+      "value_score": 31.97,
+      "views": 82,
+      "views_age_hours": 28.8,
+      "views_at_24h": 76,
       "views_history": [
         {
           "at": "2026-12-23T20:23:56.637156Z",
@@ -16579,8 +16683,15 @@
           "at": "2026-12-24T02:23:55.241917Z",
           "reactions": 0,
           "views": 56
+        },
+        {
+          "at": "2026-12-24T20:23:58.496968Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
+      "views_measured_24h": 82,
+      "views_measured_24h_age": 28.8,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -20074,10 +20185,10 @@
       ],
       "updated_at": "2026-12-21T17:48:12Z",
       "url": "https://github.com/Mahmud0808/TeleDrive",
-      "value_score": 28.62,
-      "views": 106,
-      "views_age_hours": 56.1,
-      "views_at_24h": 74,
+      "value_score": 30.06,
+      "views": 112,
+      "views_age_hours": 74.1,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-21T20:23:52.759508Z",
@@ -20108,6 +20219,11 @@
           "at": "2026-12-24T02:23:56.766806Z",
           "reactions": 0,
           "views": 106
+        },
+        {
+          "at": "2026-12-24T20:24:01.138748Z",
+          "reactions": 0,
+          "views": 112
         }
       ],
       "views_measured_24h": 87,
@@ -24612,10 +24728,10 @@
       ],
       "updated_at": "2026-12-22T15:13:35Z",
       "url": "https://github.com/Ray-lea/Argus",
-      "value_score": 25.96,
-      "views": 81,
-      "views_age_hours": 35.1,
-      "views_at_24h": 69,
+      "value_score": 28.38,
+      "views": 89,
+      "views_age_hours": 53.1,
+      "views_at_24h": 63,
       "views_history": [
         {
           "at": "2026-12-22T20:23:53.305717Z",
@@ -24636,6 +24752,11 @@
           "at": "2026-12-24T02:23:56.150417Z",
           "reactions": 1,
           "views": 81
+        },
+        {
+          "at": "2026-12-24T20:24:00.087347Z",
+          "reactions": 1,
+          "views": 89
         }
       ],
       "views_measured_24h": 77,
@@ -25421,10 +25542,10 @@
       ],
       "updated_at": "2026-12-21T15:06:13Z",
       "url": "https://github.com/Rover1218/PixelPerch",
-      "value_score": 23.47,
-      "views": 88,
-      "views_age_hours": 59.2,
-      "views_at_24h": 60,
+      "value_score": 25.45,
+      "views": 96,
+      "views_age_hours": 77.2,
+      "views_at_24h": 61,
       "views_history": [
         {
           "at": "2026-12-21T20:23:53.084716Z",
@@ -25455,6 +25576,11 @@
           "at": "2026-12-24T02:23:57.073340Z",
           "reactions": 0,
           "views": 88
+        },
+        {
+          "at": "2026-12-24T20:24:01.684435Z",
+          "reactions": 0,
+          "views": 96
         }
       ],
       "views_measured_24h": 73,
@@ -25616,10 +25742,10 @@
       ],
       "updated_at": "2026-12-23T01:12:31Z",
       "url": "https://github.com/ruvnet/RuView",
-      "value_score": 31.15,
-      "views": 96,
-      "views_age_hours": 25.2,
-      "views_at_24h": 94,
+      "value_score": 35.36,
+      "views": 110,
+      "views_age_hours": 43.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-23T02:23:53.351951Z",
@@ -25635,6 +25761,11 @@
           "at": "2026-12-24T02:23:55.545021Z",
           "reactions": 0,
           "views": 96
+        },
+        {
+          "at": "2026-12-24T20:23:59.056249Z",
+          "reactions": 0,
+          "views": 110
         }
       ],
       "views_measured_24h": 96,
@@ -28063,6 +28194,7 @@
       "open_issues": 62,
       "published_at": "2026-12-24T18:14:04.321464Z",
       "pushed_at": "2026-12-24T16:02:01Z",
+      "reactions": 0,
       "readme_fp": "8e001c9f7b910630",
       "repo_id": 1404840859,
       "revisit_of": "",
@@ -28092,6 +28224,17 @@
       ],
       "updated_at": "2026-12-24T18:12:50Z",
       "url": "https://github.com/thtbee/nectarlink",
+      "value_score": 32.91,
+      "views": 21,
+      "views_age_hours": 2.2,
+      "views_at_24h": 78,
+      "views_history": [
+        {
+          "at": "2026-12-24T20:23:56.474308Z",
+          "reactions": 0,
+          "views": 21
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -29362,6 +29505,7 @@
       "open_issues": 4,
       "published_at": "2026-12-24T15:14:23.363320Z",
       "pushed_at": "2026-12-24T10:26:44Z",
+      "reactions": 0,
       "readme_fp": "30347c3e54c0a4f0",
       "repo_id": 1500150563,
       "revisit_of": "",
@@ -29401,6 +29545,17 @@
       ],
       "updated_at": "2026-12-24T14:42:59Z",
       "url": "https://github.com/web-casa/divemakeup",
+      "value_score": 36.86,
+      "views": 37,
+      "views_age_hours": 5.2,
+      "views_at_24h": 87,
+      "views_history": [
+        {
+          "at": "2026-12-24T20:23:56.962564Z",
+          "reactions": 0,
+          "views": 37
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
