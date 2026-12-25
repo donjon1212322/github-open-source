@@ -2178,3 +2178,4 @@
 {"range": "facebook!A54:E54", "rows": 1, "ts": "2026-12-25T18:31:50.287362Z", "type": "facebook_handoff_queued"}
 {"deleted": 0, "ts": "2026-12-25T18:47:53.294187Z", "type": "moderation_completed", "updates": 1}
 {"slot": "facebook-handoff", "ts": "2026-12-25T19:00:57.378470Z", "type": "watchdog_verified"}
+{"minutes_late": 375.2, "schedule": "48 12 * * *", "ts": "2026-12-25T19:03:14.763401Z", "type": "late_schedule_ignored"}
