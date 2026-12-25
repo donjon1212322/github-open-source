@@ -1668,13 +1668,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5362084,
-      "finished_at": "2026-12-24T22:23:58.424504Z",
+      "devto_id": 5371723,
+      "finished_at": "2026-12-25T22:23:51.411841Z",
       "published": true,
-      "title": "Nemotron Dory 2.0 and GPT-Ada redefine efficient reasoning and procedural video generation",
-      "topic_key": "ai-models-and-agents",
-      "url": "https://dev.to/githubopensource/nemotron-dory-20-and-gpt-ada-redefine-efficient-reasoning-and-procedural-video-generation-52fa",
-      "words": 1047
+      "title": "Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows",
+      "topic_key": "local-inference-and-formal-verification",
+      "url": "https://dev.to/githubopensource/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-shake-up-developer-workflows-nhj",
+      "words": 1131
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -7791,6 +7791,7 @@
         "Claude"
       ],
       "narrative_hook": "Three different model optimizations dropped into local runtimes this week, and the thing I can't stop thinking about is a 26-billion parameter model shrinking down to just 4.8 GB.",
+      "news_cover_url": "https://i.ibb.co/nNwGGdtj/project-news-cover-e0024ff1781a.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model optimizations dropped into local runtimes this week, and the thing I can't stop thinking about is a 26-billion parameter model shrinking down to just 4.8 GB.</b>\n\n🧬 <b>In this brief:</b> Neutrino-2 · Inkling 2 Mini · Mistral 5 Nano · Qwen4-35B-A3B · GLM 5.4 · Claude\n\n<b>1/ Neutrino-2 Compressed Reasoning Model</b>\nFermion Research compressed a reasoning model down to 4.8 GB.\nIt achieves 80 tokens/sec on an M5 Mac with an acceleration module.\nGPQA-Diamond accuracy dropped from 85.6 to 78.8 percent.\nRunning reasoning models locally without massive hardware lowers the barrier for edge agents.\n<i>the model card is up</i>\n\n<b>2/ Inferrax Open Engine for Apple Silicon</b>\nInferrax launched as an open engine for Mac with Apple Silicon.\nIt runs Mistral 5 Nano using 23 GiB of memory instead of 43 GiB.\nIt includes a built-in API server compatible with OpenAI and Anthropic formats.\nReducing memory overhead allows large mixture-of-experts models to run efficiently on consumer hardware.\n<i>github repository and benchmarks are public</i>\n\n<b>3/ Claude Formalizes Quantum Topology in Lean</b>\nMathematician David Jordan and Anthropic published formalization results.\nThe library covers nearly an entire field with 77 million lines and 25 thousand definitions.\nAgents operating in 9 roles increased the proof generation rate significantly.\nAutonomous mathematical formalization proves agents can reliably handle massive, highly rigorous codebases.\n<i>research paper published by Anthropic</i>\n\n<b>4/ Yandex AI Studio Releases GLM 5.4</b>\nYandex B2B Tech opened access to GLM 5.4 via Yandex AI Studio.\nThe model is designed for software development and multi-step agent workflows.\nIt integrates into tools like Sourcecraft, Codex, and OpenCode.\nLocalized enterprise endpoints provide direct API access for automated code generation pipelines.\n<i>official platform announcement</i>\n\n<b>5/ Netviz Network Architecture Visualizer</b>\nNetviz released as a browser application for visual network design.\nDevelopers can map servers, proxies, and databases to animate data flows.\nQuick visual tooling helps document complex distributed microservice layouts.\n<i>github repository is public</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Boris Cherny shared 12 tips on working with Claude Code.</i>\n◻️ <i>ChatGPT and Codex are rumored to have upgraded stereo sound generation.</i>\n◻️ <i>OPENAI : Sam Altman is proposing a U.S.</i>\n\n<i>What is your preferred local runtime for squeezing large mixture-of-experts models onto consumer hardware?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-25T12:49:55.661025Z",
