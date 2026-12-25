@@ -1535,16 +1535,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-25",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1798161233.292695,
-      4110
+      1798211632.8492587,
+      3938
     ],
     [
-      1798161239.4668996,
-      1502
+      1798211636.5371113,
+      1557
     ]
   ],
   "last_runs": {
@@ -80513,6 +80513,11 @@
   "suppressed": {
     "anomalyco/blood": {
       "at": "2026-12-23T15:14:30.860211Z",
+      "error": "Telegram sendMessage network failure: ConnectionError",
+      "reason": "telegram_uncertain"
+    },
+    "huami1314/facet": {
+      "at": "2026-12-25T15:14:01.435439Z",
       "error": "Telegram sendMessage network failure: ConnectionError",
       "reason": "telegram_uncertain"
     }
