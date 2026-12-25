@@ -1535,16 +1535,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-25",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1798211632.8492587,
+      1798212689.0389602,
       3938
     ],
     [
-      1798211636.5371113,
-      1557
+      1798212696.5044858,
+      1507
     ]
   ],
   "last_runs": {
@@ -1657,9 +1657,9 @@
       "telegram_message_id": 3762
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-24T15:14:23.363750Z",
-      "repo": "web-casa/divemakeup",
-      "telegram_message_id": 3761
+      "finished_at": "2026-12-25T15:31:45.495469Z",
+      "repo": "huami1314/facet",
+      "telegram_message_id": 3765
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -14480,6 +14480,122 @@
           "views": 129
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "huami1314/facet": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 11,
+      "created_at": "2026-12-12T11:38:12Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
+      "description_fp": "20838af8ead2c705",
+      "forks": 135,
+      "full_name": "huami1314/Facet",
+      "generated": {
+        "article_markdown": "## What it is\n\nFacet is a native Swift and SwiftUI customization utility designed for iOS 26.0 through 27.4 beta devices running TrollStore. It provides a unified interface to modify low-level system elements including Wallet card artwork, status bar indicators, passcode themes, CarPlay wallpapers, and app icons without requiring complex command-line scripts.\n\n## Why it matters\n\nCustomizing core iOS elements traditionally requires scattered scripts and manual file placement inside protected directories, creating a high risk of UI corruption or failed backups. Facet automates these workflows by integrating safe file writing, byte-level readback verification, and automated backups directly into a native mobile interface.\n\n## Key features\n\n- Browse and crop Wallet card passes interactively with bulk apply and automatic backups.\n- Customize status bar carrier names, network types, clock text, and hide specific system icons.\n- Import ZIP and .passthm passcode theme archives with visual preview grids for all ten keys.\n- Preview and replace CarPlay Dark and Light .cpbitmap wallpapers at native dimensions.\n- Execute App Intents and iOS 18+ Control Center widgets for quick actions and SpringBoard refreshes.\n\n## Quick start\n\nDownload the latest IPA from the GitHub Releases page and install it using TrollStore, SideStore, AltStore, or LiveContainer with a matching provisioning profile.\n\n## Who should try it\n\nAdvanced iOS users and developers running supported beta builds who want a reliable, backup-enabled interface for deep system customization.\n\n## Verdict\n\nFacet brings order to iOS system tweaking with robust verification checks, making it a valuable tool for supported TrollStore devices while remaining strictly scoped to specific iOS versions.",
+        "article_title": "Facet: Swift iOS Customization Utility for Wallet Cards and Status Bars",
+        "card_hook": "iOS customization for TrollStore",
+        "card_subline": "Modify Wallet cards, status bars, passcodes, and system tweaks on iOS 26.0 to 27.4 beta",
+        "category": "DevTools",
+        "discussion_question": "Which iOS system tweak do you miss most when running stock software?",
+        "hook": "Swift iOS customization utility that modifies Wallet card artwork and status bars on iOS 26 to 27.4 beta",
+        "key_features": [
+          "Browse and crop Wallet card passes interactively with bulk apply and automatic backups",
+          "Customize status bar carrier names, network types, clock text, and hide specific system icons",
+          "Import ZIP and .passthm passcode theme archives with visual preview grids for all ten keys",
+          "Preview and replace CarPlay Dark and Light .cpbitmap wallpapers at native dimensions",
+          "Execute App Intents and iOS 18+ Control Center widgets for quick actions and SpringBoard refreshes"
+        ],
+        "llm_used": true,
+        "quick_start": "Download the latest IPA from the GitHub Releases page and install via TrollStore, SideStore, or AltStore.",
+        "safety": "ok",
+        "safety_reason": "Legitimate system customization and theme utility for jailbroken/TrollStore iOS devices.",
+        "scene": "You want to tweak your iOS status bar icons and Wallet card artwork, but standard system settings offer no customization hooks.",
+        "social_text": "Customization utility for iOS Wallet cards, status bars, and system artwork supporting iOS 26.0 to 27.4 beta.",
+        "summary": "Facet provides a native SwiftUI interface built on top of TrollStore and hotd0g compatibility layers to modify low-level iOS system elements. It processes system caches, asset archives, and configuration files directly on-device with automated backup and validation checks. The utility replaces standard system assets by safely writing to protected directories and verifying byte integrity before applying changes.",
+        "surfaces": {
+          "Facebook_body": "Personalizing your mobile device has never been easier when you want to change specific visual elements like status bars and wallet card passes without hassle. Instead of dealing with complicated scripts, you can use a native interface to handle everything directly on your device with automated backups to keep your system safe.\n\nThis utility works by processing system archives and safely updating protected directories with built-in validation checks. It brings together features like interactive cropping, theme imports, and wallpaper replacements into one clean application.\n\nIt is built specifically for advanced users and mobile developers who manage custom configurations on supported beta software. If you enjoy tailoring every detail of your device interface and operate within the required system constraints, this project streamlines your workflow significantly.",
+          "Facebook_headline": "Customize your iPhone status bar and wallet passes",
+          "Facebook_lead": "Change your phone's appearance easily with a tool designed for advanced users and developers running specific beta versions.",
+          "bluesky_headline": "Customize your iPhone status bar and wallet cards",
+          "bluesky_lead": "A native tool for tweaking low-level system elements on supported iOS beta devices.",
+          "devto_body": "## What it is\n\nFacet is an open-source Swift utility designed to modify low-level iOS system elements, specifically focusing on Wallet card artwork and status bar customization. Built with a native SwiftUI interface, it operates on top of TrollStore compatibility layers.\n\n## How it works\n\nThe application processes system caches, asset archives, and configuration files directly on your device. It includes automated backup mechanisms and byte integrity validation checks before safely writing changes to protected system directories.\n\n## Key features\n\n- Interactive browsing and cropping for Wallet card passes with bulk apply\n- Status bar customization for carrier names, network types, clock text, and hidden icons\n- Import support for ZIP and passcode theme archives with visual preview grids\n- CarPlay wallpaper preview and replacement at native dimensions\n- App Intents and Control Center widget execution for quick actions\n\n## Getting started\n\nClone the repository from GitHub and open the project in Xcode. Ensure you meet all environment requirements before building and deploying to your target device.\n\n## When not to use it\n\nAvoid this utility if your device does not support TrollStore or if you are running unsupported iOS versions outside the specified beta range.",
+          "devto_requirements": [
+            "Running iOS 26.0 through 27.4 beta",
+            "TrollStore compatibility layer required"
+          ],
+          "seo_description": "An open-source Swift utility to customize iOS wallet cards and status bars on supported beta devices using TrollStore.",
+          "seo_query": "ios wallet card and status bar customizer",
+          "seo_title": "iOS Customization Tool - Modify Wallet and Status Bar",
+          "telegraph_angle": "Explain the technical architecture and the specific role of TrollStore compatibility layers in modifying low-level iOS system elements."
+        },
+        "tension": "Manually editing system caches and plist files risks corrupting system artwork or leaving your device in an unrecoverable UI state.",
+        "turn": "Facet packs these system modifications into a native SwiftUI app with built-in byte verification and automatic backups, though support remains tied to TrollStore and specific iOS beta versions.",
+        "verdict": "An essential utility for customizing supported iOS beta devices, provided you operate within TrollStore constraints.",
+        "who_for": "iOS developers and advanced users running TrollStore on iOS 26.0 through 27.4 beta.",
+        "why_now": "It consolidates fragmented system customization scripts into a single native SwiftUI utility supporting recent beta releases."
+      },
+      "homepage": "",
+      "id": 1493835409,
+      "image_url": "https://i.ibb.co/W4VcSLWP/huami1314-facet-readme-preview-cb4076ac7032.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Swift",
+      "languages": {
+        "Objective-C": 85716,
+        "Python": 2758,
+        "Shell": 14143,
+        "Swift": 880858
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/statusbar-page.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-about.png",
+        "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
+      ],
+      "name": "Facet",
+      "open_issues": 81,
+      "published_at": "2026-12-25T15:31:45.495060Z",
+      "pushed_at": "2026-12-21T18:01:16Z",
+      "readme_fp": "047fd6bbacbb3155",
+      "repo_id": 1493835409,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 59.74,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1935,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3765",
+      "telegram_message_id": 3765,
+      "telegraph_url": "https://telegra.ph/Facet-Swift-iOS-Customization-Utility-for-Wallet-Cards-and-Status-Bars-12-25",
+      "topics": [],
+      "updated_at": "2026-12-25T14:40:48Z",
+      "url": "https://github.com/huami1314/Facet",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -31684,107 +31800,6 @@
       ],
       "updated_at": "2026-12-24T22:15:14Z",
       "url": "https://github.com/gogoymh/ontology-anything"
-    },
-    {
-      "archived": false,
-      "contributors_count": 11,
-      "created_at": "2026-12-12T11:38:12Z",
-      "default_branch": "main",
-      "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
-      "disabled": false,
-      "fork": false,
-      "forks": 134,
-      "forks_count": 134,
-      "full_name": "huami1314/Facet",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1493835409,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "languages": {
-        "Objective-C": 85716,
-        "Python": 2758,
-        "Shell": 14143,
-        "Swift": 880858
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-tools.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/app-card-list.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/statusbar-page.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/docs/facet-about.png",
-        "https://raw.githubusercontent.com/huami1314/Facet/main/Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png"
-      ],
-      "name": "Facet",
-      "non_software_reason": "",
-      "open_issues": 79,
-      "open_issues_count": 79,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-21T18:01:16Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"Sources/Assets.xcassets/AppIcon.appiconset/AppIcon.png\" alt=\"Facet\" width=\"112\" height=\"112\">\n</p>\n\n<h1 align=\"center\">Facet</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/huami1314/Facet/releases/latest\"><img src=\"https://img.shields.io/badge/version-0.2.6-blue\" alt=\"Version\"></a>\n  <a href=\"#download\"><img src=\"https://img.shields.io/badge/iOS-26.0%E2%80%9327.4%20beta-black?logo=apple\" alt=\"Platform\"></a>\n  <a href=\"https://github.com/huami1314/Facet\"><img src=\"https://img.shields.io/badge/Swift-SwiftUI-orange?logo=swift\" alt=\"SwiftUI\"></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPLv3-blue\" alt=\"License\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"README.md\">English</a> · <a href=\"README_ZH-CN.md\">简体中文</a>\n</p>\n\nAn iOS customization utility for Wallet card artwork, custom app icons, app badges, status bar overrides, camera switches, system tweaks, call recording tones, Shortcuts, and Control Center widgets. Supports **iOS 26.0–27.4 beta** and **TrollStore** devices. Developed by [huamidev](https://github.com/huami1314).\n\n## Features\n\n| Category | Tools |\n| --- | --- |\n| Wallet Card Face | Browse Wallet passes, card d",
-      "readme_len": 9756,
-      "repo_id": 1493835409,
-      "score": 59.74,
-      "score_parts": {
-        "acceleration": 1.0,
-        "acceleration_known": 1,
-        "acceleration_ratio": 3.35,
-        "age_days": 12.5,
-        "appeal": 0.426,
-        "burst": 0.667,
-        "community": 0.481,
-        "content": 0.13,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 15.29,
-        "forks_rate": 0.556,
-        "freshness": 0.148,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 0.63,
-        "reliability": 0.5,
-        "stars_per_day": 230.43
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-13",
-          289,
-          27
-        ],
-        [
-          "2026-12-18",
-          1268,
-          92
-        ],
-        [
-          "2026-12-19",
-          1324,
-          97
-        ],
-        [
-          "2026-12-20",
-          1370,
-          100
-        ]
-      ],
-      "stargazers_count": 1902,
-      "stars": 1902,
-      "topics": [],
-      "updated_at": "2026-12-24T23:23:18Z",
-      "url": "https://github.com/huami1314/Facet"
     },
     {
       "archived": false,
@@ -51271,8 +51286,8 @@
     "huami1314/facet": {
       "first_seen_at": "2026-12-13T00:25:38.704873Z",
       "full_name": "huami1314/Facet",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-25T00:26:03.589422Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-25T15:31:45.495433Z",
       "repo_id": 1493835409,
       "sources": [
         "github_search",
@@ -51301,8 +51316,8 @@
         ],
         [
           "2026-12-25",
-          1902,
-          134
+          1935,
+          135
         ]
       ]
     },
