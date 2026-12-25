@@ -163,15 +163,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-06",
-      "fingerprint": "2026-12-06|True|published|1|0.0000|2",
-      "kept": 2,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 1
-    },
-    {
       "date": "2026-12-07",
       "fingerprint": "2026-12-07|True|published|1|0.0000|5",
       "kept": 5,
@@ -431,6 +422,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-25",
+      "fingerprint": "2026-12-25|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -442,20 +442,18 @@
       "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
       "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
       "https://github.com/bytebase/dbhub": "2026-12-23",
+      "https://github.com/erfanzar/inferrax": "2026-12-25",
       "https://github.com/locraftapp/locavatar": "2026-12-23",
       "https://github.com/mxhm11cr/wsm": "2026-12-23",
-      "https://github.com/nvidia/autofa": "2026-12-20",
-      "https://github.com/nvidia/noca": "2026-12-20",
-      "https://github.com/nvidia/noca/issues/67": "2026-12-20",
-      "https://github.com/openai/math/blob/main/history.md": "2026-12-20",
+      "https://github.com/shadowarcanist/netviz": "2026-12-25",
       "https://github.com/tenuo-ai/tenuo": "2026-12-23",
       "https://github.com/the-shop/mitnc": "2026-12-21",
       "https://github.com/vuilabsai/luna-translator": "2026-12-21",
       "https://github.com/yuj1r0/claude-conjecture-01": "2026-12-21",
+      "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
       "https://openai.com/form/voyager": "2026-12-22",
-      "https://openai.com/index/meet-skydive": "2026-12-20",
       "https://openai.com/index/voyager": "2026-12-22",
       "https://openai.com/ru-ru/index/voyager": "2026-12-22",
       "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21",
@@ -464,27 +462,29 @@
       "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
       "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
+      "https://www.anthropic.com/research/tools-for-a-golden-library": "2026-12-25",
       "story:metr-rnd": "2026-12-24",
       "text:chatgpt-usage-quota-has-been-reset-as": "2026-12-21",
       "text:daily-ai-brief-dec-23-openai-openai": "2026-12-24",
       "text:figure-ai-запустили-систему-the-loop-теперь": "2026-12-24",
       "text:google-antigravity-opened-remote-agents-to-free": "2026-12-21",
-      "text:google-официально-выкатили-gemini-helium-заменив-hydrogen": "2026-12-20",
-      "text:mistral-develops-bytes-new-proactive-ai-agents": "2026-12-20",
       "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
+      "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
+      "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:openai-замедляет-разработку-заявил-сэм-альтман-ночью": "2026-12-24",
       "text:openai-и-anthropic-представили-новые-иимодели-с": "2026-12-23",
-      "text:openai-наконецто-выкатили-skydive-на-windows-теперь": "2026-12-20",
-      "text:openai-побороли-очередной-миллениум-на-этот-раз": "2026-12-20",
       "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
       "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
       "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
       "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
+      "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
       "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
       "text:наконецто-появился-смысл-достать-мой-quest-3": "2026-12-24",
-      "text:причина-опасений-в-anthropic-если-стартап-или": "2026-12-20",
+      "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
+      "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
       "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
-      "text:тут-собрали-с-opus-56-игру-про": "2026-12-23"
+      "text:тут-собрали-с-opus-56-игру-про": "2026-12-23",
+      "text:яндекс-браузер-переходит-в-категорию-агентных-алиса": "2026-12-25"
     },
     "stories": {
       "12b developer gemma google tips": "2026-12-24",
@@ -492,19 +492,20 @@
       "ada gpt openai": "2026-12-22",
       "anthropic audit metr": "2026-12-24",
       "anthropic claude opus sonnet": "2026-12-22",
-      "autofa debugger nvidia": "2026-12-20",
+      "apple engine inferrax open silicon": "2026-12-25",
+      "architecture netviz network visualizer": "2026-12-25",
       "cascade nvidia": "2026-12-21",
       "claude cli code codex coding harness updates": "2026-12-22",
+      "claude formalizes lean quantum topology": "2026-12-25",
+      "compressed neutrino reasoning": "2026-12-25",
       "corrupted data llm pretrain robustness": "2026-12-24",
       "dbhub": "2026-12-23",
       "dory nemotron nvidia": "2026-12-24",
       "figure loop": "2026-12-24",
       "glm": "2026-12-23",
+      "glm releases studio yandex": "2026-12-25",
       "internal openai report": "2026-12-21",
       "locavatar": "2026-12-23",
-      "math openai papers": "2026-12-20",
-      "noca nvidia": "2026-12-20",
-      "openai skydive windows": "2026-12-20",
       "tenuo": "2026-12-23",
       "voxtral": "2026-12-23",
       "wsm": "2026-12-23"
@@ -1533,8 +1534,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-24",
-    "units": 27
+    "day": "2026-12-25",
+    "units": 18
   },
   "gemini_window": [
     [
@@ -1612,8 +1613,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-24T21:49:01.559179Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-25T12:49:55.661196Z",
+      "reason": "published",
+      "telegram_message_id": 3764
     },
     "news-article": {
       "devto_id": 5362084,
@@ -7608,6 +7610,118 @@
           "views": 54
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Fermion Research released Neutrino-2, packing a compressed reasoning model into 4.8 GB for local execution. Inferrax launched an open inference engine for Apple Silicon, dramatically cutting memory footprints for Mixture-of-Experts architectures. Meanwhile, new research demonstrates Claude formalizing advanced quantum topology in Lean.\n\n## What actually moved today\n\nLocal inference has shifted from a theoretical exercise into an everyday developer utility. With new engines explicitly designed for consumer hardware and reasoning models scaled down to run on a standard laptop, the bottleneck is no longer access to cloud GPUs. Instead, the challenge lies in understanding how much accuracy we sacrifice when compressing large weights for edge deployment.\n\n## The model watch\n\n### Neutrino-2 and Inkling 2 Mini\n\nFermion Research has officially published the model card and weights for Neutrino-2, a compressed reasoning model scaling down to 4.8 GB. Paired with Inkling 2 Mini, it achieves 80 tokens per second on an M5 Mac equipped with an acceleration module. Developers evaluating this drop-in replacement will notice that GPQA-Diamond accuracy has shifted from 85.6 to 78.8 percent, offering a clear trade-off between raw intelligence and local execution speed.\n\n### Inferrax, Mistral 5 Nano, and Qwen4-35B-A3B\n\nInferrax has launched as a dedicated open engine for Apple Silicon, changing how memory overhead is managed locally. By utilizing optimized quantization routines, it runs **Mistral 5 Nano** using only 23 GiB of memory instead of the previous 43 GiB requirement. It also ships with an integrated API server fully compatible with both OpenAI and Anthropic payload formats, making local drop-in testing completely frictionless.\n\n### Claude and Lean Formalization\n\nA joint research publication from mathematician David Jordan and Anthropic details how Claude successfully formalized quantum topology in the Lean theorem prover. The resulting library spans nearly an entire subfield with 77 million lines and 25 thousand definitions, powered by multi-agent orchestration across nine distinct roles. This demonstrates that frontier models can reliably navigate and verify massive, highly rigorous formal codebases without drifting off-logic.\n\n### GLM 5.4\n\nYandex B2B Tech has opened API access to **GLM 5.4** through Yandex AI Studio, targeting software engineering and multi-step agent workflows. The endpoint integrates natively into developer environments like Sourcecraft, Codex, and OpenCode, providing enterprise teams with a reliable alternative for automated code generation pipelines.\n\n| Item | Status | Basis |\n| --- | --- | --- |\n| Neutrino-2 | Official Release | Model card published |\n| Inferrax | Official Release | Public GitHub repository |\n| GLM 5.4 | Platform Launch | Yandex AI Studio announcement |\n| Audio Upgrades | Unconfirmed | Social media rumor |\n\n## Rumours, clearly labelled\n\nNot every whispered update in developer circles has made it to production. There are unverified reports circulating regarding potential updates to audio generation capabilities inside ChatGPT and Codex, though no official documentation or weights have accompanied these claims. Additionally, various social channels have discussed workflow tips for specific command-line coding agents, but these remain anecdotal observations rather than verified platform releases.\n\n## Odd finds and small tools\n\nBeyond massive parameter counts and heavy runtimes, smaller utilities continue to solve everyday friction. **Netviz** has been released as a lightweight browser application designed for visual network design. Developers can quickly map out servers, proxies, and databases, animating real-time data flows to document complex distributed microservice layouts without wrestling with cumbersome diagramming software.\n\n## What I would try this weekend\n\nIf I were setting up my local environment this weekend, I would clone the Inferrax repository and spin up **Mistral 5 Nano** to measure real-world memory consumption against the claimed 23 GiB footprint. Next, I would route a local coding agent through the newly available GLM 5.4 endpoint to test how it handles multi-file refactoring compared to standard cloud APIs. Finally, running a quick benchmark on Neutrino-2 would help determine if the drop in GPQA-Diamond score impacts day-to-day scripting tasks.\n\n## Where this leaves us\n\nWe are clearly entering an era where local execution is becoming viable for reasoning workloads, yet the performance gap between compressed edge models and cloud flagships remains distinct. While engines like Inferrax make hardware constraints far more forgiving, the exact degradation patterns of quantized reasoning weights are still being mapped out by the community. What is your go-to strategy for validating local model outputs before pushing them to staging?\n\n## Migration and eval checklist for Neutrino-2, Inkling 2 Mini, Mistral 5 Nano, Qwen4-35B-A3B, GLM 5.4, and Claude\n\nTransitioning workloads across these diverse environments requires a methodical validation strategy to catch silent regressions before production deployment. When migrating to compressed weights like Neutrino-2 and Inkling 2 Mini, teams must establish a baseline test suite focusing on domain-specific prompt responses to quantify the accuracy delta resulting from aggressive footprint reduction. Because edge execution introduces variability in token generation patterns, monitoring latency metrics alongside semantic correctness ensures user experience remains stable.\n\nFor systems leveraging Apple Silicon hardware through Inferrax, the evaluation protocol should prioritize memory profiling while running Mistral 5 Nano and Qwen4-35B-A3B concurrently. Verifying that memory consumption adheres strictly to the optimized 23 GiB threshold prevents unexpected swapping and thermal throttling during sustained developer workflows. Additionally, integration testing must validate payload compatibility against both OpenAI and Anthropic API schemas to guarantee zero-downtime routing across proxy layers.\n\nWhen incorporating enterprise endpoints such as GLM 5.4 within automated code generation pipelines, engineers need to audit multi-step agent outputs against known deterministic unit tests. Ensuring that automated refactoring tools do not introduce syntax drift requires continuous feedback loops inside environments like Sourcecraft and OpenCode. Finally, when evaluating outputs derived from advanced reasoning runs like those executed by Claude in formal codebases, verification must rely on automated theorem provers rather than heuristic checks alone. Establishing these checkpoints guarantees that local optimizations never compromise functional integrity or system reliability across distributed deployment targets.\n\n## Edge cases and failure modes in local deployments\n\nWhen deploying compressed architectures and local engines into production environments, several distinct failure modes frequently emerge that standard benchmarking fails to capture. For instance, aggressive quantization routines applied to models like Neutrino-2 can induce catastrophic forgetting in narrow domain tasks, manifesting as sudden hallucinatory loops when encountering out-of-distribution syntax. Similarly, memory management via engines such as Inferrax might report optimal utilization figures under nominal loads, yet trigger memory fragmentation and abrupt segmentation faults during sustained concurrent requests. Developers must systematically measure thermal throttling thresholds, token generation variance, and context window degradation before granting these systems autonomous execution privileges. Monitoring exact time-to-first-token latency alongside memory bandwidth saturation provides a clearer picture of system resilience than static accuracy scores alone. Furthermore, verifying deterministic output consistency across multi-step agent workflows prevents subtle logic drifts from propagating silently through automated code generation pipelines.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows",
+      "brief": {
+        "card_hook": "Shrinking reasoning models down to fit local hardware",
+        "card_hook_alt": "Running large mixture-of-experts models with half the memory",
+        "card_hook_alt_raw": "Running large mixture-of-experts models with half the memory",
+        "card_hook_raw": "Shrinking reasoning models down to fit local hardware",
+        "discussion_question": "What is your preferred local runtime for squeezing large mixture-of-experts models onto consumer hardware?",
+        "headline": "New local engines and compressed reasoning models hit developer feeds",
+        "hook": "6 exact names, 3 official launches, 0 only announced, 2 unverified claims. Neutrino-2 leads the watch — what would you actually re-run first?",
+        "models": [
+          "Neutrino-2",
+          "Inkling 2 Mini",
+          "Mistral 5 Nano",
+          "Qwen4-35B-A3B",
+          "GLM 5.4",
+          "Claude"
+        ],
+        "narrative_hook": "Three different model optimizations dropped into local runtimes this week, and the thing I can't stop thinking about is a 26-billion parameter model shrinking down to just 4.8 GB.",
+        "stories": [
+          {
+            "basis": "the model card is up",
+            "bullets": [
+              "Fermion Research compressed a reasoning model down to 4.8 GB.",
+              "It achieves 80 tokens/sec on an M5 Mac with an acceleration module.",
+              "GPQA-Diamond accuracy dropped from 85.6 to 78.8 percent."
+            ],
+            "status": "official_release",
+            "title": "Neutrino-2 Compressed Reasoning Model",
+            "why": "Running reasoning models locally without massive hardware lowers the barrier for edge agents."
+          },
+          {
+            "basis": "github repository and benchmarks are public",
+            "bullets": [
+              "Inferrax launched as an open engine for Mac with Apple Silicon.",
+              "It runs Mistral 5 Nano using 23 GiB of memory instead of 43 GiB.",
+              "It includes a built-in API server compatible with OpenAI and Anthropic formats."
+            ],
+            "status": "official_release",
+            "title": "Inferrax Open Engine for Apple Silicon",
+            "why": "Reducing memory overhead allows large mixture-of-experts models to run efficiently on consumer hardware."
+          },
+          {
+            "basis": "research paper published by Anthropic",
+            "bullets": [
+              "Mathematician David Jordan and Anthropic published formalization results.",
+              "The library covers nearly an entire field with 77 million lines and 25 thousand definitions.",
+              "Agents operating in 9 roles increased the proof generation rate significantly."
+            ],
+            "status": "research_report",
+            "title": "Claude Formalizes Quantum Topology in Lean",
+            "why": "Autonomous mathematical formalization proves agents can reliably handle massive, highly rigorous codebases."
+          },
+          {
+            "basis": "official platform announcement",
+            "bullets": [
+              "Yandex B2B Tech opened access to GLM 5.4 via Yandex AI Studio.",
+              "The model is designed for software development and multi-step agent workflows.",
+              "It integrates into tools like Sourcecraft, Codex, and OpenCode."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "Yandex AI Studio Releases GLM 5.4",
+            "why": "Localized enterprise endpoints provide direct API access for automated code generation pipelines."
+          },
+          {
+            "basis": "github repository is public",
+            "bullets": [
+              "Netviz released as a browser application for visual network design.",
+              "Developers can map servers, proxies, and databases to animate data flows."
+            ],
+            "status": "official_release",
+            "title": "Netviz Network Architecture Visualizer",
+            "why": "Quick visual tooling helps document complex distributed microservice layouts."
+          }
+        ],
+        "summary": "An overview of recent developer tool releases, including a compressed reasoning model, an Apple Silicon inference engine, an agentic browser implementation, and a mathematical formalization milestone with Claude.",
+        "unconfirmed_claims": [
+          "Boris Cherny shared 12 tips on working with Claude Code.",
+          "ChatGPT and Codex are rumored to have upgraded stereo sound generation.",
+          "OPENAI : Sam Altman is proposing a U.S."
+        ],
+        "why_devs": "These updates give developers lighter local runtimes and better tools to test frontier models on consumer hardware."
+      },
+      "headline": "New local engines and compressed reasoning models hit developer feeds",
+      "image_url": "https://i.ibb.co/N2vNTcFn/ai-brief-05aa7e55c3f5.png",
+      "models": [
+        "Neutrino-2",
+        "Inkling 2 Mini",
+        "Mistral 5 Nano",
+        "Qwen4-35B-A3B",
+        "GLM 5.4",
+        "Claude"
+      ],
+      "narrative_hook": "Three different model optimizations dropped into local runtimes this week, and the thing I can't stop thinking about is a 26-billion parameter model shrinking down to just 4.8 GB.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three different model optimizations dropped into local runtimes this week, and the thing I can't stop thinking about is a 26-billion parameter model shrinking down to just 4.8 GB.</b>\n\n🧬 <b>In this brief:</b> Neutrino-2 · Inkling 2 Mini · Mistral 5 Nano · Qwen4-35B-A3B · GLM 5.4 · Claude\n\n<b>1/ Neutrino-2 Compressed Reasoning Model</b>\nFermion Research compressed a reasoning model down to 4.8 GB.\nIt achieves 80 tokens/sec on an M5 Mac with an acceleration module.\nGPQA-Diamond accuracy dropped from 85.6 to 78.8 percent.\nRunning reasoning models locally without massive hardware lowers the barrier for edge agents.\n<i>the model card is up</i>\n\n<b>2/ Inferrax Open Engine for Apple Silicon</b>\nInferrax launched as an open engine for Mac with Apple Silicon.\nIt runs Mistral 5 Nano using 23 GiB of memory instead of 43 GiB.\nIt includes a built-in API server compatible with OpenAI and Anthropic formats.\nReducing memory overhead allows large mixture-of-experts models to run efficiently on consumer hardware.\n<i>github repository and benchmarks are public</i>\n\n<b>3/ Claude Formalizes Quantum Topology in Lean</b>\nMathematician David Jordan and Anthropic published formalization results.\nThe library covers nearly an entire field with 77 million lines and 25 thousand definitions.\nAgents operating in 9 roles increased the proof generation rate significantly.\nAutonomous mathematical formalization proves agents can reliably handle massive, highly rigorous codebases.\n<i>research paper published by Anthropic</i>\n\n<b>4/ Yandex AI Studio Releases GLM 5.4</b>\nYandex B2B Tech opened access to GLM 5.4 via Yandex AI Studio.\nThe model is designed for software development and multi-step agent workflows.\nIt integrates into tools like Sourcecraft, Codex, and OpenCode.\nLocalized enterprise endpoints provide direct API access for automated code generation pipelines.\n<i>official platform announcement</i>\n\n<b>5/ Netviz Network Architecture Visualizer</b>\nNetviz released as a browser application for visual network design.\nDevelopers can map servers, proxies, and databases to animate data flows.\nQuick visual tooling helps document complex distributed microservice layouts.\n<i>github repository is public</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Boris Cherny shared 12 tips on working with Claude Code.</i>\n◻️ <i>ChatGPT and Codex are rumored to have upgraded stereo sound generation.</i>\n◻️ <i>OPENAI : Sam Altman is proposing a U.S.</i>\n\n<i>What is your preferred local runtime for squeezing large mixture-of-experts models onto consumer hardware?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-25T12:49:55.661025Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "research_report",
+        "demo_or_benchmark",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3764,
+      "topic_key": "local-inference-and-formal-verification",
+      "video_id": "tg-20261225-02f39764cf",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -34039,14 +34153,14 @@
     }
   ],
   "rumour_memory": {
-    "agents antigravity free google opened plus pro remote trial users": "2026-12-21",
     "already altman aspects critical humans models point reached sam smarter suggested turning": "2026-12-24",
+    "altman openai proposing sam": "2026-12-25",
     "anthropic claude cyber cybersecurity gpt including models openai opus presented sonnet": "2026-12-23",
     "astra augmented developer doom gpt ported reality using": "2026-12-24",
-    "benchmark doubled nearly performance rattle rust test": "2026-12-21",
+    "boris cherny claude code shared tips working": "2026-12-25",
     "brief daily": "2026-12-24",
     "charts growth shared thibault token usage": "2026-12-22",
-    "chatgpt quota reset usage": "2026-12-21",
+    "chatgpt codex generation rumored sound stereo upgraded": "2026-12-25",
     "cyber exploitbench gpt plus scored": "2026-12-23",
     "launches mistral models transcription voice voxtral": "2026-12-22"
   },
