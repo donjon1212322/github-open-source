@@ -163,15 +163,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-07",
-      "fingerprint": "2026-12-07|True|published|1|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 1
-    },
-    {
       "date": "2026-12-08",
       "fingerprint": "2026-12-08|True|published|0|0.0000|4",
       "kept": 4,
@@ -430,6 +421,15 @@
       "published": true,
       "ratio": 0.0,
       "reason": "published",
+      "removed": 0
+    },
+    {
+      "date": "2026-12-25",
+      "fingerprint": "2026-12-25|False|news_already_published|0|0.0000|0",
+      "kept": 0,
+      "published": false,
+      "ratio": 0.0,
+      "reason": "news_already_published",
       "removed": 0
     }
   ],
@@ -1664,9 +1664,8 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-25T12:49:55.661196Z",
-      "reason": "published",
-      "telegram_message_id": 3764
+      "finished_at": "2026-12-25T21:48:50.439687Z",
+      "reason": "already_published"
     },
     "news-article": {
       "devto_id": 5362084,
@@ -34492,7 +34491,7 @@
       "last_schedule": "13 15 * * *",
       "late_ignored": 13,
       "notified": true,
-      "skipped_brief": ""
+      "skipped_brief": "already_published"
     }
   },
   "seen_repos": {
