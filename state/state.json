@@ -1534,16 +1534,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-24",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1798136034.4091084,
-      4055
+      1798161233.292695,
+      4110
     ],
     [
-      1798136038.1352682,
-      1479
+      1798161239.4668996,
+      1502
     ]
   ],
   "last_runs": {
@@ -1645,9 +1645,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-24T01:14:05.738977Z",
-      "repo": "huhdept/winrust",
-      "telegram_message_id": 3759
+      "finished_at": "2026-12-25T01:14:08.008755Z",
+      "repo": "deadinternetstudios/100x-engineer-skill",
+      "telegram_message_id": 3763
     },
     "publish:us_midday": {
       "finished_at": "2026-12-24T18:14:04.321796Z",
@@ -10444,6 +10444,144 @@
       "views_measured_24h": 85,
       "views_measured_24h_age": 25.0,
       "visual_host": "readme",
+      "visual_kind": "readme"
+    },
+    "deadinternetstudios/100x-engineer-skill": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 11,
+      "created_at": "2026-11-23T11:06:07Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "description_fp": "d783150c403e650d",
+      "forks": 629,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "generated": {
+        "article_markdown": "## What it is\n\n100x is an agent skill designed to bridge the gap between AI-generated code demos and robust production applications. Rather than acting as a standalone editor, it plugs into existing harness environments like Claude Code, Cursor, and Codex. It takes a single prompt, determines the hidden requirements of the application, builds the full scope, and subjects the code to adversarial testing.\n\n## Why it matters\n\nMost coding agents stop the moment syntax compiles and a basic happy path works. Developers are left cleaning up missing edge cases, unhandled errors, and brittle state logic. 100x changes this dynamic by introducing an automated review loop where a separate judge process attempts to break the implementation, iterating until the code satisfies strict correctness criteria.\n\n## Key features\n\n- Automated judge loops that attack and refine generated code iteratively\n- Comprehensive receipt generation documenting failing and passing test states\n- Seamless integration with existing harnesses like Claude Code, Cursor, and Codex\n- Focus on property-based testing and formal verification principles\n\n## Quick start\n\nTo get started with 100x, install the package globally using npm:\n\n```bash\nnpm install -g 100x-engineer-skill\n```\n\n## Who should try it\n\nThis tool is built for software engineers who rely heavily on AI coding assistants but spend too much time debugging incomplete implementations, missing edge cases, and brittle UI flows.\n\n## Verdict\n\n100x successfully tackles the reliability problem in AI-assisted development. While it increases total execution time by running multiple validation rounds, it saves hours of manual debugging.",
+        "article_title": "100x Engineer Skill: Turn Prompts into Verified Production Code",
+        "card_hook": "Coding agents that actually finish the job",
+        "card_subline": "A skill that makes your coding agent test, break, and verify its own output before declaring success",
+        "category": "AI",
+        "discussion_question": "Which coding agent do you currently pair with your daily workflow?",
+        "hook": "Open-source agent skill that turns coding prompts into production-ready code with formal verification",
+        "key_features": [
+          "Runs iterative validation loops where a separate judge process attacks the generated code",
+          "Compatible with Claude Code, Cursor, Codex, OpenCode, and Pi",
+          "Generates detailed text receipts documenting failing and passing states",
+          "Requires Node.js 22 or higher to execute agent workflows",
+          "Built on formal methods and property-based testing principles"
+        ],
+        "llm_used": true,
+        "quick_start": "npm install -g 100x-engineer-skill",
+        "safety": "ok",
+        "safety_reason": "Legitimate developer tooling and AI coding assistant extension.",
+        "scene": "You prompt your coding agent to build a new feature, watch it write files for five minutes, and read a cheerful message saying the task is complete.",
+        "social_text": "Turn AI coding prompts into verified, production-ready applications with an automated judge loop.",
+        "summary": "100x operates as an extension layer for existing coding agents, adding a validation loop where an independent judge process tests and breaks the generated code. Instead of stopping at a functional demo, it iterates through builds and property checks until meeting pre-defined completion criteria. It integrates directly into developer workflows without requiring a change of model or editor.",
+        "surfaces": {
+          "Facebook_body": "Writing code with artificial intelligence can save time, but fixing broken demos often takes longer than writing the program yourself. A new open-source tool fixes this problem by adding an automated testing step to your existing workflow.\n\nInstead of trusting the first draft, an independent background process attacks and tests the generated code, running iterative checks until the program meets strict completion rules. It works alongside tools you already use, creating a detailed receipt of what passed and what failed.\n\nThis project is built for developers who rely on AI coding assistants but need reliable, production-ready output rather than fragile prototypes. It runs locally and integrates smoothly without forcing you to switch editors or change your setup.",
+          "Facebook_headline": "Stop debugging broken AI-generated code",
+          "Facebook_lead": "This open-source extension tests and fixes code generated by AI assistants before you use it, saving hours of manual debugging.",
+          "bluesky_headline": "Turn AI code prompts into verified production software",
+          "bluesky_lead": "An extension for coding assistants that tests and fixes generated code automatically.",
+          "devto_body": "## What it is\n\n100x is an open-source agent skill designed to bridge the gap between quick AI prototypes and production-ready software. Developed by a former Cursor engineer, it operates as an extension layer for existing coding assistants, adding a rigorous validation loop to catch bugs before manual review begins.\n\n## How it works\n\nWhen you issue a prompt, the system does not simply output the first working draft. Instead, an independent judge process tests, attacks, and breaks the generated code. It runs iterative builds and property-based checks, looping until the code satisfies predefined completion criteria. It generates detailed text receipts documenting both passing and failing states.\n\n## Key features\n\n- Iterative validation loops with a separate judge process\n- Compatibility with Claude Code, Cursor, Codex, OpenCode, and Pi\n- Detailed text receipts for test runs\n- Built on formal methods and property-based testing principles\n\n## Getting started\n\nEnsure you have Node.js 22 or higher installed. Clone the repository from GitHub and integrate the skill into your preferred agent workflow.\n\n## When not to use it\n\nBecause the system runs multiple validation cycles and attacks the code iteratively, it adds significant execution time to agent tasks. Avoid using it if speed is your absolute priority over correctness.",
+          "devto_requirements": [
+            "Node.js 22 or higher"
+          ],
+          "seo_description": "Turn AI coding prompts into verified production software with this open-source validation skill for developers.",
+          "seo_query": "AI code verification tool for developers",
+          "seo_title": "AI code verification tool - 100x-engineer-skill",
+          "telegraph_angle": "Explore how automated verification loops solve the reliability crisis in AI-generated code and examine the trade-off of increased execution time."
+        },
+        "tension": "You click the new UI button, and nothing happens because the agent ignored edge cases, dropped database constraints, or failed basic state handling.",
+        "turn": "100x inserts a verification loop into your existing agent, forcing it to test and fix its own code against adversarial checks before stopping.",
+        "verdict": "An essential workflow addition for developers tired of debugging AI-generated demos, though it adds significant execution time to agent tasks.",
+        "who_for": "Developers using AI coding assistants who need production-ready code rather than broken demos.",
+        "why_now": "As coding agents become standard in developer workflows, the bottleneck has shifted from generating code to reliably verifying correctness without manual testing."
+      },
+      "homepage": "",
+      "id": 1468649172,
+      "image_url": "https://i.ibb.co/wh0Fxt8S/deadinternetstudios-100x-engineer-skill-readme-preview-e5f8c730564f.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "Dockerfile": 1397,
+        "JavaScript": 2988568,
+        "Shell": 2662
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/100x.sm.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/asked.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/needed.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/cook.sm.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/receipt.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/norules.svg",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/readme/pictures/dollarflow-home.webp",
+        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/readme/pictures/dollarflow-valuation.webp"
+      ],
+      "name": "100x-engineer-skill",
+      "open_issues": 0,
+      "published_at": "2026-12-25T01:14:08.008429Z",
+      "pushed_at": "2026-12-24T22:22:09Z",
+      "readme_fp": "879e287e00697a64",
+      "repo_id": 1468649172,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.44,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 9686,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3763",
+      "telegram_message_id": 3763,
+      "telegraph_url": "https://telegra.ph/100x-Engineer-Skill-Turn-Prompts-into-Verified-Production-Code-12-25",
+      "topics": [
+        "agent-skill",
+        "agent-tools",
+        "agentic-engineering",
+        "ai-agent-skills",
+        "ai-code-review",
+        "ai-coding-agent",
+        "ai-skills",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex-cli",
+        "codex-skill",
+        "cursor-ai",
+        "formal-methods",
+        "formal-verification",
+        "model-checking",
+        "openai-codex",
+        "property-based-testing",
+        "skill-library",
+        "verification",
+        "windsurf"
+      ],
+      "updated_at": "2026-12-25T00:35:50Z",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "visual_host": "imgbb",
       "visual_kind": "readme"
     },
     "debpalash/voicestudio": {
@@ -31330,150 +31468,6 @@
     {
       "archived": false,
       "contributors_count": 11,
-      "created_at": "2026-11-23T11:06:07Z",
-      "default_branch": "main",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "disabled": false,
-      "fork": false,
-      "forks": 629,
-      "forks_count": 629,
-      "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1468649172,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "Dockerfile": 1397,
-        "JavaScript": 2988568,
-        "Shell": 2662
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/100x.sm.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/asked.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/needed.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/cook.sm.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/receipt.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/img/readme/norules.svg",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/readme/pictures/dollarflow-home.webp",
-        "https://raw.githubusercontent.com/DeadInternetStudios/100x-engineer-skill/main/docs/readme/pictures/dollarflow-valuation.webp"
-      ],
-      "name": "100x-engineer-skill",
-      "non_software_reason": "",
-      "open_issues": 0,
-      "open_issues_count": 0,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-24T22:22:09Z",
-      "readme": "",
-      "readme_excerpt": "<!-- Built with github-readmes. The pictures are generated files, edit the spec and build again. -->\n\n<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-reduced-motion: reduce) and (min-width: 760px)\" srcset=\"docs/img/readme/100x.lg.still.svg\">\n    <source media=\"(prefers-reduced-motion: reduce)\" srcset=\"docs/img/readme/100x.sm.still.svg\">\n    <source media=\"(min-width: 760px)\" srcset=\"docs/img/readme/100x.lg.svg\">\n    <img src=\"docs/img/readme/100x.sm.svg\" width=\"100%\" alt=\"100x Engineer Skill. One sentence in, finished product out. 18 months of R&amp;D at Cursor/SpaceXSI. The Guy Fawkes mask above a blue city at night.\">\n  </picture>\n</p>\n\n<div align=\"center\">\n\n# 100x ENGINEER SKILL\n\n<p align=\"center\">\n<a href=\"https://github.com/DeadInternetStudios/100x-engineer-skill/actions/workflows/ci.yml?query=branch%3Amain\" title=\"Build status of the main branch\"><picture><source media=\"(min-width: 1100px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/build.svg?row=lg&v=2\"><source media=\"(max-width: 540px)\" srcset=\"https://deadinternet.com/badges/100x-engineer-skill/build.svg?row=lg&v=2\"><img src=\"https://deadinternet.com/badges/100x-engineer-skill/build.svg?row=sm\" ",
-      "readme_len": 30065,
-      "repo_id": 1468649172,
-      "score": 60.44,
-      "score_parts": {
-        "acceleration": 0.7,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.24,
-        "age_days": 31.6,
-        "appeal": 0.426,
-        "burst": 0.13,
-        "community": 0.074,
-        "content": 0.463,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 13.05,
-        "forks_rate": 0.519,
-        "freshness": 0.815,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 1.0,
-        "reliability": 0.5,
-        "stars_per_day": 318.74
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-03",
-          3629,
-          381
-        ],
-        [
-          "2026-12-04",
-          3992,
-          394
-        ],
-        [
-          "2026-12-06",
-          4485,
-          422
-        ],
-        [
-          "2026-12-10",
-          5878,
-          484
-        ],
-        [
-          "2026-12-14",
-          6811,
-          525
-        ],
-        [
-          "2026-12-18",
-          7673,
-          546
-        ],
-        [
-          "2026-12-21",
-          8376,
-          569
-        ],
-        [
-          "2026-12-22",
-          8788,
-          594
-        ]
-      ],
-      "stargazers_count": 9685,
-      "stars": 9685,
-      "topics": [
-        "agent-skill",
-        "agent-tools",
-        "agentic-engineering",
-        "ai-agent-skills",
-        "ai-code-review",
-        "ai-coding-agent",
-        "ai-skills",
-        "claude-code-plugins",
-        "claude-code-skill",
-        "codex-cli",
-        "codex-skill",
-        "cursor-ai",
-        "formal-methods",
-        "formal-verification",
-        "model-checking",
-        "openai-codex",
-        "property-based-testing",
-        "skill-library",
-        "verification",
-        "windsurf"
-      ],
-      "updated_at": "2026-12-25T00:16:47Z",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
-    },
-    {
-      "archived": false,
-      "contributors_count": 11,
       "created_at": "2026-12-12T11:38:12Z",
       "default_branch": "main",
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 26.0–27.4 beta & TrollStore)",
@@ -43072,8 +43066,8 @@
     "deadinternetstudios/100x-engineer-skill": {
       "first_seen_at": "2026-11-28T00:25:51.952253Z",
       "full_name": "DeadInternetStudios/100x-engineer-skill",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-25T00:26:03.590223Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-25T01:14:08.008722Z",
       "repo_id": 1468649172,
       "sources": [
         "github_search",
@@ -43117,7 +43111,7 @@
         ],
         [
           "2026-12-25",
-          9685,
+          9686,
           629
         ]
       ]
