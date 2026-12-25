@@ -1535,16 +1535,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-25",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1798212689.0389602,
-      3938
+      1798222434.772247,
+      4087
     ],
     [
-      1798212696.5044858,
-      1507
+      1798222439.7895465,
+      1491
     ]
   ],
   "last_runs": {
@@ -1652,9 +1652,9 @@
       "telegram_message_id": 3763
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-24T18:14:04.321796Z",
-      "repo": "thtbee/nectarlink",
-      "telegram_message_id": 3762
+      "finished_at": "2026-12-25T18:14:06.485507Z",
+      "repo": "aliumutidiz/frame-rust",
+      "telegram_message_id": 3766
     },
     "publish:us_morning": {
       "finished_at": "2026-12-25T15:31:45.495469Z",
@@ -8562,6 +8562,142 @@
       "views_measured_24h_age": 25.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
+    },
+    "aliumutidiz/frame-rust": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 23,
+      "created_at": "2026-12-13T16:05:35Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:44:06.485144+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-25T18:44:06.485144+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
+      "description_fp": "383601ea30d6a11f",
+      "forks": 84,
+      "full_name": "aliumutidiz/frame-rust",
+      "generated": {
+        "article_markdown": "## What it is\n\nframe-rust is a lightweight live wallpaper engine written in Rust for Windows and Linux. It sits quietly behind your desktop icons, rendering interactive scenes, videos, web pages, and Live2D models with minimal resource consumption. The application is designed to bypass heavy resource usage while giving users full control over their desktop environment.\n\n## Why it matters\n\nCustomizing desktop backgrounds often comes with a heavy performance tax, frequently forcing users to run resource-heavy background tasks that drain laptop batteries and impact development workflows. By leveraging Rust and modern graphics abstractions, this project provides a lean alternative that integrates with existing assets like Steam Workshop subscriptions while supporting independent media formats.\n\n## Key features\n\n- Native playback for Wallpaper Engine scenes, particle effects, and audio-reactive elements.\n- Hardware-decoded video playback supporting formats like MP4, MKV, WebM, and GIF.\n- Web-based wallpaper execution using standard HTML and JavaScript APIs.\n- Live2D Cubism model rendering with integrated physics and cursor tracking.\n- Automated pause rules triggered by fullscreen windows, battery saver states, or specific applications.\n\n## Quick start\n\nTo verify downloads securely on Windows using the GitHub CLI, run:\n\n```powershell\ngh attestation verify <the file you downloaded> --repo aliumutidiz/frame-rust\n```\n\nFor Linux systems such as Ubuntu, install the package using apt:\n\n```sh\nsudo apt install ./frame-rust_*_amd64.deb\n```\n\n## Who should try it\n\nThis utility fits developers and desktop customization enthusiasts who want animated backgrounds without sacrificing system performance. It is particularly useful for those looking to ditch heavy proprietary background software in favor of an open-source solution.\n\n## Verdict\n\nframe-rust successfully delivers a performant, modular alternative for managing dynamic desktop backgrounds. While Linux integration and certain advanced features are still maturing, the Windows experience is stable and remarkably light on system resources.",
+        "article_title": "frame-rust: A Lightweight Live Wallpaper Engine in Rust",
+        "card_hook": "Live wallpapers in Rust",
+        "card_subline": "Run Wallpaper Engine scenes, videos, web pages, and Live2D models behind your desktop icons with low resource usage",
+        "category": "DevTools",
+        "discussion_question": "Which wallpaper format do you usually run on your desktop?",
+        "hook": "Rust live wallpaper engine for Windows and Linux that runs Wallpaper Engine scenes, videos, web pages, and Live2D models",
+        "key_features": [
+          "Supports Wallpaper Engine scenes, effects, particles, and audio reactivity",
+          "Plays MP4, MKV, WebM, and GIF files with hardware video decoding",
+          "Renders HTML and JavaScript web wallpapers using WebView2",
+          "Runs Live2D Cubism 3, 4, and 5 models with physics and idle motions",
+          "Embeds Windows executable applications directly behind the desktop icons",
+          "Pauses automatically during fullscreen apps, maximized windows, or on battery"
+        ],
+        "llm_used": true,
+        "quick_start": "gh attestation verify frame-rust-*-win64-setup.msi --repo aliumutidiz/frame-rust",
+        "safety": "ok",
+        "safety_reason": "Legitimate desktop customization software written in Rust.",
+        "scene": "You open Task Manager while working and notice your desktop wallpaper utility consuming hundreds of megabytes of RAM and regular GPU cycles.",
+        "social_text": "Run Wallpaper Engine scenes, videos, and Live2D models behind your desktop icons with low RAM and GPU usage using this Rust wallpaper engine.",
+        "summary": "This application renders custom visual layers directly behind desktop icons using a modular Rust engine. It interfaces with Steam to read existing subscriptions while offering standalone playback pipelines for various media formats. When fullscreen applications launch or battery saving modes trigger, the rendering loop pauses to conserve hardware resources.",
+        "surfaces": {
+          "Facebook_body": "Transform your computer desktop with moving backgrounds, videos, interactive web pages, and animated characters that sit right behind your icons without draining your system resources. When you open a fullscreen application or your computer runs on battery power, the background pauses automatically to keep your hardware running smoothly.\n\nThis application is built using a modular system designed for speed and efficiency. It connects with existing desktop customization platforms to load community-created scenes, and it includes built-in players for standard video files and web animations. Hardware acceleration helps keep memory and graphics card usage low compared to traditional background players.\n\nIt is built for power users and developers who want a responsive, customizable desktop experience without the heavy resource overhead of standard background utilities. Windows 10 and 11 users get full feature support, while Linux users can test the experimental version.",
+          "Facebook_headline": "Put animated backgrounds on your desktop without slowing down your PC",
+          "Facebook_lead": "Turn videos, web pages, and interactive scenes into your desktop background while saving system resources.",
+          "bluesky_headline": "Run live desktop wallpapers with low resource use",
+          "bluesky_lead": "A fast Rust background engine for Windows and Linux that handles videos, web pages, and animations.",
+          "devto_body": "## What it is\n\nframe-rust is a high-performance live wallpaper engine written in Rust for Windows and Linux. It renders custom visual layers directly behind desktop icons, supporting multiple media formats including standard video files, interactive web pages, Live2D models, and scenes from popular desktop customization platforms.\n\n## How it works\n\nThe application uses a modular Rust architecture built on top of modern graphics abstractions. It interfaces with Steam to read existing subscriptions while maintaining standalone pipelines for various media types. A built-in resource management loop detects fullscreen applications and battery saver states, pausing rendering automatically to conserve CPU and GPU resources.\n\n## Key features\n\n- Full support for Wallpaper Engine scenes, particle effects, and audio reactivity\n- Hardware-accelerated playback for MP4, MKV, WebM, and GIF files\n- HTML and JavaScript rendering via WebView2 for interactive web backgrounds\n- Live2D Cubism 3, 4, and 5 model support with physics and idle motions\n- Direct embedding of Windows executable applications behind desktop icons\n\n## Getting started\n\nTo run frame-rust, clone the repository from GitHub, ensure you have the required Rust toolchain installed, and build the project using cargo.\n\n```bash\ngit clone https://github.com/aliumutidiz/frame-rust.git\ncd frame-rust\ncargo build --release\n```\n\n## When not to use it\n\nLinux support is currently experimental, so users looking for a stable out-of-the-box Linux experience may want to wait for further updates. Systems with very limited graphics hardware may experience performance dips when running complex Live2D models or heavy web wallpapers.",
+          "devto_requirements": [
+            "Windows 10/11 or Linux",
+            "Rust toolchain"
+          ],
+          "seo_description": "Run animated wallpapers, videos, and web pages behind your desktop icons with low resource usage using this open-source Rust engine.",
+          "seo_query": "open source live wallpaper engine windows",
+          "seo_title": "Rust Live Wallpaper Engine - Open Source Background Tool",
+          "telegraph_angle": "Explain the architecture choices behind building a high-performance wallpaper engine in Rust and the trade-offs of supporting diverse media formats."
+        },
+        "tension": "Heavy desktop customization tools drain laptop batteries, steal GPU resources from active development environments, and force you to run proprietary bloatware just to play a looped background video.",
+        "turn": "This Rust-based engine strips away the overhead by handling multiple media types natively and sleeping instantly when a fullscreen IDE or browser covers the screen.",
+        "verdict": "A lightweight alternative for managing desktop backgrounds, though Linux support remains experimental.",
+        "who_for": "Developers and power users who want animated or interactive desktop wallpapers without heavy resource overhead.",
+        "why_now": "The maturity of wgpu and cross-platform desktop tooling makes it practical to build high-performance native desktop utilities in Rust."
+      },
+      "homepage": "",
+      "id": 1495221850,
+      "image_url": "https://i.ibb.co/6cwvpKjV/aliumutidiz-frame-rust-readme-preview-2b13b0f9e23a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "CSS": 86435,
+        "HTML": 122215,
+        "JavaScript": 323512,
+        "Rust": 5113535,
+        "Shell": 66047
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/hero.webp",
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/pages.webp",
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/now-playing.webp",
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/benchmark-memory.svg",
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/benchmark-gpu.svg",
+        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/crates/ui/assets/logo.png"
+      ],
+      "name": "frame-rust",
+      "open_issues": 13,
+      "published_at": "2026-12-25T18:14:06.485172Z",
+      "pushed_at": "2026-12-25T15:52:36Z",
+      "readme_fp": "d2d2f185d84c5af8",
+      "repo_id": 1495221850,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 52.3,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1841,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3766",
+      "telegram_message_id": 3766,
+      "telegraph_url": "https://telegra.ph/frame-rust-A-Lightweight-Live-Wallpaper-Engine-in-Rust-12-25",
+      "topics": [
+        "animated-wallpaper",
+        "cubism",
+        "desktop-app",
+        "desktop-wallpaper",
+        "directx12",
+        "dx12",
+        "live-wallpaper",
+        "live2d",
+        "rust",
+        "video-wallpaper",
+        "wallpaper",
+        "wallpaper-engine",
+        "webview2",
+        "wgpu",
+        "windows",
+        "windows-11"
+      ],
+      "updated_at": "2026-12-25T17:59:30Z",
+      "url": "https://github.com/aliumutidiz/frame-rust",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
     },
     "anefzaoui/misterdownloadmanager": {
       "articles": {},
@@ -32495,111 +32631,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 19,
-      "created_at": "2026-12-13T16:05:35Z",
-      "default_branch": "main",
-      "description": "Lightweight Windows 10/11 live wallpaper engine in Rust — supports Wallpaper Engine scenes, Live2D (Cubism 3/4/5), video, web & apps with low RAM/GPU usage.",
-      "disabled": false,
-      "fork": false,
-      "forks": 80,
-      "forks_count": 80,
-      "full_name": "aliumutidiz/frame-rust",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1495221850,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "CSS": 85711,
-        "HTML": 120801,
-        "JavaScript": 322358,
-        "Rust": 5025993,
-        "Shell": 65678
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/hero.webp",
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/pages.webp",
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/now-playing.webp",
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/benchmark-memory.svg",
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/docs/assets/benchmark-gpu.svg",
-        "https://raw.githubusercontent.com/aliumutidiz/frame-rust/main/crates/ui/assets/logo.png"
-      ],
-      "name": "frame-rust",
-      "non_software_reason": "",
-      "open_issues": 20,
-      "open_issues_count": 20,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-24T12:33:09Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"crates/ui/assets/logo.png\" alt=\"frame-rust logo\" width=\"96\" />\n</p>\n\n<h1 align=\"center\">frame-rust</h1>\n\n<p align=\"center\">\n  <b>Live wallpapers for Windows and Linux, written in Rust.</b><br />\n  Your Wallpaper Engine scenes, videos, web pages, Live2D models and apps, running behind your desktop icons.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/aliumutidiz/frame-rust/releases/latest\"><img src=\"https://img.shields.io/badge/Download%20for%20Windows-2ea043?style=for-the-badge\" alt=\"Download for Windows\" /></a>\n  <a href=\"#linux\"><img src=\"https://img.shields.io/badge/Get%20it%20for%20Linux%20(experimental)-E95420?style=for-the-badge\" alt=\"Get it for Linux (experimental)\" /></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/aliumutidiz/frame-rust/releases/latest\"><img src=\"https://img.shields.io/github/v/release/aliumutidiz/frame-rust?color=2ea043&label=release\" alt=\"Latest release\" /></a>\n  <a href=\"https://github.com/aliumutidiz/frame-rust/releases\"><img src=\"https://img.shields.io/github/downloads/aliumutidiz/frame-rust/total?color=2ea043&label=downloads\" alt=\"Total downloads\" /></a>\n  <a href=\"LICENSE\"><img src=\"https://img.shiel",
-      "readme_len": 16577,
-      "repo_id": 1495221850,
-      "score": 52.3,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 11.3,
-        "appeal": 0.796,
-        "burst": 0.667,
-        "community": 0.593,
-        "content": 0.463,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 7.05,
-        "forks_rate": 0.185,
-        "freshness": 0.37,
-        "growth": 0.63,
-        "growth_measured": 0,
-        "popularity": 0.481,
-        "reliability": 0.5,
-        "stars_per_day": 152.81
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-25",
-          1734,
-          80
-        ]
-      ],
-      "stargazers_count": 1734,
-      "stars": 1734,
-      "topics": [
-        "animated-wallpaper",
-        "cubism",
-        "desktop-app",
-        "desktop-wallpaper",
-        "directx12",
-        "dx12",
-        "live-wallpaper",
-        "live2d",
-        "rust",
-        "video-wallpaper",
-        "wallpaper",
-        "wallpaper-engine",
-        "webview2",
-        "wgpu",
-        "windows",
-        "windows-11"
-      ],
-      "updated_at": "2026-12-24T23:56:05Z",
-      "url": "https://github.com/aliumutidiz/frame-rust"
-    },
-    {
-      "archived": false,
       "contributors_count": 37,
       "created_at": "2026-11-21T14:40:27Z",
       "default_branch": "main",
@@ -36582,8 +36613,8 @@
     "aliumutidiz/frame-rust": {
       "first_seen_at": "2026-12-25T00:26:03.592584Z",
       "full_name": "aliumutidiz/frame-rust",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-25T00:26:03.592586Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-25T18:14:06.485480Z",
       "repo_id": 1495221850,
       "sources": [
         "github_search"
@@ -36591,8 +36622,8 @@
       "star_history": [
         [
           "2026-12-25",
-          1734,
-          80
+          1841,
+          84
         ]
       ]
     },
