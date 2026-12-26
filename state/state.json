@@ -1588,16 +1588,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-26",
-    "units": 18
+    "units": 24
   },
   "gemini_window": [
     [
-      1798298037.3137338,
-      4058
+      1798308837.5660343,
+      4028
     ],
     [
-      1798298043.6817067,
-      1507
+      1798308841.4453561,
+      1571
     ]
   ],
   "last_runs": {
@@ -1702,9 +1702,9 @@
       "telegram_message_id": 3767
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-25T18:14:06.485507Z",
-      "repo": "aliumutidiz/frame-rust",
-      "telegram_message_id": 3766
+      "finished_at": "2026-12-26T18:14:09.980705Z",
+      "repo": "whstudio123/chipcell",
+      "telegram_message_id": 3770
     },
     "publish:us_morning": {
       "finished_at": "2026-12-26T15:14:13.543270Z",
@@ -31083,6 +31083,122 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "whstudio123/chipcell": {
+      "articles": {},
+      "card_style": "",
+      "category": "CLI",
+      "contributors_count": 1,
+      "created_at": "2026-12-21T10:00:52Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:44:09.980247+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:44:09.980247+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "description_fp": "42acf03b2174db82",
+      "forks": 248,
+      "full_name": "whstudio123/ChipCell",
+      "generated": {
+        "article_markdown": "## What it is\n\nChipCell is a C project that implements a single-chip LTE base station on an ESP32-S31 microcontroller. It handles radio timing, baseband processing, subscriber authentication, and IP traffic for a commercial phone without requiring an external software-defined radio or a separate core network.\n\n## Why it matters\n\nPrototyping cellular interactions typically demands heavy infrastructure. By fitting baseband operations onto a single microcontroller, this project strips away external dependencies, offering a compact platform for exploring low-level radio frequency generation and microcontroller capabilities.\n\n## Key features\n\n- Operates as a single-chip LTE base station handling baseband processing and IP traffic on an ESP32-S31\n- Uses precomputed reusable waveform tables and XOR masks to minimize real-time compute overhead\n- Employs dual-core parallel processing to handle uplink decoding and downlink waveform staging\n- Reverse engineers the ESP32-S31 TX RC filter register pair and mode bit for transmit bandwidth control\n- Serves local HTTP pages directly to commercial smartphones over LTE Band 41 at 2500 MHz\n\n## Quick start\n\nTo build the firmware from source using the pinned ESP-IDF, run the following commands in a clean project root:\n\n```sh\nidf.py --preview set-target esp32s31\nidf.py --preview build\n```\n\n## Who should try it\n\nEmbedded systems developers and researchers with access to RF-shielded environments who want to study microcontroller-based cellular transmission and baseband scheduling.\n\n## Verdict\n\nAn incredible technical achievement for hardware enthusiasts, but its strict hardware requirements and fixed cell layouts limit it strictly to experimental lab use.",
+        "article_title": "ChipCell: Single-Chip LTE Base Station on an ESP32-S31",
+        "card_hook": "LTE base station on a microcontroller",
+        "card_subline": "Run a single-chip LTE base station on an ESP32-S31 to authenticate a SIM and serve web pages",
+        "category": "CLI",
+        "discussion_question": "Which cellular band would you test first if you had a single-chip base station?",
+        "hook": "C library that runs a single-chip LTE base station on an ESP32-S31 to serve web pages directly to mobile phones",
+        "key_features": [
+          "Operates as a single-chip LTE base station handling baseband processing and IP traffic on an ESP32-S31",
+          "Uses precomputed reusable waveform tables and XOR masks to minimize real-time compute overhead",
+          "Employs dual-core parallel processing to handle uplink decoding and downlink waveform staging",
+          "Reverse engineers the ESP32-S31 TX RC filter register pair and mode bit for transmit bandwidth control",
+          "Serves local HTTP pages directly to commercial smartphones over LTE Band 41 at 2500 MHz"
+        ],
+        "llm_used": true,
+        "quick_start": "idf.py --preview set-target esp32s31 && idf.py --preview build",
+        "safety": "dual_use",
+        "safety_reason": "The project involves RF transmission and cellular base station functionality which requires proper regulatory authorization and a shielded environment to prevent illegal spectrum interference.",
+        "scene": "You are trying to test cellular communication protocols in a lab, but your setup requires bulky software-defined radios and complex core network software just to get a single phone to connect.",
+        "social_text": "Run a single-chip LTE base station on an ESP32-S31 to authenticate a SIM and serve web pages directly to phones.",
+        "summary": "ChipCell leverages precomputed waveform pages, lookup tables, and parallel dual-core processing on an ESP32-S31 microcontroller to handle radio timing, baseband processing, and subscriber authentication. By minimizing real-time compute requirements and utilizing a narrow slice of spectrum, the system manages to transmit LTE signals and serve local web content to commercial phones without needing an external software-defined radio or a separate core network.",
+        "surfaces": {
+          "Facebook_body": "Imagine turning a tiny, inexpensive microchip into a working cellular base station that can talk directly to ordinary mobile phones. This project lets a single small piece of hardware handle radio signals and serve local web content without needing massive towers or expensive network equipment.\n\nBy carefully precomputing waveform pages and using parallel processing on a dual-core chip, the system manages to handle subscriber authentication and transmit internet traffic locally. It uses clever engineering tricks to minimize heavy real-time computing, allowing standard commercial smartphones to connect over cellular bands directly to the microcontroller in a controlled environment.\n\nThis experiment is designed specifically for hardware hackers, embedded systems engineers, and wireless security researchers who want to explore constrained cellular hardware. It serves as a fascinating proof of concept for what is now possible on modern low-power microcontrollers, even if it is not meant for real-world telecom deployment.",
+          "Facebook_headline": "Turn a tiny chip into a private cell tower",
+          "Facebook_lead": "Send web pages directly to standard mobile phones using a single low-cost microcontroller without extra networking hardware.",
+          "bluesky_headline": "Run a cell tower on a single microchip",
+          "bluesky_lead": "Transmit mobile signals and serve web pages to commercial phones using only an ESP32-S31.",
+          "devto_body": "## What it is\n\nChipCell is a C library that turns an ESP32-S31 microcontroller into a single-chip LTE base station capable of serving web pages directly to commercial smartphones.\n\n## How it works\n\nThe system leverages precomputed reusable waveform tables and XOR masks to minimize real-time compute overhead. It employs dual-core parallel processing to handle uplink decoding and downlink waveform staging, manages radio timing, baseband processing, and subscriber authentication, and reverse engineers the ESP32-S31 TX RC filter register pair for transmit bandwidth control.\n\n## Key features\n\n- Operates as a single-chip LTE base station handling baseband processing and IP traffic\n- Uses precomputed waveform tables to reduce compute overhead\n- Dual-core parallel processing for uplink and downlink tasks\n- Serves local HTTP pages directly to commercial smartphones over LTE Band 41 at 2500 MHz\n\n## Getting started\n\nClone the repository from GitHub and ensure you are working in a shielded lab environment. The project is written in C and is intended for use with an ESP32-S31 microcontroller and a test SIM.\n\n## When not to use it\n\nThis project is entirely impractical for production network deployments and should only be used as an engineering exploration in shielded lab settings.",
+          "devto_requirements": [
+            "ESP32-S31 microcontroller",
+            "Shielded lab environment"
+          ],
+          "seo_description": "Learn how ChipCell turns an ESP32-S31 microcontroller into a single-chip LTE base station to serve web pages to mobile phones.",
+          "seo_query": "run lte base station on esp32",
+          "seo_title": "Run LTE on ESP32-S31 - Single-Chip Cellular Base Station",
+          "telegraph_angle": "Explore the engineering breakthroughs and hardware constraints that make single-chip cellular base stations possible, along with their practical limitations."
+        },
+        "tension": "Traditional test setups waste desk space and complicate simple hardware experiments by forcing you to manage heavy external infrastructure for basic subscriber authentication.",
+        "turn": "This project packs the necessary radio timing, baseband handling, and authentication logic onto a single microcontroller, though it remains restricted to a fixed cell layout and specific test environments.",
+        "verdict": "An impressive engineering exploration for hardware hackers with access to shielded labs, but entirely impractical for production network deployments.",
+        "who_for": "Embedded systems engineers and wireless security researchers exploring constrained cellular hardware.",
+        "why_now": "Microcontrollers like the ESP32-S31 now offer enough dual-core processing power and memory to make single-chip cellular baseband experiments practically feasible."
+      },
+      "homepage": "",
+      "id": 1505450793,
+      "image_url": "https://i.ibb.co/Q7w2hYYf/whstudio123-chipcell-readme-preview-48c828c26724.jpg",
+      "is_dual_use": true,
+      "is_hidden_gem": false,
+      "language": "C",
+      "languages": {
+        "Assembly": 1621,
+        "C": 295423,
+        "CMake": 5205,
+        "Linker Script": 130
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/architecture.svg",
+        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/rf/ht20_cap_60.png",
+        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/chipcell.png",
+        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/chipcell-iphone-16.jpg"
+      ],
+      "name": "ChipCell",
+      "open_issues": 1,
+      "published_at": "2026-12-26T18:14:09.980272Z",
+      "pushed_at": "2026-12-22T05:55:05Z",
+      "readme_fp": "40c5afc862aff978",
+      "repo_id": 1505450793,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 49.5,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 1232,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3770",
+      "telegram_message_id": 3770,
+      "telegraph_url": "https://telegra.ph/ChipCell-Single-Chip-LTE-Base-Station-on-an-ESP32-S31-12-26",
+      "topics": [],
+      "updated_at": "2026-12-26T17:34:54Z",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "wquguru/cicada": {
       "articles": {
         "devto": {
@@ -33531,92 +33647,6 @@
       ],
       "updated_at": "2026-12-26T00:08:37Z",
       "url": "https://github.com/qybaihe/skyphone"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-21T10:00:52Z",
-      "default_branch": "main",
-      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "disabled": false,
-      "fork": false,
-      "forks": 240,
-      "forks_count": 240,
-      "full_name": "whstudio123/ChipCell",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1505450793,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C",
-      "languages": {
-        "Assembly": 1621,
-        "C": 295423,
-        "CMake": 5205,
-        "Linker Script": 130
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/architecture.svg",
-        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/rf/ht20_cap_60.png",
-        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/chipcell.png",
-        "https://raw.githubusercontent.com/whstudio123/ChipCell/main/docs/figures/chipcell-iphone-16.jpg"
-      ],
-      "name": "ChipCell",
-      "non_software_reason": "",
-      "open_issues": 1,
-      "open_issues_count": 1,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-22T05:55:05Z",
-      "readme": "",
-      "readme_excerpt": "# <img src=\"docs/figures/chipcell.png\" width=\"64\" height=\"64\" align=\"middle\" alt=\"\"> ChipCell\n\n**English** · [简体中文](README.zh-CN.md)\n\n**How small can an LTE base station be if all you want is for one phone to load one web page?**\n\n**We fit it on a single ESP32-S31.** The same chip transmits the LTE signal, authenticates the test SIM and serves the page.\n\n> [!WARNING]\n> **RF transmission · Authorized, shielded labs only**\n>\n> Flashing, power-up or reset can start transmission even without a test subscriber. **A responding phone can keep the board transmitting indefinitely.** Close the RF enclosure and isolate the reference feed before connecting USB. Power off before opening it.\n>\n> We tested in a controlled, RF-shielded environment. Follow local spectrum regulations, obtain any required authorization and prevent interference with other users.\n\n[Quick start](docs/getting-started.md) · [Test SIM](docs/usim.md) · [Settings](docs/settings.md) · [Architecture](docs/architecture.md) · [Results](docs/results.md) · [Speed Up and Stability](docs/performance.md) · [RC filter](docs/esp32s31-rc-filter.md) · [Roadmap](ROADMAP.md)\n\n<p align=\"center\"><a href=\"docs/figures/chipcell-iphone-16.jpg\">",
-      "readme_len": 12237,
-      "repo_id": 1505450793,
-      "score": 49.5,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.6,
-        "appeal": 0.759,
-        "burst": 0.667,
-        "community": 0.278,
-        "content": 0.093,
-        "corroboration": 0.889,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 52.16,
-        "forks_rate": 0.593,
-        "freshness": 0.0,
-        "growth": 0.648,
-        "growth_measured": 0,
-        "popularity": 0.296,
-        "reliability": 0.519,
-        "stars_per_day": 260.82
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-25",
-          1166,
-          227
-        ]
-      ],
-      "stargazers_count": 1200,
-      "stars": 1200,
-      "topics": [],
-      "updated_at": "2026-12-25T23:32:38Z",
-      "url": "https://github.com/whstudio123/ChipCell"
     },
     {
       "archived": false,
@@ -79266,8 +79296,8 @@
     "whstudio123/chipcell": {
       "first_seen_at": "2026-12-25T00:26:03.626084Z",
       "full_name": "whstudio123/ChipCell",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-26T00:26:10.290037Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-26T18:14:09.980673Z",
       "repo_id": 1505450793,
       "sources": [
         "github_search",
@@ -79281,8 +79311,8 @@
         ],
         [
           "2026-12-26",
-          1200,
-          240
+          1232,
+          248
         ]
       ]
     },
