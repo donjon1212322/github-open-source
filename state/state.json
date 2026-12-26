@@ -1724,28 +1724,11 @@
     },
     "telegram_update_offset": 165231382,
     "watchdog_caps": {
-      "2026-12-25": {
+      "2026-12-26": {
         "notified": false
       }
     },
-    "watchdog_dispatches": {
-      "2026-12-25:facebook-handoff": {
-        "at": "2026-12-25T18:31:14.838322Z",
-        "attempts": 1,
-        "detail": "HTTP 204",
-        "dispatched": true,
-        "verified": true,
-        "verified_at": "2026-12-25T19:00:57.378387Z"
-      },
-      "2026-12-25:publish:us_morning": {
-        "at": "2026-12-25T15:31:00.384522Z",
-        "attempts": 1,
-        "detail": "HTTP 204",
-        "dispatched": true,
-        "verified": true,
-        "verified_at": "2026-12-25T15:51:14.256442Z"
-      }
-    }
+    "watchdog_dispatches": {}
   },
   "news_topics": [
     {
