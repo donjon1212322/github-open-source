@@ -1588,16 +1588,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-26",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1798247639.54723,
-      4021
+      1798298037.3137338,
+      4058
     ],
     [
-      1798247643.345025,
-      1530
+      1798298043.6817067,
+      1507
     ]
   ],
   "last_runs": {
@@ -1707,9 +1707,9 @@
       "telegram_message_id": 3766
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-25T15:31:45.495469Z",
-      "repo": "huami1314/facet",
-      "telegram_message_id": 3765
+      "finished_at": "2026-12-26T15:14:13.543270Z",
+      "repo": "lordnordic-debug/stradaos",
+      "telegram_message_id": 3769
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -19792,6 +19792,136 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "lordnordic-debug/stradaos": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 16,
+      "created_at": "2026-11-04T16:15:37Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A new lease on life for your vehicle’s Android screen.",
+      "description_fp": "92464ac230640acf",
+      "forks": 173,
+      "full_name": "lordnordic-debug/StradaOS",
+      "generated": {
+        "article_markdown": "## What it is\n\nStradaOS is an open-source, ad-free launcher designed specifically for in-car Android head units. It installs as a regular application directly over the existing system without requiring root access or flashing custom ROMs. Built to support older hardware starting from Android 4.1 alongside modern displays, it modernizes the dashboard experience with clean layouts, offline navigation, and vehicle telemetry integration.\n\n## Why it matters\n\nMany vehicle head units ship with outdated software, sluggish performance, and rigid interfaces that cannot be easily updated through official channels. Replacing these systems traditionally requires risky custom firmware modifications or expensive hardware swaps. StradaOS provides a safe middle ground by running as a standard launcher app, allowing users to completely revamp their car's dashboard user experience safely.\n\n## Key features\n\n- Offline OpenStreetMap navigation with voice guidance and route recalculation\n- Real-time vehicle telemetry tracking via Bluetooth, Wi-Fi, or USB OBD-II ELM327 scanners\n- Wireless screen mirroring from Android phones using the companion StradaOS Link app\n- Configurable dashboard themes ranging from classic multi-column views to custom gauge displays\n- Local backup and restore capabilities for configuration files via internal storage or USB\n\n## Quick start\n\nTo install StradaOS via ADB or directly on your head unit, use the following command:\n\n```bash\nadb install StradaOS-x.y.z.apk\n```\n\n## Who should try it\n\nThis project is ideal for drivers whose car radios run frustrating factory software and who want a responsive, customizable interface with built-in mapping and diagnostics tools.\n\n## Verdict\n\nStradaOS delivers a polished, practical overhaul for automotive Android displays. While it cannot magically upgrade ancient underlying hardware, its thoughtful feature set makes it one of the best ways to modernize a car dashboard.",
+        "article_title": "StradaOS: Open-Source Android Car Launcher with Offline Maps and OBD-II Diagnostics",
+        "card_hook": "Revive your car's Android screen",
+        "card_subline": "A fast, ad-free launcher with offline maps and live engine data",
+        "category": "DevTools",
+        "discussion_question": "Which factory head unit annoyance made you look for a custom launcher?",
+        "hook": "Open-source Android launcher for car head units that revives sluggish old dashboard displays without system flashing",
+        "key_features": [
+          "Download offline country maps via OpenStreetMap for navigation without internet connectivity",
+          "Connect OBD-II ELM327 scanners via Bluetooth, Wi-Fi, or USB to view live engine data and fault codes",
+          "Stream phone displays wirelessly to the car screen using StradaOS Link",
+          "Customize layouts with multiple free and optional paid themes supporting split-screen widgets",
+          "Export and import complete system configurations locally via file or USB storage"
+        ],
+        "llm_used": true,
+        "quick_start": "adb install StradaOS-x.y.z.apk",
+        "safety": "ok",
+        "safety_reason": "The project is an open-source Android car launcher and companion tool with no malicious capabilities.",
+        "scene": "You start your car, and the factory head unit boots into a sluggish, ad-ridden interface with broken navigation and no way to update the software.",
+        "social_text": "Revive your car's slow Android head unit with an open-source launcher featuring offline maps and OBD-II diagnostics.",
+        "summary": "StradaOS replaces clunky factory dashboard interfaces by installing as a standard application over existing Android systems ranging from older 4.1 hardware to modern head units. The project provides offline OpenStreetMap navigation, real-time OBD-II vehicle diagnostics, and media controls without requiring custom ROMs or system modification.",
+        "surfaces": {
+          "Facebook_body": "Are you stuck with a slow, frustrating car radio interface that makes simple tasks difficult? Many factory vehicle displays run outdated software that lacks modern navigation and useful tools. Instead of replacing your entire dashboard or risking complicated system updates, you can install a clean, customizable launcher right over your existing Android setup.\n\nThis open-source launcher acts like a fresh home screen for your vehicle. It organizes your media controls, brings offline mapping directly to your dashboard so you do not need an active internet connection, and connects with standard diagnostic tools to show live engine data and fault codes right on your screen. You can customize the layout with different themes, split-screen widgets, and easily back up your configurations using USB storage.\n\nIt is built specifically for drivers who want a modern, ad-free experience on their vehicle's display without technical hurdles. Whether your car runs an older hardware version or a modern head unit, this project breathes new life into your daily commute.",
+          "Facebook_headline": "Speed up your slow car dashboard screen",
+          "Facebook_lead": "Replace clunky factory car displays with a clean interface that adds offline maps and live engine diagnostics without complicated system modifications.",
+          "bluesky_headline": "Revive your sluggish car screen without system flashing",
+          "bluesky_lead": "A lightweight Android launcher that brings offline maps and vehicle diagnostics to older car displays.",
+          "devto_body": "## What it is\n\nStradaOS is an open-source Android launcher written in Java designed to replace sluggish factory car head unit interfaces. It installs as a standard application over existing Android systems ranging from older version 4.1 hardware to modern displays, bringing offline OpenStreetMap navigation, OBD-II vehicle diagnostics, and media controls without requiring custom ROMs.\n\n## How it works\n\nOperating entirely as a user-space application, StradaOS bypasses the need for low-level system flashing or custom recovery installation. It hooks into the host Android environment to render custom dashboard layouts, manages Bluetooth, Wi-Fi, and USB connections for OBD-II ELM327 scanners, and handles local storage operations for importing and exporting system configurations.\n\n## Key features\n\n- Offline country map downloads via OpenStreetMap for connectivity-free navigation\n- Live engine data streaming and fault code reading via Bluetooth, Wi-Fi, or USB OBD-II scanners\n- StradaOS Link for wireless phone screen mirroring\n- Customizable layouts supporting multiple themes and split-screen widgets\n- Local configuration backup and restore via USB storage\n\n## Getting started\n\nTo run and build StradaOS from source, clone the repository and open the project in your Java-compatible IDE with the appropriate Android SDK tooling. Ensure you have the necessary Java runtime and Android build environment configured.\n\n## When not to use it\n\nAvoid StradaOS if your car head unit hardware cannot handle running a modern launcher application or if your device lacks the necessary resources to maintain stable background services for diagnostics and mapping.",
+          "devto_requirements": [
+            "Android car head unit or compatible Android hardware",
+            "Java runtime and Android build toolchain for development"
+          ],
+          "seo_description": "Revive slow car dashboard displays with an open-source Android launcher featuring offline maps and live vehicle diagnostics.",
+          "seo_query": "open source android car launcher",
+          "seo_title": "Open-Source Android Car Launcher - StradaOS",
+          "telegraph_angle": "Explain the architectural approach of running an application-layer launcher over legacy Android car head units instead of flashing custom ROMs, highlighting compatibility trade-offs."
+        },
+        "tension": "Stuck with an unresponsive dashboard, you are forced to rely on clunky manufacturer menus or risk bricking the system by attempting complex custom ROM flashes.",
+        "turn": "StradaOS installs as a normal APK to give older head units a fresh interface, though hardware performance limits on ancient Android builds still apply.",
+        "verdict": "An essential upgrade for anyone stuck with an outdated car screen, provided your hardware can handle a modern launcher app.",
+        "who_for": "Drivers looking to replace slow or ad-heavy factory car radio interfaces with a clean, customizable launcher.",
+        "why_now": "Many aftermarket and factory car displays run heavily outdated Android versions that lack modern navigation and diagnostic tools, creating a need for lightweight launchers that run on legacy hardware."
+      },
+      "homepage": "https://lordnordic-debug.github.io/StradaOS/",
+      "id": 1445899853,
+      "image_url": "https://i.ibb.co/231pkwKN/lordnordic-debug-stradaos-readme-preview-da9d6e1d79d3.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Java",
+      "languages": {
+        "HTML": 1931459,
+        "Java": 3338112,
+        "JavaScript": 17254
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/banner.jpg",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/google-play-es.svg",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/apk.png",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/antes.webp",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/despues.webp",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/navegacion.webp",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/obd.webp",
+        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/tema-clasico.webp"
+      ],
+      "name": "StradaOS",
+      "open_issues": 58,
+      "published_at": "2026-12-26T15:14:13.542923Z",
+      "pushed_at": "2026-12-26T14:33:26Z",
+      "readme_fp": "",
+      "repo_id": 1445899853,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 41.69,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1411,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3769",
+      "telegram_message_id": 3769,
+      "telegraph_url": "https://telegra.ph/StradaOS-Open-Source-Android-Car-Launcher-with-Offline-Maps-and-OBD-II-Diagnostics-12-26",
+      "topics": [
+        "android",
+        "android-4-4",
+        "android-app",
+        "android-application",
+        "android-automation",
+        "android-launcher",
+        "android17",
+        "car-launcher",
+        "head-unit",
+        "offline-maps",
+        "openstreetmap"
+      ],
+      "updated_at": "2026-12-26T15:15:02.498543Z",
+      "url": "https://github.com/lordnordic-debug/StradaOS",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "lostfnm/hotd0g": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -32089,151 +32219,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 264,
-      "created_at": "2026-11-07T19:58:59Z",
-      "default_branch": "main",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "disabled": false,
-      "fork": false,
-      "forks": 1318,
-      "forks_count": 1318,
-      "full_name": "gelenmedya/rustyfiles",
-      "has_readme": true,
-      "homepage": "https://rustyfiles.com",
-      "id": 1449695486,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "HLSL": 36455,
-        "PowerShell": 26852,
-        "Python": 76697,
-        "Rust": 28060160,
-        "Swift": 1465740
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/cover.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/projects-light.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/compare-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/copy-speed.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/grid.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/ferry.png",
-        "https://raw.githubusercontent.com/gelenmedya/rustyfiles/main/docs/readme/shell.png"
-      ],
-      "name": "rustyfiles",
-      "non_software_reason": "",
-      "open_issues": 1275,
-      "open_issues_count": 1275,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-26T00:23:09Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> ·\n  <a href=\"README.zh-CN.md\">简体中文</a> ·\n  <a href=\"README.zh-TW.md\">繁體中文</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.de.md\">Deutsch</a> ·\n  <a href=\"README.hi.md\">हिंदी</a> ·\n  <a href=\"README.ml.md\">മലയാളം</a> ·\n  <a href=\"README.gu.md\">ગુજરાતી</a> ·\n  <a href=\"README.es.md\">Español</a> ·\n  <a href=\"README.fr.md\">Français</a> ·\n  <a href=\"README.ar.md\">العربية</a> ·\n  <a href=\"README.pt-BR.md\">Português (Brasil)</a> ·\n  <a href=\"README.ru.md\">Русский</a> ·\n  <a href=\"README.tr.md\">Türkçe</a> ·\n  <a href=\"README.ko.md\">한국어</a> ·\n  <a href=\"README.it.md\">Italiano</a> ·\n  <a href=\"README.pl.md\">Polski</a> ·\n  <a href=\"README.uk.md\">Українська</a> ·\n  <a href=\"README.id.md\">Bahasa Indonesia</a> ·\n  <a href=\"README.vi.md\">Tiếng Việt</a> ·\n  <a href=\"README.nl.md\">Nederlands</a>\n</p>\n\n<img alt=\"rustyfiles: a file manager for Windows and macOS that never freezes. Written in Rust. Drawn as a rustyfiles window on a folder of 100,000 files, opened in 105 ms\" src=\"docs/readme/cover.png\" width=\"100%\">\n\n<p align=\"center\">\n  <b>A file manager that never waits on the disk.</b><br>\n  Tabs, dual panes, archives that open like folders and a previe",
-      "readme_len": 47023,
-      "repo_id": 1449695486,
-      "score": 62.22,
-      "score_parts": {
-        "acceleration": 0.538,
-        "acceleration_known": 1,
-        "acceleration_ratio": 2.58,
-        "age_days": 48.2,
-        "appeal": 0.926,
-        "burst": 0.093,
-        "community": 0.63,
-        "content": 0.667,
-        "corroboration": 0.37,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 56.8,
-        "forks_rate": 0.63,
-        "freshness": 0.963,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.852,
-        "reliability": 0.519,
-        "stars_per_day": 948.05
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-03",
-          3063,
-          182
-        ],
-        [
-          "2026-12-05",
-          3602,
-          228
-        ],
-        [
-          "2026-12-06",
-          3778,
-          241
-        ],
-        [
-          "2026-12-07",
-          4298,
-          268
-        ],
-        [
-          "2026-12-13",
-          8363,
-          507
-        ],
-        [
-          "2026-12-16",
-          12734,
-          747
-        ],
-        [
-          "2026-12-19",
-          14909,
-          899
-        ],
-        [
-          "2026-12-23",
-          19000,
-          1132
-        ]
-      ],
-      "stargazers_count": 22024,
-      "stars": 22024,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "updated_at": "2026-12-26T00:21:16Z",
-      "url": "https://github.com/gelenmedya/rustyfiles"
-    },
-    {
-      "archived": false,
       "contributors_count": 29,
       "created_at": "2026-11-28T06:10:41Z",
       "default_branch": "main",
@@ -34485,136 +34470,6 @@
       ],
       "updated_at": "2026-12-25T21:12:22Z",
       "url": "https://github.com/HyunSeob/droidpod"
-    },
-    {
-      "archived": false,
-      "contributors_count": 16,
-      "created_at": "2026-11-04T16:15:37Z",
-      "default_branch": "main",
-      "description": "A new lease on life for your vehicle’s Android screen.",
-      "disabled": false,
-      "fork": false,
-      "forks": 167,
-      "forks_count": 167,
-      "full_name": "lordnordic-debug/StradaOS",
-      "has_readme": true,
-      "homepage": "https://lordnordic-debug.github.io/StradaOS/",
-      "id": 1445899853,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Java",
-      "languages": {
-        "HTML": 1931086,
-        "Java": 3338112,
-        "JavaScript": 17254
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/banner.jpg",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/google-play-es.svg",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/apk.png",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/antes.webp",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/despues.webp",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/navegacion.webp",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/obd.webp",
-        "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/docs/readme/es/tema-clasico.webp"
-      ],
-      "name": "StradaOS",
-      "non_software_reason": "",
-      "open_issues": 58,
-      "open_issues_count": 58,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-25T23:56:51Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n<a href=\"https://stradaos.org/\"><img src=\"docs/readme/es/banner.jpg\" alt=\"StradaOS: una nueva vida para la pantalla Android de tu carro\" width=\"100%\"></a>\n<br><br>\n<a href=\"https://play.google.com/store/apps/details?id=com.stradaos.launcher\"><img src=\"docs/readme/google-play-es.svg\" height=\"60\" alt=\"Descargar en Google Play\"></a>&nbsp;&nbsp;\n<a href=\"https://github.com/lordnordic-debug/StradaOS/releases/latest\"><img src=\"docs/readme/es/apk.png\" height=\"60\" alt=\"Descargar el APK de GitHub\"></a>\n<br><br>\n<a href=\"https://github.com/lordnordic-debug/StradaOS/releases\"><img src=\"https://img.shields.io/github/v/release/lordnordic-debug/StradaOS?color=FE3211&labelColor=16181d&label=versi%C3%B3n\" alt=\"\"></a>\n<a href=\"https://github.com/lordnordic-debug/StradaOS/releases\"><img src=\"https://img.shields.io/github/downloads/lordnordic-debug/StradaOS/total?color=FE3211&labelColor=16181d&label=descargas\" alt=\"\"></a>\n<a href=\"https://github.com/lordnordic-debug/StradaOS/stargazers\"><img src=\"https://img.shields.io/github/stars/lordnordic-debug/StradaOS?color=FE3211&labelColor=16181d&label=estrellas\" alt=\"\"></a>\n<img src=\"https://img.shields.io/badge/Android-4.1%2B-FE3211?lab",
-      "readme_len": 20091,
-      "repo_id": 1445899853,
-      "score": 41.69,
-      "score_parts": {
-        "acceleration": 0.808,
-        "acceleration_known": 1,
-        "acceleration_ratio": 12.72,
-        "age_days": 51.3,
-        "appeal": 0.426,
-        "burst": 0.093,
-        "community": 0.704,
-        "content": 0.667,
-        "corroboration": 0.37,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 11.5,
-        "forks_rate": 0.148,
-        "freshness": 0.778,
-        "growth": 0.111,
-        "growth_measured": 1,
-        "popularity": 0.37,
-        "reliability": 0.519,
-        "stars_per_day": 105.75
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-11-28",
-          509,
-          75
-        ],
-        [
-          "2026-12-01",
-          576,
-          83
-        ],
-        [
-          "2026-12-02",
-          589,
-          86
-        ],
-        [
-          "2026-12-03",
-          607,
-          90
-        ],
-        [
-          "2026-12-04",
-          625,
-          89
-        ],
-        [
-          "2026-12-05",
-          645,
-          89
-        ],
-        [
-          "2026-12-06",
-          663,
-          89
-        ]
-      ],
-      "stargazers_count": 1355,
-      "stars": 1355,
-      "topics": [
-        "android",
-        "android-4-4",
-        "android-app",
-        "android-application",
-        "android-automation",
-        "android-launcher",
-        "android17",
-        "car-launcher",
-        "head-unit",
-        "offline-maps",
-        "openstreetmap"
-      ],
-      "updated_at": "2026-12-26T00:18:31Z",
-      "url": "https://github.com/lordnordic-debug/StradaOS"
     },
     {
       "archived": false,
@@ -49580,8 +49435,8 @@
     "gelenmedya/rustyfiles": {
       "first_seen_at": "2026-11-29T00:25:34.785323Z",
       "full_name": "gelenmedya/rustyfiles",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-26T00:26:10.282804Z",
+      "last_decision": "rejected:archive_password",
+      "last_seen_at": "2026-12-26T15:13:56.312090Z",
       "repo_id": 1449695486,
       "sources": [
         "github_search"
@@ -49624,8 +49479,8 @@
         ],
         [
           "2026-12-26",
-          22024,
-          1318
+          22794,
+          1360
         ]
       ]
     },
@@ -59022,8 +58877,8 @@
     "lordnordic-debug/stradaos": {
       "first_seen_at": "2026-11-19T00:26:45.062639Z",
       "full_name": "lordnordic-debug/StradaOS",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-26T00:26:10.288218Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-26T15:14:13.543230Z",
       "repo_id": 1445899853,
       "sources": [
         "github_search",
@@ -59067,8 +58922,8 @@
         ],
         [
           "2026-12-26",
-          1355,
-          167
+          1411,
+          173
         ]
       ]
     },
