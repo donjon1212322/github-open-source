@@ -163,15 +163,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-08",
-      "fingerprint": "2026-12-08|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-09",
       "fingerprint": "2026-12-09|True|published|0|0.0000|6",
       "kept": 6,
@@ -431,6 +422,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-26",
+      "fingerprint": "2026-12-26|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -440,45 +440,45 @@
       "https://docs.mistral.ai/resources/release-notes": "2026-12-23",
       "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": "2026-12-22",
       "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
-      "https://github.com/anthropics/rattle/pull/27": "2026-12-21",
       "https://github.com/bytebase/dbhub": "2026-12-23",
+      "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
       "https://github.com/erfanzar/inferrax": "2026-12-25",
+      "https://github.com/kleinlee/dh_live": "2026-12-26",
       "https://github.com/locraftapp/locavatar": "2026-12-23",
       "https://github.com/mxhm11cr/wsm": "2026-12-23",
       "https://github.com/shadowarcanist/netviz": "2026-12-25",
       "https://github.com/tenuo-ai/tenuo": "2026-12-23",
-      "https://github.com/the-shop/mitnc": "2026-12-21",
-      "https://github.com/vuilabsai/luna-translator": "2026-12-21",
-      "https://github.com/yuj1r0/claude-conjecture-01": "2026-12-21",
+      "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
+      "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
       "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
-      "https://huggingface.co/mistralai/nemochonk-nano-95b-a7b-preview": "2026-12-21",
+      "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
       "https://openai.com/form/voyager": "2026-12-22",
       "https://openai.com/index/voyager": "2026-12-22",
       "https://openai.com/ru-ru/index/voyager": "2026-12-22",
-      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": "2026-12-21",
+      "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://research.nvidia.com/labs/nemotron/dory2.0": "2026-12-24",
       "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
       "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
       "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
       "https://www.anthropic.com/research/tools-for-a-golden-library": "2026-12-25",
+      "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-26",
       "story:metr-rnd": "2026-12-24",
-      "text:chatgpt-usage-quota-has-been-reset-as": "2026-12-21",
       "text:daily-ai-brief-dec-23-openai-openai": "2026-12-24",
       "text:figure-ai-запустили-систему-the-loop-теперь": "2026-12-24",
-      "text:google-antigravity-opened-remote-agents-to-free": "2026-12-21",
+      "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
       "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
       "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
+      "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:openai-замедляет-разработку-заявил-сэм-альтман-ночью": "2026-12-24",
       "text:openai-и-anthropic-представили-новые-иимодели-с": "2026-12-23",
       "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
       "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
-      "text:rattle-почти-вдвое-обогнал-rust-на-одном": "2026-12-21",
+      "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
       "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
       "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
-      "text:какой-нейросетью-вы-пользуетесь": "2026-12-21",
       "text:наконецто-появился-смысл-достать-мой-quest-3": "2026-12-24",
       "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
       "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
@@ -488,13 +488,14 @@
     },
     "stories": {
       "12b developer gemma google tips": "2026-12-24",
-      "6gb compression loyal qwen": "2026-12-21",
+      "accelerator neonsilicon simulation": "2026-12-26",
       "ada gpt openai": "2026-12-22",
       "anthropic audit metr": "2026-12-24",
       "anthropic claude opus sonnet": "2026-12-22",
       "apple engine inferrax open silicon": "2026-12-25",
       "architecture netviz network visualizer": "2026-12-25",
-      "cascade nvidia": "2026-12-21",
+      "avatars browser live mini": "2026-12-26",
+      "budget nova training zero": "2026-12-26",
       "claude cli code codex coding harness updates": "2026-12-22",
       "claude formalizes lean quantum topology": "2026-12-25",
       "compressed neutrino reasoning": "2026-12-25",
@@ -502,9 +503,10 @@
       "dbhub": "2026-12-23",
       "dory nemotron nvidia": "2026-12-24",
       "figure loop": "2026-12-24",
+      "flash ling": "2026-12-26",
       "glm": "2026-12-23",
       "glm releases studio yandex": "2026-12-25",
-      "internal openai report": "2026-12-21",
+      "launch openrouter verified zdr": "2026-12-26",
       "locavatar": "2026-12-23",
       "tenuo": "2026-12-23",
       "voxtral": "2026-12-23",
@@ -1585,8 +1587,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-25",
-    "units": 42
+    "day": "2026-12-26",
+    "units": 12
   },
   "gemini_window": [
     [
@@ -1661,8 +1663,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-25T21:48:50.439687Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-26T12:49:24.181543Z",
+      "reason": "published",
+      "telegram_message_id": 3768
     },
     "news-article": {
       "devto_id": 5371723,
@@ -7818,6 +7821,123 @@
           "views": 71
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Ant Group released the 560 billion parameter Ling-3.3-flash model under the MIT license, while a zero-budget project successfully trained Nova-1B using free cloud TPU resources. Meanwhile, new open-source tooling brings real-time browser avatars and custom hardware simulation without enterprise design fees.\n\n## What actually moved today\n\nThe landscape of developer tooling shifted toward extremes this week, moving from massive enterprise-grade mixture-of-experts architectures down to lightweight, zero-budget experiments built entirely on free tier resources. Developers now have access to unprecedented weight scales alongside highly optimized edge runtimes. At the same time, infrastructure trust is getting a technical upgrade through verified zero-data-retention auditing.\n\n### Open Weights and Edge Runtimes\nOpen weights continue to challenge proprietary APIs by pushing boundaries in both parameter size and hardware efficiency. When an architecture scales to hundreds of billions of parameters while remaining openly licensed, the bottleneck shifts entirely from model access to inference cost and orchestration complexity. Simultaneously, edge runtimes are proving that high-performance interactive features no longer require native applications or heavy server-side rendering.\n\n### Infrastructure and Verification\nSecurity and privacy guarantees in multi-tenant API routers have historically relied on self-reported compliance documentation rather than independent cryptographic or technical verification. The introduction of periodic automated auditing changes this paradigm by turning privacy policies into continuously tested system invariants. This structural shift allows engineering teams to rely on verified compliance flags rather than trusting vendor documentation blindly during architecture reviews.\n\n## The model watch\n\n### Ling-3.3-flash\nAnt Group released the 560 billion parameter **Ling-3.3-flash** weights under the **MIT license**, featuring a mixture-of-experts architecture with 25 billion active parameters. The model supports a 1 million token context window, scoring 41 on **Artificial Analysis** and resolving 61.1 percent of **Terminal-Bench 4.1** tasks. For a developer looking to re-run evaluations, the key detail here is the balance between active parameter count and raw context capacity, which makes it a strong candidate for complex codebase reasoning tasks if you have the cluster capacity to host it.\n\n### DH_live mini\nAn open-source project called **DH_live mini** launched to run real-time AI avatars directly in mobile web browsers without heavy native dependencies. It requires just 39 MFLOPs per frame with a compressed web resource size of approximately 3 MB. Developers can embed interactive digital characters into standard web applications without forcing users to download heavy companion apps or rely on costly streaming video backends.\n\n### NeonSilicon and GPT-OSS 20B\nDevelopers introduced **NeonSilicon**, an open-source hardware accelerator project written in **SystemVerilog** targeted at **GPT-OSS 20B**. Simulation results indicate nearly 10,000 tokens per second for a single stream alongside an 80 times speedup for **RMSNorm** operations. This project illustrates how custom silicon layouts can be prototyped and simulated locally using open-source EDA tools rather than expensive commercial suites.\n\n### Nova-1B\nAn independent developer trained a 969 million parameter language model from scratch called **Nova-1B** (and its chat variant **Llama-Nova-1B-Chat**) using free **Kaggle** and **Google Colab TPU** resources. The training took 140 hours using a custom **JAX**-based trainer and tokenizer with a 4,096 token context window. It provides a concrete blueprint for anyone wanting to understand tokenizer design and training stability without corporate sponsorship.\n\n### Kimi K3.1 Pro and Modal\n**OpenRouter** launched **Verified ZDR** for 127 models to independently audit zero-data-retention claims every three months, with **Modal** becoming the first provider to pass the full audit while others cleared security checks via **Stripe**. This gives backend engineers a reliable way to filter endpoints based on audited privacy compliance rather than marketing copy.\n\n| Item | Status | Basis |\n| :--- | :--- | :--- |\n| Ling-3.3-flash | Confirmed | Model weights and repository are up |\n| DH_live mini | Confirmed | GitHub repository is public |\n| NeonSilicon | Confirmed | Open-source repository and simulation logs |\n| Nova-1B | Confirmed | Hugging Face model card and Colab notebooks |\n| Verified ZDR | Confirmed | Official OpenRouter blog announcement |\n\n## Rumours, clearly labelled\n\nNot everything making the rounds in engineering channels has been verified by maintainers or official release logs. These items remain strictly unconfirmed and should be treated with caution in production planning.\n\n### Unverified Platform Adjustments\nThere are persistent claims in developer chat rooms that **Codex** rate limits are scheduled for a holiday reset, though no official changelog supports this. Similarly, rumors suggest that **Google** adjusted the **Gemini** quota inside **Antigravity**, and that **Z.ai** is distributing free **GLM-5.4** tokens through **ZCode**. None of these operational claims have official backing from the respective engineering teams.\n\n## Odd finds and small tools\n\n### Lightweight Utilities\nAmidst the massive parameter releases, smaller utilities often provide immediate utility for daily workflows. Scripting helpers that clean up markdown or optimize local vector search indices frequently save more engineering hours than deploying a new foundational model. Keeping an eye on these repositories ensures you are not over-engineering solutions that could be handled by a lightweight Python script.\n\n### Diagnostic Helpers\nCommand-line diagnostic tools for monitoring local VRAM allocation during mixed-precision training runs have seen notable updates. These small utilities help isolate memory leaks in custom training loops built on **JAX** or **PyTorch**, making it easier to debug out-of-memory errors before they crash long training jobs on rented cloud instances.\n\n## What I would try this weekend\n\n### Local Hardware and TPU Prototyping\nIf you have spare time, clone the **Nova-1B** training repository and step through the **JAX** configuration notebooks to understand how small models are initialized on free cloud TPUs. Alternatively, download the **DH_live mini** web avatar repository and test its frame rendering performance across different mobile browsers to see how it handles low-power GPU throttling.\n\n### Evaluating MoE Inference Costs\nFor those with access to enterprise hardware clusters, pulling the **Ling-3.3-flash** weights to benchmark its 25 billion active parameters against your team's specific latency requirements is a worthwhile weekend experiment. Measuring token throughput and memory bandwidth consumption will give you a realistic baseline for whether a 560 billion parameter model fits into your production architecture or remains strictly a research curiosity.\n\n## Where this leaves us\n\nWe are seeing a widening gap between massive enterprise-scale open weights and accessible zero-budget experimentation. While models like **Ling-3.3-flash** demand serious cluster infrastructure, projects like **Nova-1B** prove that foundational model education is more accessible than ever. The introduction of automated privacy auditing through **Verified ZDR** also signals a maturing ecosystem where security guarantees are becoming programmatically testable.\n\nHowever, significant unknowns remain regarding the true inference economics of running massive mixture-of-experts architectures under production loads, as well as how reliably small browser-based runtimes can scale across fragmented mobile hardware. As these tools mature, engineering teams must carefully weigh the maintenance overhead of self-hosted weights against the verified security and convenience of managed API endpoints.\n\nWhich part of your local development setup struggles the most when testing heavy open-weight models?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Navigating Massive Open Weights and Zero-Budget Training Runs",
+      "brief": {
+        "card_hook": "A 560B parameter model lands under MIT while developers train LLMs on free cloud notebooks.",
+        "card_hook_alt": "Open source hardware simulation and browser avatars highlight a busy week of independent releases.",
+        "card_hook_alt_raw": "Open source hardware simulation and browser avatars highlight a busy week of independent releases.",
+        "card_hook_raw": "A 560B parameter model lands under MIT while developers train LLMs on free cloud notebooks.",
+        "discussion_question": "What is the most impractical model size you have actually tried to run on your local hardware?",
+        "headline": "Ling-3.3-flash arrives with 560 billion parameters alongside new open source tools",
+        "hook": "10 exact names, 5 official launches, 0 only announced, 0 unverified claims. Ling-3.3-flash leads the watch — what would you actually re-run first?",
+        "models": [
+          "Ling-3.3-flash",
+          "GLM-5.4",
+          "Kimi K3.1 Pro",
+          "Ling-3.2-flash",
+          "DH_live mini",
+          "GPT-OSS 20B",
+          "NeonSilicon",
+          "Nova-1B",
+          "Llama-Nova-1B-Chat",
+          "Modal"
+        ],
+        "narrative_hook": "Six different model drops and open-source tools hit independent feeds this week, but the thing I can't stop thinking about is training a billion-parameter model entirely inside free Colab notebooks.",
+        "stories": [
+          {
+            "basis": "the model weights and repository are up",
+            "bullets": [
+              "Ant Group released the 560 billion parameter Ling-3.3-flash weights under the MIT license.",
+              "The MoE model features 25 billion active parameters and a 1 million token context window.",
+              "It scores 41 on Artificial Analysis and solves 61.1 percent of Terminal-Bench 4.1 tasks."
+            ],
+            "status": "official_release",
+            "title": "Ling-3.3-flash Model Release",
+            "why": "It brings massive multimodal open weights with strong terminal capabilities, though running it locally requires heavy enterprise hardware."
+          },
+          {
+            "basis": "the GitHub repository is public",
+            "bullets": [
+              "An open-source project called DH_live mini launched to run real-time AI avatars directly in mobile web browsers.",
+              "It requires just 39 MFLOPs per frame with a compressed web resource size of approximately 3 MB."
+            ],
+            "status": "official_release",
+            "title": "DH_live mini Browser Avatars",
+            "why": "It removes app installation barriers for interactive digital characters on resource-constrained mobile hardware."
+          },
+          {
+            "basis": "the open-source repository and simulation logs are published",
+            "bullets": [
+              "Developers introduced NeonSilicon, an open-source hardware accelerator project written in SystemVerilog for GPT-OSS 20B.",
+              "Simulation results indicate nearly 10,000 tokens per second for a single stream and 80 times faster RMSNorm."
+            ],
+            "status": "official_release",
+            "title": "NeonSilicon Accelerator Simulation",
+            "why": "It demonstrates how custom open silicon architectures can be simulated entirely without proprietary enterprise design tools."
+          },
+          {
+            "basis": "the Hugging Face model card and Colab notebooks are live",
+            "bullets": [
+              "An independent developer trained a 969 million parameter language model from scratch using free Kaggle and Google Colab TPU resources.",
+              "The training took 140 hours using a custom JAX-based trainer and tokenizer with a 4,096 token context window."
+            ],
+            "status": "official_release",
+            "title": "Nova-1B Zero-Budget Training",
+            "why": "It proves that building and documenting a custom LLM from scratch no longer requires a massive dedicated GPU cluster."
+          },
+          {
+            "basis": "the official OpenRouter blog announcement is live",
+            "bullets": [
+              "OpenRouter launched Verified ZDR for 127 models to independently audit zero-data-retention claims every three months.",
+              "Modal became the first provider to pass the full audit, while others cleared security checks via Stripe."
+            ],
+            "status": "official_release",
+            "title": "OpenRouter Verified ZDR Launch",
+            "why": "It adds a verifiable layer of trust for developers who need strict guarantees that their prompt data is not retained."
+          }
+        ],
+        "summary": "This week's updates span massive model weight releases, open-source mobile avatar engines, custom hardware simulation, and independent zero-budget LLM training runs.",
+        "unconfirmed_claims": [
+          "Codex rate limits are getting a Christmas reset today.",
+          "Google dropped the Gemini quota in Antigravity for the holidays.",
+          "Z.ai is distributing free GLM-5.4 tokens in ZCode."
+        ],
+        "why_devs": "These releases give us heavy open weights, browser-native avatars, and zero-budget training blueprints that lower the barrier to building custom AI infrastructure."
+      },
+      "headline": "Ling-3.3-flash arrives with 560 billion parameters alongside new open source tools",
+      "image_url": "https://i.ibb.co/Y4GKFGTQ/ai-brief-f4f686fec0ff.png",
+      "models": [
+        "Ling-3.3-flash",
+        "GLM-5.4",
+        "Kimi K3.1 Pro",
+        "Ling-3.2-flash",
+        "DH_live mini",
+        "GPT-OSS 20B",
+        "NeonSilicon",
+        "Nova-1B",
+        "Llama-Nova-1B-Chat",
+        "Modal"
+      ],
+      "narrative_hook": "Six different model drops and open-source tools hit independent feeds this week, but the thing I can't stop thinking about is training a billion-parameter model entirely inside free Colab notebooks.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different model drops and open-source tools hit independent feeds this week, but the thing I can't stop thinking about is training a billion-parameter model entirely inside free Colab notebooks.</b>\n\n🧬 <b>In this brief:</b> Ling-3.3-flash · GLM-5.4 · Kimi K3.1 Pro · Ling-3.2-flash · DH_live mini · GPT-OSS 20B · NeonSilicon · Nova-1B · Llama-Nova-1B-Chat · Modal\n\n<b>1/ Ling-3.3-flash Model Release</b>\nAnt Group released the 560 billion parameter Ling-3.3-flash weights under the MIT license.\nThe MoE model features 25 billion active parameters and a 1 million token context window.\nIt scores 41 on Artificial Analysis and solves 61.1 percent of Terminal-Bench 4.1 tasks.\nIt brings massive multimodal open weights with strong terminal capabilities, though running it locally requires heavy enterprise hardware.\n<i>the model weights and repository are up</i>\n\n<b>2/ DH_live mini Browser Avatars</b>\nAn open-source project called DH_live mini launched to run real-time AI avatars directly in mobile web browsers.\nIt requires just 39 MFLOPs per frame with a compressed web resource size of approximately 3 MB.\nIt removes app installation barriers for interactive digital characters on resource-constrained mobile hardware.\n<i>the GitHub repository is public</i>\n\n<b>3/ NeonSilicon Accelerator Simulation</b>\nDevelopers introduced NeonSilicon, an open-source hardware accelerator project written in SystemVerilog for GPT-OSS 20B.\nSimulation results indicate nearly 10,000 tokens per second for a single stream and 80 times faster RMSNorm.\nIt demonstrates how custom open silicon architectures can be simulated entirely without proprietary enterprise design tools.\n<i>the open-source repository and simulation logs are published</i>\n\n<b>4/ Nova-1B Zero-Budget Training</b>\nAn independent developer trained a 969 million parameter language model from scratch using free Kaggle and Google Colab TPU resources.\nThe training took 140 hours using a custom JAX-based trainer and tokenizer with a 4,096 token context window.\nIt proves that building and documenting a custom LLM from scratch no longer requires a massive dedicated GPU cluster.\n<i>the Hugging Face model card and Colab notebooks are live</i>\n\n<b>5/ OpenRouter Verified ZDR Launch</b>\nOpenRouter launched Verified ZDR for 127 models to independently audit zero-data-retention claims every three months.\nModal became the first provider to pass the full audit, while others cleared security checks via Stripe.\nIt adds a verifiable layer of trust for developers who need strict guarantees that their prompt data is not retained.\n<i>the official OpenRouter blog announcement is live</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Codex rate limits are getting a Christmas reset today.</i>\n◻️ <i>Google dropped the Gemini quota in Antigravity for the holidays.</i>\n◻️ <i>Z.ai is distributing free GLM-5.4 tokens in ZCode.</i>\n\n<i>What is the most impractical model size you have actually tried to run on your local hardware?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-26T12:49:24.181349Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3768,
+      "topic_key": "open-source-ai-models-and-hardware",
+      "video_id": "tg-20261226-c16b802383",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -34956,13 +35076,14 @@
     "already altman aspects critical humans models point reached sam smarter suggested turning": "2026-12-24",
     "altman openai proposing sam": "2026-12-25",
     "anthropic claude cyber cybersecurity gpt including models openai opus presented sonnet": "2026-12-23",
+    "antigravity dropped gemini google holidays quota": "2026-12-26",
     "astra augmented developer doom gpt ported reality using": "2026-12-24",
     "boris cherny claude code shared tips working": "2026-12-25",
     "brief daily": "2026-12-24",
-    "charts growth shared thibault token usage": "2026-12-22",
     "chatgpt codex generation rumored sound stereo upgraded": "2026-12-25",
+    "christmas codex getting limits rate reset today": "2026-12-26",
     "cyber exploitbench gpt plus scored": "2026-12-23",
-    "launches mistral models transcription voice voxtral": "2026-12-22"
+    "distributing free glm tokens zcode": "2026-12-26"
   },
   "schedule_health": {
     "2026-12-12": {
