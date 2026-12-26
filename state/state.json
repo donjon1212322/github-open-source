@@ -1586,16 +1586,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-25",
-    "units": 36
+    "units": 42
   },
   "gemini_window": [
     [
-      1798222434.772247,
-      4087
+      1798247639.54723,
+      4021
     ],
     [
-      1798222439.7895465,
-      1491
+      1798247643.345025,
+      1530
     ]
   ],
   "last_runs": {
@@ -1694,9 +1694,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-25T01:14:08.008755Z",
-      "repo": "deadinternetstudios/100x-engineer-skill",
-      "telegram_message_id": 3763
+      "finished_at": "2026-12-26T01:14:08.257017Z",
+      "repo": "pyckamil/skyfall",
+      "telegram_message_id": 3767
     },
     "publish:us_midday": {
       "finished_at": "2026-12-25T18:14:06.485507Z",
@@ -24828,6 +24828,125 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "pyckamil/skyfall": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 18,
+      "created_at": "2026-12-19T22:45:06Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-26T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "description_fp": "5a66d89d76d7ddf8",
+      "forks": 206,
+      "full_name": "PycKamil/skyfall",
+      "generated": {
+        "article_markdown": "## What it is\n\nSkyfall is an open-source, local-first computer-use agent built for macOS and powered by Swift 6. It lives in your menu bar, reads your screen, plans actions locally using Gemma 4 E2B via LiteRT-LM and Apple Core AI, and prompts you before executing any keystrokes or mouse clicks.\n\n## Why it matters\n\nMost computer-use assistants rely on hosted cloud APIs, streaming your screen frames, active window titles, and input logs to remote servers. Skyfall demonstrates that modern Apple Silicon hardware can handle local multimodal planning and screen understanding entirely on-device, ensuring private data never leaves your machine.\n\n## Key features\n\n- Execute local-first screen planning and vision using Gemma 4 E2B Core AI models\n- Require manual user approval before any mouse or keyboard action reaches an app\n- Support optional on-device speech input via Parakeet TDT and Silero VAD or Apple SpeechAnalyzer\n- Verify downloaded model weights and runtime binaries against pinned SHA-256 hashes\n- Maintain an accessory app architecture that never appears in its own screen captures\n\n## Quick start\n\nTo build and run Skyfall from source, use the provided release script:\n\n```bash\n./scripts/build_app.sh --release\n```\n\n## Who should try it\n\nSkyfall is suited for macOS developers and privacy-conscious users who want to experiment with local-first screen automation on Apple Silicon without exposing desktop data to cloud inference endpoints.\n\n## Verdict\n\nSkyfall delivers a functional blueprint for private desktop automation. Because it is alpha software relying on nightly runtime builds, expect occasional bugs, but it succeeds as a cloud-free alternative for local-first AI workflows.",
+        "article_title": "Skyfall: Local-First macOS Computer-Use Agent Powered by Gemma",
+        "card_hook": "Local computer-use agent for macOS",
+        "card_subline": "Run on-device screen understanding and planning using Gemma and Apple Core AI",
+        "category": "AI",
+        "discussion_question": "Would you trust a local AI agent to click and type in your apps with just a confirmation prompt?",
+        "hook": "Open-source local-first macOS computer-use agent that reads your screen and plans actions locally.",
+        "key_features": [
+          "Execute local-first screen planning and vision using Gemma 4 E2B Core AI models",
+          "Require manual user approval before any mouse or keyboard action reaches an app",
+          "Support optional on-device speech input via Parakeet TDT and Silero VAD or Apple SpeechAnalyzer",
+          "Verify downloaded model weights and runtime binaries against pinned SHA-256 hashes",
+          "Maintain an accessory app architecture that never appears in its own screen captures"
+        ],
+        "llm_used": true,
+        "quick_start": "./scripts/build_app.sh --release",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source local computer-use assistant for macOS.",
+        "scene": "You need to automate a repetitive multi-app workflow on your Mac, but sending continuous desktop screenshots and click logs to a hosted cloud API is a non-starter for your project's privacy rules.",
+        "social_text": "Run a local computer-use agent on macOS with Gemma and Apple Core AI without sending data to the cloud.",
+        "summary": "Skyfall operates entirely on your Mac through a menu-bar interface, leveraging Apple Neural Engine inference via LiteRT-LM and Gemma models. It captures screen frames and accessibility trees locally, executing actions only after explicit user confirmation through physical clicks or voice commands. The project manages local models, speech transcription, and runtime dependencies with strict offline guarantees.",
+        "surfaces": {
+          "Facebook_body": "Automating your computer usually means sending your personal screen activity to remote cloud servers. A new open-source application lets you run an intelligent assistant directly on your Apple Silicon Mac, ensuring your personal data never leaves your device.\n\nThe application sits quietly in your menu bar, observing your screen and accessibility information locally. When you ask it to perform a task, it uses efficient on-device artificial intelligence models to plan the steps needed. Crucially, it never performs any mouse clicks or keyboard actions without asking for your explicit approval first.\n\nBuilt specifically for Mac users who care about privacy, this tool handles everything on your own hardware. It uses advanced local speech transcription and lightweight language models to understand what is on your screen. While it is still early-stage software best suited for developers and privacy enthusiasts, it offers a glimpse into fully private desktop automation.",
+          "Facebook_headline": "Control your Mac with a private on-device AI assistant",
+          "Facebook_lead": "Automate your daily Mac tasks using a smart assistant that runs completely offline and keeps your personal data private.",
+          "bluesky_headline": "An open-source AI agent that controls your Mac locally",
+          "bluesky_lead": "It reads your screen and plans actions privately on your Apple Silicon Mac without cloud APIs.",
+          "devto_body": "## What it is\n\nSkyfall is an open-source, local-first macOS computer-use agent written in Swift. It allows developers to run multi-step screen automation and vision tasks directly on Apple Silicon hardware using local inference, completely bypassing cloud APIs.\n\n## How it works\n\nThe agent operates entirely on your Mac through a menu-bar interface. It captures screen frames and accessibility trees locally, feeding them into Gemma 4 E2B Core AI models via LiteRT-LM. It can optionally transcribe speech using Parakeet TDT and Silero VAD or Apple SpeechAnalyzer. All downloaded model weights and runtime binaries are verified against pinned SHA-256 hashes to maintain strict offline security.\n\n## Key features\n\n- Local-first screen planning and vision using Gemma models\n- Strict user approval required before any mouse or keyboard action executes\n- Optional on-device speech input support\n- Accessory app architecture that hides itself from its own screen captures\n\n## Getting started\n\nClone the repository from GitHub and ensure you have an Apple Silicon Mac capable of running local model weights. Follow the local build instructions in the README to compile the Swift project and manage your runtime dependencies.\n\n## When not to use it\n\nAvoid using Skyfall if you require rock-solid production stability, as this is currently alpha software intended for developers and privacy-focused users.",
+          "devto_requirements": [
+            "Apple Silicon Mac",
+            "Swift runtime"
+          ],
+          "seo_description": "Run a local-first AI computer-use agent on your Mac. Skyfall reads your screen and plans actions offline using Gemma models without cloud APIs.",
+          "seo_query": "open source local macos ai agent",
+          "seo_title": "Open-Source Local macOS AI Agent - Skyfall",
+          "telegraph_angle": "Explain the architecture of running local-first screen automation agents on Apple Silicon and the trade-offs of using alpha-stage on-device AI models."
+        },
+        "tension": "Commercial screen-use agents force your raw screen frames, window contents, and keystrokes through external inference endpoints, exposing sensitive local data to third-party servers.",
+        "turn": "Skyfall keeps screen frames, transcripts, and action logs strictly on your Mac by running inference entirely through the Apple Neural Engine, though it remains alpha software with expected rough edges.",
+        "verdict": "An impressive local-first macOS agent for developers who want on-device screen automation, provided you are comfortable running alpha software.",
+        "who_for": "macOS developers and privacy-focused users wanting local AI computer-use agents.",
+        "why_now": "Advances in on-device runtimes like LiteRT-LM and efficient small language models like Gemma 4 make local multi-step screen planning practical on Apple Silicon without cloud APIs."
+      },
+      "homepage": "https://skyfallmac.github.io/",
+      "id": 1503764845,
+      "image_url": "https://i.ibb.co/5hrtcPNd/pyckamil-skyfall-readme-preview-75e90b94452b.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Swift",
+      "languages": {
+        "C": 207764,
+        "Python": 44810,
+        "Shell": 63618,
+        "Swift": 3187330
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/ui-demo.gif",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/how-it-works.png",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/click-cascade.png",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/voice-pipeline.png",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/agents.png",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/speed-comparison.png",
+        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/app-icon.png"
+      ],
+      "name": "skyfall",
+      "open_issues": 51,
+      "published_at": "2026-12-26T01:14:08.256645Z",
+      "pushed_at": "2026-12-25T22:15:35Z",
+      "readme_fp": "ee00e28d24e58857",
+      "repo_id": 1503764845,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 54.19,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 2927,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3767",
+      "telegram_message_id": 3767,
+      "telegraph_url": "https://telegra.ph/Skyfall-Local-First-macOS-Computer-Use-Agent-Powered-by-Gemma-12-26",
+      "topics": [],
+      "updated_at": "2026-12-26T00:55:43Z",
+      "url": "https://github.com/PycKamil/skyfall",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "quill400/windows-image-viewer": {
       "articles": {},
       "card_style": "",
@@ -32995,95 +33114,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 18,
-      "created_at": "2026-12-19T22:45:06Z",
-      "default_branch": "main",
-      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "disabled": false,
-      "fork": false,
-      "forks": 206,
-      "forks_count": 206,
-      "full_name": "PycKamil/skyfall",
-      "has_readme": true,
-      "homepage": "https://skyfallmac.github.io/",
-      "id": 1503764845,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Swift",
-      "languages": {
-        "C": 207764,
-        "Python": 44810,
-        "Shell": 63618,
-        "Swift": 3187330
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/ui-demo.gif",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/how-it-works.png",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/click-cascade.png",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/voice-pipeline.png",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/agents.png",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/speed-comparison.png",
-        "https://raw.githubusercontent.com/PycKamil/skyfall/main/docs/images/app-icon.png"
-      ],
-      "name": "skyfall",
-      "non_software_reason": "",
-      "open_issues": 50,
-      "open_issues_count": 50,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-25T22:15:35Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/images/app-icon.png\" alt=\"Skyfall app icon\" width=\"112\">\n</p>\n\n<h1 align=\"center\">Skyfall</h1>\n\n<p align=\"center\">\n  <strong>A local-first computer-use agent for macOS.</strong><br>\n  Tell your Mac what to do. Skyfall reads the screen, plans locally, and shows you the next action.\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/PycKamil/skyfall/releases/latest\"><strong>Download for macOS</strong></a><br>\n  <sub>Alpha · Apple silicon · macOS 27 or later · downloads a 3.2 GB model during setup</sub>\n</p>\n\n<p align=\"center\">\n  <img src=\"docs/images/ui-demo.gif\" alt=\"A request typed into the Skyfall bar; a card opens above it, shows each step, and asks before creating the Finance folder\" width=\"900\">\n</p>\n\n<p align=\"center\">\n  <img src=\"https://img.shields.io/badge/platform-macOS%2027+-111827?style=flat-square\" alt=\"macOS 27 and later\">\n  <img src=\"https://img.shields.io/badge/language-Swift%206-F05138?style=flat-square&logo=swift&logoColor=white\" alt=\"Swift 6\">\n  <img src=\"https://img.shields.io/badge/inference-on--device-16875b?style=flat-square\" alt=\"On-device inference\">\n  <img src=\"https://img.shields.io/badge/license-MIT%20%2F%20Apache--",
-      "readme_len": 37238,
-      "repo_id": 1503764845,
-      "score": 54.19,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.1,
-        "appeal": 0.426,
-        "burst": 0.667,
-        "community": 0.556,
-        "content": 0.204,
-        "corroboration": 0.889,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 33.94,
-        "forks_rate": 0.444,
-        "freshness": 0.556,
-        "growth": 0.648,
-        "growth_measured": 0,
-        "popularity": 0.593,
-        "reliability": 0.519,
-        "stars_per_day": 481.37
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-24",
-          1867,
-          110
-        ]
-      ],
-      "stargazers_count": 2922,
-      "stars": 2922,
-      "topics": [],
-      "updated_at": "2026-12-26T00:21:06Z",
-      "url": "https://github.com/PycKamil/skyfall"
-    },
-    {
-      "archived": false,
       "contributors_count": 16,
       "created_at": "2026-12-03T19:02:01Z",
       "default_branch": "main",
@@ -33301,99 +33331,6 @@
       ],
       "updated_at": "2026-12-26T00:08:37Z",
       "url": "https://github.com/qybaihe/skyphone"
-    },
-    {
-      "archived": false,
-      "contributors_count": 27,
-      "created_at": "2026-10-11T04:00:54Z",
-      "default_branch": "main",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "disabled": false,
-      "fork": false,
-      "forks": 2441,
-      "forks_count": 2441,
-      "full_name": "twobirdsfly/Hentai-Park",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1413906275,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "TypeScript",
-      "languages": {
-        "C#": 1704222,
-        "JavaScript": 2009657,
-        "Kotlin": 2417654,
-        "Rust": 2447680,
-        "TypeScript": 2665469
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/twobirdsfly/Hentai-Park/main/docs/images/banner.svg"
-      ],
-      "name": "Hentai-Park",
-      "non_software_reason": "",
-      "open_issues": 57,
-      "open_issues_count": 57,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-25T22:17:37Z",
-      "readme": "",
-      "readme_excerpt": "[简体中文](README.md) · [繁體中文](docs/i18n/zh-Hant/README.md) · [日本語](docs/i18n/ja/README.md) · [한국어](docs/i18n/ko/README.md) · [English](docs/i18n/en/README.md) · [Español](docs/i18n/es/README.md) · [Русский](docs/i18n/ru/README.md) · [العربية](docs/i18n/ar/README.md)\n\n<p align=\"center\"><img src=\"docs/images/banner.svg\" alt=\"HentaiPark · 18+\" width=\"100%\"></p>\n\n<p align=\"center\"><strong>成人内容聚合客户端。发现、阅读、观看与收藏，一站完成。</strong></p>\n\n<p align=\"center\">汇聚本子、里番、JAV、写真、视频、小说与游戏，跨站检索与内容管理贯穿阅读、观看和收藏。</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\"><img src=\"https://img.shields.io/github/v/release/twobirdsfly/Hentai-Park?label=Download&amp;color=C96442\" alt=\"Download\"></a>\n  <img src=\"https://img.shields.io/badge/18%2B-Adult_content-C96442\" alt=\"18+\">\n  <img src=\"https://img.shields.io/badge/Android_7.0%2B-333333\" alt=\"Android 7.0+\">\n</p>\n\n<p align=\"center\"><a href=\"https://github.com/twobirdsfly/Hentai-Park/releases/latest\">下载</a> · <a href=\"#screenshots\">产品演示</a> · <a href=\"#features\">功能</a> · <a href=\"#faq\">常见问题</a> · <a href=\"https://github.com/twobirdsfly/Hentai-Park/issues\">反馈</a></p>\n\n> **18+** 仅限成年人在当地法律允许的范围内使用。内容来自第三方站点；HentaiPark 不托管原站内容。\n\n#",
-      "readme_len": 4696,
-      "repo_id": 1413906275,
-      "score": 49.95,
-      "score_parts": {
-        "acceleration": 0.231,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.23,
-        "age_days": 75.9,
-        "appeal": 0.426,
-        "burst": 0.093,
-        "community": 0.815,
-        "content": 0.037,
-        "corroboration": 0.37,
-        "external": 0.463,
-        "forks_measured": 1,
-        "forks_per_day": 89.71,
-        "forks_rate": 0.833,
-        "freshness": 0.593,
-        "growth": 0.648,
-        "growth_measured": 1,
-        "popularity": 0.926,
-        "reliability": 0.519,
-        "stars_per_day": 1482.71
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          14913,
-          1813
-        ],
-        [
-          "2026-12-19",
-          20310,
-          2061
-        ],
-        [
-          "2026-12-22",
-          24314,
-          2368
-        ]
-      ],
-      "stargazers_count": 25292,
-      "stars": 25292,
-      "topics": [],
-      "updated_at": "2026-12-26T00:23:21Z",
-      "url": "https://github.com/twobirdsfly/Hentai-Park"
     },
     {
       "archived": false,
@@ -67435,8 +67372,8 @@
     "pyckamil/skyfall": {
       "first_seen_at": "2026-12-24T00:25:47.611059Z",
       "full_name": "PycKamil/skyfall",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-26T00:26:10.286875Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-26T01:14:08.256987Z",
       "repo_id": 1503764845,
       "sources": [
         "github_search",
@@ -67450,7 +67387,7 @@
         ],
         [
           "2026-12-26",
-          2922,
+          2927,
           206
         ]
       ]
@@ -76837,8 +76774,8 @@
     "twobirdsfly/hentai-park": {
       "first_seen_at": "2026-12-15T00:26:04.070620Z",
       "full_name": "twobirdsfly/Hentai-Park",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-26T00:26:10.298680Z",
+      "last_decision": "rejected:readme_not_english",
+      "last_seen_at": "2026-12-26T01:13:58.634220Z",
       "repo_id": 1413906275,
       "sources": [
         "github_search"
@@ -76861,7 +76798,7 @@
         ],
         [
           "2026-12-26",
-          25292,
+          25295,
           2441
         ]
       ]
