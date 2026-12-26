@@ -1718,13 +1718,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5371723,
-      "finished_at": "2026-12-25T22:23:51.411841Z",
+      "devto_id": 5380090,
+      "finished_at": "2026-12-26T22:23:58.754162Z",
       "published": true,
-      "title": "Neutrino-2: Local Reasoning Engines and Apple Silicon Optimization Shake Up Developer Workflows",
-      "topic_key": "local-inference-and-formal-verification",
-      "url": "https://dev.to/githubopensource/neutrino-2-local-reasoning-engines-and-apple-silicon-optimization-shake-up-developer-workflows-nhj",
-      "words": 1131
+      "title": "Ling-3.3-flash + DH_live mini: Navigating Massive Open Weights and Zero-Budget Training Runs",
+      "topic_key": "open-source-ai-models-and-hardware",
+      "url": "https://dev.to/githubopensource/ling-33-flash-dhlive-mini-navigating-massive-open-weights-and-zero-budget-training-runs-3jgl",
+      "words": 1153
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -7999,6 +7999,7 @@
         "Modal"
       ],
       "narrative_hook": "Six different model drops and open-source tools hit independent feeds this week, but the thing I can't stop thinking about is training a billion-parameter model entirely inside free Colab notebooks.",
+      "news_cover_url": "https://i.ibb.co/hxvV9jpZ/project-news-cover-de373688006a.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different model drops and open-source tools hit independent feeds this week, but the thing I can't stop thinking about is training a billion-parameter model entirely inside free Colab notebooks.</b>\n\n🧬 <b>In this brief:</b> Ling-3.3-flash · GLM-5.4 · Kimi K3.1 Pro · Ling-3.2-flash · DH_live mini · GPT-OSS 20B · NeonSilicon · Nova-1B · Llama-Nova-1B-Chat · Modal\n\n<b>1/ Ling-3.3-flash Model Release</b>\nAnt Group released the 560 billion parameter Ling-3.3-flash weights under the MIT license.\nThe MoE model features 25 billion active parameters and a 1 million token context window.\nIt scores 41 on Artificial Analysis and solves 61.1 percent of Terminal-Bench 4.1 tasks.\nIt brings massive multimodal open weights with strong terminal capabilities, though running it locally requires heavy enterprise hardware.\n<i>the model weights and repository are up</i>\n\n<b>2/ DH_live mini Browser Avatars</b>\nAn open-source project called DH_live mini launched to run real-time AI avatars directly in mobile web browsers.\nIt requires just 39 MFLOPs per frame with a compressed web resource size of approximately 3 MB.\nIt removes app installation barriers for interactive digital characters on resource-constrained mobile hardware.\n<i>the GitHub repository is public</i>\n\n<b>3/ NeonSilicon Accelerator Simulation</b>\nDevelopers introduced NeonSilicon, an open-source hardware accelerator project written in SystemVerilog for GPT-OSS 20B.\nSimulation results indicate nearly 10,000 tokens per second for a single stream and 80 times faster RMSNorm.\nIt demonstrates how custom open silicon architectures can be simulated entirely without proprietary enterprise design tools.\n<i>the open-source repository and simulation logs are published</i>\n\n<b>4/ Nova-1B Zero-Budget Training</b>\nAn independent developer trained a 969 million parameter language model from scratch using free Kaggle and Google Colab TPU resources.\nThe training took 140 hours using a custom JAX-based trainer and tokenizer with a 4,096 token context window.\nIt proves that building and documenting a custom LLM from scratch no longer requires a massive dedicated GPU cluster.\n<i>the Hugging Face model card and Colab notebooks are live</i>\n\n<b>5/ OpenRouter Verified ZDR Launch</b>\nOpenRouter launched Verified ZDR for 127 models to independently audit zero-data-retention claims every three months.\nModal became the first provider to pass the full audit, while others cleared security checks via Stripe.\nIt adds a verifiable layer of trust for developers who need strict guarantees that their prompt data is not retained.\n<i>the official OpenRouter blog announcement is live</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Codex rate limits are getting a Christmas reset today.</i>\n◻️ <i>Google dropped the Gemini quota in Antigravity for the holidays.</i>\n◻️ <i>Z.ai is distributing free GLM-5.4 tokens in ZCode.</i>\n\n<i>What is the most impractical model size you have actually tried to run on your local hardware?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-26T12:49:24.181349Z",
