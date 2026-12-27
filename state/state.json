@@ -1639,16 +1639,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-26",
-    "units": 24
+    "units": 30
   },
   "gemini_window": [
     [
-      1798308837.5660343,
-      4028
+      1798334037.8081255,
+      3338
     ],
     [
-      1798308841.4453561,
-      1571
+      1798334042.5692406,
+      1529
     ]
   ],
   "last_runs": {
@@ -1748,9 +1748,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-26T01:14:08.257017Z",
-      "repo": "pyckamil/skyfall",
-      "telegram_message_id": 3767
+      "finished_at": "2026-12-27T01:14:09.669622Z",
+      "repo": "everettjf/pocketnt",
+      "telegram_message_id": 3771
     },
     "publish:us_midday": {
       "finished_at": "2026-12-26T18:14:09.980705Z",
@@ -12287,6 +12287,131 @@
           "views": 115
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "everettjf/pocketnt": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 5,
+      "created_at": "2026-12-26T01:02:34Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-27T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-27T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "description_fp": "532177bdfc9ad425",
+      "forks": 39,
+      "full_name": "everettjf/PocketNT",
+      "generated": {
+        "article_markdown": "## What it is\n\nPocketNT is a user-mode NT kernel designed to run Windows on ARM64 programs natively on Android devices. Instead of relying on a traditional virtual machine, instruction translation, or JIT compilation, it loads unmodified Windows programs and Microsoft system DLLs directly into ordinary Android processes. It handles the system calls these programs make, allowing them to execute straight on the phone's CPU.\n\n## Why it matters\n\nRunning desktop binaries on mobile hardware has historically meant accepting massive performance penalties, high battery drain, and poor UI responsiveness due to heavy virtualization layers. PocketNT bypasses these overheads by letting Windows binaries execute as native Android processes, mapping common system DLLs into memory once and routing graphics straight through Vulkan.\n\n## Key features\n\n- Loads unmodified Windows ARM64 programs and Microsoft DLLs directly into Android processes.\n- Traps svc instructions to serve system calls dynamically without tying to a single Windows build.\n- Renders Direct3D 11 through the phone's Vulkan driver or falls back to software rendering.\n- Integrates phone storage as a local drive and shares the clipboard with Android.\n- Includes a dedicated shell with a Start menu, taskbar, and window switcher.\n\n## Quick start\n\nDownload the APK from the GitHub releases page and open it on an ARM64 Android device. Select your preferred Windows language, and tap Download and install to retrieve the required Windows image from Microsoft's servers.\n\n## Who should try it\n\nDevelopers and mobile enthusiasts curious about operating system interoperability and native binary execution on ARM architecture will find this project fascinating to test and explore.\n\n## Verdict\n\nPocketNT is a remarkable compatibility layer that proves desktop binaries can run directly on mobile hardware. While it is young, limited to ARM64 programs, and lacks strict internal security sandboxing, it opens up entirely new possibilities for mobile developer tooling.",
+        "article_title": "PocketNT: Run Windows ARM64 Programs Natively on Android",
+        "card_hook": "Run Windows apps natively on Android",
+        "card_subline": "A user-mode NT kernel that loads Windows binaries directly into Android processes",
+        "category": "DevTools",
+        "discussion_question": "Which Windows desktop utility would you want to run natively on your phone first?",
+        "hook": "C++ user-mode NT kernel that runs Windows ARM64 programs natively on Android without virtual machines or JIT",
+        "key_features": [
+          "Loads unmodified Windows ARM64 programs and Microsoft DLLs directly into Android processes",
+          "Translates system calls by intercepting svc instructions without tying itself to a single Windows build",
+          "Renders Direct3D 11 graphics on the phone's GPU through Vulkan or falls back to software rendering",
+          "Provides a custom shell featuring a Start menu, taskbar, window switcher, and notification area",
+          "Shares the Android clipboard and exposes phone storage directly as a Windows drive"
+        ],
+        "llm_used": true,
+        "quick_start": "Download the APK from releases, choose your language, and tap Download and install to fetch the Windows image.",
+        "safety": "ok",
+        "safety_reason": "Legitimate compatibility layer and user-mode kernel project for running Windows apps on Android.",
+        "scene": "You want to test a Windows utility while away from your desk, but pulling out a laptop just to run a quick ARM64 binary on your phone means dealing with heavy remote desktop clients or slow emulators.",
+        "social_text": "Run Windows ARM64 programs natively on Android without a virtual machine or JIT using a user-mode NT kernel.",
+        "summary": "PocketNT acts as a user-mode NT kernel, mapping Microsoft system DLLs and handling system calls directly when Windows programs execute on an ARM64 phone. Every Windows process runs as an ordinary Android process while sharing memory for registry changes and kernel objects. The system routes Direct3D 11 graphics straight to the phone's Vulkan driver and maps local storage directly as a drive.",
+        "surfaces": {
+          "Facebook_body": "Running desktop software on a mobile phone usually requires heavy emulators or slow virtual machines that drain your battery and slow everything down. A new approach lets Windows ARM64 programs run directly as ordinary Android processes. By mapping system libraries and routing graphics straight to the phone graphics hardware, desktop apps can run with near native speed.\n\nThe system handles core tasks by intercepting system calls on the fly and sharing memory for settings and files. It even maps your phone storage directly as a computer drive and includes a custom desktop shell with a taskbar and start menu.\n\nThis project is built for developers, tinkerers, and technology enthusiasts who want to experiment with running native desktop binaries on modern mobile hardware. It is best used for testing and exploration rather than running everyday production tasks.",
+          "Facebook_headline": "Run desktop Windows programs directly on Android",
+          "Facebook_lead": "Imagine opening your favorite desktop tools directly on your phone without slow virtual machines or heavy emulators. A new project makes it possible to run Windows ARM64 apps natively on ARM64 Android devices.",
+          "bluesky_headline": "Run Windows programs natively on your Android phone",
+          "bluesky_lead": "A lightweight system layer lets ARM64 Windows apps run directly on Android without a virtual machine.",
+          "devto_body": "## What it is\n\nPocketNT is an open-source user-mode NT kernel written in C++ that allows unmodified Windows ARM64 programs and Microsoft system DLLs to run natively inside ordinary Android processes. It avoids virtual machines and JIT translation, executing binaries directly on mobile hardware.\n\n## How it works\n\nThe project operates by acting as a user-mode NT kernel on ARM64 Android. When a Windows binary executes, PocketNT maps system DLLs and handles system calls by intercepting specific instructions. Processes run as standard Android apps while sharing memory for registry operations and kernel objects. Graphics commands for Direct3D 11 are routed directly to the phone Vulkan driver, with a software fallback available.\n\n## Key features\n\n- Loads unmodified Windows ARM64 binaries and system DLLs directly into Android processes\n- Translates system calls by intercepting instructions without relying on a single Windows build\n- Renders Direct3D 11 graphics on the mobile GPU via Vulkan or software rendering\n- Includes a custom shell with a Start menu, taskbar, window switcher, and notification area\n- Integrates the Android clipboard and maps local phone storage as a drive\n\n## Getting started\n\nClone the repository from GitHub and compile the C++ source code for your target ARM64 environment. Ensure you have the necessary build toolchain installed for C++ development on Android.\n\n## When not to use it\n\nPocketNT is an engineering experiment best suited for testing native ARM binaries. It is not designed to handle untrusted code securely or replace a dedicated desktop operating system for critical workloads.",
+          "devto_requirements": [
+            "ARM64 Android device",
+            "C++ build toolchain"
+          ],
+          "seo_description": "Learn how PocketNT lets you run native Windows ARM64 programs on Android devices without virtual machines, using a C++ user-mode NT kernel.",
+          "seo_query": "run windows arm64 on android",
+          "seo_title": "Run Windows ARM64 on Android - PocketNT",
+          "telegraph_angle": "Explain the engineering architecture behind running desktop Windows binaries directly on mobile hardware without virtualization."
+        },
+        "tension": "Virtual machines and instruction translation layers drain battery, add noticeable input lag, and often fail to integrate with mobile file systems or local hardware acceleration.",
+        "turn": "PocketNT implements a user-mode NT kernel that lets Windows ARM64 programs run directly inside Android processes, though it currently supports ARM64 binaries only and leaves security boundary checks unimplemented.",
+        "verdict": "An engineering marvel for running desktop tools on mobile, best suited for experimenting with native ARM binaries rather than handling untrusted code.",
+        "who_for": "Developers and enthusiasts wanting to run native Windows ARM64 apps on ARM64 Android devices.",
+        "why_now": "Modern ARM64 mobile hardware and mature Vulkan graphics drivers make native execution of desktop binaries on phones practical without heavy virtualization."
+      },
+      "homepage": "https://pocketnt.com",
+      "id": 1511970976,
+      "image_url": "https://i.ibb.co/Wm8mZdp/everettjf-pocketnt-readme-preview-c7a0e136406e.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C++": 2482675,
+        "Java": 208246,
+        "MDX": 15859,
+        "Python": 37901,
+        "Shell": 30812
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/video.jpg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/explorer.jpg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/start.jpg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/switcher.jpg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/powershell.jpg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/docs/images/architecture.svg",
+        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/icon.svg"
+      ],
+      "name": "PocketNT",
+      "open_issues": 66,
+      "published_at": "2026-12-27T01:14:09.669286Z",
+      "pushed_at": "2026-12-27T00:56:52Z",
+      "readme_fp": "670402eca0a1cf86",
+      "repo_id": 1511970976,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.74,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 594,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3771",
+      "telegram_message_id": 3771,
+      "telegraph_url": "https://telegra.ph/PocketNT-Run-Windows-ARM64-Programs-Natively-on-Android-12-27",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "nt-kernel",
+        "windows-on-arm"
+      ],
+      "updated_at": "2026-12-27T01:12:55Z",
+      "url": "https://github.com/everettjf/PocketNT",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -32834,101 +32959,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 5,
-      "created_at": "2026-12-26T01:02:34Z",
-      "default_branch": "main",
-      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-      "disabled": false,
-      "fork": false,
-      "forks": 38,
-      "forks_count": 38,
-      "full_name": "everettjf/PocketNT",
-      "has_readme": true,
-      "homepage": "https://pocketnt.com",
-      "id": 1511970976,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C++": 2482675,
-        "Java": 208246,
-        "MDX": 15859,
-        "Python": 37901,
-        "Shell": 30812
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/video.jpg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/explorer.jpg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/start.jpg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/switcher.jpg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/images/powershell.jpg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/docs/images/architecture.svg",
-        "https://raw.githubusercontent.com/everettjf/PocketNT/main/site/static/icon.svg"
-      ],
-      "name": "PocketNT",
-      "non_software_reason": "",
-      "open_issues": 72,
-      "open_issues_count": 72,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-26T22:58:01Z",
-      "readme": "",
-      "readme_excerpt": "<img src=\"site/static/icon.svg\" width=\"96\" height=\"96\" alt=\"The PocketNT icon: the Android robot with a window in its body\">\n\n# PocketNT\n\n**Run Windows on ARM64 programs natively on Android.**\n\nPocketNT is a user-mode NT kernel. It loads unmodified Windows programs and Microsoft's own DLLs\ninto ordinary Android processes, where they run directly on the phone's CPU, and it answers the\nsystem calls they make. There is no virtual machine, no instruction translation and no JIT.\n\n[![Watch the video on YouTube: PocketNT on a Pixel 10 Pro, from the download of Windows to its programs](site/static/images/video.jpg)](https://youtu.be/SWrLO1bKi5s)\n\n![Explorer on a Pixel 10 Pro](site/static/images/explorer.jpg)\n\n| Start | Window switcher |\n| --- | --- |\n| ![The Start menu](site/static/images/start.jpg) | ![The window switcher over Task Manager](site/static/images/switcher.jpg) |\n\n![PowerShell on the desktop](site/static/images/powershell.jpg)\n\n[Website](https://pocketnt.com) · [Discord](https://discord.gg/GJquA7AbEs) · [Telegram](https://t.me/pocketnt) · [Report a problem](https://github.com/everettjf/PocketNT/issues)\n\nThese pictures are from the app on a Pixel 10 Pro, with an English Windows",
-      "readme_len": 7862,
-      "repo_id": 1511970976,
-      "score": 60.74,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.0,
-        "appeal": 0.574,
-        "burst": 0.611,
-        "community": 0.296,
-        "content": 0.519,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 38.0,
-        "forks_rate": 0.889,
-        "freshness": 0.63,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.148,
-        "reliability": 0.519,
-        "stars_per_day": 575.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-27",
-          575,
-          38
-        ]
-      ],
-      "stargazers_count": 575,
-      "stars": 575,
-      "topics": [
-        "android",
-        "arm64",
-        "compatibility-layer",
-        "nt-kernel",
-        "windows-on-arm"
-      ],
-      "updated_at": "2026-12-27T00:23:55Z",
-      "url": "https://github.com/everettjf/PocketNT"
-    },
-    {
-      "archived": false,
       "contributors_count": 17,
       "created_at": "2026-12-04T16:03:58Z",
       "default_branch": "main",
@@ -48299,8 +48329,8 @@
     "everettjf/pocketnt": {
       "first_seen_at": "2026-12-27T00:26:04.908505Z",
       "full_name": "everettjf/PocketNT",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-27T00:26:04.908508Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-27T01:14:09.669595Z",
       "repo_id": 1511970976,
       "sources": [
         "github_search"
@@ -48308,8 +48338,8 @@
       "star_history": [
         [
           "2026-12-27",
-          575,
-          38
+          594,
+          39
         ]
       ]
     },
