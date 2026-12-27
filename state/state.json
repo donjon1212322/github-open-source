@@ -1641,16 +1641,24 @@
   ],
   "gemini_daily": {
     "day": "2026-12-27",
-    "units": 15
+    "units": 27
   },
   "gemini_window": [
     [
-      1798334037.8081255,
-      3338
+      1798384432.9533827,
+      3351
     ],
     [
-      1798334042.5692406,
-      1529
+      1798384436.3104274,
+      1457
+    ],
+    [
+      1798384440.9906535,
+      4028
+    ],
+    [
+      1798384445.8972712,
+      1543
     ]
   ],
   "last_runs": {
@@ -1761,9 +1769,9 @@
       "telegram_message_id": 3770
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-26T15:14:13.543270Z",
-      "repo": "lordnordic-debug/stradaos",
-      "telegram_message_id": 3769
+      "finished_at": "2026-12-27T15:14:14.569049Z",
+      "repo": "pingdotgg/t3os",
+      "telegram_message_id": 3773
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -25243,6 +25251,131 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "pingdotgg/t3os": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 28,
+      "created_at": "2026-12-21T09:14:37Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-27T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-27T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "description_fp": "4f7effcd08ffc1e1",
+      "forks": 115,
+      "full_name": "pingdotgg/t3os",
+      "generated": {
+        "article_markdown": "## What it is\n\nt3os is a provisioning system that transforms a spare computer into a dedicated environment for running autonomous coding agents. Instead of serving as a traditional desktop operating system designed for human use, it sets up a headless Ubuntu environment pre-configured with the tools, permissions, and network settings that CLI-based coding agents expect.\n\n## Why it matters\n\nRunning autonomous coding tools on a primary workstation often introduces friction. Agents frequently encounter missing system dependencies, lack permissions to install necessary packages, or trigger interactive password prompts that stall automated progress. By dedicating a separate machine entirely to these workflows, developers remove the security and resource conflicts that occur when agents share space with daily applications.\n\n## Key features\n\n- Configures passwordless sudo automatically so agents execute terminal tasks without blocking on permission prompts.\n- Persists agent sessions across reboots with automated service restarts and wake-state management.\n- Restricts incoming network access via a pre-configured firewall that allows local network and SSH connections only.\n- Bundles pre-configured support for Claude Code, Codex, and T3 Code out of the box.\n- Deploys via an agent-guided script that generates a bootable USB drive from a Mac or Linux host.\n\n## Quick start\n\n```text\ncurl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz\n```\n\n## Who should try it\n\nDevelopers who frequently utilize coding agents and have a spare 64-bit Intel or AMD PC with at least 8 GB of RAM and 128 GB of disk space that they do not use for anything else.\n\n## Verdict\n\nAn effective solution for isolating heavy agent workloads from your main development machine, provided you accept that the target PC will be dedicated entirely to automation.",
+        "article_title": "t3os: Headless Ubuntu OS Configured for AI Coding Agents",
+        "card_hook": "An OS built for your coding agents",
+        "card_subline": "Turn a spare PC into a dedicated, agent-controlled Linux box without desktop overhead",
+        "category": "DevTools",
+        "discussion_question": "Which task causes your coding agents to get stuck the most often: missing CLI dependencies or sudo password prompts?",
+        "hook": "Python CLI that sets up a headless Ubuntu machine for AI coding agents",
+        "key_features": [
+          "Configures passwordless sudo automatically so agents execute terminal tasks without blocking on permission prompts",
+          "Persists agent sessions across reboots with automated service restarts and wake-state management",
+          "Restricts incoming network access via a pre-configured firewall that allows local network and SSH connections only",
+          "Bundles pre-configured support for Claude Code, Codex, and T3 Code out of the box",
+          "Deploys via an agent-guided script that generates a bootable USB drive from a Mac or Linux host"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz",
+        "safety": "ok",
+        "safety_reason": "The repository is a legitimate provisioning tool for configuring dedicated Linux machines for AI agents.",
+        "scene": "You ask your coding agent to run a multi-step task, only for it to immediately halt on a password prompt, get blocked by a firewall rule, or fail because a required CLI tool is missing from your machine.",
+        "social_text": "Turn a spare PC into a dedicated machine for your coding agents with this automated Ubuntu provisioning setup.",
+        "summary": "This project layers automated configuration scripts on top of a standard Ubuntu server installation to provision machines specifically for autonomous agents. It automates package installation, passwordless sudo access, and networking so tools like Claude Code and Codex can operate without manual permission prompts or desktop GUI distractions. Rather than acting as a traditional multi-purpose operating system, it subordinates the target hardware entirely to agent workflows.",
+        "surfaces": {
+          "Facebook_body": "Running automated coding assistants on your main computer often leads to constant permission prompts, missing tools, and cluttered desktops. A new setup process transforms a spare Ubuntu machine into a dedicated environment built entirely for autonomous agents.\n\nThe system automatically configures passwordless access, networking limits, and persistent sessions so your coding assistants can run terminal tasks, restart after reboots, and execute workflows without manual interruption. Incoming network access is restricted through a pre-configured firewall to keep connections secure.\n\nThis setup is designed for developers who want to offload heavy coding agent workloads from their primary workstations to a separate local machine, keeping automated tasks isolated and running smoothly.",
+          "Facebook_headline": "Turn an old computer into a workspace for AI agents",
+          "Facebook_lead": "Free up your main computer by setting up a dedicated machine that runs autonomous coding agents automatically, without permission blocks.",
+          "bluesky_headline": "Set up a dedicated machine for AI coding agents",
+          "bluesky_lead": "Automates configuration on Ubuntu so autonomous agents run without permission prompts or desktop GUI distractions.",
+          "devto_body": "## What it is\n\nt3os is a Python-based command-line tool that configures a headless Ubuntu machine specifically for autonomous coding agents. Instead of serving as a general-purpose desktop operating system, it subordinates the target hardware entirely to agent workflows.\n\n## How it works\n\nThe project layers automated configuration scripts on top of a standard Ubuntu server installation. It automates package installation, sets up passwordless sudo access, and configures networking so tools can operate without manual permission prompts or desktop distractions.\n\n## Key features\n\n- Automates passwordless sudo for uninterrupted terminal tasks\n- Persists agent sessions across reboots with automated service restarts\n- Restricts incoming network access via a pre-configured firewall\n- Bundles support for Claude Code, Codex, and T3 Code\n- Deploys via a script that generates a bootable USB drive from a Mac or Linux host\n\n## Getting started\n\nClone the repository from GitHub and use the deployment script to generate a bootable USB drive from your Mac or Linux host, then install it onto your target Ubuntu machine.\n\n## When not to use it\n\nThis project is completely wrong for anyone needing a general-purpose desktop. It is intended solely for isolating autonomous agent workloads on dedicated hardware.",
+          "devto_requirements": [
+            "Python",
+            "Standard Ubuntu server installation",
+            "A spare machine for dedicated installation",
+            "Mac or Linux host to generate the bootable USB drive"
+          ],
+          "seo_description": "Learn how t3os uses Python to configure a headless Ubuntu machine for autonomous coding agents, isolating workloads from your main workstation.",
+          "seo_query": "configure headless ubuntu for AI coding agents",
+          "seo_title": "Setup Headless Ubuntu for AI Agents - t3os",
+          "telegraph_angle": "Explain the architectural trade-offs of dedicating hardware entirely to autonomous agents versus running them on a standard desktop OS."
+        },
+        "tension": "You spend half your time babysitting terminal windows, clicking through permission dialogs, and watching background agents fight your daily development environment for CPU cycles.",
+        "turn": "This tool takes a spare PC and configures it exclusively to handle agent workloads, removing manual prompts and giving tools full execution freedom.",
+        "verdict": "Great for developers with a spare machine who want to isolate autonomous agents, but completely wrong for anyone needing a general-purpose desktop.",
+        "who_for": "Developers running heavy coding agent workloads who want to offload execution from their main workstations to a dedicated local machine.",
+        "why_now": "Coding agents frequently hit interactive permission barriers, missing dependencies, and resource limits on standard desktop operating systems."
+      },
+      "homepage": "https://t3os.dev",
+      "id": 1505398900,
+      "image_url": "https://i.ibb.co/G4R3SLSG/pingdotgg-t3os-preview-101f5fc37019.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "HTML": 8242,
+        "Python": 384012,
+        "Shell": 143224,
+        "TypeScript": 278
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/pingdotgg/t3os/main/docs/header.svg"
+      ],
+      "name": "t3os",
+      "open_issues": 61,
+      "published_at": "2026-12-27T15:14:14.568666Z",
+      "pushed_at": "2026-12-27T01:21:27Z",
+      "readme_fp": "00e3676c35ae9556",
+      "repo_id": 1505398900,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 65.41,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1544,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3773",
+      "telegram_message_id": 3773,
+      "telegraph_url": "https://telegra.ph/t3os-Headless-Ubuntu-OS-Configured-for-AI-Coding-Agents-12-27",
+      "topics": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu"
+      ],
+      "updated_at": "2026-12-27T15:13:36Z",
+      "url": "https://github.com/pingdotgg/t3os",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "pithings/unkernel": {
       "articles": {
         "devto": {
@@ -32944,99 +33077,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 25,
-      "created_at": "2026-12-21T09:14:37Z",
-      "default_branch": "main",
-      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "disabled": false,
-      "fork": false,
-      "forks": 91,
-      "forks_count": 91,
-      "full_name": "pingdotgg/t3os",
-      "has_readme": true,
-      "homepage": "https://t3os.dev",
-      "id": 1505398900,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "HTML": 8242,
-        "Python": 368495,
-        "Shell": 142733,
-        "TypeScript": 278
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/pingdotgg/t3os/main/docs/header.svg"
-      ],
-      "name": "t3os",
-      "non_software_reason": "",
-      "open_issues": 26,
-      "open_issues_count": 26,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-26T23:19:17Z",
-      "readme": "",
-      "readme_excerpt": "<img src=\"docs/header.svg\" alt=\"t3os\" width=\"100%\">\n\n> [!WARNING]\n> This is an early alpha release. Use with caution. I'm sorry in advance for all the issues 🙃\n\n## t3os is not for you.\n\nIt's not for me either. t3os was built for your agents.\n\nIf you only have one computer, you should not use t3os. If you plan to actually open and\nlook at the computer that you install this operating system on, you should not use t3os. If\nyou want something well maintained externally and reliable, you should not use t3os.\n\nIf you want an actual OS, t3os is not for you. It's literally just a bunch of hacks on top of\nUbuntu 26.04.\n\nIf you find yourself frustrated that your agents don't have what they need, that they waste\ntokens calling syntaxes that your Mac doesn't support, that they hit permissions errors on\neverything you want to do, that they're unable to take a screenshot to show you what work\nthey're doing, that multiple threads often step on each other and cause problems when you\nwork in parallel, that your resources aren't being utilized properly because of random\npermission systems that are wasting half of your CPU, that you know your machine could do\nmore for your agents and it isn't. If any",
-      "readme_len": 16621,
-      "repo_id": 1505398900,
-      "score": 65.41,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.6,
-        "appeal": 0.574,
-        "burst": 0.611,
-        "community": 0.815,
-        "content": 0.833,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 16.15,
-        "forks_rate": 0.481,
-        "freshness": 0.704,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.593,
-        "reliability": 0.519,
-        "stars_per_day": 236.64
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          661,
-          42
-        ]
-      ],
-      "stargazers_count": 1333,
-      "stars": 1333,
-      "topics": [
-        "ai-agents",
-        "autoinstall",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "homelab",
-        "mini-pc",
-        "self-hosted",
-        "t3-code",
-        "ubuntu"
-      ],
-      "updated_at": "2026-12-27T00:23:33Z",
-      "url": "https://github.com/pingdotgg/t3os"
-    },
-    {
-      "archived": false,
       "contributors_count": 114,
       "created_at": "2026-12-14T13:17:13Z",
       "default_branch": "main",
@@ -33488,86 +33528,6 @@
       ],
       "updated_at": "2026-12-26T23:30:43Z",
       "url": "https://github.com/Abomination81/magic-scraper"
-    },
-    {
-      "archived": false,
-      "contributors_count": 3,
-      "created_at": "2026-12-25T23:54:20Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 266,
-      "forks_count": 266,
-      "full_name": "Revealer-team/Terminus",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1511927934,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Objective-C",
-      "languages": {
-        "C": 41179,
-        "C++": 35396,
-        "Objective-C": 491108,
-        "Python": 29467
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "Terminus",
-      "non_software_reason": "",
-      "open_issues": 30,
-      "open_issues_count": 30,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-26T19:09:17Z",
-      "readme": "",
-      "readme_excerpt": "# Terminus\n\nTerminus is an Apple Neural Engine kernel read/write primitive supporting iOS\n27.0 through 27.2.1. It uses exact machine/build profiles to resolve KASLR,\nprepare the required ANE models and expose serialized kernel buffer I/O, and\nhas been tested on the device/build pairs listed below. iOS 26.x and iOS 18.x\nare not susceptible to this bug.\n\nThe repository also includes a demo that uses Terminus to demonstrate\nRemoteCall access to and interaction with SpringBoard.\n\n## Device support\n\nSupport is tied to an exact device and OS build, not an iOS version alone.\nTerminus has been tested on these device/build pairs:\n\n| Device | iOS version | Build |\n| --- | --- | --- |\n| iPad mini (A17 Pro, `iPad16,1`) | 27.2.1 | `24B156` |\n| iPhone 11 (`iPhone12,1`) | 27.2.1 | `24B156` |\n| iPhone 11 Pro (`iPhone12,3`) | 27.2.1 | `24B156` |\n| iPhone SE (2nd generation, `iPhone12,8`) | 27.0.1 | `24A446` |\n| iPhone SE (2nd generation, `iPhone12,8`) | 27.2.1 | `24B156` |\n| iPhone 18 Pro (`iPhone19,2`) | 27.0.1 | `24A446` |\n| iPhone Duo (`iPhone19,4`) | 27.1 | `24A94425` |\n\nBringing up a target means deriving its kernel addresses, scratch and copyout\nlayout, ANE subtype and plane geometry, then ad",
-      "readme_len": 7493,
-      "repo_id": 1511927934,
-      "score": 55.09,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.0,
-        "appeal": 0.111,
-        "burst": 0.611,
-        "community": 0.407,
-        "content": 0.019,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 260.26,
-        "forks_rate": 1.0,
-        "freshness": 0.556,
-        "growth": 0.852,
-        "growth_measured": 0,
-        "popularity": 0.296,
-        "reliability": 0.519,
-        "stars_per_day": 748.5
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-27",
-          765,
-          266
-        ]
-      ],
-      "stargazers_count": 765,
-      "stars": 765,
-      "topics": [],
-      "updated_at": "2026-12-27T00:13:47Z",
-      "url": "https://github.com/Revealer-team/Terminus"
     },
     {
       "archived": false,
@@ -67830,8 +67790,8 @@
     "pingdotgg/t3os": {
       "first_seen_at": "2026-12-26T00:26:10.294612Z",
       "full_name": "pingdotgg/t3os",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-27T00:26:04.907476Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-27T15:14:14.569019Z",
       "repo_id": 1505398900,
       "sources": [
         "github_search"
@@ -67844,8 +67804,8 @@
         ],
         [
           "2026-12-27",
-          1333,
-          91
+          1544,
+          115
         ]
       ]
     },
@@ -70390,8 +70350,8 @@
     "revealer-team/terminus": {
       "first_seen_at": "2026-12-27T00:26:04.916524Z",
       "full_name": "Revealer-team/Terminus",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-27T00:26:04.916526Z",
+      "last_decision": "rejected:safety:reject",
+      "last_seen_at": "2026-12-27T15:14:00.041279Z",
       "repo_id": 1511927934,
       "sources": [
         "github_search"
@@ -70399,8 +70359,8 @@
       "star_history": [
         [
           "2026-12-27",
-          765,
-          266
+          912,
+          320
         ]
       ]
     },
