@@ -163,15 +163,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-10",
-      "fingerprint": "2026-12-10|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-11",
       "fingerprint": "2026-12-11|True|published|0|0.0000|4",
       "kept": 4,
@@ -431,6 +422,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-27",
+      "fingerprint": "2026-12-27|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -438,11 +438,14 @@
       "https://arxiv.org/abs/2603.11749v4": "2026-12-24",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2026-12-24",
       "https://docs.mistral.ai/resources/release-notes": "2026-12-23",
-      "https://github.com/anthropics/claude-code/releases/tag/v2.1.354": "2026-12-22",
+      "https://github.com/anomalyco/bloodshot": "2026-12-27",
       "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
+      "https://github.com/ashhart/hkv": "2026-12-27",
       "https://github.com/bytebase/dbhub": "2026-12-23",
       "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
       "https://github.com/erfanzar/inferrax": "2026-12-25",
+      "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
+      "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
       "https://github.com/kleinlee/dh_live": "2026-12-26",
       "https://github.com/locraftapp/locavatar": "2026-12-23",
       "https://github.com/mxhm11cr/wsm": "2026-12-23",
@@ -453,22 +456,18 @@
       "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
-      "https://openai.com/form/voyager": "2026-12-22",
-      "https://openai.com/index/voyager": "2026-12-22",
-      "https://openai.com/ru-ru/index/voyager": "2026-12-22",
       "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://research.nvidia.com/labs/nemotron/dory2.0": "2026-12-24",
-      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22",
-      "https://www.anthropic.com/news/claude-opus-5-6": "2026-12-22",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
-      "https://www.anthropic.com/research/ai-changing-ai-research": "2026-12-22",
+      "https://www.anthropic.com/research/ai-assistance-coding-skills": "2026-12-27",
       "https://www.anthropic.com/research/tools-for-a-golden-library": "2026-12-25",
       "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-26",
+      "story:cursor-live-apps": "2026-12-27",
       "story:metr-rnd": "2026-12-24",
+      "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
       "text:daily-ai-brief-dec-23-openai-openai": "2026-12-24",
       "text:figure-ai-запустили-систему-the-loop-теперь": "2026-12-24",
       "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
-      "text:mistral-launches-voxtral-31-transcription-and-voice": "2026-12-22",
       "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
       "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
@@ -477,35 +476,38 @@
       "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
       "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
       "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
-      "text:вышли-claude-opus-56-и-sonnet-56": "2026-12-22",
+      "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
       "text:наконецто-появился-смысл-достать-мой-quest-3": "2026-12-24",
+      "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
       "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
       "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
-      "text:тибо-поделился-графиком-роста-chatgpt-codex-по": "2026-12-22",
       "text:тут-собрали-с-opus-56-игру-про": "2026-12-23",
+      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
       "text:яндекс-браузер-переходит-в-категорию-агентных-алиса": "2026-12-25"
     },
     "stories": {
       "12b developer gemma google tips": "2026-12-24",
       "accelerator neonsilicon simulation": "2026-12-26",
-      "ada gpt openai": "2026-12-22",
+      "anthropic assistant coding study": "2026-12-27",
       "anthropic audit metr": "2026-12-24",
-      "anthropic claude opus sonnet": "2026-12-22",
       "apple engine inferrax open silicon": "2026-12-25",
       "architecture netviz network visualizer": "2026-12-25",
       "avatars browser live mini": "2026-12-26",
+      "bloodshot engine": "2026-12-27",
       "budget nova training zero": "2026-12-26",
-      "claude cli code codex coding harness updates": "2026-12-22",
       "claude formalizes lean quantum topology": "2026-12-25",
       "compressed neutrino reasoning": "2026-12-25",
+      "conceptual rigging smooth": "2026-12-27",
       "corrupted data llm pretrain robustness": "2026-12-24",
       "dbhub": "2026-12-23",
       "dory nemotron nvidia": "2026-12-24",
+      "expert forecast moe": "2026-12-27",
       "figure loop": "2026-12-24",
       "flash ling": "2026-12-26",
       "glm": "2026-12-23",
       "glm releases studio yandex": "2026-12-25",
+      "hkv horizonkv": "2026-12-27",
       "launch openrouter verified zdr": "2026-12-26",
       "locavatar": "2026-12-23",
       "tenuo": "2026-12-23",
@@ -1638,8 +1640,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-26",
-    "units": 30
+    "day": "2026-12-27",
+    "units": 15
   },
   "gemini_window": [
     [
@@ -1715,8 +1717,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-26T21:48:50.238549Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-27T12:49:39.323944Z",
+      "reason": "published",
+      "telegram_message_id": 3772
     },
     "news-article": {
       "devto_id": 5380090,
@@ -8038,6 +8041,116 @@
           "views": 63
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** A new lightweight routing predictor accelerates Mixture-of-Experts generation by bypassing traditional bottlenecks. Simultaneously, a novel caching mechanism achieves massive memory compression on large models without retraining.\n\nMemory management and execution efficiency dictate how far we can push local models and agentic workflows. When inference latency drops or memory footprints shrink, entire architectures open up for local deployment. Today we look at concrete engineering releases tackling expert routing, extreme context caching, and deterministic rendering engines.\n\n## What actually moved today\n\nThe landscape of developer tooling shifted toward granular control over system resources. Instead of chasing sheer scale, recent open-source drops focus on squeezing maximum performance out of existing hardware constraints.\n\n### MoE Expert Forecast\n\nA small neural network featuring 2.5 million parameters was released to predict MoE expert routing ahead of time. This 10MB predictor achieves a prediction horizon of 10 to 35 tokens forward, fundamentally changing how routing decisions are calculated. Inference speed increases from 44.6 to 53.3 tokens per second while cache hits improve from 90.2% to 92.5%.\n\nPredictive caching bypasses the traditional bottleneck of waiting for expert routing queries to resolve sequentially. By anticipating which experts will be called, the system pre-fetches or prepares the required weights, removing idle cycles on the GPU. Developers dealing with sparse activation models will find this approach compelling for reducing time-to-first-token.\n\n### HorizonKV (HKV)\n\nHornizonKV was released under an MIT license to provide constant GPU and RAM KV-cache consumption for Transformer and MoE models. It achieved an astonishing 2560x KV-cache compression on **Qwen4-35B-A3B** at a 1-million-token context window. Furthermore, it outperformed baseline full KV-cache models on LongBench tasks using INT8 compressed pages fetched directly from NVMe.\n\nThis technique drastically slashes memory footprints without requiring any model retraining. For anyone trying to host massive context windows on consumer or mid-tier enterprise hardware, managing the KV-cache has always been the primary scaling wall. By streaming compressed pages from storage, memory overhead is kept under strict control.\n\n## The model watch\n\nModel efficiency relies heavily on how we handle their underlying mechanics during runtime execution. Evaluating these updates means looking closely at memory consumption and execution speed.\n\n### Qwen4-35B-A3B and Memory Scaling\n\nThe integration of HorizonKV with **Qwen4-35B-A3B** and **Qwen3-30B-A3B** demonstrates that extreme context lengths do not strictly require infinite VRAM. By leveraging INT8 compressed pages, developers can run extensive documents through these architectures without triggering out-of-memory errors. Re-running your local evaluation suites with these caching strategies active will likely reveal significant drops in memory pressure.\n\n### Llama 3.1 8B Optimization\n\nSmaller models like **Llama 3.1 8B** also benefit from advanced memory management frameworks, allowing them to process dense instruction sets with minimal latency overhead. When paired with predictive routing and efficient caching, these compact models approach the utility of much larger parameter counts. Developers should re-run latency benchmarks to measure the exact throughput gains on their specific hardware setups.\n\n| Feature / Item | Status | Evidence Basis |\n|---|---|---|>\n| MoE Expert Forecast | Confirmed | Open source repository published |\n| HorizonKV (HKV) | Confirmed | Repository and Metal kernels published |\n| Bloodshot Engine | Confirmed | Open source repository published |\n| Conceptual Smooth Rigging | Confirmed | GitHub repository published |\n| Codex limit resets | Unconfirmed | Rumour / speculation |\n\n## Rumours, clearly labelled\n\nRumours stay strictly in this section and are explicitly not confirmed by official releases. A circulating claim suggests that coding assistant rate limits might reset globally for the holidays, though no provider has verified this policy change. Another unverified report points toward speculative UI updates for chat interfaces, while an anonymous link promises a comprehensive engineering roadmap. None of these claims have official backing or reproducible source repositories.\n\n## Odd finds and small tools\n\nBeyond flagship models, a couple of brilliant utility releases deserve attention for their sheer engineering creativity.\n\n### Bloodshot Engine\n\nBloodshot is an open-source engine compiling full films from code into a tiny 5MB native binary. It combines procedural 3D modeling, physical simulations, path tracing, and sound synthesis with deterministic frame calculation. It also includes CLI integration for AI agents to check scenes for intersections and visual glitches, bringing code-driven deterministic rendering directly into a lightweight package.\n\n### Conceptual Smooth Rigging\n\nAn open-source skill for AI agents was released utilizing **NVIDIA MotionBricks** to account for the physical environment during Blender animations. It prevents foot sliding, fixes hand grips on objects, and maintains joint rigidity during movement. This bridges the gap between raw AI video generation and physically grounded game development workflows.\n\n## What I would try this weekend\n\nDeploying these tools locally offers a great way to understand their practical limitations. I would start by cloning the MoE predictor repository and benchmarking inference speeds on a local machine running a sparse model. Following that, integrating HorizonKV into a long-context document retrieval pipeline will show whether the NVMe retrieval bottleneck impacts your specific workflow. Finally, testing the procedural rendering engine with a simple script can highlight how deterministic frame calculations handle basic physics simulations.\n\n## Where this leaves us\n\nWe are seeing a clear shift toward making existing models smarter and cheaper to run rather than just making them larger. Predictive caching and extreme memory compression prove that software-level optimizations can often match hardware upgrades. However, the long-term cognitive impact of relying entirely on automated coding assistants remains an open question, as highlighted by recent developer comprehension studies. How do you balance automated code generation with maintaining a deep, intuitive understanding of your core architecture?\n\n## Migration and Eval Checklist\n\nTransitioning workloads to these newly released frameworks requires a methodical validation process to ensure stability and performance gains. When planning your migration, start by verifying that your environment supports the specific exact identifiers mentioned in the latest releases. Specifically, target Qwen4-35B-A3B, Qwen3-30B-A3B, Llama 3.1 8B, NVIDIA MotionBricks, and MoE-модели within your configuration manifests before updating dependencies.\n\nFirst, audit your existing KV-cache implementations and swap baseline storage configurations for the compressed NVMe streaming protocols. Ensure your storage layer can handle INT8 compressed page retrieval without introducing I/O wait states that negate the inference speedups. Next, deploy the 10MB predictor alongside your sparse routing layers to monitor whether the prediction horizon consistently reaches the 10 to 35 token target.\n\nYour evaluation checklist should measure token throughput and cache hit percentages against historical baselines. Run localized benchmarks to confirm that inference speeds scale properly from 44.6 to the expected 53.3 tokens per second, and verify that cache hit rates improve past the 90.2 percent threshold. For animation and rigging pipelines utilizing NVIDIA MotionBricks, execute automated test scripts to check for foot sliding and joint rigidity anomalies in Blender before merging agent skills into production. Finally, conduct post-migration memory profiling on mid-tier hardware to guarantee that large context windows execute without triggering unexpected out-of-memory exceptions.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Optimizing Inference and Rigging: Open-Source Breakthroughs in Memory and Motion",
+      "brief": {
+        "card_hook": "A tiny neural network speeds up LLM inference by nearly twenty percent",
+        "card_hook_alt": "Constant VRAM consumption enables million-token contexts without retraining",
+        "card_hook_alt_raw": "Constant VRAM consumption enables million-token contexts without retraining",
+        "card_hook_raw": "A tiny neural network speeds up LLM inference by nearly twenty percent",
+        "discussion_question": "Are you letting AI write your code completely or forcing yourself to debug manually to actually learn the stack?",
+        "headline": "Open-source tools and predictive caching push inference and rigging further",
+        "hook": "5 exact names, 4 official launches, 0 only announced, 1 unverified claim. Qwen4-35B-A3B leads the watch — what would you actually re-run first?",
+        "models": [
+          "Qwen4-35B-A3B",
+          "Qwen3-30B-A3B",
+          "Llama 3.1 8B",
+          "NVIDIA MotionBricks",
+          "MoE-модели"
+        ],
+        "narrative_hook": "Four separate open-source tools dropped this week, and the thing I can't stop thinking about is a 2.5-million-parameter network that quietly speeds up LLMs by nearly 20%.",
+        "stories": [
+          {
+            "basis": "the open source repository is up",
+            "bullets": [
+              "A small neural network with 2.5 million parameters was released to predict MoE expert routing ahead of time.",
+              "The 10MB predictor achieves a prediction horizon of 10 to 35 tokens forward.",
+              "Inference speed increases from 44.6 to 53.3 tokens per second while cache hits improve from 90.2% to 92.5%."
+            ],
+            "status": "official_release",
+            "title": "MoE Expert Forecast",
+            "why": "Predictive caching bypasses the traditional bottleneck of waiting for expert routing queries."
+          },
+          {
+            "basis": "the repository and Metal kernels are published",
+            "bullets": [
+              "HorizonKV was released under an MIT license to provide constant GPU and RAM KV-cache consumption for Transformer and MoE models.",
+              "Achieved a 2560x KV-cache compression on Qwen4-35B-A3B at a 1-million-token context.",
+              "Outperformed baseline full KV-cache models on LongBench tasks using INT8 compressed pages fetched directly from NVMe."
+            ],
+            "status": "official_release",
+            "title": "HorizonKV (HKV)",
+            "why": "It drastically slashes memory footprints without requiring model retraining."
+          },
+          {
+            "basis": "the open source repository is up",
+            "bullets": [
+              "Bloodshot is an open-source engine compiling full films from code into a 5MB native binary.",
+              "Combines procedural 3D modeling, physical simulations, path tracing, and sound synthesis with deterministic frame calculation.",
+              "Includes CLI integration for AI agents to check scenes for intersections and visual glitches."
+            ],
+            "status": "official_release",
+            "title": "Bloodshot Engine",
+            "why": "It brings code-driven deterministic rendering and AI-agent validation directly into a tiny binary."
+          },
+          {
+            "basis": "the GitHub repository is up",
+            "bullets": [
+              "An open-source skill for AI agents was released to account for the physical environment during Blender animations.",
+              "Prevents foot sliding, fixes hand grips on objects, and maintains joint rigidity during movement."
+            ],
+            "status": "official_release",
+            "title": "Conceptual Smooth Rigging",
+            "why": "It bridges the gap between raw AI video generation and physically grounded game development workflows."
+          },
+          {
+            "basis": "the research paper and report are published",
+            "bullets": [
+              "Anthropic published a research report on 52 Python developers learning the Trio library with and without AI assistants.",
+              "Developers using AI scored 50% on post-tests compared to 67% for the control group, showing significant gaps in debugging tasks.",
+              "Statistically significant task completion speedups were absent."
+            ],
+            "status": "research_report",
+            "title": "Anthropic Coding Assistant Study",
+            "why": "Blindly delegating code writing to AI severely harms deep technological comprehension."
+          }
+        ],
+        "summary": "This week's developer digest covers a tiny MoE predictor, an extreme KV-caching technique for Qwen and Llama models, a procedural film engine compiling to a 5MB binary, a smooth rigging skill for Blender, and a study on AI coding assistants.",
+        "unconfirmed_claims": [
+          "Codex limit resets for Christmas",
+          "Anthropic is developing Playable pages for Claude",
+          "AI engineer roadmap at aileak.zip"
+        ],
+        "why_devs": "These releases give us direct control over memory bloat, agentic rendering pipelines, and rigorous workflow optimization."
+      },
+      "headline": "Open-source tools and predictive caching push inference and rigging further",
+      "image_url": "https://i.ibb.co/LdJgkqq9/ai-brief-83dbeaee841d.png",
+      "models": [
+        "Qwen4-35B-A3B",
+        "Qwen3-30B-A3B",
+        "Llama 3.1 8B",
+        "NVIDIA MotionBricks",
+        "MoE-модели"
+      ],
+      "narrative_hook": "Four separate open-source tools dropped this week, and the thing I can't stop thinking about is a 2.5-million-parameter network that quietly speeds up LLMs by nearly 20%.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four separate open-source tools dropped this week, and the thing I can't stop thinking about is a 2.5-million-parameter network that quietly speeds up LLMs by nearly 20%.</b>\n\n🧬 <b>In this brief:</b> Qwen4-35B-A3B · Qwen3-30B-A3B · Llama 3.1 8B · NVIDIA MotionBricks · MoE-модели\n\n<b>1/ MoE Expert Forecast</b>\nA small neural network with 2.5 million parameters was released to predict MoE expert routing ahead of time.\nThe 10MB predictor achieves a prediction horizon of 10 to 35 tokens forward.\nInference speed increases from 44.6 to 53.3 tokens per second while cache hits improve from 90.2% to 92.5%.\nPredictive caching bypasses the traditional bottleneck of waiting for expert routing queries.\n<i>the open source repository is up</i>\n\n<b>2/ HorizonKV (HKV)</b>\nHorizonKV was released under an MIT license to provide constant GPU and RAM KV-cache consumption for Transformer and MoE models.\nAchieved a 2560x KV-cache compression on Qwen4-35B-A3B at a 1-million-token context.\nOutperformed baseline full KV-cache models on LongBench tasks using INT8 compressed pages fetched directly from NVMe.\nIt drastically slashes memory footprints without requiring model retraining.\n<i>the repository and Metal kernels are published</i>\n\n<b>3/ Bloodshot Engine</b>\nBloodshot is an open-source engine compiling full films from code into a 5MB native binary.\nCombines procedural 3D modeling, physical simulations, path tracing, and sound synthesis with deterministic frame calculation.\nIncludes CLI integration for AI agents to check scenes for intersections and visual glitches.\nIt brings code-driven deterministic rendering and AI-agent validation directly into a tiny binary.\n<i>the open source repository is up</i>\n\n<b>4/ Conceptual Smooth Rigging</b>\nAn open-source skill for AI agents was released to account for the physical environment during Blender animations.\nPrevents foot sliding, fixes hand grips on objects, and maintains joint rigidity during movement.\nIt bridges the gap between raw AI video generation and physically grounded game development workflows.\n<i>the GitHub repository is up</i>\n\n<b>5/ Anthropic Coding Assistant Study</b>\nAnthropic published a research report on 52 Python developers learning the Trio library with and without AI assistants.\nDevelopers using AI scored 50% on post-tests compared to 67% for the control group, showing significant gaps in debugging tasks.\nStatistically significant task completion speedups were absent.\nBlindly delegating code writing to AI severely harms deep technological comprehension.\n<i>the research paper and report are published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Codex limit resets for Christmas</i>\n◻️ <i>Anthropic is developing Playable pages for Claude</i>\n◻️ <i>AI engineer roadmap at aileak.zip</i>\n\n<i>Are you letting AI write your code completely or forcing yourself to debug manually to actually learn the stack?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-27T12:49:39.323761Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "research_report"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3772,
+      "topic_key": "ai-inference-and-dev-tools",
+      "video_id": "tg-20261227-6315a9ba54",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -35514,16 +35627,17 @@
     }
   ],
   "rumour_memory": {
+    "aileak engineer roadmap zip": "2026-12-27",
     "already altman aspects critical humans models point reached sam smarter suggested turning": "2026-12-24",
     "altman openai proposing sam": "2026-12-25",
-    "anthropic claude cyber cybersecurity gpt including models openai opus presented sonnet": "2026-12-23",
+    "anthropic claude developing pages playable": "2026-12-27",
     "antigravity dropped gemini google holidays quota": "2026-12-26",
     "astra augmented developer doom gpt ported reality using": "2026-12-24",
     "boris cherny claude code shared tips working": "2026-12-25",
     "brief daily": "2026-12-24",
     "chatgpt codex generation rumored sound stereo upgraded": "2026-12-25",
     "christmas codex getting limits rate reset today": "2026-12-26",
-    "cyber exploitbench gpt plus scored": "2026-12-23",
+    "christmas codex limit resets": "2026-12-27",
     "distributing free glm tokens zcode": "2026-12-26"
   },
   "schedule_health": {
