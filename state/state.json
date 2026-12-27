@@ -1809,13 +1809,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5380090,
-      "finished_at": "2026-12-26T22:23:58.754162Z",
+      "devto_id": 5388159,
+      "finished_at": "2026-12-27T22:23:59.336055Z",
       "published": true,
-      "title": "Ling-3.3-flash + DH_live mini: Navigating Massive Open Weights and Zero-Budget Training Runs",
-      "topic_key": "open-source-ai-models-and-hardware",
-      "url": "https://dev.to/githubopensource/ling-33-flash-dhlive-mini-navigating-massive-open-weights-and-zero-budget-training-runs-3jgl",
-      "words": 1153
+      "title": "MoE-модели: Optimizing Inference and Rigging: Open-Source Breakthroughs in Memory and Motion",
+      "topic_key": "ai-inference-and-dev-tools",
+      "url": "https://dev.to/githubopensource/moe-modieli-optimizing-inference-and-rigging-open-source-breakthroughs-in-memory-and-motion-5dpi",
+      "words": 1162
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -8251,6 +8251,7 @@
         "MoE-модели"
       ],
       "narrative_hook": "Four separate open-source tools dropped this week, and the thing I can't stop thinking about is a 2.5-million-parameter network that quietly speeds up LLMs by nearly 20%.",
+      "news_cover_url": "https://i.ibb.co/SXHZHgxK/project-news-cover-2c801d889c49.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four separate open-source tools dropped this week, and the thing I can't stop thinking about is a 2.5-million-parameter network that quietly speeds up LLMs by nearly 20%.</b>\n\n🧬 <b>In this brief:</b> Qwen4-35B-A3B · Qwen3-30B-A3B · Llama 3.1 8B · NVIDIA MotionBricks · MoE-модели\n\n<b>1/ MoE Expert Forecast</b>\nA small neural network with 2.5 million parameters was released to predict MoE expert routing ahead of time.\nThe 10MB predictor achieves a prediction horizon of 10 to 35 tokens forward.\nInference speed increases from 44.6 to 53.3 tokens per second while cache hits improve from 90.2% to 92.5%.\nPredictive caching bypasses the traditional bottleneck of waiting for expert routing queries.\n<i>the open source repository is up</i>\n\n<b>2/ HorizonKV (HKV)</b>\nHorizonKV was released under an MIT license to provide constant GPU and RAM KV-cache consumption for Transformer and MoE models.\nAchieved a 2560x KV-cache compression on Qwen4-35B-A3B at a 1-million-token context.\nOutperformed baseline full KV-cache models on LongBench tasks using INT8 compressed pages fetched directly from NVMe.\nIt drastically slashes memory footprints without requiring model retraining.\n<i>the repository and Metal kernels are published</i>\n\n<b>3/ Bloodshot Engine</b>\nBloodshot is an open-source engine compiling full films from code into a 5MB native binary.\nCombines procedural 3D modeling, physical simulations, path tracing, and sound synthesis with deterministic frame calculation.\nIncludes CLI integration for AI agents to check scenes for intersections and visual glitches.\nIt brings code-driven deterministic rendering and AI-agent validation directly into a tiny binary.\n<i>the open source repository is up</i>\n\n<b>4/ Conceptual Smooth Rigging</b>\nAn open-source skill for AI agents was released to account for the physical environment during Blender animations.\nPrevents foot sliding, fixes hand grips on objects, and maintains joint rigidity during movement.\nIt bridges the gap between raw AI video generation and physically grounded game development workflows.\n<i>the GitHub repository is up</i>\n\n<b>5/ Anthropic Coding Assistant Study</b>\nAnthropic published a research report on 52 Python developers learning the Trio library with and without AI assistants.\nDevelopers using AI scored 50% on post-tests compared to 67% for the control group, showing significant gaps in debugging tasks.\nStatistically significant task completion speedups were absent.\nBlindly delegating code writing to AI severely harms deep technological comprehension.\n<i>the research paper and report are published</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Codex limit resets for Christmas</i>\n◻️ <i>Anthropic is developing Playable pages for Claude</i>\n◻️ <i>AI engineer roadmap at aileak.zip</i>\n\n<i>Are you letting AI write your code completely or forcing yourself to debug manually to actually learn the stack?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-27T12:49:39.323761Z",
