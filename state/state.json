@@ -1655,11 +1655,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-26T13:34:27.230199Z",
+      "finished_at": "2026-12-27T13:33:54.500937Z",
       "published": true,
       "reason": "published",
-      "repo": "pyckamil/skyfall",
-      "url": "https://dev.to/githubopensource/open-source-local-macos-ai-agent-skyfall-2lej"
+      "repo": "everettjf/pocketnt",
+      "url": "https://dev.to/githubopensource/run-windows-arm64-on-android-pocketnt-open-source-1944"
     },
     "collect": {
       "discovered": 461,
@@ -12439,7 +12439,13 @@
       "visual_kind": "readme"
     },
     "everettjf/pocketnt": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5385073,
+          "published_at": "2026-12-27T13:33:54.500792Z",
+          "url": "https://dev.to/githubopensource/run-windows-arm64-on-android-pocketnt-open-source-1944"
+        }
+      },
       "card_style": "",
       "category": "DevTools",
       "contributors_count": 5,
@@ -12458,6 +12464,7 @@
       },
       "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
       "description_fp": "532177bdfc9ad425",
+      "devto_cover_url": "https://i.ibb.co/R4VYhXBY/everettjf-pocketnt-devto-cover-81d36f4e1f44.png",
       "forks": 39,
       "full_name": "everettjf/PocketNT",
       "generated": {
