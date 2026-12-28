@@ -1705,16 +1705,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-28",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1798470836.652626,
-      3511
+      1798481635.7467453,
+      3994
     ],
     [
-      1798470853.529966,
-      1480
+      1798481646.8399272,
+      1510
     ]
   ],
   "last_runs": {
@@ -1824,11 +1824,9 @@
       "telegram_message_id": 3776
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-27T18:14:03.930010Z",
-      "published": false,
-      "published_today": "",
-      "reason": "sunday_digest_slot",
-      "repo": ""
+      "finished_at": "2026-12-28T18:14:15.383012Z",
+      "repo": "ping-2o/lara-f2",
+      "telegram_message_id": 3778
     },
     "publish:us_morning": {
       "finished_at": "2026-12-28T15:14:22.421768Z",
@@ -25676,6 +25674,119 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "ping-2o/lara-f2": {
+      "articles": {},
+      "card_style": "",
+      "category": "Security",
+      "contributors_count": 2,
+      "created_at": "2026-12-26T03:44:53Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:44:15.382486+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:44:15.382486+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "description_fp": "ff6c37614dafb70d",
+      "forks": 106,
+      "full_name": "Ping-2o/lara-f2",
+      "generated": {
+        "article_markdown": "## What it is\n\nLara-f2 is a fork of the lara customization toolbox, redesigned to operate on a different exploit path. Instead of relying on static, hardcoded memory offsets that typically break with every minor iOS update, it uses an ANE (Apple Neural Engine) F2 plane-ID kernel read/write chain. The core of the project is its reliance on remote, Ed25519-signed profiles. When you launch the app, it fetches the necessary memory layout data for your specific device and build from a remote source, verifies the signature, and caches it locally.\n\n## Why it matters\n\nThe most significant challenge in maintaining kernel-level tools for iOS is the constant churn of firmware versions. Every point release changes memory layouts, effectively bricking tools that rely on hardcoded tables. By moving the offset selection to a remote, signed profile system, lara-f2 decouples the exploit logic from the specific firmware build. This allows the tool to support over 700 different builds across iOS 27.0 to 27.2.1 without requiring the user to recompile the app or wait for a developer to push an update.\n\n## Key features\n\n* **Remote Profile Architecture:** Fetches signed JSON profiles to support 41+ devices and 701+ builds dynamically.\n* **Data-Only Exploitation:** Provides arbitrary 64-bit kernel R/W without requiring kernel code execution or persistence, minimizing the footprint.\n* **Post-Exploit Capabilities:** Includes VFS overwrite, sandbox escape, and a built-in file manager for system-level interaction.\n* **Modern Memory Support:** Handles wide-VA layouts and MTE-aware pointer handling, ensuring compatibility with modern kernel memory protections.\n* **SpringBoard Interaction:** Features a RemoteCall synthetic worker to interact with SpringBoard directly.\n\n## Quick start\n\nTo get the source code, use the following command:\n\n```bash\ngit clone https://github.com/Ping-2o/lara-f2\n```\n\n## Who should try it\n\nThis project is intended for security researchers and power users who are comfortable with the risks associated with kernel-level modifications. If you are actively researching iOS internals or need to perform system-level tweaks on supported versions, this provides a flexible, albeit experimental, framework. It is not for users who want a \"set and forget\" solution, as it relies on remote profile availability.\n\n## Verdict\n\nLara-f2 is a sophisticated approach to the problem of iOS kernel exploitation maintenance. By offloading the complexity of offset management to a remote, signed system, it drastically reduces the maintenance burden. However, it is a dual-use tool that requires a solid understanding of the underlying risks. If you are looking for a stable, consumer-grade tool, this is not it. If you are a researcher looking for a platform that adapts to firmware changes, it is worth exploring.",
+        "article_title": "lara-f2: Profile-Driven Kernel R/W Toolbox for iOS 27",
+        "card_hook": "Kernel-level customization for iOS 27",
+        "card_subline": "A profile-driven toolbox for device-specific kernel R/W access on supported iOS versions",
+        "category": "Security",
+        "discussion_question": "Do you prefer tools that fetch offsets remotely or those that bundle them locally for offline reliability?",
+        "hook": "Objective-C app that provides kernel read/write access for iOS 27.0-27.2.1 customization.",
+        "key_features": [
+          "Fetches signed JSON profiles from a remote edge to support 41+ devices and 701+ builds.",
+          "Implements data-only kernel R/W without kernel code execution or persistence.",
+          "Provides VFS overwrite, sandbox escape, and file manager capabilities via libkrw.",
+          "Supports wide-VA layouts and MTE-aware pointer handling for modern kernel memory.",
+          "Includes a RemoteCall synthetic worker for SpringBoard interaction."
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/Ping-2o/lara-f2",
+        "safety": "dual_use",
+        "safety_reason": "This is a security research tool that enables kernel read/write access, which can be used for both legitimate customization and potentially malicious purposes.",
+        "scene": "You are trying to tweak system-level behavior on a modern iOS device, but every minor firmware update breaks your existing offsets and requires a full recompile of your tools.",
+        "social_text": "Customize your iOS 27.0-27.2.1 device with lara-f2, a profile-driven kernel R/W toolbox that fetches device-specific offsets remotely. No more hardcoded address headaches.",
+        "summary": "lara-f2 is a customization toolbox that uses an ANE (Apple Neural Engine) F2 plane-ID kernel read/write exploit to modify system behavior. It replaces hardcoded offsets with a remote, Ed25519-signed profile system that fetches device-specific memory layouts at runtime. This architecture allows the tool to support over 700 builds across iOS 27.0 through 27.2.1 without requiring app updates for new firmware versions.",
+        "surfaces": {
+          "Facebook_body": "Customizing the deepest layers of your mobile device usually requires endless updates every time a new system patch drops. A new open-source toolkit changes how power users and security researchers modify system behavior on modern devices.\n\nBy utilizing a clever remote profile system, the toolbox fetches signed configuration data at runtime. This means it supports hundreds of different system builds without needing a complete application recompile whenever firmware changes. It focuses on memory access without persistent code execution, keeping the approach data-only.\n\nDesigned specifically for advanced users and security researchers running iOS 27.0 through 27.2.1, it provides file management, sandbox escapes, and deep system overrides. If you understand the risks of low-level system modifications and want a flexible setup, this toolbox offers a streamlined path to deep device customization.",
+          "Facebook_headline": "Modify your iPhone system safely",
+          "Facebook_lead": "Get deep customization tools for iOS 27.0 through 27.2.1 using a smart remote profile system that adapts to your device automatically.",
+          "bluesky_headline": "Customize your iPhone kernel without rebuilding apps",
+          "bluesky_lead": "A remote signed profile system brings deep system tweaks to iOS 27 without waiting for updates.",
+          "devto_body": "## What it is\n\nlara-f2 is an Objective-C customization toolbox for iOS security researchers and power users. It leverages a kernel read and write exploit to enable deep system modifications on iOS 27.0 through 27.2.1.\n\n## How it works\n\nThe application replaces hardcoded memory offsets with a remote, Ed25519-signed profile system. At runtime, it fetches device-specific memory layouts from a remote edge, allowing support for over 700 builds without requiring app updates for new firmware versions.\n\n## Key features\n\n- Dynamic profile fetching supporting 41+ devices and 701+ builds\n- Data-only kernel read/write without persistence or kernel code execution\n- VFS overwrite, sandbox escape, and file manager capabilities via libkrw\n- Wide-VA layouts and MTE-aware pointer handling for modern kernel memory\n- RemoteCall synthetic worker for SpringBoard interaction\n\n## Getting started\n\nClone the repository, verify your target device is running iOS 27.0 to 27.2.1, and build the Objective-C project using your preferred development environment for iOS research tools.\n\n## When not to use it\n\nSkip this tool if you are not comfortable with the fail-closed nature of remote profile dependencies or the risks inherent in kernel-level modifications.",
+          "devto_requirements": [
+            "Target device running iOS 27.0 through 27.2.1",
+            "Objective-C development environment"
+          ],
+          "seo_description": "An open-source Objective-C toolbox providing kernel read and write access for iOS 27 customization using remote signed profiles.",
+          "seo_query": "iOS 27 kernel customization tool",
+          "seo_title": "iOS 27 Kernel Customization Tool - lara-f2",
+          "telegraph_angle": "Explain the architectural shift from hardcoded offsets to remote signed profiles and the security trade-offs of kernel-level access."
+        },
+        "tension": "You waste hours manually updating hardcoded memory addresses or waiting for upstream maintainers to patch their tools every time Apple pushes a point release.",
+        "turn": "This project moves the configuration to a remote, signed profile system, letting the app adapt to new builds dynamically while keeping the core exploit logic stable.",
+        "verdict": "It is a well-engineered research tool for those who understand the risks of kernel-level modification, but skip it if you aren't comfortable with the \"fail-closed\" nature of remote profile dependencies.",
+        "who_for": "iOS security researchers and power users running iOS 27.0–27.2.1.",
+        "why_now": "The shift to remote, signed profile-driven exploitation allows for rapid support of new iOS builds without needing to recompile or update the application binary."
+      },
+      "homepage": "",
+      "id": 1512077678,
+      "image_url": "https://i.ibb.co/3DTJKv2/ping-2o-lara-f2-readme-preview-2066d7401ba9.jpg",
+      "is_dual_use": true,
+      "is_hidden_gem": false,
+      "language": "Objective-C",
+      "languages": {
+        "C": 913584,
+        "C++": 147285,
+        "Objective-C": 2867238,
+        "Shell": 7727,
+        "Swift": 1684614
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Ping-2o/lara-f2/main/lara.png"
+      ],
+      "name": "lara-f2",
+      "open_issues": 162,
+      "published_at": "2026-12-28T18:14:15.382515Z",
+      "pushed_at": "2026-12-28T15:37:20Z",
+      "readme_fp": "406281e1d4409c97",
+      "repo_id": 1512077678,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 52.28,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 672,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3778",
+      "telegram_message_id": 3778,
+      "telegraph_url": "https://telegra.ph/lara-f2-Profile-Driven-Kernel-RW-Toolbox-for-iOS-27-12-28",
+      "topics": [],
+      "updated_at": "2026-12-28T17:41:03Z",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "pingdotgg/t3os": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -34504,89 +34615,6 @@
       ],
       "updated_at": "2026-12-28T00:21:44Z",
       "url": "https://github.com/anhao/ai-pose-gallery-zh"
-    },
-    {
-      "archived": false,
-      "contributors_count": 1,
-      "created_at": "2026-12-26T03:44:53Z",
-      "default_branch": "main",
-      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
-      "disabled": false,
-      "fork": false,
-      "forks": 74,
-      "forks_count": 74,
-      "full_name": "Ping-2o/lara-f2",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1512077678,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Objective-C",
-      "languages": {
-        "C": 904471,
-        "C++": 147285,
-        "Objective-C": 2417794,
-        "Shell": 6652,
-        "Swift": 1383890
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Ping-2o/lara-f2/main/lara.png"
-      ],
-      "name": "lara-f2",
-      "non_software_reason": "",
-      "open_issues": 114,
-      "open_issues_count": 114,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-27T19:06:55Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <img src=\"lara.png\" alt=\"lara-f2\" width=\"180\">\n  <h1>lara-f2</h1>\n  <p><b>Profile-driven ANE F2 plane-ID kernel R/W customization toolbox.</b><br>\n  iOS 27.0 - 27.2.1</p>\n  <p><b>Latest Release</b> — \n  <a href=\"https://github.com/Ping-2o/lara-f2/releases/latest/download/lara-f2.ipa\"><code>lara-f2.ipa</code></a> · \n  <a href=\"https://github.com/Ping-2o/lara-f2/releases/latest/download/lara-f2.ipa.sha256\"><code>lara-f2.ipa.sha256</code></a> · \n  <a href=\"https://github.com/Ping-2o/lara-f2/releases\">All releases</a> · \n  <a href=\"https://github.com/Ping-2o/lara-f2/issues\">Issues</a>\n  </p>\n    <a href=\"#what-is-lara-f2\">What is lara-f2</a> •\n    <a href=\"#features\">Features</a> •\n    <a href=\"#supported-devices--ios\">Supported devices</a> •\n    <a href=\"#install\">Install</a> •\n    <a href=\"#build\">Build</a> •\n    <a href=\"#localization\">Localization</a> •\n    <a href=\"#credits--licenses\">Credits</a>\n  </p>\n</div>\n\n> **AI-generated security research.** This repository and its docs were written by autonomous\n> AI agents for authorized research on hardware the project owner owns and Apple's publicly\n> shipped firmware, for coordinated disclosure. lara-f2 is a **da",
-      "readme_len": 19542,
-      "repo_id": 1512077678,
-      "score": 52.28,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.9,
-        "appeal": 0.111,
-        "burst": 0.648,
-        "community": 0.296,
-        "content": 0.111,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 39.75,
-        "forks_rate": 0.852,
-        "freshness": 0.37,
-        "growth": 0.87,
-        "growth_measured": 0,
-        "popularity": 0.148,
-        "reliability": 0.5,
-        "stars_per_day": 259.98
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-28",
-          484,
-          74
-        ]
-      ],
-      "stargazers_count": 484,
-      "stars": 484,
-      "topics": [],
-      "updated_at": "2026-12-28T00:18:42Z",
-      "url": "https://github.com/Ping-2o/lara-f2"
     },
     {
       "archived": false,
@@ -69440,8 +69468,8 @@
     "ping-2o/lara-f2": {
       "first_seen_at": "2026-12-28T00:25:44.677576Z",
       "full_name": "Ping-2o/lara-f2",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-28T00:25:44.677580Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-28T18:14:15.382980Z",
       "repo_id": 1512077678,
       "sources": [
         "github_search"
@@ -69449,8 +69477,8 @@
       "star_history": [
         [
           "2026-12-28",
-          484,
-          74
+          672,
+          106
         ]
       ]
     },
