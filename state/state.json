@@ -1705,16 +1705,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-28",
-    "units": 3
+    "units": 9
   },
   "gemini_window": [
     [
-      1798420432.7292483,
-      4068
+      1798470836.652626,
+      3511
     ],
     [
-      1798420444.4393644,
-      1511
+      1798470853.529966,
+      1480
     ]
   ],
   "last_runs": {
@@ -1831,9 +1831,9 @@
       "repo": ""
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-27T15:14:14.569049Z",
-      "repo": "pingdotgg/t3os",
-      "telegram_message_id": 3773
+      "finished_at": "2026-12-28T15:14:22.421768Z",
+      "repo": "meenic/firing-order",
+      "telegram_message_id": 3777
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -22158,6 +22158,128 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "meenic/firing-order": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 14,
+      "created_at": "2026-12-23T17:31:53Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
+      "description_fp": "2802567f53df456d",
+      "forks": 93,
+      "full_name": "Meenic/firing-order",
+      "generated": {
+        "article_markdown": "## What it is\n\nFiring Order is a C++ engine simulator that generates audio procedurally. Rather than playing back pre-recorded WAV files, it models the internal combustion process—pressure, temperature, valve timing, and gas flow—at 96,000 Hz. The result is a soundscape that reacts dynamically to throttle, load, and RPM changes, because the sound is being calculated from the physics of the engine itself.\n\n## Why it matters\n\nFor game developers, audio is often the hardest part of vehicle simulation. You either buy expensive middleware or spend weeks recording, layering, and cross-fading hundreds of samples to handle every possible RPM and load state. Even with a massive sample library, you often end up with phasing issues or robotic-sounding pitch shifts when the engine revs quickly. This project bypasses that entire workflow by treating the engine as a physical system, allowing for a more natural response to user input.\n\n## Key features\n\n- **Physics-based synthesis:** Simulates engine physics at 96kHz without relying on audio samples, resulting in authentic-sounding engine behavior.\n- **TUI interface:** Includes a terminal-based interface for driving with keyboard or XInput controllers, making it easy to test immediately.\n- **Single-header integration:** Provides a single-header C++ integration, allowing you to drop the simulation logic directly into your own game engine.\n- **Acoustic modeling:** Calculates pressure waves through headers, mufflers, and tailpipes to simulate the unique sound signature of different engine configurations.\n- **Diverse engine profiles:** Supports a wide range of engine types, from V8s and rotaries to radial aircraft engines.\n\n## Quick start\n\nTo get started, download the binary for your system from the releases page. Once unpacked, run the program in your terminal:\n\n```sh\n./firing-order\n```\n\nUse the `W` key for gas, `S` for brake, and `G` to engage the automatic gearbox. You can switch between different engine types using the arrow keys.\n\n## Who should try it\n\nThis is for developers who are building racing games or vehicle simulations and are looking for a more robust, procedural alternative to traditional sample-based audio. It is also a great resource for anyone interested in how procedural audio synthesis works under the hood. If you are on Linux or macOS, ensure you are using a terminal that supports key releases (like kitty or Ghostty) for the best experience.\n\n## Verdict\n\nFiring Order is a fascinating look at procedural audio that is surprisingly playable. While it is not a complete game engine, the core simulation logic is powerful and well-documented. It is a must-try for anyone tired of fighting with sample-based audio loops.",
+        "article_title": "Firing Order: Procedural Engine Sound Synthesis in C++",
+        "card_hook": "Simulate engine audio in your terminal",
+        "card_subline": "Procedural engine sound synthesis for developers, built in a single C++ file",
+        "category": "DevTools",
+        "discussion_question": "If you were implementing this in a game, would you prioritize physical accuracy or CPU budget?",
+        "hook": "C++ terminal app that simulates live engine audio physics without samples or third-party libraries.",
+        "key_features": [
+          "Simulates engine physics at 96kHz without relying on audio samples",
+          "Includes a TUI for driving with keyboard or XInput controllers",
+          "Provides a single-header C++ integration for custom game engines",
+          "Calculates pressure waves through headers, mufflers, and tailpipes",
+          "Supports diverse engine profiles from V8s and rotaries to radial aircraft"
+        ],
+        "llm_used": true,
+        "quick_start": "./firing-order",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate simulation tool with no malicious intent.",
+        "scene": "You are building a racing game, and you are tired of looping audio samples that sound robotic the moment the RPM changes. You try to pitch-shift a recording, but it just sounds like a chipmunk at high revs.",
+        "social_text": "Stop using looping audio samples for your engine sounds. This C++ project simulates engine physics at 96kHz to generate audio procedurally, and you can drop the simulation directly into your own game engine.",
+        "summary": "This project simulates engine physics—including pressure, temperature, valve timing, and gas flow—at 96,000 Hz to generate audio procedurally. Instead of playing back WAV samples, it calculates the sound waves in real-time based on the engine's mechanical state. You can run it as a standalone TUI application or integrate the single-header simulation into your own game engine.",
+        "surfaces": {
+          "Facebook_body": "Hear the roar of an engine driven entirely by physics calculations instead of pre-recorded sound files. This terminal application simulates real-world factors like pressure, temperature, valve timing, and gas flow at ninety-six thousand hertz to generate authentic audio live. You can drive different engine profiles, from V8s and rotaries to radial aircraft, using either your keyboard or a standard game controller.\n\nUnder the hood, the software computes sound waves through headers, mufflers, and tailpipes on the fly. It relies on procedural modeling rather than heavy external audio libraries, demonstrating how complex physical simulations can run efficiently for real-time audio. You can run it as a standalone interactive display or integrate the simulation header directly into your own game engine projects.\n\nThis tool is built for developers, game creators, and audio enthusiasts who want to explore procedural sound generation and mechanical physics without relying on traditional sample libraries. It offers a unique hands-on way to study engine architecture while providing a drop-in component for custom software.",
+          "Facebook_headline": "Drive virtual engines from your command line",
+          "Facebook_lead": "Experience real-time engine sounds generated purely through physics calculations rather than pre-recorded audio files, right from your terminal.",
+          "bluesky_headline": "Simulate live engine audio physics in your terminal",
+          "bluesky_lead": "Procedural sound generation calculates real-time pressure waves without audio samples or middleware.",
+          "devto_body": "## What it is\n\nFiring-order is an open-source C++ terminal application that generates live engine audio procedurally by simulating physical engine states at 96,000 Hz.\n\n## How it works\n\nInstead of playing back pre-recorded WAV samples, the program calculates actual sound waves in real-time. It models internal physics including pressure, temperature, valve timing, and gas flow, passing them through simulated headers, mufflers, and tailpipes.\n\n## Key features\n\n- Real-time physics simulation at 96kHz without external audio samples\n- Built-in terminal user interface supporting keyboard and XInput controllers\n- Single-header C++ integration for custom game engines\n- Multiple engine profiles including V8s, rotaries, and radial aircraft\n\n## Getting started\n\nClone the repository from GitHub and compile the C++ codebase using a standard modern compiler. Ensure your terminal supports proper key-release reporting for optimal driving control.\n\n## When not to use it\n\nAvoid this project if you need traditional sample-based audio synthesis or if your terminal environment lacks proper input handling for continuous key states.",
+          "devto_requirements": [
+            "C++ compiler",
+            "Terminal with key-release reporting"
+          ],
+          "seo_description": "Simulate live engine audio physics without audio samples using this open-source C++ terminal application and game engine integration.",
+          "seo_query": "open source procedural engine audio simulator",
+          "seo_title": "Procedural Engine Audio Simulator - Open Source C++ Tool",
+          "telegraph_angle": "Explain the mechanics of procedural audio generation versus traditional sample playback in real-time engine simulation."
+        },
+        "tension": "The alternative is buying expensive middleware or spending weeks recording and layering hundreds of engine samples to cover every load and RPM state. Even then, the transitions between states often click or phase, breaking the immersion you spent months building.",
+        "turn": "This project replaces sample-based audio with a physics-based simulation that calculates the sound from the firing order and mechanical load. It does not give you a finished, polished game engine, but it provides the core audio synthesis logic you can drop into your own project.",
+        "verdict": "A fascinating look at procedural audio that is surprisingly playable, though it requires a terminal with proper key-release reporting for the best experience.",
+        "who_for": "Developers interested in procedural audio, game engine architecture, or engine physics.",
+        "why_now": "It demonstrates how complex physical modeling can be performant enough for real-time audio without relying on heavy external audio middleware."
+      },
+      "homepage": "",
+      "id": 1509008695,
+      "image_url": "https://i.ibb.co/RTcNNj3C/meenic-firing-order-preview-26f95290063a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C++",
+      "languages": {
+        "C++": 198246,
+        "CMake": 1224
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/Meenic/firing-order/main/media/screenshot.png"
+      ],
+      "name": "firing-order",
+      "open_issues": 3,
+      "published_at": "2026-12-28T15:14:22.421315Z",
+      "pushed_at": "2026-12-28T12:56:43Z",
+      "readme_fp": "ffd8b12a5a608e56",
+      "repo_id": 1509008695,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 48.24,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 515,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3777",
+      "telegram_message_id": 3777,
+      "telegraph_url": "https://telegra.ph/Firing-Order-Procedural-Engine-Sound-Synthesis-in-C-12-28",
+      "topics": [
+        "audio",
+        "cars",
+        "cpp",
+        "engine-simulator",
+        "engine-sound",
+        "physics-simulation",
+        "procedural-audio",
+        "simulation",
+        "sound-synthesis",
+        "terminal",
+        "tui"
+      ],
+      "updated_at": "2026-12-28T15:15:11.007430Z",
+      "url": "https://github.com/Meenic/firing-order",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "microsoft/freehand": {
       "articles": {
         "devto": {
@@ -34776,98 +34898,6 @@
       ],
       "updated_at": "2026-12-27T23:18:16Z",
       "url": "https://github.com/qybaihe/skyphone"
-    },
-    {
-      "archived": false,
-      "contributors_count": 14,
-      "created_at": "2026-12-23T17:31:53Z",
-      "default_branch": "main",
-      "description": "Engines you can drive from your terminal. Every sound is simulated live in C++",
-      "disabled": false,
-      "fork": false,
-      "forks": 92,
-      "forks_count": 92,
-      "full_name": "Meenic/firing-order",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1509008695,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C++",
-      "languages": {
-        "C++": 191191,
-        "CMake": 1224
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/Meenic/firing-order/main/media/screenshot.png"
-      ],
-      "name": "firing-order",
-      "non_software_reason": "",
-      "open_issues": 3,
-      "open_issues_count": 3,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-27T21:43:03Z",
-      "readme": "",
-      "readme_excerpt": "# Firing Order\n\nEngines you can drive from your terminal. Every sound is simulated live in C++, with no audio samples and no third-party libraries.\n\n![The dashboard while driving the Grand Prix V10](media/screenshot.png)\n\n**Demo** (starts muted, so turn the sound on):\n\nhttps://github.com/user-attachments/assets/eb2bb415-10ad-444c-85fb-15b460aa483c\n\n## Download\n\nGet your system's file from the [latest release](https://github.com/Meenic/firing-order/releases/latest) and unpack it.\n\n- **Windows:** 64-bit Intel or AMD. If Windows says it protected your PC, choose \"More info\", then \"Run anyway\".\n- **macOS:** 11 or later, Apple Silicon or Intel. The program isn't signed by Apple, so run `xattr -c firing-order` once before you start it.\n- **Linux:** x86-64, Ubuntu 22.04 or Debian 12 and newer. It needs ALSA (`libasound.so.2`), which most desktops already have.\n\n## Drive\n\n1. Open a terminal in the program's folder. It must be at least 80 x 24.\n2. Run `./firing-order`, or just `firing-order` in the Windows Command Prompt.\n3. Press `G` for the automatic gearbox and hold `W`. Or press `A` and let it drive itself.\n\n| | Keys |\n|---|---|\n| **Pedals** | `W` or `↑` gas, `S` or `↓` brake, `V` clutc",
-      "readme_len": 7202,
-      "repo_id": 1509008695,
-      "score": 48.24,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 4.3,
-        "appeal": 0.481,
-        "burst": 0.648,
-        "community": 0.741,
-        "content": 0.407,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 21.46,
-        "forks_rate": 0.704,
-        "freshness": 0.481,
-        "growth": 0.407,
-        "growth_measured": 0,
-        "popularity": 0.185,
-        "reliability": 0.5,
-        "stars_per_day": 116.39
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-27",
-          463,
-          86
-        ]
-      ],
-      "stargazers_count": 499,
-      "stars": 499,
-      "topics": [
-        "audio",
-        "cars",
-        "cpp",
-        "engine-simulator",
-        "engine-sound",
-        "physics-simulation",
-        "procedural-audio",
-        "simulation",
-        "sound-synthesis",
-        "terminal",
-        "tui"
-      ],
-      "updated_at": "2026-12-28T00:23:16Z",
-      "url": "https://github.com/Meenic/firing-order"
     },
     {
       "archived": false,
@@ -63520,8 +63550,8 @@
     "meenic/firing-order": {
       "first_seen_at": "2026-12-27T00:26:04.911457Z",
       "full_name": "Meenic/firing-order",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-28T00:25:44.669667Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-28T15:14:22.421731Z",
       "repo_id": 1509008695,
       "sources": [
         "github_search"
@@ -63534,8 +63564,8 @@
         ],
         [
           "2026-12-28",
-          499,
-          92
+          515,
+          93
         ]
       ]
     },
