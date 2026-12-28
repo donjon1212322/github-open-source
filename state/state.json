@@ -192,15 +192,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-12",
-      "fingerprint": "2026-12-12|True|published|0|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-13",
       "fingerprint": "2026-12-13|True|published|0|0.0000|4",
       "kept": 4,
@@ -460,31 +451,33 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-28",
+      "fingerprint": "2026-12-28|False|brief_gemini_unavailable|0|0.0000|0",
+      "kept": 0,
+      "published": false,
+      "ratio": 0.0,
+      "reason": "brief_gemini_unavailable",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://arxiv.org/abs/2603.11749v4": "2026-12-24",
       "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026": "2026-12-24",
-      "https://docs.mistral.ai/resources/release-notes": "2026-12-23",
       "https://github.com/anomalyco/bloodshot": "2026-12-27",
-      "https://github.com/anthropics/claude-constitution/blob/main/20261221-constitution.md": "2026-12-23",
       "https://github.com/ashhart/hkv": "2026-12-27",
-      "https://github.com/bytebase/dbhub": "2026-12-23",
       "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
       "https://github.com/erfanzar/inferrax": "2026-12-25",
       "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
       "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
       "https://github.com/kleinlee/dh_live": "2026-12-26",
-      "https://github.com/locraftapp/locavatar": "2026-12-23",
-      "https://github.com/mxhm11cr/wsm": "2026-12-23",
       "https://github.com/shadowarcanist/netviz": "2026-12-25",
-      "https://github.com/tenuo-ai/tenuo": "2026-12-23",
       "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
       "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
       "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
-      "https://huggingface.co/zai-org/glm-5.4": "2026-12-23",
       "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://research.nvidia.com/labs/nemotron/dory2.0": "2026-12-24",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
@@ -501,9 +494,7 @@
       "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:openai-замедляет-разработку-заявил-сэм-альтман-ночью": "2026-12-24",
-      "text:openai-и-anthropic-представили-новые-иимодели-с": "2026-12-23",
       "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
-      "text:opus-56-может-openai-решат-всем-ada": "2026-12-23",
       "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
       "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
@@ -511,7 +502,6 @@
       "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
       "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
       "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
-      "text:тут-собрали-с-opus-56-игру-про": "2026-12-23",
       "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
       "text:яндекс-браузер-переходит-в-категорию-агентных-алиса": "2026-12-25"
     },
@@ -529,19 +519,13 @@
       "compressed neutrino reasoning": "2026-12-25",
       "conceptual rigging smooth": "2026-12-27",
       "corrupted data llm pretrain robustness": "2026-12-24",
-      "dbhub": "2026-12-23",
       "dory nemotron nvidia": "2026-12-24",
       "expert forecast moe": "2026-12-27",
       "figure loop": "2026-12-24",
       "flash ling": "2026-12-26",
-      "glm": "2026-12-23",
       "glm releases studio yandex": "2026-12-25",
       "hkv horizonkv": "2026-12-27",
-      "launch openrouter verified zdr": "2026-12-26",
-      "locavatar": "2026-12-23",
-      "tenuo": "2026-12-23",
-      "voxtral": "2026-12-23",
-      "wsm": "2026-12-23"
+      "launch openrouter verified zdr": "2026-12-26"
     }
   },
   "dead_letters": [],
@@ -1720,8 +1704,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-27",
-    "units": 33
+    "day": "2026-12-28",
+    "units": 3
   },
   "gemini_window": [
     [
@@ -85697,7 +85681,7 @@
   },
   "transient_skips": {
     "news": {
-      "at": "2026-12-23T12:49:09.969858Z",
+      "at": "2026-12-28T12:49:46.808923Z",
       "reason": "brief_gemini_unavailable"
     }
   },
