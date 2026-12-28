@@ -1857,13 +1857,13 @@
       "telegram_message_id": 3779
     },
     "news-article": {
-      "devto_id": 5388159,
-      "finished_at": "2026-12-27T22:23:59.336055Z",
+      "devto_id": 5398910,
+      "finished_at": "2026-12-28T22:24:11.757085Z",
       "published": true,
-      "title": "MoE-модели: Optimizing Inference and Rigging: Open-Source Breakthroughs in Memory and Motion",
-      "topic_key": "ai-inference-and-dev-tools",
-      "url": "https://dev.to/githubopensource/moe-modieli-optimizing-inference-and-rigging-open-source-breakthroughs-in-memory-and-motion-5dpi",
-      "words": 1162
+      "title": "Navigating Claude Desktop Telemetry, Tencent's Hy4.1-flash, and Local FPGA Accelerators",
+      "topic_key": "ai-models-and-hardware",
+      "url": "https://dev.to/githubopensource/navigating-claude-desktop-telemetry-tencents-hy41-flash-and-local-fpga-accelerators-1210",
+      "words": 1115
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -8428,6 +8428,7 @@
         "TinyASR"
       ],
       "narrative_hook": "Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.",
+      "news_cover_url": "https://i.ibb.co/s99J3KbR/project-news-cover-2e1f88753618.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.</b>\n\n🧬 <b>In this brief:</b> Claude Desktop · Hy4.1-flash · TinyASR\n\n<b>1/ Claude Desktop Hidden System Scanner</b>\nA developer reverse-engineered Claude Desktop after experiencing account bans and found an encrypted module named Umber Finch.\nThe module performed 153 system requests and generated a 136-field report covering hardware, network settings, and running processes.\nAnthropic confirmed it was an automated test running on select accounts to catch account farms and access resellers, and stated it has been disabled.\nUnderstanding telemetry and privacy boundaries in desktop developer tools is critical when applications execute deep environment checks.\n<i>code inspection and company confirmation</i>\n\n<b>2/ OpenAI Math Proofs for Abelian Varieties</b>\nOpenAI released mathematical proofs extending to abelian varieties over arbitrary number fields.\nThe release included eight manuscripts detailing proofs and a new mathematical framework called synthetic arithmetic cohomology.\nDemonstrates advanced model reasoning capabilities pushing boundaries into rigorous academic mathematics.\n<i>official repository history</i>\n\n<b>3/ Tencent Hy4.1 Flash Agent Model</b>\nTencent released Hy4.1-flash featuring 12 billion active parameters out of 220 billion MoE and a 1 million token context window.\nThe model is optimized for document handling, page layout, and computer use tasks.\nProvides a high-context, cost-effective open weights option tailored specifically for agentic workflows.\n<i>Hugging Face model card</i>\n\n<b>4/ TinyASR Local Speech Recognition</b>\nA 33MB speech recognition model called TinyASR was released with support for Russian and browser execution.\nThe model is designed to run locally on mobile devices and web browsers.\nEnables zero-latency, on-device audio transcription without relying on cloud APIs.\n<i>repository release</i>\n\n<b>5/ Fpga-Based LLM Accelerator</b>\nA developer built a custom language model hardware accelerator on an AMD Kria KV260 FPGA using Verilog.\nThe 3.16-million parameter model achieves up to 59,965 tokens per second by storing INT4 weights directly inside the FPGA.\nEliminating external memory latency demonstrates extreme throughput for small models on low-cost hardware.\n<i>open source hardware project</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>A user turned their desk into a tactical shooter in six prompts using GPT-6.3 Astra</i>\n◻️ <i>Grok 4.8 release hints</i>\n◻️ <i>Google DeepMind rolling out cryptanalysis safeguards on Gemini Carbon and Neon</i>\n\n<i>What is the acceptable boundary for automated environment checks inside developer desktop applications?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-28T21:49:29.227419Z",
