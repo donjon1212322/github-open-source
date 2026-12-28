@@ -35793,12 +35793,6 @@
     "distributing free glm tokens zcode": "2026-12-26"
   },
   "schedule_health": {
-    "2026-12-13": {
-      "last_schedule": "23 2 * * *",
-      "late_ignored": 12,
-      "notified": true,
-      "skipped_brief": ""
-    },
     "2026-12-14": {
       "last_schedule": "23 2 * * *",
       "late_ignored": 13,
@@ -35882,6 +35876,12 @@
       "late_ignored": 16,
       "notified": true,
       "skipped_brief": "already_published"
+    },
+    "2026-12-28": {
+      "last_schedule": "23 20 * * *",
+      "late_ignored": 1,
+      "notified": true,
+      "skipped_brief": ""
     }
   },
   "seen_repos": {
