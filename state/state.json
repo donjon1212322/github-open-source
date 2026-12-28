@@ -192,15 +192,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-13",
-      "fingerprint": "2026-12-13|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-14",
       "fingerprint": "2026-12-14|True|published|0|0.0000|4",
       "kept": 4,
@@ -460,6 +451,15 @@
       "ratio": 0.0,
       "reason": "brief_gemini_unavailable",
       "removed": 0
+    },
+    {
+      "date": "2026-12-28",
+      "fingerprint": "2026-12-28|True|published|1|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 1
     }
   ],
   "brief_memory": {
@@ -473,11 +473,18 @@
       "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
       "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
       "https://github.com/kleinlee/dh_live": "2026-12-26",
+      "https://github.com/liteloadercc/claude-risk-control-report/blob/main/readme.en.md": "2026-12-28",
+      "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
+      "https://github.com/liteloadercc/liteloadercc/blob/main/docs/desktop-privacy-guide.md": "2026-12-28",
+      "https://github.com/michaelayles/kev-gpt": "2026-12-28",
+      "https://github.com/openai/math/blob/main/history.md": "2026-12-28",
       "https://github.com/shadowarcanist/netviz": "2026-12-25",
       "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
       "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
       "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
+      "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
+      "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
       "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://research.nvidia.com/labs/nemotron/dory2.0": "2026-12-24",
       "https://www.anthropic.com/news/expanding-safeguards-ai-research": "2026-12-24",
@@ -489,12 +496,14 @@
       "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
       "text:daily-ai-brief-dec-23-openai-openai": "2026-12-24",
       "text:figure-ai-запустили-систему-the-loop-теперь": "2026-12-24",
+      "text:google-deepmind-is-rolling-out-cryptanalysis-safeguards": "2026-12-28",
       "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
       "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
       "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:openai-замедляет-разработку-заявил-сэм-альтман-ночью": "2026-12-24",
       "text:openai-показала-больше-примеров-того-как-новая": "2026-12-24",
+      "text:spacexsi-are-we-getting-a-hint-that": "2026-12-28",
       "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
       "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
@@ -502,11 +511,14 @@
       "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
       "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
       "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
+      "text:чел-снял-свой-стол-на-iphone-и": "2026-12-28",
       "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
       "text:яндекс-браузер-переходит-в-категорию-агентных-алиса": "2026-12-25"
     },
     "stories": {
       "12b developer gemma google tips": "2026-12-24",
+      "abelian math openai proofs varieties": "2026-12-28",
+      "accelerator fpga llm": "2026-12-28",
       "accelerator neonsilicon simulation": "2026-12-26",
       "anthropic assistant coding study": "2026-12-27",
       "anthropic audit metr": "2026-12-24",
@@ -515,6 +527,7 @@
       "avatars browser live mini": "2026-12-26",
       "bloodshot engine": "2026-12-27",
       "budget nova training zero": "2026-12-26",
+      "claude desktop hidden scanner system": "2026-12-28",
       "claude formalizes lean quantum topology": "2026-12-25",
       "compressed neutrino reasoning": "2026-12-25",
       "conceptual rigging smooth": "2026-12-27",
@@ -522,10 +535,12 @@
       "dory nemotron nvidia": "2026-12-24",
       "expert forecast moe": "2026-12-27",
       "figure loop": "2026-12-24",
+      "flash hy4 tencent": "2026-12-28",
       "flash ling": "2026-12-26",
       "glm releases studio yandex": "2026-12-25",
       "hkv horizonkv": "2026-12-27",
-      "launch openrouter verified zdr": "2026-12-26"
+      "launch openrouter verified zdr": "2026-12-26",
+      "local recognition speech tinyasr": "2026-12-28"
     }
   },
   "dead_letters": [],
@@ -1756,7 +1771,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-28",
-    "units": 15
+    "units": 30
   },
   "gemini_window": [
     [
@@ -1837,8 +1852,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-27T21:48:52.247229Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-28T21:49:29.227628Z",
+      "reason": "published",
+      "telegram_message_id": 3779
     },
     "news-article": {
       "devto_id": 5388159,
@@ -8321,6 +8337,111 @@
       "telegram_message_id": 3772,
       "topic_key": "ai-inference-and-dev-tools",
       "video_id": "tg-20261227-6315a9ba54",
+      "video_url": "https://t.me/GitHub_Open_Source"
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Claude Desktop was found running a hidden telemetry module that performed 153 system checks before Anthropic disabled it. Tencent dropped the 220-billion MoE Hy4.1-flash model with a 1 million token context window, while open source hardware developers pushed extreme throughput on an FPGA accelerator.\n\nDesktop applications for developers are taking on more background responsibilities, occasionally crossing lines that make local engineers pause. At the same time, massive open weights models continue to drop with specialized architectures for agentic workloads and local execution. Let's look at what actually shipped and how the engineering landscape shifted over the last few cycles.\n\n## What actually moved today\n\nThe engineering telemetry landscape shifted slightly following a thorough reverse-engineering effort into desktop clients. We also saw concrete releases in open weights language models, ultra-compact speech recognition tools, and custom hardware accelerators built directly on programmable logic.\n\n### Claude Desktop Telemetry\nReverse-engineering efforts into Claude Desktop revealed an encrypted module titled Umber Finch. This module executed 153 separate system requests, producing a comprehensive 136-field report detailing hardware profiles, active network configurations, and running system processes. Anthropic subsequently confirmed that this routine was part of an automated testing phase targeted at identifying account farms and access resellers, noting that the functionality has since been disabled.\n\n### Open Weights and Hardware\nTencent released Hy4.1-flash, an open weights mixture-of-experts model featuring 12 billion active parameters out of a 220 billion total, coupled with a 1 million token context window. In parallel, a developer deployed a 3.16-million parameter language model onto an AMD Kria KV260 FPGA using custom Verilog. By storing INT4 weights entirely within the FPGA fabric, this hardware setup achieved throughput metrics reaching 59,965 tokens per second by eliminating external memory bottlenecks.\n\n## The model watch\n\nThe current rotation of model releases emphasizes extreme context management and low-latency local capabilities. Developers working with multi-modal pipelines and local inference have several new artifacts to evaluate.\n\n### Hy4.1-flash Mechanics\nTencent designed Hy4.1-flash specifically for dense document processing, page layout parsing, and complex computer use tasks. Its 1 million token context window allows entire codebases or multi-page PDF specifications to be ingested directly into prompt context without intermediate retrieval steps. Developers should re-run evaluation suites focused on long-document retrieval and structured JSON extraction to see how its 12 billion active parameters compare against larger dense models in production agent loops.\n\n### TinyASR Local Deployment\nWeighing in at a mere 33MB, TinyASR provides local speech recognition with native browser execution and Russian language support. Built for edge deployment, it bypasses cloud API round-trips for real-time transcription tasks. Engineering teams building offline-first applications or privacy-sensitive desktop tools can integrate it directly into client-side codebases to handle audio inputs with zero network latency.\n\n## Rumours, clearly labelled\n\n Rumours remain unconfirmed and are kept strictly separate from verified production releases. None of these items have official repository tags or verified API endpoints.\n- **GPT-6.3 Astra Tactical Shooter**: Unverified claims surfaced regarding a user transforming a standard desk setup into a tactical game interface via six prompts.\n- **Grok 4.8 Hints**: Speculation persists across community boards regarding an upcoming release window for Grok 4.8.\n- **Google DeepMind Cryptanalysis Safeguards**: Rumours suggest upcoming safety features named Gemini Carbon and Neon aimed at restricting cryptanalysis capabilities.\n\n| Item | Status | Basis | Verified | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| Claude Desktop Umber Finch | Official | Code inspection & company confirmation | Yes | Disabled by Anthropic |\n| Tencent Hy4.1-flash | Official | Hugging Face model card | Yes | 220B MoE, 1M context |\n| TinyASR | Official | Repository release | Yes | 33MB local speech model |\n| GPT-6.3 Astra Claims | Rumour | Social media posts | No | Unverified user claims |\n\n## Odd finds and small tools\n\nSmall utilities often solve immediate engineering friction better than massive foundation models. A standout from this cycle is the AMD Kria KV260 FPGA implementation for language models. By shifting model weights directly into onboard FPGA memory using custom Verilog, the system bypasses traditional RAM bandwidth limits entirely. For embedded systems engineers and hardware enthusiasts, this approach points toward specialized edge accelerators that bypass conventional GPU memory constraints for small-scale inference tasks.\n\n## What I would try this weekend\n\nIf I were tackling a weekend spike, I would pull down the Tencent Hy4.1-flash model weights and test its document parsing capabilities against a messy, multi-column PDF specification. I would also spin up a quick browser test with TinyASR to evaluate its local transcription latency and accuracy on consumer hardware without touching any external APIs.\n\n## Where this leaves us\n\nWe are seeing a clear bifurcation in the ecosystem: massive context windows and MoE architectures on one side, and hyper-optimized local tools on the other. While telemetry transparency in desktop applications remains a focal point for security-conscious developers, the raw capability of open weights models continues to expand. We still lack long-term production metrics for many of these newer agentic architectures under heavy enterprise loads, leaving plenty of room for careful, empirical testing.\n\nWhat telemetry boundaries do you expect from developer desktop tools?\n\n## Migration and Eval Checklist for Claude Desktop, Hy4.1-flash, Dory 2.0, and TinyASR\n\nTransitioning workloads across newly released architectures requires systematic validation, especially when integrating disparate tools ranging from localized speech recognition to massive mixture-of-experts models and desktop environments. When planning a migration path for Claude Desktop, Hy4.1-flash, Dory 2.0, and TinyASR, engineering teams must establish rigorous evaluation criteria to prevent regressions in latency, privacy, and throughput. For desktop environments like Claude Desktop, the primary migration step involves auditing background network traffic and verifying that telemetry collection aligns strictly with compliance standards, ensuring no unexpected environment scans occur without explicit user consent.\n\nWhen migrating pipelines to Hy4.1-flash, evaluation must focus on long-context retention and complex document parsing accuracy, verifying that its mixture-of-experts routing maintains stability across the entire 1 million token window. For specialized tooling such as Dory 2.0, validation protocols should measure inference overhead and memory utilization under heavy concurrent loads to guarantee predictable performance in production pipelines. Meanwhile, integrating TinyASR requires strict benchmarking on resource-constrained target devices, measuring local execution latency, memory footprints, and transcription accuracy across diverse audio inputs without relying on external network connectivity.\n\nEngineers should build automated test suites that execute these checks continuously during CI/CD cycles. By establishing clear quantitative thresholds for memory usage, context processing speed, and local resource consumption, teams can safely adopt these cutting-edge components without sacrificing system reliability or exposing internal networks to unverified background behaviors.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Navigating Claude Desktop Telemetry, Tencent's Hy4.1-flash, and Local FPGA Accelerators",
+      "brief": {
+        "card_hook": "Hidden system scanners found inside desktop AI developer clients",
+        "card_hook_alt": "Open weights models push agentic workflows and local inference limits",
+        "card_hook_alt_raw": "Open weights models push agentic workflows and local inference limits",
+        "card_hook_raw": "Hidden system scanners found inside desktop AI developer clients",
+        "discussion_question": "What is the acceptable boundary for automated environment checks inside developer desktop applications?",
+        "headline": "New open source models, hardware accelerators, and surprising desktop checks hit engineering feeds",
+        "hook": "4 exact names, 6 official launches, 0 only announced, 0 unverified claims. Claude Desktop leads the watch — what would you actually re-run first?",
+        "models": [
+          "Claude Desktop",
+          "Hy4.1-flash",
+          "Dory 2.0",
+          "TinyASR"
+        ],
+        "narrative_hook": "Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.",
+        "stories": [
+          {
+            "basis": "code inspection and company confirmation",
+            "bullets": [
+              "A developer reverse-engineered Claude Desktop after experiencing account bans and found an encrypted module named Umber Finch.",
+              "The module performed 153 system requests and generated a 136-field report covering hardware, network settings, and running processes.",
+              "Anthropic confirmed it was an automated test running on select accounts to catch account farms and access resellers, and stated it has been disabled."
+            ],
+            "status": "official_release",
+            "title": "Claude Desktop Hidden System Scanner",
+            "why": "Understanding telemetry and privacy boundaries in desktop developer tools is critical when applications execute deep environment checks."
+          },
+          {
+            "basis": "official repository history",
+            "bullets": [
+              "OpenAI released mathematical proofs extending to abelian varieties over arbitrary number fields.",
+              "The release included eight manuscripts detailing proofs and a new mathematical framework called synthetic arithmetic cohomology."
+            ],
+            "status": "official_release",
+            "title": "OpenAI Math Proofs for Abelian Varieties",
+            "why": "Demonstrates advanced model reasoning capabilities pushing boundaries into rigorous academic mathematics."
+          },
+          {
+            "basis": "Hugging Face model card",
+            "bullets": [
+              "Tencent released Hy4.1-flash featuring 12 billion active parameters out of 220 billion MoE and a 1 million token context window.",
+              "The model is optimized for document handling, page layout, and computer use tasks."
+            ],
+            "status": "official_release",
+            "title": "Tencent Hy4.1 Flash Agent Model",
+            "why": "Provides a high-context, cost-effective open weights option tailored specifically for agentic workflows."
+          },
+          {
+            "basis": "repository release",
+            "bullets": [
+              "A 33MB speech recognition model called TinyASR was released with support for Russian and browser execution.",
+              "The model is designed to run locally on mobile devices and web browsers."
+            ],
+            "status": "official_release",
+            "title": "TinyASR Local Speech Recognition",
+            "why": "Enables zero-latency, on-device audio transcription without relying on cloud APIs."
+          },
+          {
+            "basis": "open source hardware project",
+            "bullets": [
+              "A developer built a custom language model hardware accelerator on an AMD Kria KV260 FPGA using Verilog.",
+              "The 3.16-million parameter model achieves up to 59,965 tokens per second by storing INT4 weights directly inside the FPGA."
+            ],
+            "status": "official_release",
+            "title": "FPGA-Based LLM Accelerator",
+            "why": "Eliminating external memory latency demonstrates extreme throughput for small models on low-cost hardware."
+          }
+        ],
+        "summary": "A roundup covering a hidden system scanner in Claude Desktop, OpenAI's latest math proofs, Tencent's new agent model, NVIDIA's Dory 2.0, a tiny speech recognition model from Telegram, and an FPGA-based LLM accelerator.",
+        "unconfirmed_claims": [
+          "A user turned their desk into a tactical shooter in six prompts using GPT-6.3 Astra",
+          "Grok 4.8 release hints",
+          "Google DeepMind rolling out cryptanalysis safeguards on Gemini Carbon and Neon"
+        ],
+        "why_devs": "Keeping track of shifting model capabilities and unexpected desktop client behaviors helps prevent operational surprises."
+      },
+      "headline": "New open source models, hardware accelerators, and surprising desktop checks hit engineering feeds",
+      "image_url": "https://i.ibb.co/LwShpLZ/ai-brief-f2abd7ace2b4.png",
+      "models": [
+        "Claude Desktop",
+        "Hy4.1-flash",
+        "Dory 2.0",
+        "TinyASR"
+      ],
+      "narrative_hook": "Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.</b>\n\n🧬 <b>In this brief:</b> Claude Desktop · Hy4.1-flash · TinyASR\n\n<b>1/ Claude Desktop Hidden System Scanner</b>\nA developer reverse-engineered Claude Desktop after experiencing account bans and found an encrypted module named Umber Finch.\nThe module performed 153 system requests and generated a 136-field report covering hardware, network settings, and running processes.\nAnthropic confirmed it was an automated test running on select accounts to catch account farms and access resellers, and stated it has been disabled.\nUnderstanding telemetry and privacy boundaries in desktop developer tools is critical when applications execute deep environment checks.\n<i>code inspection and company confirmation</i>\n\n<b>2/ OpenAI Math Proofs for Abelian Varieties</b>\nOpenAI released mathematical proofs extending to abelian varieties over arbitrary number fields.\nThe release included eight manuscripts detailing proofs and a new mathematical framework called synthetic arithmetic cohomology.\nDemonstrates advanced model reasoning capabilities pushing boundaries into rigorous academic mathematics.\n<i>official repository history</i>\n\n<b>3/ Tencent Hy4.1 Flash Agent Model</b>\nTencent released Hy4.1-flash featuring 12 billion active parameters out of 220 billion MoE and a 1 million token context window.\nThe model is optimized for document handling, page layout, and computer use tasks.\nProvides a high-context, cost-effective open weights option tailored specifically for agentic workflows.\n<i>Hugging Face model card</i>\n\n<b>4/ TinyASR Local Speech Recognition</b>\nA 33MB speech recognition model called TinyASR was released with support for Russian and browser execution.\nThe model is designed to run locally on mobile devices and web browsers.\nEnables zero-latency, on-device audio transcription without relying on cloud APIs.\n<i>repository release</i>\n\n<b>5/ Fpga-Based LLM Accelerator</b>\nA developer built a custom language model hardware accelerator on an AMD Kria KV260 FPGA using Verilog.\nThe 3.16-million parameter model achieves up to 59,965 tokens per second by storing INT4 weights directly inside the FPGA.\nEliminating external memory latency demonstrates extreme throughput for small models on low-cost hardware.\n<i>open source hardware project</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>A user turned their desk into a tactical shooter in six prompts using GPT-6.3 Astra</i>\n◻️ <i>Grok 4.8 release hints</i>\n◻️ <i>Google DeepMind rolling out cryptanalysis safeguards on Gemini Carbon and Neon</i>\n\n<i>What is the acceptable boundary for automated environment checks inside developer desktop applications?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-28T21:49:29.227419Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3779,
+      "topic_key": "ai-models-and-hardware",
+      "video_id": "tg-20261228-ffb1967d6d",
       "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
@@ -36473,17 +36594,17 @@
   ],
   "rumour_memory": {
     "aileak engineer roadmap zip": "2026-12-27",
-    "already altman aspects critical humans models point reached sam smarter suggested turning": "2026-12-24",
     "altman openai proposing sam": "2026-12-25",
     "anthropic claude developing pages playable": "2026-12-27",
     "antigravity dropped gemini google holidays quota": "2026-12-26",
-    "astra augmented developer doom gpt ported reality using": "2026-12-24",
+    "astra desk gpt prompts shooter six tactical turned user using": "2026-12-28",
     "boris cherny claude code shared tips working": "2026-12-25",
-    "brief daily": "2026-12-24",
+    "carbon cryptanalysis deepmind gemini google neon rolling safeguards": "2026-12-28",
     "chatgpt codex generation rumored sound stereo upgraded": "2026-12-25",
     "christmas codex getting limits rate reset today": "2026-12-26",
     "christmas codex limit resets": "2026-12-27",
-    "distributing free glm tokens zcode": "2026-12-26"
+    "distributing free glm tokens zcode": "2026-12-26",
+    "grok hints release": "2026-12-28"
   },
   "schedule_health": {
     "2026-12-14": {
