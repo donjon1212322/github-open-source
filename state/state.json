@@ -1721,24 +1721,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-27",
-    "units": 27
+    "units": 33
   },
   "gemini_window": [
     [
-      1798384432.9533827,
-      3351
+      1798420432.7292483,
+      4068
     ],
     [
-      1798384436.3104274,
-      1457
-    ],
-    [
-      1798384440.9906535,
-      4028
-    ],
-    [
-      1798384445.8972712,
-      1543
+      1798420444.4393644,
+      1511
     ]
   ],
   "last_runs": {
@@ -1843,9 +1835,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-27T01:14:09.669622Z",
-      "repo": "everettjf/pocketnt",
-      "telegram_message_id": 3771
+      "finished_at": "2026-12-28T01:14:11.255893Z",
+      "repo": "context-dot-dev/blood-browser",
+      "telegram_message_id": 3776
     },
     "publish:us_midday": {
       "finished_at": "2026-12-27T18:14:03.930010Z",
@@ -11317,6 +11309,133 @@
       "views_measured_24h": 85,
       "views_measured_24h_age": 25.0,
       "visual_host": "readme",
+      "visual_kind": "readme"
+    },
+    "context-dot-dev/blood-browser": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 29,
+      "created_at": "2026-12-25T22:36:33Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-28T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "description_fp": "c83d9c586ff20db8",
+      "forks": 226,
+      "full_name": "context-dot-dev/blood-browser",
+      "generated": {
+        "article_markdown": "## What it is\n\nBlood Browser is a headless browser written from scratch, designed specifically for scraping and automation tasks. Unlike standard headless browsers that rely on massive Chromium or WebKit engines, this project is a standalone 26 MB binary. It is built to handle the heavy lifting of rendering pages and executing JavaScript, but it does so without the overhead of a full browser installation. It exposes a Chrome DevTools Protocol (CDP) and WebDriver interface, meaning you can swap it into your existing Playwright, Puppeteer, or Selenium workflows without rewriting your logic.\n\n## Why it matters\n\nIf you have ever deployed a scraper to a containerized environment, you know the pain of the \"headless Chrome\" dependency. It is massive, difficult to keep updated, and often consumes hundreds of megabytes of RAM just to sit idle. This project changes the equation by providing a lightweight alternative that is purpose-built for the tasks we actually use headless browsers for: fetching HTML, taking screenshots, and running simple automation scripts. It is not trying to be a full-featured browser for daily surfing, but for programmatic access, it is significantly faster and leaner.\n\n## Key features\n\n* **Tiny footprint:** The entire browser is contained within a 26 MB binary, making it ideal for CI/CD pipelines and lightweight Docker containers.\n* **Drop-in compatibility:** It supports the CDP and WebDriver protocols, allowing you to connect your existing Playwright, Puppeteer, or Selenium scripts by simply changing the connection URL.\n* **AI-ready:** Includes a built-in MCP server, which means you can plug it directly into AI agents like Claude Code, Codex, or Cursor to give them browsing capabilities.\n* **High efficiency:** Benchmarks show significantly lower memory usage and faster crawl times for standard page-fetching tasks compared to headless Chromium.\n* **Versatile output:** Beyond raw HTML, it can output clean Markdown, links, or specific data extractions directly from the command line.\n\n## Quick start\n\nTo get started on Linux or macOS, run the following command to install the binary:\n\n```sh\ncurl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh\n```\n\nOnce installed, you can immediately fetch the rendered HTML of a page:\n\n```sh\nblood-browser html example.com\n```\n\n## Who should try it\n\nThis is for developers who are tired of fighting with browser dependencies in their scraping infrastructure. If you are building crawlers, data extraction pipelines, or AI agents that need to interact with the web, this is a massive quality-of-life improvement. However, if your use case requires complex media playback, specific browser extensions, or perfect rendering parity with Chrome, you should stick with the standard Chromium-based tools.\n\n## Verdict\n\nBlood Browser is a pragmatic, high-performance tool for the specific niche of web automation. It is not a replacement for a full browser, but for scraping and agentic workflows, it is a breath of fresh air.",
+        "article_title": "Blood Browser: A Lightweight Alternative to Headless Chromium",
+        "card_hook": "Scrape the web without Chromium",
+        "card_subline": "A lightweight headless browser that fits in 26 MB and works with Playwright or Puppeteer",
+        "category": "DevTools",
+        "discussion_question": "Have you ever had to scrap a project because the headless browser dependency became too heavy to maintain?",
+        "hook": "Open-source alternative to Chromium for web scraping that runs in a 26 MB binary without external dependencies.",
+        "key_features": [
+          "Runs in a 26 MB binary with no external dependencies or drivers.",
+          "Exposes a CDP/WebDriver interface for Playwright, Puppeteer, and Selenium compatibility.",
+          "Includes a built-in MCP server for AI agents like Claude Code or Cursor.",
+          "Crawls pages with significantly lower memory overhead compared to headless Chrome.",
+          "Generates screenshots, PDFs, and clean Markdown output from the CLI."
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh && blood-browser html example.com",
+        "safety": "ok",
+        "safety_reason": "Legitimate developer tool for web automation and scraping.",
+        "scene": "You are setting up a CI pipeline to scrape a few hundred pages, and your Docker container balloons to 800MB just to accommodate the headless Chrome binary and its dependencies.",
+        "social_text": "Stop bundling massive Chromium binaries for your scrapers. This 26MB headless browser supports Playwright and Puppeteer scripts out of the box.",
+        "summary": "It is a headless browser written from scratch that acts as a drop-in replacement for heavy browser engines. By exposing a standard CDP or WebDriver interface, it allows you to point your existing automation scripts directly at its local server. It handles rendering and interaction without requiring a full Chromium installation.",
+        "surfaces": {
+          "Facebook_body": "Web scraping and automation often require installing massive browser software that consumes huge amounts of memory and frequently breaks in testing environments. If you build scrapers, crawlers, or automated tools, you know how frustrating these heavy dependencies can be.\n\nThis project provides a lightweight alternative built from scratch to handle web rendering and interaction without needing a full browser engine. It works directly with your existing automation scripts, allowing you to point them to a local server that handles the heavy lifting with significantly lower memory usage.\n\nThe tool runs as a single compact file with no external dependencies or drivers required. It can generate screenshots, documents, and clean text output straight from the command line while fitting easily into automated pipelines.\n\nIt is an ideal choice for developers building scrapers, crawlers, or AI agents who want to avoid managing bloated software dependencies. However, you should skip it if your workflows rely on complex media playback or specific browser extensions.",
+          "Facebook_headline": "Run web automation without heavy browser software",
+          "Facebook_lead": "Stop dealing with massive browser installations for web scraping and automation. This lightweight tool runs instantly and works with your existing scripts.",
+          "bluesky_headline": "Scrape the web without heavy browser engines",
+          "bluesky_lead": "A lightweight alternative that runs in a 26 MB binary for your automation scripts.",
+          "devto_body": "## What it is\n\nblood-browser is an open-source headless browser written from scratch in JavaScript, designed as a drop-in replacement for heavy Chromium installations in web scraping and automation workflows. Distributed as a 26 MB binary with zero external dependencies, it provides a lightweight environment for rendering and interacting with web pages.\n\n## How it works\n\nThe project exposes a standard remote debugging protocol and WebDriver interface. This design allows you to point existing automation tools like Playwright, Puppeteer, and Selenium directly at its local server without changing your core automation logic. It handles the rendering pipeline internally with significantly lower memory overhead than standard headless browsers.\n\n## Key features\n\n- Runs entirely within a 26 MB binary with no drivers or external runtimes needed\n- Compatible with Playwright, Puppeteer, and Selenium via standard interfaces\n- Includes a built-in server for AI agents such as Claude Code and Cursor\n- Drastically reduces memory consumption during large-scale crawling tasks\n- Generates screenshots, PDFs, and clean Markdown output directly from the CLI\n\n## Getting started\n\nTo use the tool, download the 26 MB binary for your environment and start the local server. Configure your existing automation script to connect to the exposed local port and execute your scraping tasks as usual.\n\n## When not to use it\n\nSkip this tool if your workflows depend on complex media playback, proprietary browser extensions, or full feature parity with standard commercial browsers.",
+          "devto_requirements": [
+            "JavaScript runtime environment",
+            "26 MB disk space for the binary"
+          ],
+          "seo_description": "An open source headless browser in a 26 MB binary that replaces Chromium for web scraping and automation scripts. Ideal for developers and AI agents.",
+          "seo_query": "open source lightweight headless browser for web scraping",
+          "seo_title": "Lightweight Open Source Headless Browser - Web Scraping Tool",
+          "telegraph_angle": "Explain how replacing heavy headless browsers with a minimal binary solves common pipeline failures and reduces memory overhead in automated scraping."
+        },
+        "tension": "Every time the browser version updates, your tests break, or the memory usage spikes, causing your cloud bill to climb or your build to time out.",
+        "turn": "This tool replaces the heavy Chromium engine with a custom implementation, allowing you to keep your existing automation scripts while slashing the memory footprint and disk size.",
+        "verdict": "A solid choice for scraping and automation where you don't need full browser feature parity, but skip it if you rely on complex media playback or specific browser extensions.",
+        "who_for": "Developers building scrapers, crawlers, or AI agents who are tired of managing heavy browser dependencies.",
+        "why_now": "Headless Chromium has become a massive, resource-heavy dependency that often breaks in CI/CD environments; this provides a lightweight, drop-in alternative."
+      },
+      "hn_points": 12,
+      "homepage": "https://bloodbrowser.context.dev",
+      "id": 1511877451,
+      "image_url": "https://i.ibb.co/m5b3VV8v/context-dot-dev-blood-browser-readme-preview-fa1399813fe7.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "HTML": 233568,
+        "JavaScript": 1781957,
+        "MDX": 174938,
+        "Python": 1304480,
+        "Shell": 109960
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/docs/assets/banner.png"
+      ],
+      "name": "blood-browser",
+      "open_issues": 173,
+      "published_at": "2026-12-28T01:14:11.255630Z",
+      "pushed_at": "2026-12-27T17:25:34Z",
+      "readme_fp": "",
+      "repo_id": 1511877451,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 73.04,
+      "slot": "us_evening",
+      "sources": [
+        "hacker_news",
+        "telegram:open_source_friend",
+        "telegram:github_repos"
+      ],
+      "stars": 3314,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3776",
+      "telegram_message_id": 3776,
+      "telegraph_url": "https://telegra.ph/Blood-Browser-A-Lightweight-Alternative-to-Headless-Chromium-12-28",
+      "topics": [
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "headless-browser",
+        "mcp",
+        "playwright",
+        "puppeteer",
+        "selenium",
+        "web-scraping"
+      ],
+      "updated_at": "2026-12-28T01:13:42Z",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "visual_host": "imgbb",
       "visual_kind": "readme"
     },
     "deadinternetstudios/100x-engineer-skill": {
@@ -33153,103 +33272,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 29,
-      "created_at": "2026-12-25T22:36:33Z",
-      "default_branch": "main",
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "disabled": false,
-      "fork": false,
-      "forks": 224,
-      "forks_count": 224,
-      "full_name": "context-dot-dev/blood-browser",
-      "has_readme": true,
-      "hn_points": 12,
-      "homepage": "https://bloodbrowser.context.dev",
-      "id": 1511877451,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "HTML": 233568,
-        "JavaScript": 1781957,
-        "MDX": 174938,
-        "Python": 1304480,
-        "Shell": 109960
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/docs/assets/banner.png"
-      ],
-      "name": "blood-browser",
-      "non_software_reason": "",
-      "open_issues": 172,
-      "open_issues_count": 172,
-      "owner_repo_count": 2,
-      "pushed_at": "2026-12-27T17:25:34Z",
-      "readme": "",
-      "readme_excerpt": "# [![Blood Browser by Context.dev](docs/assets/banner.png)](https://link.context.dev/blood)\n\n<p align=\"center\">\n  <b>A whole browser in one 26 MB file.</b><br>\n  Built for scraping and automation. Written from scratch in <a href=\"https://blood-lang.org\">Blood</a>. No Chromium inside.\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img alt=\"MIT License\" src=\"https://shieldcn.dev/badge/license-MIT.svg?size=xs&amp;variant=secondary\"></a>\n  <a href=\"#quickstart\"><img alt=\"Linux and macOS\" src=\"https://shieldcn.dev/badge/platform-Linux_%26_macOS.svg?size=xs&amp;variant=secondary\"></a>\n  <a href=\"https://blood-lang.org\"><img alt=\"Written in Blood\" src=\"https://shieldcn.dev/badge/written_in-Blood.svg?size=xs&amp;variant=secondary\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://link.context.dev/linkedingh\"><picture><source media=\"(max-width: 500px)\" srcset=\"https://shieldcn.dev/badge/Follow_us_on_LinkedIn-0A66C2.svg?size=xs&amp;fontSize=9.25&amp;font=roboto&amp;padX=3&amp;iconSize=9&amp;gap=2&amp;logoColor=fff&amp;logo=ri:FaLinkedin\"><img alt=\"Follow us on LinkedIn\" src=\"https://shieldcn.dev/badge/Follow_us_on_LinkedIn-0A66C2.svg?size=xs&amp;logoColor=fff&amp;logo=ri:FaLinkedin\"></picture>",
-      "readme_len": 12317,
-      "repo_id": 1511877451,
-      "score": 73.04,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.1,
-        "appeal": 0.481,
-        "burst": 0.648,
-        "community": 0.778,
-        "content": 0.815,
-        "corroboration": 0.981,
-        "external": 0.926,
-        "forks_measured": 1,
-        "forks_per_day": 107.91,
-        "forks_rate": 0.981,
-        "freshness": 0.333,
-        "growth": 0.87,
-        "growth_measured": 0,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 1583.94
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:open_source_friend",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-28",
-          3288,
-          224
-        ]
-      ],
-      "stargazers_count": 3288,
-      "stars": 3288,
-      "topics": [
-        "automation",
-        "blood",
-        "browser",
-        "cdp",
-        "headless-browser",
-        "mcp",
-        "playwright",
-        "puppeteer",
-        "selenium",
-        "web-scraping"
-      ],
-      "updated_at": "2026-12-28T00:24:22Z",
-      "url": "https://github.com/context-dot-dev/blood-browser"
-    },
-    {
-      "archived": false,
       "contributors_count": 45,
       "created_at": "2026-12-14T16:35:31Z",
       "default_branch": "main",
@@ -44133,8 +44155,8 @@
     "context-dot-dev/blood-browser": {
       "first_seen_at": "2026-12-28T00:25:44.711897Z",
       "full_name": "context-dot-dev/blood-browser",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-28T00:25:44.711900Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-28T01:14:11.255870Z",
       "repo_id": 1511877451,
       "sources": [
         "hacker_news",
@@ -44144,8 +44166,8 @@
       "star_history": [
         [
           "2026-12-28",
-          3288,
-          224
+          3314,
+          226
         ]
       ]
     },
