@@ -1719,11 +1719,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-27T13:33:54.500937Z",
+      "finished_at": "2026-12-28T13:34:00.484168Z",
       "published": true,
       "reason": "published",
-      "repo": "everettjf/pocketnt",
-      "url": "https://dev.to/githubopensource/run-windows-arm64-on-android-pocketnt-open-source-1944"
+      "repo": "context-dot-dev/blood-browser",
+      "url": "https://dev.to/githubopensource/blood-browser-lightweight-open-source-headless-browser-web-scraping-tool-5di6"
     },
     "collect": {
       "discovered": 468,
@@ -11316,7 +11316,13 @@
       "visual_kind": "readme"
     },
     "context-dot-dev/blood-browser": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5395227,
+          "published_at": "2026-12-28T13:34:00.484030Z",
+          "url": "https://dev.to/githubopensource/blood-browser-lightweight-open-source-headless-browser-web-scraping-tool-5di6"
+        }
+      },
       "card_style": "",
       "category": "DevTools",
       "contributors_count": 29,
@@ -11335,6 +11341,7 @@
       },
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "description_fp": "c83d9c586ff20db8",
+      "devto_cover_url": "https://i.ibb.co/jkhPzsf6/context-dot-dev-blood-browser-devto-cover-09fdfcd9ac76.png",
       "forks": 226,
       "full_name": "context-dot-dev/blood-browser",
       "generated": {
