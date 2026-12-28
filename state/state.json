@@ -1701,6 +1701,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-28T20:23:58.541665+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 117,
+        "missing": 0,
+        "ok": true,
+        "posts": 83,
+        "replies": 5,
+        "reposts": 1
+      },
+      "date": "2026-12-28",
+      "devto": {
+        "articles": 61,
+        "comments": 1,
+        "complete": true,
+        "ok": true,
+        "reactions": 7,
+        "top_articles": [
+          {
+            "reactions": 7,
+            "title": "Run AI in Pure Assembly - llm.asm Open Source",
+            "views": 1229
+          },
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Train LLMs on Consumer GPUs - Lyra Project",
+            "views": 80
+          }
+        ],
+        "views": 2193,
+        "views_available": true,
+        "views_per_article": 36.0,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1775,7 +1826,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-27T20:23:52.749184Z",
+      "finished_at": "2026-12-28T20:23:58.541665Z",
       "reason": "measured",
       "updated": 12
     },
@@ -7806,15 +7857,10 @@
       "topic_key": "ai-models-and-agents",
       "video_id": "tg-20261224-52d04db793",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 115,
-      "views_age_hours": 85.6,
-      "views_at_24h": 71,
+      "views": 122,
+      "views_age_hours": 103.6,
+      "views_at_24h": 70,
       "views_history": [
-        {
-          "at": "2026-12-24T20:24:02.723660Z",
-          "reactions": 0,
-          "views": 37
-        },
         {
           "at": "2026-12-25T02:23:55.996022Z",
           "reactions": 0,
@@ -7849,6 +7895,11 @@
           "at": "2026-12-28T02:23:56.421188Z",
           "reactions": 0,
           "views": 115
+        },
+        {
+          "at": "2026-12-28T20:24:06.608678Z",
+          "reactions": 0,
+          "views": 122
         }
       ],
       "views_measured_24h": 85,
@@ -7967,9 +8018,9 @@
       "topic_key": "local-inference-and-formal-verification",
       "video_id": "tg-20261225-02f39764cf",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 122,
-      "views_age_hours": 61.6,
-      "views_at_24h": 83,
+      "views": 135,
+      "views_age_hours": 79.6,
+      "views_at_24h": 85,
       "views_history": [
         {
           "at": "2026-12-25T20:23:54.342715Z",
@@ -8000,6 +8051,11 @@
           "at": "2026-12-28T02:23:56.039478Z",
           "reactions": 0,
           "views": 122
+        },
+        {
+          "at": "2026-12-28T20:24:06.111378Z",
+          "reactions": 0,
+          "views": 135
         }
       ],
       "views_measured_24h": 102,
@@ -8123,9 +8179,9 @@
       "topic_key": "open-source-ai-models-and-hardware",
       "video_id": "tg-20261226-c16b802383",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 90,
-      "views_age_hours": 37.6,
-      "views_at_24h": 74,
+      "views": 107,
+      "views_age_hours": 55.6,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-26T20:23:59.298967Z",
@@ -8146,6 +8202,11 @@
           "at": "2026-12-28T02:23:55.639465Z",
           "reactions": 0,
           "views": 90
+        },
+        {
+          "at": "2026-12-28T20:24:05.615164Z",
+          "reactions": 0,
+          "views": 107
         }
       ],
       "views_measured_24h": 88,
@@ -9228,9 +9289,9 @@
       ],
       "updated_at": "2026-12-25T17:59:30Z",
       "url": "https://github.com/aliumutidiz/frame-rust",
-      "value_score": 34.22,
-      "views": 118,
-      "views_age_hours": 56.2,
+      "value_score": 34.21,
+      "views": 128,
+      "views_age_hours": 74.2,
       "views_at_24h": 82,
       "views_history": [
         {
@@ -9262,6 +9323,11 @@
           "at": "2026-12-28T02:23:52.949263Z",
           "reactions": 0,
           "views": 118
+        },
+        {
+          "at": "2026-12-28T20:24:03.110961Z",
+          "reactions": 0,
+          "views": 128
         }
       ],
       "views_measured_24h": 96,
@@ -11462,15 +11528,20 @@
       ],
       "updated_at": "2026-12-28T01:13:42Z",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "value_score": 28.79,
-      "views": 14,
-      "views_age_hours": 1.2,
-      "views_at_24h": 68,
+      "value_score": 54.23,
+      "views": 112,
+      "views_age_hours": 19.2,
+      "views_at_24h": 130,
       "views_history": [
         {
           "at": "2026-12-28T02:23:50.588067Z",
           "reactions": 0,
           "views": 14
+        },
+        {
+          "at": "2026-12-28T20:24:00.037577Z",
+          "reactions": 0,
+          "views": 112
         }
       ],
       "visual_host": "imgbb",
@@ -11627,10 +11698,10 @@
       ],
       "updated_at": "2026-12-25T00:35:50Z",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "value_score": 34.5,
-      "views": 128,
-      "views_age_hours": 73.2,
-      "views_at_24h": 83,
+      "value_score": 35.07,
+      "views": 141,
+      "views_age_hours": 91.2,
+      "views_at_24h": 85,
       "views_history": [
         {
           "at": "2026-12-25T02:23:52.142039Z",
@@ -11666,6 +11737,11 @@
           "at": "2026-12-28T02:23:53.710345Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-28T20:24:04.100251Z",
+          "reactions": 0,
+          "views": 141
         }
       ],
       "views_measured_24h": 96,
@@ -12855,10 +12931,10 @@
       ],
       "updated_at": "2026-12-27T01:12:55Z",
       "url": "https://github.com/everettjf/PocketNT",
-      "value_score": 41.72,
-      "views": 102,
-      "views_age_hours": 25.2,
-      "views_at_24h": 100,
+      "value_score": 40.16,
+      "views": 126,
+      "views_age_hours": 43.2,
+      "views_at_24h": 96,
       "views_history": [
         {
           "at": "2026-12-27T02:24:06.109586Z",
@@ -12874,6 +12950,11 @@
           "at": "2026-12-28T02:23:51.367843Z",
           "reactions": 0,
           "views": 102
+        },
+        {
+          "at": "2026-12-28T20:24:01.047850Z",
+          "reactions": 0,
+          "views": 126
         }
       ],
       "views_measured_24h": 102,
@@ -15690,10 +15771,10 @@
       "topics": [],
       "updated_at": "2026-12-25T14:40:48Z",
       "url": "https://github.com/huami1314/Facet",
-      "value_score": 32.66,
-      "views": 114,
-      "views_age_hours": 58.9,
-      "views_at_24h": 78,
+      "value_score": 32.91,
+      "views": 125,
+      "views_age_hours": 76.9,
+      "views_at_24h": 80,
       "views_history": [
         {
           "at": "2026-12-25T20:23:50.133566Z",
@@ -15724,6 +15805,11 @@
           "at": "2026-12-28T02:23:53.337290Z",
           "reactions": 0,
           "views": 114
+        },
+        {
+          "at": "2026-12-28T20:24:03.599550Z",
+          "reactions": 0,
+          "views": 125
         }
       ],
       "views_measured_24h": 99,
@@ -20658,10 +20744,10 @@
       ],
       "updated_at": "2026-12-26T15:15:02.498543Z",
       "url": "https://github.com/lordnordic-debug/StradaOS",
-      "value_score": 35.7,
-      "views": 101,
-      "views_age_hours": 35.2,
-      "views_at_24h": 86,
+      "value_score": 33.5,
+      "views": 114,
+      "views_age_hours": 53.2,
+      "views_at_24h": 80,
       "views_history": [
         {
           "at": "2026-12-26T20:23:53.469329Z",
@@ -20682,6 +20768,11 @@
           "at": "2026-12-28T02:23:52.177828Z",
           "reactions": 0,
           "views": 101
+        },
+        {
+          "at": "2026-12-28T20:24:02.101874Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 98,
@@ -22266,6 +22357,7 @@
       "open_issues": 3,
       "published_at": "2026-12-28T15:14:22.421315Z",
       "pushed_at": "2026-12-28T12:56:43Z",
+      "reactions": 0,
       "readme_fp": "ffd8b12a5a608e56",
       "repo_id": 1509008695,
       "revisit_of": "",
@@ -22295,6 +22387,17 @@
       ],
       "updated_at": "2026-12-28T15:15:11.007430Z",
       "url": "https://github.com/Meenic/firing-order",
+      "value_score": 43.46,
+      "views": 44,
+      "views_age_hours": 5.2,
+      "views_at_24h": 104,
+      "views_history": [
+        {
+          "at": "2026-12-28T20:23:59.543695Z",
+          "reactions": 0,
+          "views": 44
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -25788,6 +25891,7 @@
       "open_issues": 162,
       "published_at": "2026-12-28T18:14:15.382515Z",
       "pushed_at": "2026-12-28T15:37:20Z",
+      "reactions": 0,
       "readme_fp": "406281e1d4409c97",
       "repo_id": 1512077678,
       "revisit_of": "",
@@ -25805,6 +25909,17 @@
       "topics": [],
       "updated_at": "2026-12-28T17:41:03Z",
       "url": "https://github.com/Ping-2o/lara-f2",
+      "value_score": 40.6,
+      "views": 26,
+      "views_age_hours": 2.2,
+      "views_at_24h": 97,
+      "views_history": [
+        {
+          "at": "2026-12-28T20:23:59.064629Z",
+          "reactions": 0,
+          "views": 26
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -25939,10 +26054,10 @@
       ],
       "updated_at": "2026-12-27T15:13:36Z",
       "url": "https://github.com/pingdotgg/t3os",
-      "value_score": 39.35,
-      "views": 58,
-      "views_age_hours": 11.2,
-      "views_at_24h": 94,
+      "value_score": 41.18,
+      "views": 107,
+      "views_age_hours": 29.2,
+      "views_at_24h": 99,
       "views_history": [
         {
           "at": "2026-12-27T20:23:53.086214Z",
@@ -25953,8 +26068,15 @@
           "at": "2026-12-28T02:23:50.981545Z",
           "reactions": 0,
           "views": 58
+        },
+        {
+          "at": "2026-12-28T20:24:00.537428Z",
+          "reactions": 0,
+          "views": 107
         }
       ],
+      "views_measured_24h": 107,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -26422,10 +26544,10 @@
       "topics": [],
       "updated_at": "2026-12-26T00:55:43Z",
       "url": "https://github.com/PycKamil/skyfall",
-      "value_score": 35.32,
-      "views": 118,
-      "views_age_hours": 49.2,
-      "views_at_24h": 85,
+      "value_score": 36.21,
+      "views": 131,
+      "views_age_hours": 67.2,
+      "views_at_24h": 87,
       "views_history": [
         {
           "at": "2026-12-26T02:23:50.737294Z",
@@ -26451,6 +26573,11 @@
           "at": "2026-12-28T02:23:52.574528Z",
           "reactions": 0,
           "views": 118
+        },
+        {
+          "at": "2026-12-28T20:24:02.588278Z",
+          "reactions": 0,
+          "views": 131
         }
       ],
       "views_measured_24h": 98,
@@ -30604,16 +30731,11 @@
       ],
       "updated_at": "2026-12-24T18:12:50Z",
       "url": "https://github.com/thtbee/nectarlink",
-      "value_score": 34.22,
-      "views": 123,
-      "views_age_hours": 80.2,
-      "views_at_24h": 77,
+      "value_score": 33.0,
+      "views": 128,
+      "views_age_hours": 98.2,
+      "views_at_24h": 75,
       "views_history": [
-        {
-          "at": "2026-12-24T20:23:56.474308Z",
-          "reactions": 0,
-          "views": 21
-        },
         {
           "at": "2026-12-25T02:23:52.448390Z",
           "reactions": 1,
@@ -30648,6 +30770,11 @@
           "at": "2026-12-28T02:23:54.091288Z",
           "reactions": 1,
           "views": 123
+        },
+        {
+          "at": "2026-12-28T20:24:04.628944Z",
+          "reactions": 1,
+          "views": 128
         }
       ],
       "views_measured_24h": 88,
@@ -32429,10 +32556,10 @@
       "topics": [],
       "updated_at": "2026-12-26T17:34:54Z",
       "url": "https://github.com/whstudio123/ChipCell",
-      "value_score": 35.0,
-      "views": 95,
-      "views_age_hours": 32.2,
-      "views_at_24h": 84,
+      "value_score": 33.07,
+      "views": 111,
+      "views_age_hours": 50.2,
+      "views_at_24h": 79,
       "views_history": [
         {
           "at": "2026-12-26T20:23:52.907602Z",
@@ -32453,6 +32580,11 @@
           "at": "2026-12-28T02:23:51.798739Z",
           "reactions": 0,
           "views": 95
+        },
+        {
+          "at": "2026-12-28T20:24:01.574205Z",
+          "reactions": 0,
+          "views": 111
         }
       ],
       "views_measured_24h": 91,
