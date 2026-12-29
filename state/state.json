@@ -1770,11 +1770,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-28T13:34:00.484168Z",
+      "finished_at": "2026-12-29T13:34:00.632063Z",
       "published": true,
       "reason": "published",
-      "repo": "context-dot-dev/blood-browser",
-      "url": "https://dev.to/githubopensource/blood-browser-lightweight-open-source-headless-browser-web-scraping-tool-5di6"
+      "repo": "daedlock/hyperbox",
+      "url": "https://dev.to/githubopensource/hyperbox-fast-local-email-client-open-source-desktop-software-2h63"
     },
     "collect": {
       "discovered": 472,
@@ -11680,7 +11680,13 @@
       "visual_kind": "readme"
     },
     "daedlock/hyperbox": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5405442,
+          "published_at": "2026-12-29T13:34:00.631921Z",
+          "url": "https://dev.to/githubopensource/hyperbox-fast-local-email-client-open-source-desktop-software-2h63"
+        }
+      },
       "card_style": "",
       "category": "DevTools",
       "contributors_count": 20,
@@ -11699,6 +11705,7 @@
       },
       "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
       "description_fp": "ef2c35eb7ff579e5",
+      "devto_cover_url": "https://i.ibb.co/zWMGW6W7/daedlock-hyperbox-devto-cover-677526c6dd67.png",
       "forks": 134,
       "full_name": "daedlock/hyperbox",
       "generated": {
