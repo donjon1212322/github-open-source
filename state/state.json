@@ -1771,16 +1771,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-28",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1798481635.7467453,
-      3994
+      1798506834.3116388,
+      4062
     ],
     [
-      1798481646.8399272,
-      1510
+      1798506840.4902742,
+      1502
     ]
   ],
   "last_runs": {
@@ -1887,9 +1887,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-28T01:14:11.255893Z",
-      "repo": "context-dot-dev/blood-browser",
-      "telegram_message_id": 3776
+      "finished_at": "2026-12-29T01:14:12.299285Z",
+      "repo": "daedlock/hyperbox",
+      "telegram_message_id": 3780
     },
     "publish:us_midday": {
       "finished_at": "2026-12-28T18:14:15.383012Z",
@@ -11658,6 +11658,145 @@
           "views": 112
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "daedlock/hyperbox": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 20,
+      "created_at": "2026-11-29T16:27:56Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
+      "description_fp": "ef2c35eb7ff579e5",
+      "forks": 134,
+      "full_name": "daedlock/hyperbox",
+      "generated": {
+        "article_markdown": "## What it is\n\nHyperbox is a cross-platform desktop email client written in Rust and powered by Qt 6. Designed for Linux, macOS, and Windows, it consolidates multiple email accounts, calendars, and booking links into a single local-first interface. Instead of running a heavy browser engine internally, Hyperbox draws HTML emails directly on the GPU to maintain high performance and low resource consumption.\n\n## Why it matters\n\nMost modern email workflows rely on resource-heavy web applications that require constant connectivity and keep your data locked behind third-party servers. Hyperbox shifts the paradigm back to local-first computing. By storing mail locally, it gives you instantaneous full-text search and full offline capabilities on a train or during an outage. Furthermore, its built-in Model Context Protocol (MCP) server allows AI agents like Claude Code and Cursor to interact with your mail securely on your terms.\n\n## Key features\n\n- Unified inbox that aggregates Gmail, Outlook, Fastmail, iCloud, and any standard IMAP or JMAP provider.\n- Local-first design enabling instant search and complete offline access across all accounts.\n- Native GPU-accelerated email rendering without embedding a memory-heavy browser instance.\n- Built-in MCP server providing scoped access for AI coding assistants with undo support.\n- Integrated calendar and custom booking pages supporting CalDAV, Google, and Microsoft 365.\n\n## Quick start\n\nTo install Hyperbox on Linux or macOS, run the installation script:\n\n```sh\ncurl -fsSL https://hyperbox.email/install.sh | sh\n```\n\n## Who should try it\n\nDevelopers, open-source maintainers, and power users juggling multiple email identities who value speed, offline access, and local data ownership over web-based convenience.\n\n## Verdict\n\nHyperbox delivers remarkable performance and a clean, native desktop experience. While setting up multiple IMAP and calendar syncs requires some initial configuration, its speed, local search, and developer-focused features make it a compelling alternative to traditional web mailers.",
+        "article_title": "Hyperbox: A Local-First Rust Email Client for Linux, macOS, and Windows",
+        "card_hook": "Fast Rust email client for power users",
+        "card_subline": "Unified inbox, local-first search, and MCP server support for your desktop",
+        "category": "DevTools",
+        "discussion_question": "Which email provider do you rely on most for your daily development work?",
+        "hook": "Open-source email client for Linux, macOS, and Windows written in Rust with local-first storage",
+        "key_features": [
+          "Unified inbox combining Gmail, Outlook, Fastmail, iCloud, and custom IMAP servers",
+          "Local-first architecture allowing offline reading, writing, and incremental full-text search",
+          "GPU-accelerated HTML email rendering bypassing heavy browser runtimes",
+          "Built-in Model Context Protocol (MCP) server for Claude Code, Cursor, and Codex integrations",
+          "Integrated calendar and personal booking links supporting CalDAV, Google, and Microsoft 365"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://hyperbox.email/install.sh | sh",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source email client and productivity tool.",
+        "scene": "You switch between three different browser tabs for your work, personal, and open-source email accounts, waiting for heavy web clients to render threads.",
+        "social_text": "A fast, local-first email client written in Rust with a unified inbox, GPU-accelerated rendering, and an MCP server for AI agents.",
+        "summary": "Hyperbox is a desktop mail client built on Rust and Qt 6 that stores your emails and calendar data locally for offline access. It renders HTML emails directly on the GPU rather than embedding a browser engine, achieving low-latency navigation. It connects to standard IMAP, JMAP, and CalDAV accounts while keeping tokens secured in the system keyring.",
+        "surfaces": {
+          "Facebook_body": "If you are tired of waiting for your email to load in a web browser, there is a better way to manage your inbox. This new desktop application brings your email and calendar directly onto your computer, allowing you to read, write, and search through your messages without needing an internet connection. Instead of relying on a web browser to display your messages, this tool uses your computer's graphics hardware to render emails instantly. This results in a much smoother experience when navigating through long threads or searching for old attachments. Because everything is stored locally, you maintain control over your data rather than relying on a remote server to hold your history. It supports all major email providers, so you can combine your work, personal, and secondary accounts into one unified view. This is designed for people who juggle multiple accounts and want a reliable, snappy experience that does not stutter or lag. If you want to take back control of your digital communication and stop waiting for web pages to refresh, this is a practical solution for your daily workflow.",
+          "Facebook_headline": "A faster way to manage your email offline",
+          "Facebook_lead": "Tired of slow web-based email? This new desktop app stores your messages directly on your computer, giving you instant access to your inbox and calendar even when you are offline.",
+          "bluesky_headline": "Email that lives on your computer, not the cloud",
+          "bluesky_lead": "Keep your messages and calendar stored locally for instant access, even without an internet connection.",
+          "devto_body": "## What it is\n\nHyperbox is a local-first email client written in Rust that prioritizes performance and offline accessibility. Unlike traditional mail clients that act as wrappers for web-based interfaces, Hyperbox is built from the ground up using Qt 6. It is designed for power users and developers who want to manage multiple email accounts without the latency and resource overhead typical of modern browser-based webmail.\n\n## How it works\n\nThe core differentiator of Hyperbox is its rendering engine. Instead of embedding a heavy browser engine to parse HTML emails, it renders them directly on the GPU. This architectural choice drastically reduces memory consumption and latency. Data is synchronized using standard protocols—IMAP, JMAP, and CalDAV—and stored locally on your machine. This ensures that your entire email history is available for full-text search and reading even when you are completely offline. Security is handled by storing your credentials and tokens within your system's native keyring.\n\n## Key features\n\n*   **Unified Inbox:** Aggregates Gmail, Outlook, Fastmail, iCloud, and custom IMAP servers into a single interface.\n*   **Local-First Storage:** Full offline support for reading, writing, and searching your entire message history.\n*   **GPU Rendering:** Bypasses browser runtimes for faster email display and navigation.\n*   **MCP Integration:** Includes a built-in Model Context Protocol server, allowing you to connect your email data directly to tools like Claude Code or Cursor for AI-assisted workflows.\n*   **Integrated Calendar:** Supports CalDAV, Google, and Microsoft 365 for unified scheduling.\n\n## Getting started\n\nHyperbox is open-source and written in Rust. To get started, clone the repository from GitHub and ensure you have the Rust toolchain and Qt 6 development libraries installed on your system. You can build the project using standard cargo commands:\n\n```bash\ngit clone https://github.com/daedlock/hyperbox\ncd hyperbox\ncargo build --release\n```\n\nOnce built, the binary can be launched directly. You will need to configure your account credentials upon first launch.\n\n## When not to use it\n\nHyperbox is a power-user tool. If you rely on complex browser extensions for your email workflow, or if your organization requires specific enterprise-grade security plugins that only function inside a standard web browser, this client may not be a suitable replacement. Additionally, because it is a desktop application, it requires manual configuration for account syncing compared to the \"plug-and-play\" nature of webmail services.",
+          "devto_requirements": [
+            "Linux, macOS, or Windows",
+            "Standard IMAP, JMAP, or CalDAV email account",
+            "Rust toolchain and Qt 6 development libraries"
+          ],
+          "seo_description": "A fast, local-first email client for Windows, macOS, and Linux. Manage multiple accounts offline with GPU-accelerated rendering and a unified inbox.",
+          "seo_query": "open source desktop email client for linux",
+          "seo_title": "Fast local email client - open source desktop software",
+          "telegraph_angle": "Focus on the architectural shift from browser-based webmail to local-first desktop clients, explaining the performance benefits of GPU rendering for email."
+        },
+        "tension": "Web-based mail clients drain memory, block offline use, and force your data onto remote servers without local indexing.",
+        "turn": "Hyperbox gathers all your accounts into a native Rust application with sub-20 millisecond click responses and offline search, though it currently requires manual setup for CalDAV and IMAP.",
+        "verdict": "An exceptional local-first mail client for developers tired of sluggish web mailers, provided you are comfortable with desktop app configurations.",
+        "who_for": "Developers and power users managing multiple email accounts who want a fast, local-first desktop mail client.",
+        "why_now": "Growing demand for local-first software and the rise of local AI coding assistants make an email client with a native MCP server uniquely practical today."
+      },
+      "hn_points": 220,
+      "homepage": "https://hyperbox.email",
+      "id": 1476825662,
+      "image_url": "https://i.ibb.co/sJm2dngf/daedlock-hyperbox-readme-preview-4eccaa917719.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "C++": 327093,
+        "Python": 269056,
+        "QML": 7049598,
+        "Rust": 11790100,
+        "TypeScript": 418202
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/banner-dark.png#gh-dark-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/banner-light.png#gh-light-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-film.webp#gh-dark-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-film.webp#gh-light-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-calendar.png#gh-dark-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-calendar.png#gh-light-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-booking.png#gh-dark-mode-only",
+        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-booking.png#gh-light-mode-only"
+      ],
+      "name": "hyperbox",
+      "open_issues": 150,
+      "published_at": "2026-12-29T01:14:12.298943Z",
+      "pushed_at": "2026-12-29T01:10:28Z",
+      "readme_fp": "032389ef361e43da",
+      "repo_id": 1476825662,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 80.54,
+      "slot": "us_evening",
+      "sources": [
+        "hacker_news",
+        "telegram:gitbless"
+      ],
+      "stars": 2581,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3780",
+      "telegram_message_id": 3780,
+      "telegraph_url": "https://telegra.ph/Hyperbox-A-Local-First-Rust-Email-Client-for-Linux-macOS-and-Windows-12-29",
+      "topics": [
+        "calendar",
+        "desktop-app",
+        "email",
+        "email-client",
+        "gpl3",
+        "imap",
+        "linux",
+        "local-first",
+        "macos",
+        "mail-client",
+        "qml",
+        "qt",
+        "rust",
+        "smtp",
+        "windows"
+      ],
+      "updated_at": "2026-12-29T01:09:48Z",
+      "url": "https://github.com/daedlock/hyperbox",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -33842,119 +33981,6 @@
   "queue": [
     {
       "archived": false,
-      "contributors_count": 20,
-      "created_at": "2026-11-29T16:27:56Z",
-      "default_branch": "main",
-      "description": "Hyper fast email client for the modern human, written in Rust. Linux, macOS and Windows.",
-      "disabled": false,
-      "fork": false,
-      "forks": 134,
-      "forks_count": 134,
-      "full_name": "daedlock/hyperbox",
-      "has_readme": true,
-      "hn_points": 220,
-      "homepage": "https://hyperbox.email",
-      "id": 1476825662,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "C++": 325727,
-        "Python": 267993,
-        "QML": 6972715,
-        "Rust": 11668647,
-        "TypeScript": 418202
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/banner-dark.png#gh-dark-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/banner-light.png#gh-light-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-film.webp#gh-dark-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-film.webp#gh-light-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-calendar.png#gh-dark-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-calendar.png#gh-light-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/dark-booking.png#gh-dark-mode-only",
-        "https://raw.githubusercontent.com/daedlock/hyperbox/main/docs/images/light-booking.png#gh-light-mode-only"
-      ],
-      "name": "hyperbox",
-      "non_software_reason": "",
-      "open_issues": 165,
-      "open_issues_count": 165,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-29T00:24:53Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/images/banner-dark.png#gh-dark-mode-only\" alt=\"hyperbox. Hyper fast email client for the modern human, written in Rust. Free and open source. For Linux, macOS and Windows. Under it, the Hyperbox window: the sidebar with three accounts, the Unified Inbox and an open thread.\" width=\"880\">\n<img src=\"docs/images/banner-light.png#gh-light-mode-only\" alt=\"hyperbox. Hyper fast email client for the modern human, written in Rust. Free and open source. For Linux, macOS and Windows. Under it, the Hyperbox window: the sidebar with three accounts, the Unified Inbox and an open thread.\" width=\"880\">\n</p>\n\n<p align=\"center\">\n  <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-GPL--3.0--or--later-5a49f0?style=flat-square\" alt=\"License: GPL-3.0-or-later\"></a>\n  <img src=\"https://img.shields.io/badge/platform-Linux%20%C2%B7%20macOS%20%C2%B7%20Windows-5a49f0?style=flat-square\" alt=\"Platform: Linux, macOS and Windows\">\n  <img src=\"https://img.shields.io/badge/Rust-2024-5a49f0?style=flat-square&logo=rust&logoColor=white\" alt=\"Rust 2024 edition\">\n  <img src=\"https://img.shields.io/badge/Qt-6%20%C2%B7%20QML-5a49f0?style=flat-square&logo=qt&logoColor=whit",
-      "readme_len": 19755,
-      "repo_id": 1476825662,
-      "score": 80.54,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 29.3,
-        "appeal": 0.963,
-        "burst": 0.778,
-        "community": 0.63,
-        "content": 0.685,
-        "corroboration": 0.852,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 18.0,
-        "forks_rate": 0.889,
-        "freshness": 1.0,
-        "growth": 0.944,
-        "growth_measured": 1,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 293.5
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:gitbless"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          1989,
-          98
-        ],
-        [
-          "2026-12-28",
-          2501,
-          128
-        ]
-      ],
-      "stargazers_count": 2576,
-      "stars": 2576,
-      "topics": [
-        "calendar",
-        "desktop-app",
-        "email",
-        "email-client",
-        "gpl3",
-        "imap",
-        "linux",
-        "local-first",
-        "macos",
-        "mail-client",
-        "qml",
-        "qt",
-        "rust",
-        "smtp",
-        "windows"
-      ],
-      "updated_at": "2026-12-29T00:20:37Z",
-      "url": "https://github.com/daedlock/hyperbox"
-    },
-    {
-      "archived": false,
       "contributors_count": 5,
       "created_at": "2026-12-20T12:23:43Z",
       "default_branch": "main",
@@ -46253,8 +46279,8 @@
     "daedlock/hyperbox": {
       "first_seen_at": "2026-12-26T00:26:10.314549Z",
       "full_name": "daedlock/hyperbox",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-29T00:25:54.005383Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-29T01:14:12.299253Z",
       "repo_id": 1476825662,
       "sources": [
         "github_search",
@@ -46274,7 +46300,7 @@
         ],
         [
           "2026-12-29",
-          2576,
+          2581,
           134
         ]
       ]
