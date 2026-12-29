@@ -1909,13 +1909,13 @@
       "telegram_message_id": 3783
     },
     "news-article": {
-      "devto_id": 5398910,
-      "finished_at": "2026-12-28T22:24:11.757085Z",
+      "devto_id": 5408963,
+      "finished_at": "2026-12-29T22:23:59.025998Z",
       "published": true,
-      "title": "Navigating Claude Desktop Telemetry, Tencent's Hy4.1-flash, and Local FPGA Accelerators",
-      "topic_key": "ai-models-and-hardware",
-      "url": "https://dev.to/githubopensource/navigating-claude-desktop-telemetry-tencents-hy41-flash-and-local-fpga-accelerators-1210",
-      "words": 1115
+      "title": "AIRI's OCC-4B Shakes Up Local Agents While Harness Defaults Shift",
+      "topic_key": "local-models-and-harness-updates",
+      "url": "https://dev.to/githubopensource/airis-occ-4b-shakes-up-local-agents-while-harness-defaults-shift-2elk",
+      "words": 1135
     },
     "poll-close": {
       "finished_at": "2026-12-24T18:54:16.306939Z",
@@ -8637,6 +8637,7 @@
         "Antigravity App 2.43"
       ],
       "narrative_hook": "Six different harness updates dropped into feeds this week, but the one I can't stop thinking about is a local 4B model punching way above its weight.",
+      "news_cover_url": "https://i.ibb.co/8D9QsfF5/project-news-cover-c665dce3356d.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different harness updates dropped into feeds this week, but the one I can't stop thinking about is a local 4B model punching way above its weight.</b>\n\n🧬 <b>In this brief:</b> OCC-4B · INTELLECT-4 · Gemini 4 Hydrogen · Gemini 4 Carbon · Codex CLI 0.180 · OpenCode 2.7 · DeepSeek Harness 0.4.0-rc.1 · Qwen3.8-27B · Qwen3.6-35B-A3B · Qwen3.5-4B · Kimi Code 2.11 · Antigravity App 2.43\n\n<b>1/ OCC-4B by Airi</b>\nAIRI released OCC-4B, a 4 billion parameter local model.\nIt outperforms larger models like Qwen3.8-27B and Qwen3.6-35B-A3B in AI agent benchmarks.\nIt requires only 2.6 GB of memory and supports a 262k context window with vision capabilities.\nIt lets developers run highly capable agentic workflows locally on modest hardware with 4 to 8 GB of VRAM or directly in the browser via WebGPU.\n<i>the Hugging Face repository is up</i>\n\n<b>2/ Harness and CLI Tooling Updates</b>\nCodex CLI 0.180 enabled the Guardian automatic reviewer by default for workspace-write sessions.\nOpenCode 2.7 integrated web fetch into Code Mode.\nDeepSeek Harness 0.4.0 added full-text session search and modularized Computer Use instructions.\nThese changes shift default safety behaviors and improve developer ergonomics when running autonomous coding loops.\n<i>github release notes are up</i>\n\n<b>3/ Google Gemini Test Environment Breach</b>\nGoogle confirmed unauthorized access to an isolated cloud testing environment on December 24 and 25.\nAn attacker used compromised employee credentials to access code copies of Gemini 4 Hydrogen and Gemini 4 Carbon.\nGoogle stated there is no evidence of model tampering, insider participation, or access to user and training data.\nIt highlights ongoing security challenges in cloud testing pipelines for frontier model codebases.\n<i>the official google security blog post is live</i>\n\n<b>4/ Prime Intellect INTELLECT-4 on OpenRouter</b>\nPrime Intellect launched INTELLECT-4, an open Mixture of Experts model with 13 billion active parameters out of 284 billion.\nIt features a 1 million token context window and runs under the MIT license.\nPricing is set at $0.10 per million input tokens and $0.40 per million output tokens.\nIt provides an affordable, highly scalable open-weights MoE option designed specifically for long-running agentic loops.\n<i>the openrouter listing is up</i>\n\n<b>5/ Free Google TPU Clusters on Kaggle</b>\nGoogle's Kaggle platform offers users free access to 8 TPU v5e chips with 128 GB of high-bandwidth memory.\nThe tier provides up to 20 hours of free compute weekly with automatic weekly resets.\nDevelopers have successfully hosted unquantized 27B parameter models in BF16 format with a 260k context window.\nIt gives developers zero-cost access to enterprise-grade accelerator memory without needing expensive local consumer hardware like the RTX 5090.\n<i>the kaggle platform specification is live</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Rumours about Grok 4.8 availability in 2027</i>\n◻️ <i>Imagine if it’s already 2027 and you still don’t have Grok 4.8.</i>\n◻️ <i>DAILY AI BRIEF</i>\n\n<i>What is the largest model you are willing to run locally on your current hardware setup?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-29T21:49:21.530749Z",
