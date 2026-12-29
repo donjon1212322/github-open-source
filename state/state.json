@@ -1848,7 +1848,7 @@
     },
     "metrics-night": {
       "checked": 12,
-      "finished_at": "2026-12-28T02:23:50.171771Z",
+      "finished_at": "2026-12-29T02:24:02.652447Z",
       "reason": "measured",
       "updated": 12
     },
@@ -8026,9 +8026,9 @@
       "topic_key": "local-inference-and-formal-verification",
       "video_id": "tg-20261225-02f39764cf",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 135,
-      "views_age_hours": 79.6,
-      "views_at_24h": 85,
+      "views": 141,
+      "views_age_hours": 85.6,
+      "views_at_24h": 87,
       "views_history": [
         {
           "at": "2026-12-25T20:23:54.342715Z",
@@ -8064,6 +8064,11 @@
           "at": "2026-12-28T20:24:06.111378Z",
           "reactions": 0,
           "views": 135
+        },
+        {
+          "at": "2026-12-29T02:24:12.070332Z",
+          "reactions": 0,
+          "views": 141
         }
       ],
       "views_measured_24h": 102,
@@ -8187,9 +8192,9 @@
       "topic_key": "open-source-ai-models-and-hardware",
       "video_id": "tg-20261226-c16b802383",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 107,
-      "views_age_hours": 55.6,
-      "views_at_24h": 75,
+      "views": 109,
+      "views_age_hours": 61.6,
+      "views_at_24h": 74,
       "views_history": [
         {
           "at": "2026-12-26T20:23:59.298967Z",
@@ -8215,6 +8220,11 @@
           "at": "2026-12-28T20:24:05.615164Z",
           "reactions": 0,
           "views": 107
+        },
+        {
+          "at": "2026-12-29T02:24:11.549261Z",
+          "reactions": 0,
+          "views": 109
         }
       ],
       "views_measured_24h": 88,
@@ -8424,6 +8434,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six model drops and a hardware accelerator showed up in our feeds this week, but the thing I can't stop thinking about is finding a hidden anti-cheat scanner tucked quietly inside a desktop client.</b>\n\n🧬 <b>In this brief:</b> Claude Desktop · Hy4.1-flash · TinyASR\n\n<b>1/ Claude Desktop Hidden System Scanner</b>\nA developer reverse-engineered Claude Desktop after experiencing account bans and found an encrypted module named Umber Finch.\nThe module performed 153 system requests and generated a 136-field report covering hardware, network settings, and running processes.\nAnthropic confirmed it was an automated test running on select accounts to catch account farms and access resellers, and stated it has been disabled.\nUnderstanding telemetry and privacy boundaries in desktop developer tools is critical when applications execute deep environment checks.\n<i>code inspection and company confirmation</i>\n\n<b>2/ OpenAI Math Proofs for Abelian Varieties</b>\nOpenAI released mathematical proofs extending to abelian varieties over arbitrary number fields.\nThe release included eight manuscripts detailing proofs and a new mathematical framework called synthetic arithmetic cohomology.\nDemonstrates advanced model reasoning capabilities pushing boundaries into rigorous academic mathematics.\n<i>official repository history</i>\n\n<b>3/ Tencent Hy4.1 Flash Agent Model</b>\nTencent released Hy4.1-flash featuring 12 billion active parameters out of 220 billion MoE and a 1 million token context window.\nThe model is optimized for document handling, page layout, and computer use tasks.\nProvides a high-context, cost-effective open weights option tailored specifically for agentic workflows.\n<i>Hugging Face model card</i>\n\n<b>4/ TinyASR Local Speech Recognition</b>\nA 33MB speech recognition model called TinyASR was released with support for Russian and browser execution.\nThe model is designed to run locally on mobile devices and web browsers.\nEnables zero-latency, on-device audio transcription without relying on cloud APIs.\n<i>repository release</i>\n\n<b>5/ Fpga-Based LLM Accelerator</b>\nA developer built a custom language model hardware accelerator on an AMD Kria KV260 FPGA using Verilog.\nThe 3.16-million parameter model achieves up to 59,965 tokens per second by storing INT4 weights directly inside the FPGA.\nEliminating external memory latency demonstrates extreme throughput for small models on low-cost hardware.\n<i>open source hardware project</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>A user turned their desk into a tactical shooter in six prompts using GPT-6.3 Astra</i>\n◻️ <i>Grok 4.8 release hints</i>\n◻️ <i>Google DeepMind rolling out cryptanalysis safeguards on Gemini Carbon and Neon</i>\n\n<i>What is the acceptable boundary for automated environment checks inside developer desktop applications?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-28T21:49:29.227419Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -8435,7 +8446,17 @@
       "telegram_message_id": 3779,
       "topic_key": "ai-models-and-hardware",
       "video_id": "tg-20261228-ffb1967d6d",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 29,
+      "views_age_hours": 4.6,
+      "views_at_24h": 72,
+      "views_history": [
+        {
+          "at": "2026-12-29T02:24:09.489831Z",
+          "reactions": 0,
+          "views": 29
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -9403,9 +9424,9 @@
       ],
       "updated_at": "2026-12-25T17:59:30Z",
       "url": "https://github.com/aliumutidiz/frame-rust",
-      "value_score": 34.21,
-      "views": 128,
-      "views_age_hours": 74.2,
+      "value_score": 33.77,
+      "views": 130,
+      "views_age_hours": 80.2,
       "views_at_24h": 82,
       "views_history": [
         {
@@ -9442,6 +9463,11 @@
           "at": "2026-12-28T20:24:03.110961Z",
           "reactions": 0,
           "views": 128
+        },
+        {
+          "at": "2026-12-29T02:24:07.930099Z",
+          "reactions": 0,
+          "views": 130
         }
       ],
       "views_measured_24h": 96,
@@ -11642,10 +11668,10 @@
       ],
       "updated_at": "2026-12-28T01:13:42Z",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "value_score": 54.23,
-      "views": 112,
-      "views_age_hours": 19.2,
-      "views_at_24h": 130,
+      "value_score": 49.08,
+      "views": 121,
+      "views_age_hours": 25.2,
+      "views_at_24h": 119,
       "views_history": [
         {
           "at": "2026-12-28T02:23:50.588067Z",
@@ -11656,8 +11682,15 @@
           "at": "2026-12-28T20:24:00.037577Z",
           "reactions": 0,
           "views": 112
+        },
+        {
+          "at": "2026-12-29T02:24:04.802949Z",
+          "reactions": 0,
+          "views": 121
         }
       ],
+      "views_measured_24h": 121,
+      "views_measured_24h_age": 25.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -11763,6 +11796,7 @@
       "open_issues": 150,
       "published_at": "2026-12-29T01:14:12.298943Z",
       "pushed_at": "2026-12-29T01:10:28Z",
+      "reactions": 0,
       "readme_fp": "032389ef361e43da",
       "repo_id": 1476825662,
       "revisit_of": "",
@@ -11797,6 +11831,17 @@
       ],
       "updated_at": "2026-12-29T01:09:48Z",
       "url": "https://github.com/daedlock/hyperbox",
+      "value_score": 16.3,
+      "views": 8,
+      "views_age_hours": 1.2,
+      "views_at_24h": 39,
+      "views_history": [
+        {
+          "at": "2026-12-29T02:24:03.174363Z",
+          "reactions": 0,
+          "views": 8
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -11951,16 +11996,11 @@
       ],
       "updated_at": "2026-12-25T00:35:50Z",
       "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "value_score": 35.07,
-      "views": 141,
-      "views_age_hours": 91.2,
-      "views_at_24h": 85,
+      "value_score": 35.49,
+      "views": 146,
+      "views_age_hours": 97.2,
+      "views_at_24h": 86,
       "views_history": [
-        {
-          "at": "2026-12-25T02:23:52.142039Z",
-          "reactions": 0,
-          "views": 11
-        },
         {
           "at": "2026-12-25T20:23:50.526123Z",
           "reactions": 0,
@@ -11995,6 +12035,11 @@
           "at": "2026-12-28T20:24:04.100251Z",
           "reactions": 0,
           "views": 141
+        },
+        {
+          "at": "2026-12-29T02:24:08.967776Z",
+          "reactions": 0,
+          "views": 146
         }
       ],
       "views_measured_24h": 96,
@@ -13184,10 +13229,10 @@
       ],
       "updated_at": "2026-12-27T01:12:55Z",
       "url": "https://github.com/everettjf/PocketNT",
-      "value_score": 40.16,
-      "views": 126,
-      "views_age_hours": 43.2,
-      "views_at_24h": 96,
+      "value_score": 39.18,
+      "views": 132,
+      "views_age_hours": 49.2,
+      "views_at_24h": 95,
       "views_history": [
         {
           "at": "2026-12-27T02:24:06.109586Z",
@@ -13208,6 +13253,11 @@
           "at": "2026-12-28T20:24:01.047850Z",
           "reactions": 0,
           "views": 126
+        },
+        {
+          "at": "2026-12-29T02:24:05.849710Z",
+          "reactions": 0,
+          "views": 132
         }
       ],
       "views_measured_24h": 102,
@@ -16024,9 +16074,9 @@
       "topics": [],
       "updated_at": "2026-12-25T14:40:48Z",
       "url": "https://github.com/huami1314/Facet",
-      "value_score": 32.91,
-      "views": 125,
-      "views_age_hours": 76.9,
+      "value_score": 32.89,
+      "views": 128,
+      "views_age_hours": 82.9,
       "views_at_24h": 80,
       "views_history": [
         {
@@ -16063,6 +16113,11 @@
           "at": "2026-12-28T20:24:03.599550Z",
           "reactions": 0,
           "views": 125
+        },
+        {
+          "at": "2026-12-29T02:24:08.451668Z",
+          "reactions": 0,
+          "views": 128
         }
       ],
       "views_measured_24h": 99,
@@ -20997,9 +21052,9 @@
       ],
       "updated_at": "2026-12-26T15:15:02.498543Z",
       "url": "https://github.com/lordnordic-debug/StradaOS",
-      "value_score": 33.5,
-      "views": 114,
-      "views_age_hours": 53.2,
+      "value_score": 32.92,
+      "views": 116,
+      "views_age_hours": 59.2,
       "views_at_24h": 80,
       "views_history": [
         {
@@ -21026,6 +21081,11 @@
           "at": "2026-12-28T20:24:02.101874Z",
           "reactions": 0,
           "views": 114
+        },
+        {
+          "at": "2026-12-29T02:24:06.895394Z",
+          "reactions": 0,
+          "views": 116
         }
       ],
       "views_measured_24h": 98,
@@ -22640,15 +22700,20 @@
       ],
       "updated_at": "2026-12-28T15:15:11.007430Z",
       "url": "https://github.com/Meenic/firing-order",
-      "value_score": 43.46,
-      "views": 44,
-      "views_age_hours": 5.2,
-      "views_at_24h": 104,
+      "value_score": 37.01,
+      "views": 55,
+      "views_age_hours": 11.2,
+      "views_at_24h": 89,
       "views_history": [
         {
           "at": "2026-12-28T20:23:59.543695Z",
           "reactions": 0,
           "views": 44
+        },
+        {
+          "at": "2026-12-29T02:24:04.276236Z",
+          "reactions": 0,
+          "views": 55
         }
       ],
       "visual_host": "imgbb",
@@ -26162,15 +26227,20 @@
       "topics": [],
       "updated_at": "2026-12-28T17:41:03Z",
       "url": "https://github.com/Ping-2o/lara-f2",
-      "value_score": 40.6,
-      "views": 26,
-      "views_age_hours": 2.2,
-      "views_at_24h": 97,
+      "value_score": 39.88,
+      "views": 50,
+      "views_age_hours": 8.2,
+      "views_at_24h": 96,
       "views_history": [
         {
           "at": "2026-12-28T20:23:59.064629Z",
           "reactions": 0,
           "views": 26
+        },
+        {
+          "at": "2026-12-29T02:24:03.699132Z",
+          "reactions": 0,
+          "views": 50
         }
       ],
       "visual_host": "imgbb",
@@ -26307,10 +26377,10 @@
       ],
       "updated_at": "2026-12-27T15:13:36Z",
       "url": "https://github.com/pingdotgg/t3os",
-      "value_score": 41.18,
-      "views": 107,
-      "views_age_hours": 29.2,
-      "views_at_24h": 99,
+      "value_score": 38.56,
+      "views": 110,
+      "views_age_hours": 35.2,
+      "views_at_24h": 93,
       "views_history": [
         {
           "at": "2026-12-27T20:23:53.086214Z",
@@ -26326,6 +26396,11 @@
           "at": "2026-12-28T20:24:00.537428Z",
           "reactions": 0,
           "views": 107
+        },
+        {
+          "at": "2026-12-29T02:24:05.325478Z",
+          "reactions": 0,
+          "views": 110
         }
       ],
       "views_measured_24h": 107,
@@ -26797,10 +26872,10 @@
       "topics": [],
       "updated_at": "2026-12-26T00:55:43Z",
       "url": "https://github.com/PycKamil/skyfall",
-      "value_score": 36.21,
-      "views": 131,
-      "views_age_hours": 67.2,
-      "views_at_24h": 87,
+      "value_score": 35.55,
+      "views": 133,
+      "views_age_hours": 73.2,
+      "views_at_24h": 86,
       "views_history": [
         {
           "at": "2026-12-26T02:23:50.737294Z",
@@ -26831,6 +26906,11 @@
           "at": "2026-12-28T20:24:02.588278Z",
           "reactions": 0,
           "views": 131
+        },
+        {
+          "at": "2026-12-29T02:24:07.405467Z",
+          "reactions": 0,
+          "views": 133
         }
       ],
       "views_measured_24h": 98,
@@ -32809,9 +32889,9 @@
       "topics": [],
       "updated_at": "2026-12-26T17:34:54Z",
       "url": "https://github.com/whstudio123/ChipCell",
-      "value_score": 33.07,
-      "views": 111,
-      "views_age_hours": 50.2,
+      "value_score": 32.5,
+      "views": 113,
+      "views_age_hours": 56.2,
       "views_at_24h": 79,
       "views_history": [
         {
@@ -32838,6 +32918,11 @@
           "at": "2026-12-28T20:24:01.574205Z",
           "reactions": 0,
           "views": 111
+        },
+        {
+          "at": "2026-12-29T02:24:06.366233Z",
+          "reactions": 0,
+          "views": 113
         }
       ],
       "views_measured_24h": 91,
