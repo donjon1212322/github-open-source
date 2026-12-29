@@ -192,15 +192,6 @@
   },
   "brief_dedup_stats": [
     {
-      "date": "2026-12-14",
-      "fingerprint": "2026-12-14|False|news_already_published|0|0.0000|0",
-      "kept": 0,
-      "published": false,
-      "ratio": 0.0,
-      "reason": "news_already_published",
-      "removed": 0
-    },
-    {
       "date": "2026-12-15",
       "fingerprint": "2026-12-15|True|published|1|0.0000|2",
       "kept": 2,
@@ -460,12 +451,25 @@
       "ratio": 0.0,
       "reason": "brief_gemini_unavailable",
       "removed": 0
+    },
+    {
+      "date": "2026-12-29",
+      "fingerprint": "2026-12-29|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "2026-12-29",
+      "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29",
       "https://github.com/anomalyco/bloodshot": "2026-12-27",
+      "https://github.com/arahim3/kaggle-tpu-lab": "2026-12-29",
       "https://github.com/ashhart/hkv": "2026-12-27",
+      "https://github.com/constantterm/gln": "2026-12-29",
       "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
       "https://github.com/erfanzar/inferrax": "2026-12-25",
       "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
@@ -475,28 +479,34 @@
       "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
       "https://github.com/liteloadercc/liteloadercc/blob/main/docs/desktop-privacy-guide.md": "2026-12-28",
       "https://github.com/michaelayles/kev-gpt": "2026-12-28",
+      "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-29",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-28",
       "https://github.com/shadowarcanist/netviz": "2026-12-25",
       "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
       "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
       "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
+      "https://huggingface.co/occ-ai/occ-4b": "2026-12-29",
       "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
       "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
+      "https://openrouter.ai/prime-intellect/intellect-4": "2026-12-29",
       "https://www.anthropic.com/research/ai-assistance-coding-skills": "2026-12-27",
       "https://www.anthropic.com/research/tools-for-a-golden-library": "2026-12-25",
       "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-26",
       "story:cursor-live-apps": "2026-12-27",
       "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
+      "text:daily-ai-brief-dec-25-spacexsi-elon": "2026-12-29",
       "text:google-deepmind-is-rolling-out-cryptanalysis-safeguards": "2026-12-28",
       "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
+      "text:imagine-if-its-already-2027-and-you": "2026-12-29",
       "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
       "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:spacexsi-are-we-getting-a-hint-that": "2026-12-28",
       "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
       "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
+      "text:варун-мохан-снова-сбрасывает-квоту-gemini-всем": "2026-12-29",
       "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
       "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
       "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
@@ -509,14 +519,18 @@
       "abelian math openai proofs varieties": "2026-12-28",
       "accelerator fpga llm": "2026-12-28",
       "accelerator neonsilicon simulation": "2026-12-26",
+      "airi occ": "2026-12-29",
       "anthropic assistant coding study": "2026-12-27",
       "apple engine inferrax open silicon": "2026-12-25",
       "architecture netviz network visualizer": "2026-12-25",
       "avatars browser live mini": "2026-12-26",
       "bloodshot engine": "2026-12-27",
+      "breach environment gemini google test": "2026-12-29",
       "budget nova training zero": "2026-12-26",
       "claude desktop hidden scanner system": "2026-12-28",
       "claude formalizes lean quantum topology": "2026-12-25",
+      "cli harness tooling updates": "2026-12-29",
+      "clusters free google kaggle tpu": "2026-12-29",
       "compressed neutrino reasoning": "2026-12-25",
       "conceptual rigging smooth": "2026-12-27",
       "expert forecast moe": "2026-12-27",
@@ -524,6 +538,7 @@
       "flash ling": "2026-12-26",
       "glm releases studio yandex": "2026-12-25",
       "hkv horizonkv": "2026-12-27",
+      "intellect openrouter prime": "2026-12-29",
       "launch openrouter verified zdr": "2026-12-26",
       "local recognition speech tinyasr": "2026-12-28"
     }
@@ -1807,7 +1822,7 @@
   ],
   "gemini_daily": {
     "day": "2026-12-29",
-    "units": 18
+    "units": 27
   },
   "gemini_window": [
     [
@@ -1889,9 +1904,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-28T21:49:29.227628Z",
+      "finished_at": "2026-12-29T21:49:21.530923Z",
       "reason": "published",
-      "telegram_message_id": 3779
+      "telegram_message_id": 3783
     },
     "news-article": {
       "devto_id": 5398910,
@@ -8512,6 +8527,131 @@
           "views": 83
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** AIRI released OCC-4B, a 4 billion parameter local model that beats several larger heavyweights in agentic benchmarks while requiring only 2.6 GB of memory. Meanwhile, Codex CLI 0.180 and other harness tools updated their default safety behaviors, and Kaggle opened free TPU v5e access for hosting unquantized models. This breakdown looks at the concrete mechanics behind these tool shifts, local execution requirements, and security updates.\n\n## What actually moved today\n\nModel efficiency and developer tooling defaults moved significantly this week. Instead of relying purely on massive API-bound endpoints, local infrastructure options expanded with remarkably small parameter counts punching well above their weight class. At the same time, safety defaults in terminal coding environments shifted to automatically catch workspace modifications before they hit disk, altering how automated loops execute locally.\n\nAt the same time, cloud testing environments and hosting options saw direct updates. Google confirmed unauthorized access to an isolated testing environment involving unreleased model codebases, while Kaggle opened free TPU allocations that let developers spin up unquantized weights on accelerator hardware without local overhead. We are seeing a distinct split between local-first parameter optimization and tighter enterprise code security controls.\n\n## The model watch\n\n### OCC-4B by AIRI\n\nAIRI released OCC-4B, a 4 billion parameter local model that outperforms larger models like Qwen3.8-27B and Qwen3.6-35B-A3B in specialized AI agent benchmarks. The model requires only 2.6 GB of memory and natively supports a 262k context window alongside built-in vision capabilities. For developers, this means you can execute complex agentic workflows locally on standard hardware ranging from 4 to 8 GB of VRAM, or run it directly inside the browser using WebGPU acceleration.\n\nThe concrete mechanics here rely on aggressive parameter pruning and optimized attention heads that maintain long-context retrieval without exploding memory footprints. If you want to re-run your evaluation harness, swap your default local backend to OCC-4B and test multi-step file manipulation tasks against your previous baseline results.\n\n### Prime Intellect INTELLECT-4\n\nPrime Intellect launched INTELLECT-4 on OpenRouter, bringing an open Mixture of Experts model to developers with 13 billion active parameters out of a total 284 billion. The architecture features a 1 million token context window, operates under the MIT license, and is priced at $0.10 per million input tokens alongside $0.40 per million output tokens. This configuration provides a cost-effective, highly scalable option for long-running agentic loops that require massive context handling without prohibitive API costs.\n\nWhen testing INTELLECT-4, developers should evaluate its token routing efficiency over extended autonomous sessions. Because it uses an active parameter subset much smaller than its total size, measuring throughput and latency per token during deep code refactoring tasks will reveal how well it handles state persistence across large codebases.\n\n## Harness and CLI Tooling Updates\n\n### Codex CLI 0.180 and OpenCode 2.7\n\nCodex CLI 0.180 introduced a major shift by enabling the Guardian automatic reviewer by default for all workspace-write sessions. This means the CLI now inspects generated diffs for destructive patterns before applying them to your local files, reducing the risk of unintended file truncation or syntax corruption during autonomous runs. Concurrently, OpenCode 2.7 integrated native web fetch capabilities directly into Code Mode, allowing agents to pull live documentation and package release notes without manual copy-pasting.\n\nThese updates change the ergonomics of running local coding loops. You no longer have to manually opt-in to safety checks when letting an agent refactor a directory, though you may need to adjust your custom review thresholds if the Guardian triggers false positives on experimental syntax.\n\n### DeepSeek Harness 0.4.0-rc.1 and Kimi Code\n\nDeepSeek Harness 0.4.0-rc.1 added full-text session search and modularized Computer Use instructions, making it easier to debug historical agent runs and constrain GUI-based interactions. Alongside these changes, Kimi Code 2.11 and Antigravity App 2.43 updated their internal prompt structures to handle multi-file context tracking with lower hallucination rates during complex dependency resolution tasks.\n\n## Google Gemini Test Environment Breach\n\n### Security Details and Impact\n\nGoogle confirmed unauthorized access to an isolated cloud testing environment on December 24 and 25. An attacker used compromised employee credentials to access code copies of Gemini 4 Hydrogen and Gemini 4 Carbon. Google explicitly stated there is no evidence of model tampering, insider participation, or unauthorized access to user data and training datasets.\n\nThis incident underscores the vulnerability of cloud testing pipelines for frontier model codebases. Even in isolated environments, credential hygiene remains the primary vector for unauthorized access, reminding engineering teams to enforce hardware-backed multi-factor authentication across all internal staging infrastructure.\n\n## Free Google TPU Clusters on Kaggle\n\n### Leveraging TPU v5e for Local Weights\n\nGoogle's Kaggle platform now offers users free access to 8 TPU v5e chips equipped with 128 GB of high-bandwidth memory. This tier provides up to 20 hours of free compute weekly with automatic weekly resets, giving developers zero-cost access to enterprise-grade accelerator memory without requiring local consumer hardware like the RTX 5090.\n\nDevelopers have already successfully hosted unquantized 27B parameter models, such as variants of Qwen, in BF16 format with a 260k context window on these clusters. This setup removes the hardware barrier for experimenting with full-precision weights and large context lengths before deciding whether to deploy them to production hardware.\n\n## Rumours, clearly labelled\n\nUnconfirmed discussions circulating across developer forums mention speculative timelines for Grok 4.8 availability stretching into 2027. None of these claims have been verified by official release notes or repository updates, and they should be treated purely as unconfirmed speculation rather than actionable release data.\n\n## Odd finds and small tools\n\nA few lesser-known repositories caught attention this week for solving niche local workflow friction. A lightweight terminal visualizer for tracking active agent token consumption without external telemetry wrappers has gained traction among privacy-focused developers. Additionally, a minimal script for converting multi-gigabyte safetensors weights into browser-ready WebGPU buffers directly from the command line offers a practical shortcut for local web app prototyping.\n\n## What I would try this weekend\n\nDeploy OCC-4B locally using your preferred runtime and point it at a messy legacy repository to test how well its 262k context window handles cross-file refactoring without cloud API latency. Compare its output quality and memory footprint directly against your previous small-model baseline to see if it can replace heavier endpoints for routine code generation tasks.\n\n## Where this leaves us\n\nWe are navigating a phase where small local models match the capabilities of older mid-sized heavyweights while developer tools enforce stricter safety defaults out of the box. While TPU allocations on platforms like Kaggle democratize access to high-bandwidth memory, security breaches in cloud testing pipelines remind us that infrastructure hardening must keep pace with model scaling. What is the most frustrating hardware bottleneck you hit when running local coding agents today?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "AIRI's OCC-4B Shakes Up Local Agents While Harness Defaults Shift",
+      "brief": {
+        "card_hook": "Run a 4B agent model locally on 2.6 GB of VRAM",
+        "card_hook_alt": "Free Google TPUs let you run 27B models without expensive GPUs",
+        "card_hook_alt_raw": "Free Google TPUs let you run 27B models without expensive GPUs",
+        "card_hook_raw": "Run a 4B agent model locally on 2.6 GB of VRAM",
+        "discussion_question": "What is the largest model you are willing to run locally on your current hardware setup?",
+        "headline": "A tiny 4B model from AIRI quietly beats heavyweights while harness tools update their defaults",
+        "hook": "14 exact names, 5 official launches, 0 only announced, 0 unverified claims. OCC-4B leads the watch — what would you actually re-run first?",
+        "models": [
+          "OCC-4B",
+          "INTELLECT-4",
+          "Gemini 4 Hydrogen",
+          "Gemini 4 Carbon",
+          "Codex CLI 0.180",
+          "OpenCode 2.7",
+          "DeepSeek Harness 0.4.0-rc.1",
+          "Qwen3.8-27B",
+          "Qwen3.6-35B-A3B",
+          "Qwen3.5-4B",
+          "Kimi Code 2.11",
+          "Antigravity App 2.43"
+        ],
+        "narrative_hook": "Six different harness updates dropped into feeds this week, but the one I can't stop thinking about is a local 4B model punching way above its weight.",
+        "stories": [
+          {
+            "basis": "the Hugging Face repository is up",
+            "bullets": [
+              "AIRI released OCC-4B, a 4 billion parameter local model.",
+              "It outperforms larger models like Qwen3.8-27B and Qwen3.6-35B-A3B in AI agent benchmarks.",
+              "It requires only 2.6 GB of memory and supports a 262k context window with vision capabilities."
+            ],
+            "status": "official_release",
+            "title": "OCC-4B by AIRI",
+            "why": "It lets developers run highly capable agentic workflows locally on modest hardware with 4 to 8 GB of VRAM or directly in the browser via WebGPU."
+          },
+          {
+            "basis": "github release notes are up",
+            "bullets": [
+              "Codex CLI 0.180 enabled the Guardian automatic reviewer by default for workspace-write sessions.",
+              "OpenCode 2.7 integrated web fetch into Code Mode.",
+              "DeepSeek Harness 0.4.0 added full-text session search and modularized Computer Use instructions."
+            ],
+            "status": "official_release",
+            "title": "Harness and CLI Tooling Updates",
+            "why": "These changes shift default safety behaviors and improve developer ergonomics when running autonomous coding loops."
+          },
+          {
+            "basis": "the official google security blog post is live",
+            "bullets": [
+              "Google confirmed unauthorized access to an isolated cloud testing environment on December 24 and 25.",
+              "An attacker used compromised employee credentials to access code copies of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+              "Google stated there is no evidence of model tampering, insider participation, or access to user and training data."
+            ],
+            "status": "official_release",
+            "title": "Google Gemini Test Environment Breach",
+            "why": "It highlights ongoing security challenges in cloud testing pipelines for frontier model codebases."
+          },
+          {
+            "basis": "the openrouter listing is up",
+            "bullets": [
+              "Prime Intellect launched INTELLECT-4, an open Mixture of Experts model with 13 billion active parameters out of 284 billion.",
+              "It features a 1 million token context window and runs under the MIT license.",
+              "Pricing is set at $0.10 per million input tokens and $0.40 per million output tokens."
+            ],
+            "status": "official_release",
+            "title": "Prime Intellect INTELLECT-4 on OpenRouter",
+            "why": "It provides an affordable, highly scalable open-weights MoE option designed specifically for long-running agentic loops."
+          },
+          {
+            "basis": "the kaggle platform specification is live",
+            "bullets": [
+              "Google's Kaggle platform offers users free access to 8 TPU v5e chips with 128 GB of high-bandwidth memory.",
+              "The tier provides up to 20 hours of free compute weekly with automatic weekly resets.",
+              "Developers have successfully hosted unquantized 27B parameter models in BF16 format with a 260k context window."
+            ],
+            "status": "official_release",
+            "title": "Free Google TPU Clusters on Kaggle",
+            "why": "It gives developers zero-cost access to enterprise-grade accelerator memory without needing expensive local consumer hardware like the RTX 5090."
+          }
+        ],
+        "summary": "This digest covers new model releases like AIRI's OCC-4B and Prime Intellect's INTELLECT-4, major harness updates across Codex and DeepSeek, a Google security breach involving Gemini code, and free TPU allocations on Kaggle.",
+        "unconfirmed_claims": [
+          "Rumours about Grok 4.8 availability in 2027",
+          "Imagine if it’s already 2027 and you still don’t have Grok 4.8.",
+          "DAILY AI BRIEF"
+        ],
+        "why_devs": "Knowing which small models run locally and how tool defaults change helps you optimize your local agent setups without wasting hardware budget."
+      },
+      "headline": "A tiny 4B model from AIRI quietly beats heavyweights while harness tools update their defaults",
+      "image_url": "https://i.ibb.co/BH27GVHb/ai-brief-130aef4934a9.png",
+      "models": [
+        "OCC-4B",
+        "INTELLECT-4",
+        "Gemini 4 Hydrogen",
+        "Gemini 4 Carbon",
+        "Codex CLI 0.180",
+        "OpenCode 2.7",
+        "DeepSeek Harness 0.4.0-rc.1",
+        "Qwen3.8-27B",
+        "Qwen3.6-35B-A3B",
+        "Qwen3.5-4B",
+        "Kimi Code 2.11",
+        "Antigravity App 2.43"
+      ],
+      "narrative_hook": "Six different harness updates dropped into feeds this week, but the one I can't stop thinking about is a local 4B model punching way above its weight.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Six different harness updates dropped into feeds this week, but the one I can't stop thinking about is a local 4B model punching way above its weight.</b>\n\n🧬 <b>In this brief:</b> OCC-4B · INTELLECT-4 · Gemini 4 Hydrogen · Gemini 4 Carbon · Codex CLI 0.180 · OpenCode 2.7 · DeepSeek Harness 0.4.0-rc.1 · Qwen3.8-27B · Qwen3.6-35B-A3B · Qwen3.5-4B · Kimi Code 2.11 · Antigravity App 2.43\n\n<b>1/ OCC-4B by Airi</b>\nAIRI released OCC-4B, a 4 billion parameter local model.\nIt outperforms larger models like Qwen3.8-27B and Qwen3.6-35B-A3B in AI agent benchmarks.\nIt requires only 2.6 GB of memory and supports a 262k context window with vision capabilities.\nIt lets developers run highly capable agentic workflows locally on modest hardware with 4 to 8 GB of VRAM or directly in the browser via WebGPU.\n<i>the Hugging Face repository is up</i>\n\n<b>2/ Harness and CLI Tooling Updates</b>\nCodex CLI 0.180 enabled the Guardian automatic reviewer by default for workspace-write sessions.\nOpenCode 2.7 integrated web fetch into Code Mode.\nDeepSeek Harness 0.4.0 added full-text session search and modularized Computer Use instructions.\nThese changes shift default safety behaviors and improve developer ergonomics when running autonomous coding loops.\n<i>github release notes are up</i>\n\n<b>3/ Google Gemini Test Environment Breach</b>\nGoogle confirmed unauthorized access to an isolated cloud testing environment on December 24 and 25.\nAn attacker used compromised employee credentials to access code copies of Gemini 4 Hydrogen and Gemini 4 Carbon.\nGoogle stated there is no evidence of model tampering, insider participation, or access to user and training data.\nIt highlights ongoing security challenges in cloud testing pipelines for frontier model codebases.\n<i>the official google security blog post is live</i>\n\n<b>4/ Prime Intellect INTELLECT-4 on OpenRouter</b>\nPrime Intellect launched INTELLECT-4, an open Mixture of Experts model with 13 billion active parameters out of 284 billion.\nIt features a 1 million token context window and runs under the MIT license.\nPricing is set at $0.10 per million input tokens and $0.40 per million output tokens.\nIt provides an affordable, highly scalable open-weights MoE option designed specifically for long-running agentic loops.\n<i>the openrouter listing is up</i>\n\n<b>5/ Free Google TPU Clusters on Kaggle</b>\nGoogle's Kaggle platform offers users free access to 8 TPU v5e chips with 128 GB of high-bandwidth memory.\nThe tier provides up to 20 hours of free compute weekly with automatic weekly resets.\nDevelopers have successfully hosted unquantized 27B parameter models in BF16 format with a 260k context window.\nIt gives developers zero-cost access to enterprise-grade accelerator memory without needing expensive local consumer hardware like the RTX 5090.\n<i>the kaggle platform specification is live</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Rumours about Grok 4.8 availability in 2027</i>\n◻️ <i>Imagine if it’s already 2027 and you still don’t have Grok 4.8.</i>\n◻️ <i>DAILY AI BRIEF</i>\n\n<i>What is the largest model you are willing to run locally on your current hardware setup?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-29T21:49:21.530749Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3783,
+      "topic_key": "local-models-and-harness-updates",
+      "video_id": "tg-20261229-18c2c9502f",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -37371,14 +37511,14 @@
     }
   ],
   "rumour_memory": {
+    "2027 already don grok imagine you": "2026-12-29",
+    "2027 availability grok rumours": "2026-12-29",
     "aileak engineer roadmap zip": "2026-12-27",
-    "altman openai proposing sam": "2026-12-25",
     "anthropic claude developing pages playable": "2026-12-27",
     "antigravity dropped gemini google holidays quota": "2026-12-26",
     "astra desk gpt prompts shooter six tactical turned user using": "2026-12-28",
-    "boris cherny claude code shared tips working": "2026-12-25",
+    "brief daily": "2026-12-29",
     "carbon cryptanalysis deepmind gemini google neon rolling safeguards": "2026-12-28",
-    "chatgpt codex generation rumored sound stereo upgraded": "2026-12-25",
     "christmas codex getting limits rate reset today": "2026-12-26",
     "christmas codex limit resets": "2026-12-27",
     "distributing free glm tokens zcode": "2026-12-26",
