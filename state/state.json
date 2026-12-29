@@ -1756,16 +1756,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-29",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1798557325.2283144,
-      4113
+      1798568038.6540675,
+      3065
     ],
     [
-      1798557333.192685,
-      1587
+      1798568046.9879951,
+      1496
     ]
   ],
   "last_runs": {
@@ -1877,9 +1877,9 @@
       "telegram_message_id": 3780
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-28T18:14:15.383012Z",
-      "repo": "ping-2o/lara-f2",
-      "telegram_message_id": 3778
+      "finished_at": "2026-12-29T18:14:15.468667Z",
+      "repo": "anomalyco/bloodshot",
+      "telegram_message_id": 3782
     },
     "publish:us_morning": {
       "finished_at": "2026-12-29T15:15:40.174054Z",
@@ -9788,6 +9788,119 @@
       "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "anomalyco/bloodshot": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 7,
+      "created_at": "2026-12-25T22:13:37Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:44:15.468247+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:44:15.468247+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A code-first film studio written in Blood",
+      "description_fp": "0abb8196a17724f3",
+      "forks": 367,
+      "full_name": "anomalyco/bloodshot",
+      "generated": {
+        "article_markdown": "## What it is\n\nBloodshot is a code-first film studio written in C that combines 3D modeling, path tracing, physics simulation, 2D motion graphics, compositing, editing, and sound mixing into a single codebase. Instead of clicking through a maze of graphical user interface windows, you write and compile your cinematic sequences using code.\n\n## Why it matters\n\nTraditional video and 3D production pipelines rely on heavy, closed-source GUI applications that make version control, automation, and deterministic builds exceptionally difficult. Bloodshot compiles your entire project into a compact, deterministic binary where every frame renders identically regardless of the underlying machine. This opens the door for scriptable automation, testing, and AI agent integration in digital media creation.\n\n## Key features\n\n- Build 3D geometry using code-driven splines, sweeps, and sparse SDF sculpting up to 1024³.\n- Execute hardware-accelerated path tracing with OpenPBR materials, subsurface scattering, and physical cameras.\n- Simulate fluids, fire, smoke, cloth, and hair dynamics natively.\n- Mix multi-track audio on the same beat grid as your visual assets and master to loudness targets.\n- Inspect individual frames, query pixels, and adjust parameters without full recompilation.\n\n## Quick start\n\nYou can install the standalone CLI on macOS arm64 or Linux x86_64 using the official install script:\n\n```sh\ncurl -fsSL https://anoma.ly/release/bloodshot/cli/stable/install | sh\n```\n\n## Who should try it\n\nThis project is built for developers, technical directors, and engineers who want to approach computer graphics and filmmaking with the exact same tools and discipline they apply to software engineering.\n\n## Verdict\n\nBloodshot represents a fascinating conceptual shift toward code-driven media production. While it is early in its lifecycle and lacks backward compatibility guarantees for now, it provides a powerful glimpse into reproducible graphics pipelines.",
+        "article_title": "Bloodshot: A Code-First Film Studio Written in C",
+        "card_hook": "Write films in code",
+        "card_subline": "A code-first film studio combining 3D modeling, simulation, and editing into a deterministic binary",
+        "category": "DevTools",
+        "discussion_question": "Would you write a short animated sequence in code or use a traditional timeline?",
+        "hook": "Open-source C dev tool for writing 3D modeling, path tracing, and sound mixing in a single codebase",
+        "key_features": [
+          "Builds meshes via lathes, lofts, splines, and parallel sparse SDF sculpting up to 1024³",
+          "Hardware-accelerated MetalRT and WGSL path tracing with OpenPBR materials and AgX grading",
+          "Simulates fluids, fire, smoke, cloth, particles, and hair dynamics in a single pipeline",
+          "Combines multi-track timelines, custom EXR plates, and BS.1770-4 audio master targets",
+          "Inspects pixels, measures renders, and modifies typed parameters instantly via CLI flags"
+        ],
+        "llm_used": true,
+        "quick_start": "curl -fsSL https://anoma.ly/release/bloodshot/cli/stable/install | sh",
+        "safety": "ok",
+        "safety_reason": "",
+        "scene": "You are trying to coordinate complex animation adjustments, physics simulations, and audio timing across five different standalone media applications.",
+        "social_text": "Write a film in code instead of clicking through five different apps with Bloodshot.",
+        "summary": "Bloodshot compiles code into standalone binaries that handle geometry, path tracing, physics simulation, and audio mixing without external heavy GUI apps. It relies on system frameworks and native graphics libraries to execute deterministic frame rendering, allowing developers to verify pixels and audio across separate machines reliably.",
+        "surfaces": {
+          "Facebook_body": "Create complete 3D animations, simulations, and sound mixes using plain text instructions instead of heavy graphics software. This open-source project lets developers and technical artists build procedural films entirely through code, handling everything from geometry and physics to multi-track audio mixing in lightweight standalone binaries.\n\nBy relying on native system frameworks and hardware acceleration, it executes deterministic frame rendering so you can verify visuals and audio reliably across different machines. It is designed specifically for technical creators who prefer text-based workflows and precise command-line controls over traditional, resource-heavy graphical applications.\n\nWhile it offers a fresh approach to procedural content generation, it is currently best suited for experimental projects rather than heavy production pipelines. If you enjoy building simulations and animations through code, this gives you a complete toolkit to generate meshes, simulate physics, and master audio without ever opening a traditional editing suite.",
+          "Facebook_headline": "Create 3D animations and audio using plain code",
+          "Facebook_lead": "Skip heavyweight software and build 3D geometry, simulations, and sound mixing directly from text workflows.",
+          "bluesky_headline": "Build 3D films and audio entirely through code",
+          "bluesky_lead": "A lightweight tool for developers and technical artists creating simulations, animations, and sound via text.",
+          "devto_body": "## What it is\n\nBloodshot is an open-source C developer tool that lets you write 3D modeling, path tracing, physics simulation, and sound mixing in a single codebase. Released under its open-source license, it compiles code into standalone binaries that handle geometry, ray tracing, and audio mixing without requiring external graphical applications.\n\n## How it works\n\nThe tool compiles your text-based logic into lightweight binaries. It leverages system frameworks and native graphics libraries like MetalRT and WGSL for hardware-accelerated path tracing, OpenPBR materials, and AgX grading. By executing deterministic frame rendering, it allows developers to inspect pixels, measure renders, and modify typed parameters instantly via command-line flags.\n\n## Key features\n\n- Build meshes via lathes, lofts, splines, and parallel sparse SDF sculpting up to 1024 cubed\n- Hardware-accelerated path tracing with OpenPBR materials and AgX grading\n- Simulate fluids, fire, smoke, cloth, particles, and hair dynamics in a single pipeline\n- Combine multi-track timelines, custom EXR plates, and audio master targets\n- Inspect pixels and modify typed parameters instantly via CLI flags\n\n## Getting started\n\nClone the repository from anomalyco/bloodshot, ensure you have a C compiler and the necessary system graphics libraries installed, and compile the source code to start building your command-line driven film studio binaries.\n\n## When not to use it\n\nWhile intriguing for developers who prefer text-based workflows, it is currently too raw for production pipelines and mission-critical commercial animation workflows.",
+          "devto_requirements": [
+            "C compiler and standard development toolchain",
+            "Compatible system supporting hardware-accelerated graphics libraries"
+          ],
+          "seo_description": "Discover an open-source C developer tool for building 3D geometry, physics simulations, and sound mixing through code-first workflows.",
+          "seo_query": "open source code first 3d modeling and audio tool",
+          "seo_title": "Code-First 3D Modeling and Audio Tool - Open Source C Utility",
+          "telegraph_angle": "Explain the architectural shift from heavyweight graphical suites to text-based code-first film production, detailing the trade-offs of using C binaries for 3D and audio."
+        },
+        "tension": "Each GUI tool breaks determinism, hides parameters behind opaque project formats, and makes automated CI verification or agent-driven iteration practically impossible.",
+        "turn": "Bloodshot replaces traditional GUI timelines with a code-first film studio that compiles your entire production into a deterministic binary, though it currently requires learning the Blood language and is early in development.",
+        "verdict": "An intriguing approach for developers who prefer text-based workflows over heavyweight video editors, though it is currently too raw for production pipelines.",
+        "who_for": "Developers and technical artists building procedural films, animations, or simulations via code.",
+        "why_now": "Hardware-accelerated ray tracing on Apple Silicon and advanced compute shaders make full native path tracing and simulation viable inside lightweight command-line binaries."
+      },
+      "homepage": "",
+      "id": 1511861985,
+      "image_url": "https://i.ibb.co/kVsQgxwg/anomalyco-bloodshot-preview-f5784696ad8f.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "C",
+      "languages": {
+        "C": 2314639,
+        "C++": 1604088,
+        "JavaScript": 59744,
+        "Objective-C": 2032261,
+        "Shell": 162880
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/anomalyco/bloodshot/dev/docs/brand/bloodshot-light.svg"
+      ],
+      "name": "bloodshot",
+      "open_issues": 93,
+      "published_at": "2026-12-29T18:14:15.468269Z",
+      "pushed_at": "2026-12-29T18:11:24Z",
+      "readme_fp": "51843e149401c899",
+      "repo_id": 1511861985,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 62.35,
+      "slot": "us_midday",
+      "sources": [
+        "telegram:github_repos"
+      ],
+      "stars": 6653,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3782",
+      "telegram_message_id": 3782,
+      "telegraph_url": "https://telegra.ph/Bloodshot-A-Code-First-Film-Studio-Written-in-C-12-29",
+      "topics": [],
+      "updated_at": "2026-12-29T18:12:25Z",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "anomalyco/rune": {
       "articles": {},
@@ -34604,99 +34717,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 6,
-      "created_at": "2026-12-25T22:13:37Z",
-      "default_branch": "dev",
-      "description": "A code-first film studio written in Blood",
-      "disabled": false,
-      "fork": false,
-      "forks": 314,
-      "forks_count": 314,
-      "full_name": "anomalyco/bloodshot",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1511861985,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "C",
-      "languages": {
-        "C": 2217910,
-        "C++": 1531773,
-        "Objective-C": 1909807,
-        "PowerShell": 58750,
-        "Shell": 162880
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/anomalyco/bloodshot/dev/docs/brand/bloodshot-light.svg"
-      ],
-      "name": "bloodshot",
-      "non_software_reason": "",
-      "open_issues": 82,
-      "open_issues_count": 82,
-      "owner_repo_count": 3,
-      "pushed_at": "2026-12-29T00:22:01Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/brand/bloodshot-dark.svg\">\n    <img alt=\"Bloodshot\" src=\"docs/brand/bloodshot-light.svg\" width=\"400\">\n  </picture>\n\n**A code-first film studio written in [Blood](https://github.com/anomalyco/blood).**\n\n[Install](#install) · [Example films](docs/films.md) · [Make a film](skills/bloodshot/references/first-film.md) · [Docs](docs/)\n\n</div>\n\n> [!WARNING]\n> **Bloodshot is early (`0.1.0`) and will change a lot, with no backward compatibility before `1.0`.**\n> It targets Blood `0.0.23`.\n\nWrite a film in code instead of clicking through five different apps. Bloodshot\ncombines 3D modeling, path tracing, simulation, 2D motion graphics, compositing,\nediting, and sound mixing in one codebase. Each film compiles to a single ~5 MB\nnative binary (system frameworks only on macOS, with optional OIDN; `wgpu-native`,\nFFmpeg, and system media/font libraries on Linux and Windows), and every frame renders\nindependently with deterministic output — so you can preview, verify, or split\nany frame across machines in any order and get the same pixels and audio.\n\n- **3D modeling & textures.** Build meshes in code with",
-      "readme_len": 6304,
-      "repo_id": 1511861985,
-      "score": 62.35,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 3.1,
-        "appeal": 0.37,
-        "burst": 0.778,
-        "community": 0.111,
-        "content": 0.037,
-        "corroboration": 0.352,
-        "external": 0.426,
-        "forks_measured": 1,
-        "forks_per_day": 152.0,
-        "forks_rate": 1.0,
-        "freshness": 0.852,
-        "growth": 0.944,
-        "growth_measured": 1,
-        "popularity": 0.704,
-        "reliability": 0.5,
-        "stars_per_day": 2766.0
-      },
-      "source_name": "telegram:github_repos",
-      "sources": [
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          365,
-          10
-        ],
-        [
-          "2026-12-27",
-          2920,
-          114
-        ],
-        [
-          "2026-12-28",
-          4573,
-          229
-        ]
-      ],
-      "stargazers_count": 5897,
-      "stars": 5897,
-      "topics": [],
-      "updated_at": "2026-12-29T00:23:44Z",
-      "url": "https://github.com/anomalyco/bloodshot"
-    },
-    {
-      "archived": false,
       "contributors_count": 2,
       "created_at": "2026-12-24T10:10:00Z",
       "default_branch": "main",
@@ -40406,8 +40426,8 @@
     "anomalyco/bloodshot": {
       "first_seen_at": "2026-12-26T00:26:10.300244Z",
       "full_name": "anomalyco/bloodshot",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-29T00:25:54.006291Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-29T18:14:15.468633Z",
       "repo_id": 1511861985,
       "sources": [
         "github_search",
@@ -40431,8 +40451,8 @@
         ],
         [
           "2026-12-29",
-          5897,
-          314
+          6653,
+          367
         ]
       ]
     },
