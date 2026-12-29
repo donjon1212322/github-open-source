@@ -1756,16 +1756,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-29",
-    "units": 3
+    "units": 12
   },
   "gemini_window": [
     [
-      1798506834.3116388,
-      4062
+      1798557325.2283144,
+      4113
     ],
     [
-      1798506840.4902742,
-      1502
+      1798557333.192685,
+      1587
     ]
   ],
   "last_runs": {
@@ -1882,9 +1882,9 @@
       "telegram_message_id": 3778
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-28T15:14:22.421768Z",
-      "repo": "meenic/firing-order",
-      "telegram_message_id": 3777
+      "finished_at": "2026-12-29T15:15:40.174054Z",
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "telegram_message_id": 3781
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -30925,6 +30925,140 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "thom-heinrich/piratecontextprotocol": {
+      "articles": {},
+      "card_style": "",
+      "category": "AI",
+      "contributors_count": 5,
+      "created_at": "2026-12-20T12:23:43Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-29T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "New Release: Freebotter - give your free Chatbot features other pay for: Terminal, Screenshare, inf. Uploads, Memory and much more. Based on PCP: A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). Created by Thom Heinrich.",
+      "description_fp": "a4eb744abbd3977b",
+      "forks": 85,
+      "full_name": "thom-heinrich/piratecontextprotocol",
+      "generated": {
+        "article_markdown": "## What it is\n\nPirate Context Protocol (PCP) and its companion desktop app Freebotter provide a way to connect free web chatbots to local machine resources using simple HTTPS links. Instead of relying on paid AI subscriptions or complex API integrations, PCP allows a developer to generate a capability-scoped link that an LLM can use to read memories, access project files, or run terminal diagnostics.\n\n## Why it matters\n\nMany developers rely on free web chat tiers for quick tasks, but these interfaces are heavily sandboxed and lack context from local files or development environments. PCP bypasses the need for paid API keys by turning any standard web chat into an agentic interface through controlled URL access. Because the server runs locally, you retain full control over what data is exposed.\n\n## Key features\n\n- Connect free chatbots to local files, memory, and terminal via HTTPS links\n- Share active personal memories with temporary read and write permissions\n- Run local diagnostics and execute commands via computer use integrations\n- Manage agent links, applications, and access permissions from a central dashboard\n- Deploy temporary 60-minute workspaces or self-host servers via Python\n\n## Quick start\n\nTo run the dashboard and MCP editor from a local checkout on Linux, macOS, or WSL, use the following commands:\n\n```sh\npython3 -m venv .venv\n. .venv/bin/activate\npython -m pip install .\npcp cockpit\n```\n\nOpen `http://127.0.0.1:8766/` in your browser to manage applications and create agent links.\n\n## Who should try it\n\nDevelopers who frequently use web-based LLMs and want a self-hosted, open-source method to grant those chats temporary access to local project files without paying for enterprise tiers.\n\n## Verdict\n\nPCP offers a practical bridge between cloud-hosted web chat and local machine tooling. While it requires keeping your local host application running and carefully managing permissions, it successfully removes the paywall barrier for local AI context.",
+        "article_title": "Pirate Context Protocol and Freebotter: Connect Free Web LLMs to Local Files",
+        "card_hook": "Connect free web LLMs to your local machine",
+        "card_subline": "Use links to give any web chatbot secure read and write access to your files and terminal",
+        "category": "AI",
+        "discussion_question": "Which local folder would you expose to a web chatbot first?",
+        "hook": "Open-source alternative to paid chatbot extensions for connecting free web LLMs to local files and terminals",
+        "key_features": [
+          "Connect free chatbots to local files, memory, and terminal via HTTPS links",
+          "Share active personal memories with temporary read and write permissions",
+          "Run local diagnostics and execute commands via computer use integrations",
+          "Manage agent links, applications, and access permissions from a central dashboard",
+          "Deploy temporary 60-minute workspaces or self-host servers via Python"
+        ],
+        "llm_used": true,
+        "quick_start": "python3 -m venv .venv\n. .venv/bin/activate\npython -m pip install .\npcp cockpit",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source tool and protocol for connecting AI agents to local resources with explicit user permission and configuration.",
+        "scene": "You are trying to test a free web chatbot with your local codebase, but the interface blocks file uploads and lacks access to your terminal.",
+        "social_text": "Connect free web chatbots to your local files and terminal using single HTTPS capability links with Pirate Context Protocol.",
+        "summary": "Freebotter and the Pirate Context Protocol use standard HTTPS links to bridge web chat interfaces with local machine resources without requiring paid subscriptions or API keys. The desktop application runs a local server that generates capability-scoped links, allowing external LLMs to read memories, share files, and execute commands through simple URL access. Users manage permissions and monitor requests directly from a local cockpit dashboard, ensuring every interaction remains under local control.",
+        "surfaces": {
+          "Facebook_body": "Stop paying for premium chatbot subscriptions just to let your AI assistant read your local files or run simple commands on your computer. A new open-source project lets you connect free web chat interfaces directly to your local machine using standard web links, giving you the power of paid extensions without the recurring cost.\n\nThe system runs a local server on your computer that generates secure, capability-scoped links. When your chat assistant opens these links, it can read memories, share files, and execute commands while you manage all permissions from a central dashboard.\n\nThis is built for developers and technical hobbyists who want complete self-hosted control over agent access without relying on paid platforms or complex plugin architectures. Everything runs locally so you maintain full visibility and control over every interaction.",
+          "Facebook_headline": "Give your free chatbot the features others charge for",
+          "Facebook_lead": "Bridge your free web chat interfaces with your local machine resources using simple links instead of paying for premium subscriptions or setting up complex tools.",
+          "bluesky_headline": "Connect free web chatbots to your local files and terminal",
+          "bluesky_lead": "Use standard web links to bridge free chat interfaces with local resources without paid subscriptions.",
+          "devto_body": "## What it is\n\nPirate Context Protocol is an open-source Python project designed to bridge web-based chatbots with local machine resources using standard HTTPS links. It allows developers to connect free web chat interfaces to local files, memory, and terminal operations without requiring paid subscriptions or API keys.\n\n## How it works\n\nThe desktop application operates by running a local server that generates capability-scoped links. External LLMs that support opening URLs can access these links to read memories, share files, and execute commands. Users retain oversight through a local cockpit dashboard to monitor requests and manage access permissions.\n\n## Key features\n\n- Connect free chatbots to local files, memory, and terminal via HTTPS links\n- Share active personal memories with temporary read and write permissions\n- Run local diagnostics and execute commands via computer use integrations\n- Manage agent links, applications, and access permissions from a central dashboard\n- Deploy temporary 60-minute workspaces or self-host servers via Python\n\n## Getting started\n\nClone the repository and run the application locally using Python to start generating capability-scoped links and managing your local server dashboard.\n\n## When not to use it\n\nDo not use this project if you require managed cloud infrastructure or if your workflow relies exclusively on proprietary enterprise integrations that do not support URL-based bridging.",
+          "devto_requirements": [
+            "Python"
+          ],
+          "seo_description": "Learn how to bridge free web chat interfaces with your local machine files, memory, and terminal using an open-source Python protocol.",
+          "seo_query": "connect free web chatbot to local files open source",
+          "seo_title": "Connect Free Web Chatbots to Local Files - Open Source Tool",
+          "telegraph_angle": "Explain the architectural approach of using URL-based capability protocols to bridge web LLMs with local environments, detailing the trade-offs of self-hosted server security."
+        },
+        "tension": "You are forced to pay for a higher-tier subscription or manually copy-paste code snippets back and forth, wasting time and exposing sensitive data to third-party clipboard histories.",
+        "turn": "Pirate Context Protocol lets you generate a single HTTPS link that gives any web chat secure, permission-controlled access to specific local files and tools, though you still need to keep the host app running.",
+        "verdict": "An inventive approach for linking free web LLMs to local environments, best suited for developers who want self-hosted control over agent access.",
+        "who_for": "Developers wanting to connect free web LLMs to local environments without paying for premium subscriptions.",
+        "why_now": "The proliferation of capable web LLMs that can open links makes URL-based capability protocols a practical alternative to complex plugin architectures."
+      },
+      "hn_points": 198,
+      "homepage": "https://pcp.cx/",
+      "id": 1504335604,
+      "image_url": "https://i.ibb.co/bgxSY6H5/thom-heinrich-piratecontextprotocol-readme-preview-d2ef9dffbb09.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "CSS": 125612,
+        "JavaScript": 620658,
+        "Python": 2539951,
+        "Rust": 74576,
+        "Swift": 47191
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-Dashboard.png",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-API-Section.png",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/release.svg",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/download.svg",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/Freebotter-README.jpg",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-HackerGit.png",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-Trendar.png",
+        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-MCP-Radar.png"
+      ],
+      "name": "piratecontextprotocol",
+      "open_issues": 4,
+      "published_at": "2026-12-29T15:15:40.173686Z",
+      "pushed_at": "2026-12-29T14:17:53Z",
+      "readme_fp": "6798b32dc9ef7e22",
+      "repo_id": 1504335604,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 66.5,
+      "slot": "us_morning",
+      "sources": [
+        "hacker_news",
+        "telegram:github_repos"
+      ],
+      "stars": 1305,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3781",
+      "telegram_message_id": 3781,
+      "telegraph_url": "https://telegra.ph/Pirate-Context-Protocol-and-Freebotter-Connect-Free-Web-LLMs-to-Local-Files-12-29",
+      "topics": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "updated_at": "2026-12-29T15:02:38Z",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "thtbee/nectarlink": {
       "articles": {},
       "card_style": "",
@@ -34056,121 +34190,6 @@
     }
   },
   "queue": [
-    {
-      "archived": false,
-      "contributors_count": 5,
-      "created_at": "2026-12-20T12:23:43Z",
-      "default_branch": "main",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "disabled": false,
-      "fork": false,
-      "forks": 77,
-      "forks_count": 77,
-      "full_name": "thom-heinrich/piratecontextprotocol",
-      "has_readme": true,
-      "hn_points": 198,
-      "homepage": "https://pcp.cx/",
-      "id": 1504335604,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "CSS": 49268,
-        "Dockerfile": 1280,
-        "HTML": 13952,
-        "JavaScript": 197198,
-        "Python": 986658
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-Dashboard.png",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-API-Section.png",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/release.svg",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/download.svg",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/Freebotter-README.jpg",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-HackerGit.png",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-Trendar.png",
-        "https://raw.githubusercontent.com/thom-heinrich/piratecontextprotocol/main/assets/PCP-MCP-Radar.png"
-      ],
-      "name": "piratecontextprotocol",
-      "non_software_reason": "",
-      "open_issues": 4,
-      "open_issues_count": 4,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-28T20:02:13Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <a href=\"https://freebotter.com/\">\n    <picture>\n      <source media=\"(max-width: 600px)\" srcset=\"assets/Freebotter-GitHub-Evergreen.png\">\n      <img src=\"assets/Freebotter-README.jpg\" width=\"100%\" alt=\"Freebotter — Give your chatbot features others pay for. For free.\">\n    </picture>\n  </a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://news.ycombinator.com/item?id=51012583\"><picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/PCP-HackerGit-dark.png\" />\n    <img src=\"assets/PCP-HackerGit.png\" width=\"250\" alt=\"HackerGit · #2 Show HN of the Week · 197 points · week of Dec 21, 2026\">\n  </picture></a>\n  <a href=\"https://trendoday.com/github/rising/2026/12/23?entry=%2Fthom-heinrich%2Fpiratecontextprotocol#entry-%2Fthom-heinrich%2Fpiratecontextprotocol\"><picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://trendoday.com/badge/github/repo/thom-heinrich/piratecontextprotocol.svg?v=rank-history-4&amp;source=github-rising&amp;date=2026-12-23&amp;theme=dark\" />\n    <img src=\"https://trendoday.com/badge/github/repo/thom-heinrich/piratecontextprotocol.svg?v=rank-history-4&amp;source=github-rising&amp;date=2026-12-23\" width=\"258\" alt=\"",
-      "readme_len": 13370,
-      "repo_id": 1504335604,
-      "score": 66.5,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 8.5,
-        "appeal": 0.37,
-        "burst": 0.778,
-        "community": 0.148,
-        "content": 0.685,
-        "corroboration": 0.852,
-        "external": 0.963,
-        "forks_measured": 1,
-        "forks_per_day": 21.5,
-        "forks_rate": 0.926,
-        "freshness": 0.593,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 0.185,
-        "reliability": 0.5,
-        "stars_per_day": 171.5
-      },
-      "source_name": "hacker_news",
-      "sources": [
-        "hacker_news",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          933,
-          34
-        ],
-        [
-          "2026-12-27",
-          1092,
-          72
-        ],
-        [
-          "2026-12-28",
-          1192,
-          75
-        ]
-      ],
-      "stargazers_count": 1276,
-      "stars": 1276,
-      "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
-      ],
-      "updated_at": "2026-12-28T23:42:09Z",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol"
-    },
     {
       "archived": false,
       "contributors_count": 57,
@@ -81170,8 +81189,8 @@
     "thom-heinrich/piratecontextprotocol": {
       "first_seen_at": "2026-12-26T00:26:10.286363Z",
       "full_name": "thom-heinrich/piratecontextprotocol",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-29T00:25:54.006012Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-29T15:15:40.174021Z",
       "repo_id": 1504335604,
       "sources": [
         "github_search",
@@ -81196,8 +81215,8 @@
         ],
         [
           "2026-12-29",
-          1276,
-          77
+          1305,
+          85
         ]
       ]
     },
