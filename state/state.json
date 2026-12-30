@@ -37828,12 +37828,6 @@
     "grok hints release": "2026-12-28"
   },
   "schedule_health": {
-    "2026-12-15": {
-      "last_schedule": "47 */3 * * *",
-      "late_ignored": 14,
-      "notified": true,
-      "skipped_brief": "already_published"
-    },
     "2026-12-16": {
       "last_schedule": "17 0,18,19,20,21,22,23 * * *",
       "late_ignored": 18,
@@ -37915,6 +37909,12 @@
     "2026-12-29": {
       "last_schedule": "47 */3 * * *",
       "late_ignored": 18,
+      "notified": true,
+      "skipped_brief": ""
+    },
+    "2026-12-30": {
+      "last_schedule": "23 20 * * *",
+      "late_ignored": 1,
       "notified": true,
       "skipped_brief": ""
     }
