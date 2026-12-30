@@ -1822,16 +1822,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-30",
-    "units": 12
+    "units": 18
   },
   "gemini_window": [
     [
-      1798643637.8665397,
-      2500
+      1798654435.0827036,
+      4000
     ],
     [
-      1798643644.2474523,
-      1485
+      1798654439.0349214,
+      1481
     ]
   ],
   "last_runs": {
@@ -1939,9 +1939,9 @@
       "telegram_message_id": 3784
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-29T18:14:15.468667Z",
-      "repo": "anomalyco/bloodshot",
-      "telegram_message_id": 3782
+      "finished_at": "2026-12-30T18:14:12.344849Z",
+      "repo": "21ar/open-ui",
+      "telegram_message_id": 3787
     },
     "publish:us_morning": {
       "finished_at": "2026-12-30T15:14:10.419159Z",
@@ -9040,6 +9040,122 @@
   },
   "publish_failures": {},
   "published": {
+    "21ar/open-ui": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 4,
+      "created_at": "2026-12-21T06:15:06Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:44:12.344491+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:44:12.344491+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "description_fp": "20f2d6e549d61340",
+      "forks": 747,
+      "full_name": "21ar/open-ui",
+      "generated": {
+        "article_markdown": "## What it is\n\nOpen UI is a curated library of more than 2,400 user interface interactions gathered from over 500 real-world mobile and web applications. Rather than offering abstract component libraries, it archives how production apps actually handle motion, gestures, and layout transitions. Developers and AI agents can browse these patterns to understand real interaction mechanics.\n\n## Why it matters\n\nTranslating modern interface design into code often involves guesswork around timing, anchoring, and touch handling. Open UI removes this friction by pairing real recordings with structured design guides. It bridges the gap between static design mockups and working frontend code.\n\n## Key features\n\n- Browse 2,400+ UI interactions captured from 500+ real-world mobile and web applications.\n- Integrate DESIGN.md guides to help AI agents adapt interface patterns.\n- Explore reference codes and inventories cataloging specific motion transitions.\n- Study tap, swipe, and drag behaviors across popular apps like Spotify and Uber.\n- Filter patterns through interaction tags and A-Z app directories.\n\n## Quick start\n\nYou can prompt your AI agent directly using the documented instructions in the repository:\n\n```text\nUse 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what changed and link the examples you used.\n```\n\n## Who should try it\n\nFrontend developers, UI engineers, and teams building custom mobile or web applications who regularly use AI coding assistants and want more precise visual outputs.\n\n## Verdict\n\nOpen UI provides a practical shortcut for anyone tired of describing complex UI animations to AI models from scratch. It is worth bookmarking if you build interface components daily.",
+        "article_title": "Open UI: Real-World UI Interactions and Design Guides for Developers",
+        "card_hook": "UI interactions for AI agents",
+        "card_subline": "A library of 2,400+ real-world app motion patterns and design guides",
+        "category": "DevTools",
+        "discussion_question": "Which app interface do you find yourself constantly referencing when building custom components?",
+        "hook": "Open-source library of 2,400+ UI interactions for design guides and AI agents",
+        "key_features": [
+          "Browse 2,400+ UI interactions captured from 500+ real-world mobile and web applications",
+          "Integrate DESIGN.md guides to help AI agents adapt interface patterns",
+          "Explore reference codes and inventories cataloging specific motion transitions",
+          "Study tap, swipe, and drag behaviors across popular apps like Spotify and Uber",
+          "Filter patterns through interaction tags and A-Z app directories"
+        ],
+        "llm_used": true,
+        "quick_start": "Use 21ar/open-ui on GitHub to design and build the interaction I'm working on.",
+        "safety": "ok",
+        "safety_reason": "The project is an educational and reference library for UI design patterns and AI agents.",
+        "scene": "You ask your AI coding assistant to build a smooth sliding carousel, and it generates a generic, unstyled box that ignores touch physics.",
+        "social_text": "Explore 2,400+ real-world UI interactions and design guides from 500+ apps for your frontend projects and AI agents.",
+        "summary": "Open UI provides a structured collection of real-world app interactions, motion patterns, and reference guides built for developers and AI assistants. It organizes recordings and layout specifications from hundreds of popular applications into a searchable format. The repository pairs raw interface examples with markdown design notes to help build matching components.",
+        "surfaces": {
+          "Facebook_body": "Building smooth app interfaces is tough when you have to guess how taps, swipes, and transitions should look. Instead of struggling with vague descriptions, you can now give developers and AI assistants concrete visual examples to follow.\n\nThis project provides a massive, searchable library of real-world app interactions, motion patterns, and design notes captured from hundreds of popular mobile and web applications. It organizes recordings and layout specifications so you can see exactly how features work in practice.\n\nIt is built for frontend developers, designers, and anyone working with AI coding assistants who need precise visual references rather than guesswork to build accurate UI components.",
+          "Facebook_headline": "Give your AI exact visual targets for web and mobile apps",
+          "Facebook_lead": "Stop guessing how apps move and feel. Explore a library of real-world interactions and design guides to build better interfaces.",
+          "bluesky_headline": "UI patterns and motion guides for AI and developers",
+          "bluesky_lead": "Browse 2,400+ real-world app interactions to help build better interfaces.",
+          "devto_body": "## What it is\n\nOpen UI is an open-source Python library containing over 2,400 real-world UI interactions and motion patterns. It serves as a structured collection of app behaviors, layout specifications, and markdown design notes built to help developers and AI coding agents build accurate user interfaces.\n\n## How it works\n\nThe repository organizes recordings and interface examples from hundreds of popular mobile and web applications into a searchable format. It pairs raw interface examples with DESIGN.md guides, allowing AI assistants to ingest precise design tokens and interface patterns instead of relying on vague text prompts.\n\n## Key features\n\n- Browse 2,400+ UI interactions captured from 500+ real-world mobile and web applications.\n- Integrate DESIGN.md guides to help AI agents adapt interface patterns.\n- Explore reference codes and inventories cataloging specific motion transitions.\n- Study tap, swipe, and drag behaviors across popular apps like Spotify and Uber.\n- Filter patterns through interaction tags and A-Z app directories.\n\n## Getting started\n\nTo start using Open UI in your workflow, clone the repository from GitHub and explore the cataloged markdown guides and reference assets. Review the included documentation to integrate the design notes into your local development environment or AI agent pipeline.\n\n## When not to use it\n\nIf you are looking for a ready-to-import component framework or UI component library with pre-styled buttons and inputs, this project may not fit your immediate needs. It is primarily a reference and guide repository rather than a plug-and-play UI kit.",
+          "seo_description": "Browse 2,400+ real-world app interactions and design guides to give developers and AI agents exact visual targets for web and mobile apps.",
+          "seo_query": "open source ui interaction library for developers",
+          "seo_title": "UI interaction reference library for developers - Open UI",
+          "telegraph_angle": "Explain how structured visual references solve the problem of vague AI prompts in modern interface development."
+        },
+        "tension": "Translating polished motion patterns from popular apps into custom code requires hours of manual inspection and guessing transition values.",
+        "turn": "Open UI supplies actual recordings and layout guides from real applications that you can feed directly into your coding workflow.",
+        "verdict": "An essential reference repository for developers who want to give AI agents exact visual targets instead of rough descriptions.",
+        "who_for": "Frontend developers and AI coding agents building complex mobile and web UI components.",
+        "why_now": "AI coding assistants need concrete visual references and design tokens rather than vague text prompts to build accurate UI components."
+      },
+      "homepage": "https://openui.lol/",
+      "id": 1505220364,
+      "image_url": "https://i.ibb.co/W42fhDQx/21ar-open-ui-readme-preview-13567cc70996.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "CSS": 5284,
+        "HTML": 1598,
+        "JavaScript": 8922,
+        "Python": 29686,
+        "Shell": 397
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/21ar/open-ui/main/design/cover.svg",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Hero Assistant/apps/uChzSNQQs-hero-assistant/image-0.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/design/gallery.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/ChatGPT/apps/tx1Z6s42P-chatgpt/image-0.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Instagram/apps/Oxz7wf183-instagram/image-0.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/YouTube/apps/MXA7yDSGH-youtube/image-0.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Spotify/apps/Q2e0FF1gX-spotify/image-0.png",
+        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Netflix/apps/o7rRlUBCq-netflix/image-0.png"
+      ],
+      "name": "open-ui",
+      "open_issues": 8,
+      "published_at": "2026-12-30T18:14:12.344515Z",
+      "pushed_at": "2026-12-28T22:38:26Z",
+      "readme_fp": "e3f2d008e7c2f951",
+      "repo_id": 1505220364,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 48.78,
+      "slot": "us_midday",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 6603,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3787",
+      "telegram_message_id": 3787,
+      "telegraph_url": "https://telegra.ph/Open-UI-Real-World-UI-Interactions-and-Design-Guides-for-Developers-12-30",
+      "topics": [],
+      "updated_at": "2026-12-30T18:10:02Z",
+      "url": "https://github.com/21ar/open-ui",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "ace-music/ace-music-v1-flash": {
       "articles": {},
       "card_style": "",
@@ -36333,116 +36449,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 4,
-      "created_at": "2026-12-21T06:15:06Z",
-      "default_branch": "main",
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "disabled": false,
-      "fork": false,
-      "forks": 726,
-      "forks_count": 726,
-      "full_name": "21ar/open-ui",
-      "has_readme": true,
-      "homepage": "https://openui.lol/",
-      "id": 1505220364,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "CSS": 5284,
-        "HTML": 1598,
-        "JavaScript": 8922,
-        "Python": 29686,
-        "Shell": 397
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/21ar/open-ui/main/design/cover.svg",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Hero Assistant/apps/uChzSNQQs-hero-assistant/image-0.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/design/gallery.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/ChatGPT/apps/tx1Z6s42P-chatgpt/image-0.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Instagram/apps/Oxz7wf183-instagram/image-0.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/YouTube/apps/MXA7yDSGH-youtube/image-0.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Spotify/apps/Q2e0FF1gX-spotify/image-0.png",
-        "https://raw.githubusercontent.com/21ar/open-ui/main/library/by-app/Netflix/apps/o7rRlUBCq-netflix/image-0.png"
-      ],
-      "name": "open-ui",
-      "non_software_reason": "",
-      "open_issues": 7,
-      "open_issues_count": 7,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-28T22:38:26Z",
-      "readme": "",
-      "readme_excerpt": "[![Open UI · 500+ apps](design/cover.svg)](https://openui.lol/)\n<a href=\"https://upstar.dev/r/21ar/open-ui\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://upstar.dev/badge/21ar/open-ui/rank-card-dark.svg\"><img alt=\"Upstar\" src=\"https://upstar.dev/badge/21ar/open-ui/rank-card.svg\" width=\"250\" height=\"55\"></picture></a>\n\n**Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents.** Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying `DESIGN.md` guide to adapt the pattern to your project.\n\n**[Open the gallery](https://openui.lol/)**　 ·　 [Browse apps](APPS.md)　 ·　 [Find an interaction](browse/tags.md)　 ·　 [AI guide](AI.md)\n\n⭐ If Open UI helps you build, give the repo a star.\n\n### Try it with your AI agent\n\n\n```text\nUse 21ar/open-ui on GitHub to design and build the interaction I'm working on. Read AI.md and use guides/index.json to find two relevant examples. Study their recordings and DESIGN.md files. Identify the trigger, what stays anchored, and how the transition settles. Adapt those patterns to my existing components and design tokens. Test touch, keyboard, and reduced motion. Show me what ch",
-      "readme_len": 80000,
-      "repo_id": 1505220364,
-      "score": 48.78,
-      "score_parts": {
-        "acceleration": 0.385,
-        "acceleration_known": 1,
-        "acceleration_ratio": 1.36,
-        "age_days": 8.8,
-        "appeal": 0.426,
-        "burst": 0.611,
-        "community": 0.444,
-        "content": 0.222,
-        "corroboration": 0.407,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 84.0,
-        "forks_rate": 0.815,
-        "freshness": 0.222,
-        "growth": 0.593,
-        "growth_measured": 1,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 738.4
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-23",
-          2689,
-          306
-        ],
-        [
-          "2026-12-25",
-          4233,
-          429
-        ],
-        [
-          "2026-12-26",
-          4623,
-          478
-        ],
-        [
-          "2026-12-27",
-          4980,
-          502
-        ],
-        [
-          "2026-12-28",
-          5470,
-          551
-        ]
-      ],
-      "stargazers_count": 6381,
-      "stars": 6381,
-      "topics": [],
-      "updated_at": "2026-12-30T00:11:37Z",
-      "url": "https://github.com/21ar/open-ui"
-    },
-    {
-      "archived": false,
       "contributors_count": 5,
       "created_at": "2026-12-24T15:28:49Z",
       "default_branch": "main",
@@ -38404,8 +38410,8 @@
     "21ar/open-ui": {
       "first_seen_at": "2026-12-23T00:25:53.787356Z",
       "full_name": "21ar/open-ui",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-30T00:26:01.297236Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-30T18:14:12.344820Z",
       "repo_id": 1505220364,
       "sources": [
         "github_search",
@@ -38439,8 +38445,8 @@
         ],
         [
           "2026-12-30",
-          6381,
-          726
+          6603,
+          747
         ]
       ]
     },
