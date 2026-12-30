@@ -193,15 +193,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-12-15",
-      "fingerprint": "2026-12-15|True|published|1|0.0000|2",
-      "kept": 2,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 1
-    },
-    {
-      "date": "2026-12-15",
       "fingerprint": "2026-12-15|False|news_already_published|0|0.0000|0",
       "kept": 0,
       "published": false,
@@ -460,10 +451,20 @@
       "ratio": 0.0,
       "reason": "published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-30",
+      "fingerprint": "2026-12-30|True|published|0|0.0000|5",
+      "kept": 5,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
+      "https://arxiv.org/abs/2611.13610": "2026-12-30",
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "2026-12-29",
       "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29",
       "https://github.com/anomalyco/bloodshot": "2026-12-27",
@@ -471,76 +472,75 @@
       "https://github.com/ashhart/hkv": "2026-12-27",
       "https://github.com/constantterm/gln": "2026-12-29",
       "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
-      "https://github.com/erfanzar/inferrax": "2026-12-25",
       "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
       "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
       "https://github.com/kleinlee/dh_live": "2026-12-26",
+      "https://github.com/libreyolo/libreyolo26": "2026-12-30",
       "https://github.com/liteloadercc/claude-risk-control-report/blob/main/readme.en.md": "2026-12-28",
       "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
       "https://github.com/liteloadercc/liteloadercc/blob/main/docs/desktop-privacy-guide.md": "2026-12-28",
       "https://github.com/michaelayles/kev-gpt": "2026-12-28",
       "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-29",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-28",
-      "https://github.com/shadowarcanist/netviz": "2026-12-25",
+      "https://github.com/walidboulanouar/freefall": "2026-12-30",
       "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
       "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
-      "https://huggingface.co/fermionresearch/neutrino-2": "2026-12-25",
       "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
       "https://huggingface.co/occ-ai/occ-4b": "2026-12-29",
+      "https://huggingface.co/openbmb/minicpm-o-5_5-gguf": "2026-12-30",
       "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
       "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://openrouter.ai/prime-intellect/intellect-4": "2026-12-29",
+      "https://qwen.ai/blog": "2026-12-30",
       "https://www.anthropic.com/research/ai-assistance-coding-skills": "2026-12-27",
-      "https://www.anthropic.com/research/tools-for-a-golden-library": "2026-12-25",
       "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-26",
       "story:cursor-live-apps": "2026-12-27",
       "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
+      "text:anthropic-поймали-на-скрытой-проверке-компьютеров-внутри": "2026-12-30",
       "text:daily-ai-brief-dec-25-spacexsi-elon": "2026-12-29",
       "text:google-deepmind-is-rolling-out-cryptanalysis-safeguards": "2026-12-28",
+      "text:google-gemini-quota-on-antigravity-has-been": "2026-12-30",
       "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
       "text:imagine-if-its-already-2027-and-you": "2026-12-29",
-      "text:openai-chatgpt-and-codex-now-have-upgraded": "2026-12-25",
       "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
-      "text:openai-sam-altman-is-proposing-a-us": "2026-12-25",
       "text:spacexsi-are-we-getting-a-hint-that": "2026-12-28",
+      "text:telegram-tinyasr-is-now-the-top-trending": "2026-12-30",
       "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
+      "text:аноним-выложил-на-github-18-миллионов-строк": "2026-12-30",
       "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:варун-мохан-снова-сбрасывает-квоту-gemini-всем": "2026-12-29",
-      "text:ииагенты-смогут-самостоятельно-выполнять-многоэтапные-задачи-на": "2026-12-25",
       "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
-      "text:сегодня-в-америке-первый-день-ограниченного-проката": "2026-12-25",
-      "text:создатель-claude-code-борис-черный-поделился-12": "2026-12-25",
+      "text:тем-временем-сэм-альтман-строит-себе-бункер": "2026-12-30",
       "text:чел-снял-свой-стол-на-iphone-и": "2026-12-28",
-      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
-      "text:яндекс-браузер-переходит-в-категорию-агентных-алиса": "2026-12-25"
+      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27"
     },
     "stories": {
       "abelian math openai proofs varieties": "2026-12-28",
       "accelerator fpga llm": "2026-12-28",
       "accelerator neonsilicon simulation": "2026-12-26",
+      "agenticfocus": "2026-12-30",
       "airi occ": "2026-12-29",
       "anthropic assistant coding study": "2026-12-27",
-      "apple engine inferrax open silicon": "2026-12-25",
-      "architecture netviz network visualizer": "2026-12-25",
       "avatars browser live mini": "2026-12-26",
       "bloodshot engine": "2026-12-27",
       "breach environment gemini google test": "2026-12-29",
       "budget nova training zero": "2026-12-26",
       "claude desktop hidden scanner system": "2026-12-28",
-      "claude formalizes lean quantum topology": "2026-12-25",
       "cli harness tooling updates": "2026-12-29",
       "clusters free google kaggle tpu": "2026-12-29",
-      "compressed neutrino reasoning": "2026-12-25",
       "conceptual rigging smooth": "2026-12-27",
       "expert forecast moe": "2026-12-27",
       "flash hy4 tencent": "2026-12-28",
       "flash ling": "2026-12-26",
-      "glm releases studio yandex": "2026-12-25",
+      "freefall": "2026-12-30",
       "hkv horizonkv": "2026-12-27",
+      "image qwen": "2026-12-30",
       "intellect openrouter prime": "2026-12-29",
       "launch openrouter verified zdr": "2026-12-26",
-      "local recognition speech tinyasr": "2026-12-28"
+      "libreyolo": "2026-12-30",
+      "local recognition speech tinyasr": "2026-12-28",
+      "minicpm": "2026-12-30"
     }
   },
   "dead_letters": [],
@@ -1821,8 +1821,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-29",
-    "units": 33
+    "day": "2026-12-30",
+    "units": 6
   },
   "gemini_window": [
     [
@@ -1900,9 +1900,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-29T21:49:21.530923Z",
+      "finished_at": "2026-12-30T12:49:09.927173Z",
       "reason": "published",
-      "telegram_message_id": 3783
+      "telegram_message_id": 3785
     },
     "news-article": {
       "devto_id": 5408963,
@@ -8663,6 +8663,112 @@
           "views": 24
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "",
+      "article_title": "",
+      "brief": {
+        "card_hook": "Compact multimodal models gain native full-duplex capabilities",
+        "card_hook_alt": "Open-source screen agents challenge proprietary desktop control tools",
+        "card_hook_alt_raw": "Open-source screen agents challenge proprietary desktop control tools",
+        "card_hook_raw": "Compact multimodal models gain native full-duplex capabilities",
+        "discussion_question": "Which local multimodal model are you planning to test in your next workflow?",
+        "headline": "Alibaba drops Qwen-Image-3.5 alongside new open models for spatial and voice tasks",
+        "hook": "5 exact names, 4 official launches, 0 only announced, 1 unverified claim. Qwen-Image-3.5 leads the watch — what would you actually re-run first?",
+        "models": [
+          "Qwen-Image-3.5",
+          "MiniCPM-o 5.5",
+          "Freefall",
+          "LibreYOLO",
+          "AgenticFocus"
+        ],
+        "narrative_hook": "Four channel drops hit the feeds this week, but the real surprise was a 35-billion parameter MoE model that handles full-duplex natively.",
+        "stories": [
+          {
+            "basis": "the model blog is up",
+            "bullets": [
+              "Alibaba released Qwen-Image-3.5 with support for over 100 consecutive image edits.",
+              "The model introduces 10-reference blending and native RGBA generation."
+            ],
+            "status": "official_release",
+            "title": "Qwen-Image-3.5",
+            "why": "It scores 1481 on the Arena benchmark, placing Alibaba near the top of lab rankings."
+          },
+          {
+            "basis": "the huggingface repo is up",
+            "bullets": [
+              "OpenBMB released MiniCPM-o 5.5, a 35B-A3B MoE model supporting full-duplex interactions.",
+              "It processes vision, audio, and tool use simultaneously while allowing interruptions."
+            ],
+            "status": "official_release",
+            "title": "MiniCPM-o 5.5",
+            "why": "It serves as a compact local alternative for real-time multimodal agent workloads."
+          },
+          {
+            "basis": "the github repo is up",
+            "bullets": [
+              "An open-source desktop control agent called Freefall was released under an open license.",
+              "It supports local and cloud models via Ollama and LM Studio to navigate apps by voice."
+            ],
+            "status": "official_release",
+            "title": "Freefall",
+            "why": "It gives developers a transparent, interruptible alternative to proprietary screen-control tools."
+          },
+          {
+            "basis": "the github repo is up",
+            "bullets": [
+              "A new open-source object detection model suite called LibreYOLO was published under Apache 2.0.",
+              "It spans five sizes and 25 total models covering five distinct vision tasks."
+            ],
+            "status": "official_release",
+            "title": "LibreYOLO",
+            "why": "It expands the options for lightweight edge-device vision tasks."
+          },
+          {
+            "basis": "the arxiv paper is up",
+            "bullets": [
+              "Researchers published AgenticFocus, a method to map first-person human video to humanoid robot kinematics.",
+              "The approach reconstructs occluded objects and maps hand movements without specialized gloves."
+            ],
+            "status": "research_report",
+            "title": "AgenticFocus",
+            "why": "It simplifies physical AI data collection from everyday video feeds."
+          }
+        ],
+        "summary": "This digest covers new model releases including Qwen-Image-3.5, LibreYOLO, Freefall, and MiniCPM-o 5.5, along with research on robotic hand movement.",
+        "unconfirmed_claims": [
+          "An anonymous GitHub upload contains 18 million lines of Lean code solving Langlands program problems",
+          "TinyASR is the top trending speech model on Hugging Face",
+          "Gemini quota on Antigravity has been reset for all users"
+        ],
+        "why_devs": "These models and tools give you local, low-cost alternatives for vision, speech, and desktop automation."
+      },
+      "headline": "Alibaba drops Qwen-Image-3.5 alongside new open models for spatial and voice tasks",
+      "image_url": "https://i.ibb.co/HvrXhHR/ai-brief-853a86b4da9f.png",
+      "models": [
+        "Qwen-Image-3.5",
+        "MiniCPM-o 5.5",
+        "Freefall",
+        "LibreYOLO",
+        "AgenticFocus"
+      ],
+      "narrative_hook": "Four channel drops hit the feeds this week, but the real surprise was a 35-billion parameter MoE model that handles full-duplex natively.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Four channel drops hit the feeds this week, but the real surprise was a 35-billion parameter MoE model that handles full-duplex natively.</b>\n\n🧬 <b>In this brief:</b> Qwen-Image-3.5 · MiniCPM-o 5.5 · Freefall · LibreYOLO · AgenticFocus\n\n<b>1/ Qwen-Image-3.5</b>\nAlibaba released Qwen-Image-3.5 with support for over 100 consecutive image edits.\nThe model introduces 10-reference blending and native RGBA generation.\nIt scores 1481 on the Arena benchmark, placing Alibaba near the top of lab rankings.\n<i>the model blog is up</i>\n\n<b>2/ MiniCPM-o 5.5</b>\nOpenBMB released MiniCPM-o 5.5, a 35B-A3B MoE model supporting full-duplex interactions.\nIt processes vision, audio, and tool use simultaneously while allowing interruptions.\nIt serves as a compact local alternative for real-time multimodal agent workloads.\n<i>the huggingface repo is up</i>\n\n<b>3/ Freefall</b>\nAn open-source desktop control agent called Freefall was released under an open license.\nIt supports local and cloud models via Ollama and LM Studio to navigate apps by voice.\nIt gives developers a transparent, interruptible alternative to proprietary screen-control tools.\n<i>the github repo is up</i>\n\n<b>4/ LibreYOLO</b>\nA new open-source object detection model suite called LibreYOLO was published under Apache 2.0.\nIt spans five sizes and 25 total models covering five distinct vision tasks.\nIt expands the options for lightweight edge-device vision tasks.\n<i>the github repo is up</i>\n\n<b>5/ AgenticFocus</b>\nResearchers published AgenticFocus, a method to map first-person human video to humanoid robot kinematics.\nThe approach reconstructs occluded objects and maps hand movements without specialized gloves.\nIt simplifies physical AI data collection from everyday video feeds.\n<i>the arxiv paper is up</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>An anonymous GitHub upload contains 18 million lines of Lean code solving Langlands program problems</i>\n◻️ <i>TinyASR is the top trending speech model on Hugging Face</i>\n◻️ <i>Gemini quota on Antigravity has been reset for all users</i>\n\n<i>Which local multimodal model are you planning to test in your next workflow?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-30T12:49:09.926993Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release",
+        "research_report"
+      ],
+      "stories": 5,
+      "telegram_message_id": 3785,
+      "topic_key": "multimodal-models",
+      "video_id": "tg-20261230-42c7f7f6b6",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -37904,14 +38010,14 @@
     "2027 already don grok imagine you": "2026-12-29",
     "2027 availability grok rumours": "2026-12-29",
     "aileak engineer roadmap zip": "2026-12-27",
+    "anonymous code contains github langlands lean lines million problems program solving upload": "2026-12-30",
     "anthropic claude developing pages playable": "2026-12-27",
-    "antigravity dropped gemini google holidays quota": "2026-12-26",
+    "antigravity gemini quota reset users": "2026-12-30",
     "astra desk gpt prompts shooter six tactical turned user using": "2026-12-28",
     "brief daily": "2026-12-29",
     "carbon cryptanalysis deepmind gemini google neon rolling safeguards": "2026-12-28",
-    "christmas codex getting limits rate reset today": "2026-12-26",
     "christmas codex limit resets": "2026-12-27",
-    "distributing free glm tokens zcode": "2026-12-26",
+    "face hugging model speech tinyasr top trending": "2026-12-30",
     "grok hints release": "2026-12-28"
   },
   "schedule_health": {

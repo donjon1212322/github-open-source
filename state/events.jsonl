@@ -2394,3 +2394,5 @@
 {"minutes_late": 436.0, "schedule": "23 2 * * *", "ts": "2026-12-30T09:39:01.782356Z", "type": "late_schedule_ignored"}
 {"deleted": 0, "ts": "2026-12-30T09:47:52.128580Z", "type": "moderation_completed", "updates": 0}
 {"deleted": 0, "ts": "2026-12-30T12:47:56.936010Z", "type": "moderation_completed", "updates": 1}
+{"error": "HttpError", "ts": "2026-12-30T12:49:07.459174Z", "type": "news_article_generation_failed"}
+{"Gemini_video_input": false, "models": 5, "official_url": "", "stories": 5, "topic": "multimodal-models", "ts": "2026-12-30T12:49:09.927183Z", "type": "ai_brief_published", "video_id": "tg-20261230-42c7f7f6b6"}
