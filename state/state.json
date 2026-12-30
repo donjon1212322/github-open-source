@@ -1822,16 +1822,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-30",
-    "units": 6
+    "units": 12
   },
   "gemini_window": [
     [
-      1798593237.5003798,
-      2892
+      1798643637.8665397,
+      2500
     ],
     [
-      1798593241.577344,
-      1447
+      1798643644.2474523,
+      1485
     ]
   ],
   "last_runs": {
@@ -1944,9 +1944,9 @@
       "telegram_message_id": 3782
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-29T15:15:40.174054Z",
-      "repo": "thom-heinrich/piratecontextprotocol",
-      "telegram_message_id": 3781
+      "finished_at": "2026-12-30T15:14:10.419159Z",
+      "repo": "yetone/alma",
+      "telegram_message_id": 3786
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -34413,6 +34413,118 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "yetone/alma": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 72,
+      "created_at": "2026-12-24T12:09:19Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "description_fp": "89409e6c6649a7a5",
+      "forks": 1312,
+      "full_name": "yetone/alma",
+      "generated": {
+        "article_markdown": "## What it is\n\nAlma is a cross-platform GUI client and orchestration harness designed to manage multiple AI coding agents. Instead of forcing you to track separate terminal sessions for tools like Claude Code, Codex, or pi, Alma aggregates these into a centralized dashboard. It operates as a sidecar architecture, where a local server manages the agent state and communication, while native clients on macOS, Windows, Linux, iOS, and Android provide the interface.\n\n## Why it matters\n\nAs we integrate more AI agents into our development workflow, the \"terminal sprawl\" becomes real. You end up with multiple disconnected chat histories and no easy way to check on a long-running task when you are away from your desk. Alma solves this by acting as a relay, allowing you to keep tabs on your agents from your phone or a different machine without needing to SSH back into your dev environment just to check a status.\n\n## Key features\n\n*   **Unified Interface:** Aggregates outputs from Claude Code, Codex, and pi into a single, cohesive chat experience.\n*   **Mobile Sync:** Provides native iOS and Android clients that sync with your desktop, allowing you to monitor or interact with agents on the go.\n*   **Extensible Architecture:** Supports the Model Context Protocol (MCP), enabling you to plug in custom skills and tools for your agents.\n*   **Local Control:** Includes built-in browser capabilities and local memory management, keeping the agent's context accessible and persistent.\n*   **Secure Relay:** Uses an end-to-end encrypted relay server to connect your mobile devices to your desktop instance safely.\n\n## Quick start\n\nTo get the server and desktop client running, ensure you have Go and Node.js installed:\n\n```sh\npnpm install\npnpm build:server\ncd desktop-native && go run .\n```\n\n## Who should try it\n\nYou should try Alma if you are already using multiple AI agents for coding and find yourself frustrated by the lack of a unified history or the inability to check on tasks remotely. If you prefer a pure CLI workflow and don't need mobile access, the overhead of running a sidecar server might not be worth the trade-off.\n\n## Verdict\n\nAlma is a practical solution for the \"agent management\" problem. It is well-suited for developers who want to treat their AI coding assistants as a persistent service rather than a transient terminal command. It is not for those who value minimalism above all else, as it introduces a non-trivial architectural layer to your development machine.",
+        "article_title": "Alma: A Unified GUI Harness for AI Coding Agents",
+        "card_hook": "Manage all your AI agents from one dashboard",
+        "card_subline": "A unified GUI client for Claude Code, Codex, and pi agents that syncs your chat history to your phone",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer managing your AI agents via CLI or a dedicated GUI client?",
+        "hook": "Go AI agent harness for managing Claude Code, Codex, and pi agents across desktop and mobile devices.",
+        "key_features": [
+          "Unified chat interface for Claude Code, Codex, and pi agents",
+          "Cross-platform synchronization between desktop and mobile (iOS/Android)",
+          "Built-in browser capabilities and local memory management for agents",
+          "Support for MCP (Model Context Protocol) for extensible agent skills",
+          "End-to-end encrypted relay server for secure mobile-to-desktop connectivity"
+        ],
+        "llm_used": true,
+        "quick_start": "pnpm install && pnpm build:server && cd desktop-native && go run .",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate AI agent orchestration tool and GUI client; it does not contain malicious code or exploit functionality.",
+        "scene": "You are deep into a refactor, and you have three different terminal windows open, each running a separate AI agent instance to handle different parts of the codebase.",
+        "social_text": "Stop context switching between agent terminals. Alma gives you a unified GUI for Claude Code, Codex, and pi agents, with full mobile sync for when you are away from your desk.",
+        "summary": "Alma acts as a centralized control plane for various AI agent runtimes, aggregating disparate agent outputs into a single chat interface. It functions by running a local sidecar server that handles the orchestration, relaying, and state management, while providing native GUI clients across desktop and mobile platforms to interact with these agents.",
+        "surfaces": {
+          "Facebook_body": "Juggling multiple AI coding assistants can quickly become messy, leaving you with scattered chat histories and separate windows across your devices. This tool brings all your assistants together into a single, unified chat interface so you can easily manage your workflow from your computer or your phone.\n\nUnder the hood, it runs a local server on your machine that handles the communication, security, and state management for your assistants. It securely relays messages between your devices, allowing you to check in on coding tasks while away from your desk without losing your place.\n\nIt is built for developers and power users who rely on multiple AI coding assistants every day and need a reliable way to keep them organized and accessible on the go.",
+          "Facebook_headline": "Control all your AI coding assistants from your phone",
+          "Facebook_lead": "Stop juggling multiple windows. Connect your desktop and mobile devices to manage your different AI coding assistants through one simple chat interface.",
+          "bluesky_headline": "Manage all your coding assistants in one place",
+          "bluesky_lead": "A single control center and chat interface for Claude, Codex, and other AI agents across all your devices.",
+          "devto_body": "## What it is\n\nAlma is an open-source AI agent harness and cross-platform control plane written in Go. It aggregates disparate coding assistants like Claude Code, Codex, and pi agents into a single chat interface, letting you synchronize and manage them across macOS, Windows, Linux, iOS, and Android devices.\n\n## How it works\n\nThe architecture relies on a local sidecar server running on your desktop. This server handles agent orchestration, state management, and message relaying. For mobile connectivity, it utilizes an end-to-end encrypted relay server to securely bridge your phone and your development machine, ensuring your local agent outputs and chat histories are accessible anywhere.\n\n## Key features\n\n- Unified chat interface for Claude Code, Codex, and pi agents\n- Cross-platform synchronization between desktop and mobile devices\n- Built-in browser capabilities and local memory management for agents\n- Support for the Model Context Protocol for extensible agent skills\n- Secure end-to-end encrypted relay for mobile-to-desktop connectivity\n\n## Getting started\n\nClone the repository from GitHub and ensure you have Go installed to build the local sidecar server and client applications. Follow the setup instructions in the readme to configure your local environment and connect your mobile devices.\n\n## When not to use it\n\nIf you only rely on a single AI coding assistant, Alma introduces unnecessary complexity and local overhead to your development environment. It is specifically designed for power users juggling multiple runtimes who genuinely need a centralized hub.",
+          "devto_requirements": [
+            "Go runtime",
+            "macOS, Windows, Linux, iOS, or Android device"
+          ],
+          "seo_description": "Manage multiple AI coding assistants across desktop and mobile devices with a single open-source chat interface and local control plane.",
+          "seo_query": "open source ai agent control plane",
+          "seo_title": "Unified control plane for AI coding agents - Alma",
+          "telegraph_angle": "Explain the architectural challenge of fragmenting AI agent outputs and how a local sidecar model solves multi-device synchronization for power users."
+        },
+        "tension": "When you step away from your desk, you lose visibility into what those agents are doing, and you cannot intervene or provide feedback until you are back in front of the machine.",
+        "turn": "Alma consolidates these agent streams into a single GUI, allowing you to monitor and interact with your agents from your phone while you are away from your primary workstation.",
+        "verdict": "It is a solid utility for power users who rely on multiple AI agents, though it adds a layer of complexity to your local environment that might be overkill if you only use one agent.",
+        "who_for": "Developers juggling multiple AI coding agents who need a single point of entry and mobile access.",
+        "why_now": "As specialized AI coding agents proliferate, managing their individual chat histories and states across devices has become a fragmented bottleneck."
+      },
+      "homepage": "https://alma.now",
+      "id": 1510069953,
+      "image_url": "https://i.ibb.co/BVGDQVcw/yetone-alma-preview-9cead5d593ae.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Go",
+      "languages": {
+        "Go": 56876689,
+        "JavaScript": 2911333,
+        "Kotlin": 10402081,
+        "Swift": 12268574,
+        "TypeScript": 22801524
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [],
+      "name": "alma",
+      "open_issues": 1228,
+      "published_at": "2026-12-30T15:14:10.418825Z",
+      "pushed_at": "2026-12-30T13:57:12Z",
+      "readme_fp": "953432f133a489f9",
+      "repo_id": 1510069953,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 59.43,
+      "slot": "us_morning",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 8233,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3786",
+      "telegram_message_id": 3786,
+      "telegraph_url": "https://telegra.ph/Alma-A-Unified-GUI-Harness-for-AI-Coding-Agents-12-30",
+      "topics": [],
+      "updated_at": "2026-12-30T15:12:15Z",
+      "url": "https://github.com/yetone/alma",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "yetone/magpie": {
       "articles": {},
       "card_style": "editorial_daily",
@@ -35047,88 +35159,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 72,
-      "created_at": "2026-12-24T12:09:19Z",
-      "default_branch": "main",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "disabled": false,
-      "fork": false,
-      "forks": 1266,
-      "forks_count": 1266,
-      "full_name": "yetone/alma",
-      "has_readme": true,
-      "homepage": "https://alma.now",
-      "id": 1510069953,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Go",
-      "languages": {
-        "Go": 56505615,
-        "JavaScript": 2894454,
-        "Kotlin": 10311680,
-        "Swift": 12174127,
-        "TypeScript": 22782735
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [],
-      "name": "alma",
-      "non_software_reason": "",
-      "open_issues": 1080,
-      "open_issues_count": 1080,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-29T21:33:59Z",
-      "readme": "",
-      "readme_excerpt": "# Alma\n\nAlma is an AI agent harness and the GUI client for [herdr](https://herdr.dev)\non macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex\nand pi agent as a chat, tells you which one needs you, and lets you answer from\nyour desk or your phone. It also has its own agent with every major model\nprovider, skills, MCP, a built-in browser and local memory.\n\n**Download**: installers for macOS, Windows and Linux, the Android APK and the\niPhone beta (TestFlight) are at [alma.now](https://alma.now/#download). You\ndon't need to build anything. The docs are there too.\n\n## Sponsors\n\n<!-- Six seats, in the order they went live. A new sponsor takes the first open one; its cell becomes\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://…\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"website/assets/sponsors/acme-dark.svg\"><img src=\"website/assets/sponsors/acme.svg\" height=\"40\" alt=\"Acme\"></picture></a></td> -->\n<table>\n<tbody><tr>\n<td align=\"center\" width=\"240\" height=\"72\"><a href=\"https://modelflare.dev/sign-up?utm_source=github&amp;utm_campaign=alma\" rel=\"sponsored\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"w",
-      "readme_len": 4199,
-      "repo_id": 1510069953,
-      "score": 59.43,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.5,
-        "appeal": 0.704,
-        "burst": 0.611,
-        "community": 0.944,
-        "content": 0.037,
-        "corroboration": 0.926,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 229.7,
-        "forks_rate": 0.815,
-        "freshness": 0.593,
-        "growth": 0.593,
-        "growth_measured": 0,
-        "popularity": 0.741,
-        "reliability": 0.5,
-        "stars_per_day": 1458.02
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          4838,
-          790
-        ]
-      ],
-      "stargazers_count": 8036,
-      "stars": 8036,
-      "topics": [],
-      "updated_at": "2026-12-30T00:22:08Z",
-      "url": "https://github.com/yetone/alma"
-    },
-    {
-      "archived": false,
       "contributors_count": 4,
       "created_at": "2026-10-25T08:09:52Z",
       "default_branch": "main",
@@ -35263,93 +35293,6 @@
       ],
       "updated_at": "2026-12-30T00:23:53Z",
       "url": "https://github.com/ccch1mneyyy/dsh-Go"
-    },
-    {
-      "archived": false,
-      "contributors_count": 210,
-      "created_at": "2026-12-24T22:29:12Z",
-      "default_branch": "main",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "disabled": false,
-      "fork": false,
-      "forks": 1323,
-      "forks_count": 1323,
-      "full_name": "fursonek/smooth",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1510691550,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "GLSL": 1758,
-        "HTML": 7265,
-        "Python": 101863,
-        "Rust": 2841708,
-        "Shell": 2148
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/banner.webp",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/dark.jpg",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/clipboard.jpg",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/light.jpg"
-      ],
-      "name": "smooth",
-      "non_software_reason": "",
-      "open_issues": 533,
-      "open_issues_count": 533,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-29T15:32:21Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p>\n<h1 align=\"center\">Smooth</h1>\n<p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>\n<p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a href=\"CHANGELOG.md\">What is new</a></p>\n\n![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)\n\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program\nwritten in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.\n\n> **State: 0.7, early.** It runs, and it is careful with your taskbar, but it is young, so expect\n> rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing.\n\n<p align=\"center\"><a href=\"https://discord.gg/ypYdthMUR6\"><img src=\"docs/images/discord.webp\" width=\"100%\" alt=\"Join us on Discord: get help, show yo",
-      "readme_len": 25174,
-      "repo_id": 1510691550,
-      "score": 57.11,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 5.1,
-        "appeal": 0.426,
-        "burst": 0.611,
-        "community": 0.944,
-        "content": 0.13,
-        "corroboration": 0.926,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 260.38,
-        "forks_rate": 0.815,
-        "freshness": 0.407,
-        "growth": 0.593,
-        "growth_measured": 0,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 2365.03
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          2740,
-          240
-        ]
-      ],
-      "stargazers_count": 12017,
-      "stars": 12017,
-      "topics": [],
-      "updated_at": "2026-12-30T00:23:45Z",
-      "url": "https://github.com/fursonek/smooth"
     },
     {
       "archived": false,
@@ -53647,8 +53590,8 @@
     "fursonek/smooth": {
       "first_seen_at": "2026-12-26T00:26:10.293539Z",
       "full_name": "fursonek/smooth",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-30T00:26:01.300406Z",
+      "last_decision": "rejected:velocity_too_high",
+      "last_seen_at": "2026-12-30T15:13:56.801429Z",
       "repo_id": 1510691550,
       "sources": [
         "github_search",
@@ -53662,8 +53605,8 @@
         ],
         [
           "2026-12-30",
-          12017,
-          1323
+          12916,
+          1415
         ]
       ]
     },
@@ -88150,8 +88093,8 @@
     "yetone/alma": {
       "first_seen_at": "2026-12-26T00:26:10.282455Z",
       "full_name": "yetone/alma",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-30T00:26:01.294838Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-30T15:14:10.419114Z",
       "repo_id": 1510069953,
       "sources": [
         "github_search",
@@ -88165,8 +88108,8 @@
         ],
         [
           "2026-12-30",
-          8036,
-          1266
+          8233,
+          1312
         ]
       ]
     },
