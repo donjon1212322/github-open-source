@@ -1822,16 +1822,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-29",
-    "units": 27
+    "units": 33
   },
   "gemini_window": [
     [
-      1798568038.6540675,
-      3065
+      1798593237.5003798,
+      2892
     ],
     [
-      1798568046.9879951,
-      1496
+      1798593241.577344,
+      1447
     ]
   ],
   "last_runs": {
@@ -1934,9 +1934,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-29T01:14:12.299285Z",
-      "repo": "daedlock/hyperbox",
-      "telegram_message_id": 3780
+      "finished_at": "2026-12-30T01:14:08.193440Z",
+      "repo": "naryuki/droidmony",
+      "telegram_message_id": 3784
     },
     "publish:us_midday": {
       "finished_at": "2026-12-29T18:14:15.468667Z",
@@ -24395,6 +24395,119 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "naryuki/droidmony": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 14,
+      "created_at": "2026-12-28T08:05:24Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-30T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "description_fp": "2dee84a41ec17f2b",
+      "forks": 142,
+      "full_name": "NarYuki/Droidmony",
+      "generated": {
+        "article_markdown": "## What it is\n\nDroidmony is an open-source application that allows Android devices to execute Huawei's HarmonyOS natively. Rather than utilizing a traditional virtual machine or requiring root access, the software leverages a specialized runtime to bridge system calls and handle kernel-level differences. Programs run directly on the host ARM64 CPU while routing graphics through Mesa's Turnip or PanVK drivers to utilize the device GPU.\n\n## Why it matters\n\nExploring alternative operating system ecosystems typically requires dedicated hardware or risky bootloader unlocks. By packaging HarmonyOS inside a standard application container, Droidmony lowers the barrier to testing and developing .hap applications. It demonstrates advanced userspace emulation techniques on modern mobile hardware.\n\n## Key features\n\n- Run multiple isolated HarmonyOS containers side by side\n- Hardware-accelerated graphics with support for high refresh rate displays\n- Integration with host phone cameras, microphones, and speakers\n- Built-in signing utility for installing .hap application packages\n- Three-finger menu providing access to a PC keyboard and performance overlay\n\n## Quick start\n\nClone the repository to build the application from source:\n\n```bash\ngit clone https://github.com/NarYuki/Droidmony.git\n```\n\nAlternatively, download the latest APK release from the project repository, install it, and allocate sufficient storage to download the firmware container.\n\n## Who should try it\n\nThis project fits mobile developers and tinkerers who want to examine HarmonyOS behavior and run .hap binaries directly on supported Android devices without altering their device firmware.\n\n## Verdict\n\nDroidmony is a fascinating engineering project that makes cross-ecosystem exploration accessible. While hardware limitations like missing Bluetooth and cellular calls mean it cannot replace a daily driver OS, it is a valuable tool for evaluation.",
+        "article_title": "Droidmony: Run HarmonyOS on Android Without Root",
+        "card_hook": "Run HarmonyOS inside Android",
+        "card_subline": "Execute HarmonyOS directly on your phone's CPU with no root or VM required",
+        "category": "DevTools",
+        "discussion_question": "Which HarmonyOS app would you test first inside an Android container?",
+        "hook": "Android app that runs HarmonyOS on arm64 phones without root or a virtual machine",
+        "key_features": [
+          "Run multiple isolated HarmonyOS containers with separate app data",
+          "Hardware-accelerated GPU graphics supporting 120 Hz screens and WebGL",
+          "Direct use of the host phone's speaker, microphone, and cameras",
+          "Sign and install unsigned .hap applications directly on the device",
+          "Access an on-screen PC keyboard and performance overlay via the three-finger menu"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/NarYuki/Droidmony.git",
+        "safety": "ok",
+        "safety_reason": "Legitimate virtualization and containerization tool for Android.",
+        "scene": "You want to test HarmonyOS applications on your daily driver phone, but flashing a custom system image wipes your partitions and breaks your setup.",
+        "social_text": "Run HarmonyOS on Android without root or a virtual machine using Droidmony.",
+        "summary": "Droidmony functions by running each HarmonyOS process as an ordinary Linux process inside an Android application. The project relies on a custom runtime to handle missing kernel features and unsupported system calls. Graphics are routed directly to the phone's hardware via Mesa drivers like Turnip and PanVK.",
+        "surfaces": {
+          "Facebook_body": "Have you ever wanted to try another operating system on your phone without going through the complicated process of modifying your system partitions or voiding warranties? A new open-source tool lets you run HarmonyOS right on your arm64 Android phone, operating simply as an ordinary app rather than a heavy virtual machine.\n\nInstead of traditional virtualization, the software uses a custom runtime to handle missing system calls and routes graphics directly to your phone's hardware for smooth performance. You can run isolated containers, use your phone's camera and speaker, and test unsigned apps directly on your device.\n\nThis is designed specifically for Android developers and mobile enthusiasts who want to experiment with Huawei's ecosystem on standard consumer hardware. While it is an impressive technical achievement, keep in mind that hardware integrations like Bluetooth and phone calls are not yet supported.",
+          "Facebook_headline": "Run a second operating system on your phone as an app",
+          "Facebook_lead": "You can now run HarmonyOS on your arm64 Android phone without modifying system partitions, using hardware acceleration for smooth graphics and access to your phone's camera and speaker.",
+          "bluesky_headline": "Run HarmonyOS apps on Android without root",
+          "bluesky_lead": "A custom runtime lets arm64 phones run HarmonyOS processes directly inside an Android app.",
+          "devto_body": "## What it is\n\nDroidmony is an open-source Android application written in Kotlin that allows users to run HarmonyOS processes directly on arm64 Android phones. It operates without requiring root access or a traditional virtual machine.\n\n## How it works\n\nUnlike standard emulators, Droidmony runs each HarmonyOS process as an ordinary Linux process inside an Android application. A custom runtime manages missing kernel features and unsupported system calls. For graphics, it routes rendering directly to the phone hardware using Mesa drivers such as Turnip and PanVK, supporting high refresh rate screens and WebGL.\n\n## Key features\n\n- Run multiple isolated HarmonyOS containers with separate app data\n- Hardware-accelerated GPU graphics supporting 120 Hz screens and WebGL\n- Direct use of the host phone speaker, microphone, and cameras\n- Sign and install unsigned application packages directly on the device\n- Access an on-screen PC keyboard and performance overlay via the three-finger menu\n\n## Getting started\n\nClone the repository from GitHub and build the project using standard Android development tools. Ensure your device meets the arm64 architecture requirements before attempting to install and run the application.\n\n## When not to use it\n\nThis project is not suitable for daily driver use. Essential hardware integrations such as Bluetooth and cellular calls are currently missing, making it best suited for experimentation and evaluation by developers.",
+          "devto_requirements": [
+            "arm64 Android phone",
+            "Kotlin development environment to build from source"
+          ],
+          "seo_description": "Run HarmonyOS apps on arm64 Android phones without root or virtual machines using Droidmony. Ideal for Android developers and enthusiasts.",
+          "seo_query": "run harmonyos on android without root",
+          "seo_title": "Run HarmonyOS on Android Without Root - Droidmony",
+          "telegraph_angle": "Explain the technical architecture of running HarmonyOS as ordinary Linux processes on Android and the current limitations like missing Bluetooth and calls."
+        },
+        "tension": "Testing alternative mobile operating systems usually demands unlocking bootloaders, risking bricks, or losing daily driver functionality.",
+        "turn": "Droidmony packages the ecosystem into a standard Android application that boots HarmonyOS directly on the CPU using userspace runtimes.",
+        "verdict": "An impressive technical feat for enthusiasts, though held back by missing hardware integrations like Bluetooth and calls.",
+        "who_for": "Android developers and enthusiasts experimenting with HarmonyOS on mobile hardware.",
+        "why_now": "Advanced users can now evaluate Huawei's operating system environment directly on consumer hardware without modifying system partitions."
+      },
+      "homepage": "",
+      "id": 1514814516,
+      "image_url": "https://i.ibb.co/Xr4LTYD6/Nar-Yuki-Droidmony-preview-03527718ce0a.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Kotlin",
+      "languages": {
+        "C": 130056,
+        "C++": 441764,
+        "Java": 97688,
+        "Kotlin": 530407,
+        "Shell": 51666
+      },
+      "license": {
+        "key": "agpl-3.0",
+        "name": "GNU Affero General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTE=",
+        "spdx_id": "AGPL-3.0",
+        "url": "https://api.github.com/licenses/agpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/NarYuki/Droidmony/main/docs/header.svg"
+      ],
+      "name": "Droidmony",
+      "open_issues": 95,
+      "published_at": "2026-12-30T01:14:08.193105Z",
+      "pushed_at": "2026-12-30T00:19:39Z",
+      "readme_fp": "6619c0f0403652a0",
+      "repo_id": 1514814516,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 53.76,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 1529,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3784",
+      "telegram_message_id": 3784,
+      "telegraph_url": "https://telegra.ph/Droidmony-Run-HarmonyOS-on-Android-Without-Root-12-30",
+      "topics": [],
+      "updated_at": "2026-12-30T01:10:10Z",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "nexu-io/opengame": {
       "articles": {},
       "card_style": "",
@@ -35612,89 +35725,6 @@
       ],
       "updated_at": "2026-12-30T00:15:58Z",
       "url": "https://github.com/AliSharjeell/BUADive"
-    },
-    {
-      "archived": false,
-      "contributors_count": 14,
-      "created_at": "2026-12-28T08:05:24Z",
-      "default_branch": "main",
-      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "disabled": false,
-      "fork": false,
-      "forks": 138,
-      "forks_count": 138,
-      "full_name": "NarYuki/Droidmony",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1514814516,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Kotlin",
-      "languages": {
-        "C": 130056,
-        "C++": 441764,
-        "Java": 97688,
-        "Kotlin": 530407,
-        "Shell": 51666
-      },
-      "license": {
-        "key": "agpl-3.0",
-        "name": "GNU Affero General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTE=",
-        "spdx_id": "AGPL-3.0",
-        "url": "https://api.github.com/licenses/agpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/NarYuki/Droidmony/main/docs/header.svg"
-      ],
-      "name": "Droidmony",
-      "non_software_reason": "",
-      "open_issues": 94,
-      "open_issues_count": 94,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-30T00:19:39Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\">\n  <img src=\"docs/header.svg\" alt=\"Droidmony\" width=\"880\">\n</p>\n\n<p align=\"center\">\n  An app that runs HarmonyOS on Android phones, without root or a virtual machine.\n</p>\n\n<p align=\"center\">\n  <a href=\"#getting-started\">Getting started</a> ·\n  <a href=\"#how-it-works\">How it works</a> ·\n  <a href=\"docs/building.md\">Build</a> ·\n  <a href=\"README.ja.md\">日本語</a> ·\n  <a href=\"README.zh.md\">简体中文</a>\n</p>\n\n---\n\nDroidmony starts HUAWEI's own HarmonyOS 7 on your Android phone. Its programs run directly on the phone's CPU, and Droidmony's runtime takes the kernel's place. Besides the HarmonyOS of the Pura 70 Pro+, it also runs the desktop one of the MateBook Pro.\n\n> **Work in progress.** Expect rough edges. Snapdragon phones are supported; Mali and Immortalis GPUs are on trial: on a Xiaomi 15T Pro (Dimensity 9400+, Immortalis-G925) it starts, and the lock screen, the home screen and the settings are drawn right. No other Mali phone has been tried: [which Mali GPUs may work, and pictures](docs/mali.md).\n\n## What it can do\n\n- **Several containers.** Keep the phone's and the desktop's HarmonyOS side by side, each with its own apps and data.\n- **GPU graphics.** The interface, ",
-      "readme_len": 5589,
-      "repo_id": 1514814516,
-      "score": 53.76,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.7,
-        "appeal": 0.426,
-        "burst": 0.611,
-        "community": 0.667,
-        "content": 0.074,
-        "corroboration": 0.407,
-        "external": 0.5,
-        "forks_measured": 1,
-        "forks_per_day": 82.09,
-        "forks_rate": 0.815,
-        "freshness": 0.889,
-        "growth": 0.593,
-        "growth_measured": 0,
-        "popularity": 0.259,
-        "reliability": 0.5,
-        "stars_per_day": 883.41
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-30",
-          1485,
-          138
-        ]
-      ],
-      "stargazers_count": 1485,
-      "stars": 1485,
-      "topics": [],
-      "updated_at": "2026-12-30T00:22:32Z",
-      "url": "https://github.com/NarYuki/Droidmony"
     },
     {
       "archived": false,
@@ -68838,8 +68868,8 @@
     "naryuki/droidmony": {
       "first_seen_at": "2026-12-30T00:26:01.303811Z",
       "full_name": "NarYuki/Droidmony",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-30T00:26:01.303813Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-30T01:14:08.193415Z",
       "repo_id": 1514814516,
       "sources": [
         "github_search"
@@ -68847,8 +68877,8 @@
       "star_history": [
         [
           "2026-12-30",
-          1485,
-          138
+          1529,
+          142
         ]
       ]
     },
