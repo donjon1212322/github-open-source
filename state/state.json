@@ -1,34 +1,5 @@
 {
-  "active_poll": {
-    "axis": "reality_check",
-    "chat_id": "@GitHub_Open_Source",
-    "clusters": [],
-    "gemini_fallback": true,
-    "message_id": 3775,
-    "opened_at": "2026-12-27T18:14:48.698762Z",
-    "option_keys": [
-      "more_of_it",
-      "keep_mix",
-      "topic_not_language"
-    ],
-    "option_map": {},
-    "option_topics": {
-      "keep_mix": [
-        "devtools"
-      ],
-      "more_of_it": [
-        "devtools"
-      ],
-      "topic_not_language": [
-        "devtools"
-      ]
-    },
-    "post_text": "📰 <b>The Open Source Daily — Top 5 of the Week</b>\n\n1. <b><a href=\"https://t.me/GitHub_Open_Source/3755\">RuView</a></b>\n   ⭐ 109 714 — Rust WiFi sensing platform that turns router signals into spatial intelligence\n\n2. <b><a href=\"https://t.me/GitHub_Open_Source/3747\">bob</a></b>\n   ⭐ 2 386 — Open-source 3D modeling and rendering engine that lets AI agents build and render scenes from simple scripts\n\n3. <b><a href=\"https://t.me/GitHub_Open_Source/3761\">divemakeup</a></b>\n   ⭐ 1 421 — Go CLI server that provides an open-source alternative to OpenAI Skydive with real-time voice and desktop automation.\n\n4. <b><a href=\"https://t.me/GitHub_Open_Source/3759\">WinRust</a></b>\n   ⭐ 11 508 — Rust Windows shell replacement that replaces the taskbar and file manager in 46 MB\n\n5. <b><a href=\"https://t.me/GitHub_Open_Source/3773\">t3os</a></b>\n   ⭐ 1 544 — Python CLI that sets up a headless Ubuntu machine for AI coding agents\n\n──────────────\n↗️ <b>Forward this Top 5</b> to a teammate who should see it.\n🗳️ Whether we change the mix — vote below, it shapes next week's picks.\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a> — daily open-source picks\n\n========================================\n#opensource #rust #python #weekly",
-    "question": "Devtools posts got more attention last week. Coincidence?",
-    "repos": {},
-    "simplified": true,
-    "type": "reality_check"
-  },
+  "active_poll": {},
   "audience_profile": {
     "axes": {
       "depth": {
@@ -131,7 +102,7 @@
     },
     "last_result": "Last week: not enough votes to change the mix — asking a simpler question this time.",
     "type_history": [],
-    "updated_at": "2026-12-24T18:54:16.306751Z",
+    "updated_at": "2026-12-31T18:53:47.322598Z",
     "version": 1,
     "weeks": [
       {
@@ -187,6 +158,15 @@
         "votes": 4,
         "week": "2026-W52",
         "winner_key": "paid_api"
+      },
+      {
+        "axis": "reality_check",
+        "gemini_fallback": true,
+        "low_confidence": true,
+        "type": "reality_check",
+        "votes": 7,
+        "week": "2026-W53",
+        "winner_key": "more_of_it"
       }
     ]
   },
@@ -1966,9 +1946,9 @@
       "words": 1097
     },
     "poll-close": {
-      "finished_at": "2026-12-24T18:54:16.306939Z",
-      "total_voters": 4,
-      "week": "2026-W52"
+      "finished_at": "2026-12-31T18:53:47.322799Z",
+      "total_voters": 7,
+      "week": "2026-W53"
     },
     "publish:europe_midday": {
       "finished_at": "2026-11-11T12:43:59.103591Z",
@@ -9227,16 +9207,60 @@
       "question": "What most often stops you from trying a new tool?",
       "total_voters": 4,
       "type": "friction"
+    },
+    {
+      "axis": "reality_check",
+      "closed_at": "2026-12-31T18:53:47.322610Z",
+      "low_confidence": true,
+      "options": [
+        {
+          "key": "more_of_it",
+          "label": "Show more Devtools tools",
+          "repo": "",
+          "share": 0.571,
+          "votes": 4
+        },
+        {
+          "key": "keep_mix",
+          "label": "Keep the current mix",
+          "repo": "",
+          "share": 0.429,
+          "votes": 3
+        },
+        {
+          "key": "topic_not_language",
+          "label": "It was the topic, not the language",
+          "repo": "",
+          "share": 0.0,
+          "votes": 0
+        }
+      ],
+      "profile_result": "Last week: not enough votes to change the mix — asking a simpler question this time.",
+      "question": "Devtools posts got more attention last week. Coincidence?",
+      "total_voters": 7,
+      "type": "reality_check"
     }
   ],
   "poll_obligation": {
-    "created_at": "2026-12-24T18:54:16.306783Z",
-    "kind": "none",
-    "note": "this poll promised no project",
-    "poll_type": "friction",
-    "status": "none",
-    "winner_key": "paid_api",
-    "winner_label": "It needs a paid API key"
+    "created_at": "2026-12-31T18:53:47.322628Z",
+    "due_at": "2027-01-07T18:53:47.322628Z",
+    "fulfilled_at": "",
+    "fulfilled_repo": "",
+    "keywords": [
+      "show",
+      "devtools"
+    ],
+    "kind": "cover_theme",
+    "poll_type": "reality_check",
+    "question": "Devtools posts got more attention last week. Coincidence?",
+    "status": "open",
+    "tied": false,
+    "topics": [
+      "devtools"
+    ],
+    "votes": 4,
+    "winner_key": "more_of_it",
+    "winner_label": "Show more Devtools tools"
   },
   "publish_failures": {},
   "published": {
