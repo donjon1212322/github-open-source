@@ -1987,13 +1987,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5418659,
-      "finished_at": "2026-12-30T22:24:14.366824Z",
+      "devto_id": 5427607,
+      "finished_at": "2026-12-31T22:24:07.470072Z",
       "published": true,
-      "title": "Qwen-Image-3.5 + MiniCPM-o 5.5: Local Multimodal Models, Open Vision Suites, and Desktop Agents",
-      "topic_key": "multimodal-models",
-      "url": "https://dev.to/githubopensource/qwen-image-35-minicpm-o-55-local-multimodal-models-open-vision-suites-and-desktop-agents-2ckk",
-      "words": 1097
+      "title": "Local Quantization Leaderboards, Million-Token Memory Optimization, and Multimodal MiniCPM-o 5.5",
+      "topic_key": "local-llms-and-memory",
+      "url": "https://dev.to/githubopensource/local-quantization-leaderboards-million-token-memory-optimization-and-multimodal-minicpm-o-55-1bn5",
+      "words": 1084
     },
     "poll-close": {
       "finished_at": "2026-12-31T18:53:47.322799Z",
@@ -9003,6 +9003,7 @@
         "Qwen4-35B-A3B"
       ],
       "narrative_hook": "Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.",
+      "news_cover_url": "https://i.ibb.co/Dmgmyqs/project-news-cover-f0f3e8919a89.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.</b>\n\n🧬 <b>In this brief:</b> PhaseQwen4-35B-A3B · MiniCPM-o 5.5 · Gemini Titanium · Muse Glimmer 1.5 · DeepSeek V4.1 Flash\n\n<b>1/ PhaseQwen4-35B-A3B KV-State Optimization</b>\nDevelopers released a 35 billion parameter model on Hugging Face that runs a million tokens in roughly 2 GB of GPU memory.\nBy altering the geometry of the KV-state rather than changing base weights, the model delivers 43 tokens per second.\nIt proves that memory limits in long-context agents are driven by KV-state geometry rather than hardware constraints.\n<i>the model card and code are up on Hugging Face</i>\n\n<b>2/ MiniCPM-o 5.5 Desktop App</b>\nOpenBMB released the open-weights MiniCPM-o 5.5 model alongside the CPM-o Desktop application.\nThe app allows voice interaction, screen viewing, and task interruption while background models handle coding tools like Claude Code or Codex.\nIt brings fully multimodal, low-latency local voice and vision agents directly to local developer workflows.\n<i>weights and repository are available on Hugging Face and GitHub</i>\n\n<b>3/ Gemini Titanium Cybersecurity Model</b>\nGoogle showed Gemini Titanium, a specialized model built for cybersecurity defense, vulnerability discovery, and malware analysis.\nEarly testing with security researchers uncovered over 100 unknown vulnerabilities in 48 hours.\nIt marks a shift toward specialized frontier models trained explicitly for offensive and defensive security operations.\n<i>announced on the official Google blog</i>\n\n<b>4/ OpenEvals Local LLM Quantization Leaderboard</b>\nOpenEvals launched a Hugging Face leaderboard tracking quantizations of local models tested via agent Pi and terminal tasks.\nEntries include Muse Glimmer 1.5, Qwen variants, and an extremely compressed 233 GB DeepSeek V4.1 Flash model.\nIt gives developers empirical baseline data on how heavily compressed local quants perform on actual coding and terminal tasks.\n<i>leaderboard is live on Hugging Face spaces</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>ByteDance SeedWorld 1.0 Preview interactive world generator</i>\n◻️ <i>OpenAI Codex limit resets and scheduling</i>\n◻️ <i>Grok 4.8 code references and beta testing</i>\n\n<i>How are you currently handling context memory limits in your local agent setups?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-31T12:49:47.503315Z",
