@@ -193,15 +193,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-12-16",
-      "fingerprint": "2026-12-16|True|published|0|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
-      "date": "2026-12-16",
       "fingerprint": "2026-12-16|False|news_already_published|0|0.0000|0",
       "kept": 0,
       "published": false,
@@ -460,21 +451,29 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2026-12-31",
+      "fingerprint": "2026-12-31|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
     "clusters": {
       "https://arxiv.org/abs/2611.13610": "2026-12-30",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-31",
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "2026-12-29",
       "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29",
       "https://github.com/anomalyco/bloodshot": "2026-12-27",
       "https://github.com/arahim3/kaggle-tpu-lab": "2026-12-29",
       "https://github.com/ashhart/hkv": "2026-12-27",
       "https://github.com/constantterm/gln": "2026-12-29",
-      "https://github.com/darealneoncoder/neonsilicon": "2026-12-26",
       "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
       "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
-      "https://github.com/kleinlee/dh_live": "2026-12-26",
       "https://github.com/libreyolo/libreyolo26": "2026-12-30",
       "https://github.com/liteloadercc/claude-risk-control-report/blob/main/readme.en.md": "2026-12-28",
       "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
@@ -483,61 +482,61 @@
       "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-29",
       "https://github.com/openai/math/blob/main/history.md": "2026-12-28",
       "https://github.com/walidboulanouar/freefall": "2026-12-30",
-      "https://help.openai.com/en/articles/20001498-how-resets-work-in-codex": "2026-12-26",
-      "https://huggingface.co/anindya121/llama-nova-1b-chat": "2026-12-26",
-      "https://huggingface.co/inclusionai/ling-3.3-flash": "2026-12-26",
       "https://huggingface.co/occ-ai/occ-4b": "2026-12-29",
+      "https://huggingface.co/openbmb/minicpm-o-5_5": "2026-12-31",
       "https://huggingface.co/openbmb/minicpm-o-5_5-gguf": "2026-12-30",
+      "https://huggingface.co/spaces/openevals/local-llm-leaderboard": "2026-12-31",
       "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
+      "https://huggingface.co/unifiedenergy11/phaseqwen4-35b-a3b": "2026-12-31",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
-      "https://openrouter.ai/blog/announcements/verified-zdr": "2026-12-26",
       "https://openrouter.ai/prime-intellect/intellect-4": "2026-12-29",
       "https://qwen.ai/blog": "2026-12-30",
       "https://www.anthropic.com/research/ai-assistance-coding-skills": "2026-12-27",
-      "https://www.anthropic.com/research/wellbeing-ai-use": "2026-12-26",
       "story:cursor-live-apps": "2026-12-27",
       "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
+      "text:anthropic-отключила-spacex-и-tesla-от-своих": "2026-12-31",
       "text:anthropic-поймали-на-скрытой-проверке-компьютеров-внутри": "2026-12-30",
       "text:daily-ai-brief-dec-25-spacexsi-elon": "2026-12-29",
       "text:google-deepmind-is-rolling-out-cryptanalysis-safeguards": "2026-12-28",
       "text:google-gemini-quota-on-antigravity-has-been": "2026-12-30",
-      "text:google-сбросила-квоту-gemini-в-antigravity-к": "2026-12-26",
       "text:imagine-if-its-already-2027-and-you": "2026-12-29",
-      "text:openai-codex-rate-limits-are-getting-a": "2026-12-26",
       "text:spacexsi-are-we-getting-a-hint-that": "2026-12-28",
+      "text:spacexsi-grok-48-has-appeared-in-grok": "2026-12-31",
       "text:telegram-tinyasr-is-now-the-top-trending": "2026-12-30",
-      "text:zai-снова-раздат-по-100-млн-бесплатных": "2026-12-26",
       "text:аноним-выложил-на-github-18-миллионов-строк": "2026-12-30",
+      "text:в-openai-извинились-за-слишком-частые-сбросы": "2026-12-31",
       "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:варун-мохан-снова-сбрасывает-квоту-gemini-всем": "2026-12-29",
+      "text:китайцы-выкатили-конкурента-google-genie-bytedance-представила": "2026-12-31",
+      "text:коротко-о-происходящем": "2026-12-31",
       "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
       "text:тем-временем-сэм-альтман-строит-себе-бункер": "2026-12-30",
       "text:чел-снял-свой-стол-на-iphone-и": "2026-12-28",
-      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27"
+      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
+      "text:яндекс-придумал-новогодний-юзкейс-для-imagetovideo-теперь": "2026-12-31"
     },
     "stories": {
+      "35b a3b optimization phaseqwen4 state": "2026-12-31",
       "abelian math openai proofs varieties": "2026-12-28",
       "accelerator fpga llm": "2026-12-28",
-      "accelerator neonsilicon simulation": "2026-12-26",
       "agenticfocus": "2026-12-30",
       "airi occ": "2026-12-29",
       "anthropic assistant coding study": "2026-12-27",
-      "avatars browser live mini": "2026-12-26",
+      "app desktop minicpm": "2026-12-31",
       "bloodshot engine": "2026-12-27",
       "breach environment gemini google test": "2026-12-29",
-      "budget nova training zero": "2026-12-26",
       "claude desktop hidden scanner system": "2026-12-28",
       "cli harness tooling updates": "2026-12-29",
       "clusters free google kaggle tpu": "2026-12-29",
       "conceptual rigging smooth": "2026-12-27",
+      "cybersecurity gemini titanium": "2026-12-31",
       "expert forecast moe": "2026-12-27",
       "flash hy4 tencent": "2026-12-28",
-      "flash ling": "2026-12-26",
       "freefall": "2026-12-30",
       "hkv horizonkv": "2026-12-27",
       "image qwen": "2026-12-30",
       "intellect openrouter prime": "2026-12-29",
-      "launch openrouter verified zdr": "2026-12-26",
+      "leaderboard llm local openevals quantization": "2026-12-31",
       "libreyolo": "2026-12-30",
       "local recognition speech tinyasr": "2026-12-28",
       "minicpm": "2026-12-30"
@@ -1872,8 +1871,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-30",
-    "units": 36
+    "day": "2026-12-31",
+    "units": 9
   },
   "gemini_window": [
     [
@@ -1953,8 +1952,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-30T21:48:51.757791Z",
-      "reason": "already_published"
+      "finished_at": "2026-12-31T12:49:47.503470Z",
+      "reason": "published",
+      "telegram_message_id": 3789
     },
     "news-article": {
       "devto_id": 5418659,
@@ -8860,6 +8860,107 @@
           "views": 59
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** OpenEvals launched a Hugging Face quantization leaderboard tracking local coding models, OpenBMB released the multimodal MiniCPM-o 5.5 desktop app, and PhaseQwen4-35B-A3B introduced memory-optimized million-token KV-states.\n\nHugging Face hosts a new wave of local quantization leaderboards and memory-optimized architectures that change how we deploy code assistants and terminal agents. Local inference is no longer just about squeezing a model into VRAM; it is about altering KV-state geometries and testing compressed quants against real terminal tasks. This week brings specific updates across model efficiency, multimodal voice tools, and specialized security systems.\n\n## What actually moved today\n\nThe landscape for local and specialized models shifted this week as several key projects moved from repository commits to public evaluation. Developers now have empirical benchmarks for heavily compressed models running on consumer hardware, alongside new tooling for multimodal local interaction. Rather than relying on static parameter counts, the focus has shifted entirely to execution efficiency and context retention. The infrastructure supporting local execution is maturing rapidly, providing clear quantitative metrics for trade-offs between quantization levels and task accuracy.\n\nEvaluating these updates requires looking past the marketing copy and examining the underlying architecture changes. Memory constraints that previously forced developers to offload to cloud APIs are being mitigated through clever state geometry adjustments and rigorous community benchmarks. These shifts directly impact daily development workflows, particularly for engineers building local agents or working within strict hardware boundaries.\n\n## The model watch\n\n### PhaseQwen4-35B-A3B\n\nPhaseQwen4-35B-A3B is a 35 billion parameter model released on Hugging Face that runs a million tokens in roughly 2 GB of GPU memory. By altering the geometry of the KV-state rather than changing base weights, the model delivers 43 tokens per second during long-context execution. This proves that memory limits in long-context agents are driven by KV-state geometry rather than pure hardware constraints. Developers should re-run their long-context retrieval evals using this geometry adjustment to see if it eliminates the OOM errors common in dense multi-file codebases. The model card and code are fully available on Hugging Face, allowing immediate inspection of the altered attention mechanisms and state caching routines.\n\n### MiniCPM-o 5.5\n\nOpenBMB released the open-weights MiniCPM-o 5.5 model alongside the CPM-o Desktop application, bringing native voice interaction and screen viewing to local setups. The desktop application allows real-time voice interaction and task interruption while background models handle heavier coding tools like Claude Code or Codex. This brings fully multimodal, low-latency local voice and vision agents directly into local developer workflows without routing audio streams to external cloud providers. The weights and repository are available on Hugging Face and GitHub, making it straightforward to integrate into local development loops for hands-free refactoring or visual debugging sessions.\n\n### Gemini Titanium\n\nGoogle announced Gemini Titanium, a specialized model built for cybersecurity defense, vulnerability discovery, and malware analysis. Early testing with security researchers uncovered over 100 unknown vulnerabilities in 48 hours of targeted scanning and code review. This marks a shift toward specialized frontier models trained explicitly for offensive and defensive security operations rather than general-purpose conversational tasks. Developers working on secure software development lifecycles should examine how these specialized outputs differ from standard code completion models when analyzing legacy codebases for zero-day vulnerabilities.\n\n### OpenEvals Local LLM Quantization Leaderboard\n\nOpenEvals launched a Hugging Face leaderboard tracking quantizations of local models tested via agent Pi and terminal tasks. The leaderboard features entries like Muse Glimmer 1.5, Qwen variants, and an extremely compressed 233 GB DeepSeek V4.1 Flash model. This gives developers empirical baseline data on how heavily compressed local quants perform on actual coding and terminal tasks rather than synthetic academic benchmarks. You should re-run your standard terminal automation scripts against these new quants to measure degradation in multi-step tool use and command generation.\n\n| Item Category | Confirmed Status | Evidence Base |\n| --- | --- | --- |\n| PhaseQwen4-35B-A3B | Official Release | Hugging Face model card and code |\n| MiniCPM-o 5.5 | Official Release | Hugging Face and GitHub repository |\n| Gemini Titanium | Research Report | Official Google blog announcement |\n| OpenEvals Leaderboard | Official Release | Live Hugging Face spaces leaderboard |\n| SeedWorld 1.0 Preview | Unconfirmed | Leaked developer screenshots |\n\n## Rumours, clearly labelled\n\nSeveral unverified items surfaced this week that have not been officially confirmed by their respective maintainers. ByteDance SeedWorld 1.0 Preview has been circulating as an interactive world generator through various developer forums, but no official repository or public API access has been established. OpenAI Codex limit resets and scheduling changes have also been discussed in community chat channels without official platform documentation. Additionally, code references and beta testing details for Grok 4.8 appeared in third-party dependency trees, but these remain strictly in the rumor category until an official release or stable changelog is published.\n\n## Odd finds and small tools\n\nAmidst the larger model releases, several smaller tools and collections provide immediate utility for local development setups. The OpenEvals quantization space includes niche scripts for measuring exact token throughput under extreme memory pressure. Another small find is a lightweight wrapper for local voice interrupt handling designed to work alongside CLI coding assistants. These utilities are often more practical for daily engineering tasks than deploying a massive frontier model locally.\n\n## What I would try this weekend\n\nI would start by pulling PhaseQwen4-35B-A3B and testing its million-token retrieval limits against a massive legacy repository to check memory consumption and speed. Next, I would spin up the MiniCPM-o 5.5 desktop app to test real-time voice interruption while running a local refactoring script in a separate terminal window. Finally, I would check the OpenEvals leaderboard to find the most aggressive quantization of DeepSeek V4.1 Flash and run a suite of terminal automation tasks to evaluate practical code generation degradation.\n\n## Where this leaves us\n\nWe are seeing a clear bifurcation between massive frontier models and highly specialized, memory-optimized local architectures. While models like Gemini Titanium push the boundaries of domain-specific security analysis, KV-state optimizations like those in PhaseQwen4-35B-A3B make million-token contexts viable on modest hardware. However, the long-term stability of heavily compressed quants on complex, multi-file agent workflows remains largely unknown. Empirical benchmarks from platforms like OpenEvals help bridge the gap, but developers must still validate these models against their specific codebases before deploying them to production environments.\n\nWhat specific hardware bottlenecks are you running into when trying to host million-token context windows locally?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Local Quantization Leaderboards, Million-Token Memory Optimization, and Multimodal MiniCPM-o 5.5",
+      "brief": {
+        "card_hook": "Running a million tokens in 2 GB of memory on a laptop.",
+        "card_hook_alt": "Local multimodal voice agents that let you interrupt them mid-task.",
+        "card_hook_alt_raw": "Local multimodal voice agents that let you interrupt them mid-task.",
+        "card_hook_raw": "Running a million tokens in 2 GB of memory on a laptop.",
+        "discussion_question": "How are you currently handling context memory limits in your local agent setups?",
+        "headline": "Three new models and a local quantization leaderboard landed on Hugging Face this week.",
+        "hook": "8 exact names, 3 official launches, 0 only announced, 1 unverified claim. PhaseQwen4-35B-A3B leads the watch — what would you actually re-run first?",
+        "models": [
+          "PhaseQwen4-35B-A3B",
+          "MiniCPM-o 5.5",
+          "Gemini Titanium",
+          "Muse Glimmer 1.5",
+          "DeepSeek V4.1 Flash",
+          "SeedWorld 1.0 Preview",
+          "Grok 4.8",
+          "Qwen4-35B-A3B"
+        ],
+        "narrative_hook": "Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.",
+        "stories": [
+          {
+            "basis": "the model card and code are up on Hugging Face",
+            "bullets": [
+              "Developers released a 35 billion parameter model on Hugging Face that runs a million tokens in roughly 2 GB of GPU memory.",
+              "By altering the geometry of the KV-state rather than changing base weights, the model delivers 43 tokens per second."
+            ],
+            "status": "official_release",
+            "title": "PhaseQwen4-35B-A3B KV-State Optimization",
+            "why": "It proves that memory limits in long-context agents are driven by KV-state geometry rather than hardware constraints."
+          },
+          {
+            "basis": "weights and repository are available on Hugging Face and GitHub",
+            "bullets": [
+              "OpenBMB released the open-weights MiniCPM-o 5.5 model alongside the CPM-o Desktop application.",
+              "The app allows voice interaction, screen viewing, and task interruption while background models handle coding tools like Claude Code or Codex."
+            ],
+            "status": "official_release",
+            "title": "MiniCPM-o 5.5 Desktop App",
+            "why": "It brings fully multimodal, low-latency local voice and vision agents directly to local developer workflows."
+          },
+          {
+            "basis": "announced on the official Google blog",
+            "bullets": [
+              "Google showed Gemini Titanium, a specialized model built for cybersecurity defense, vulnerability discovery, and malware analysis.",
+              "Early testing with security researchers uncovered over 100 unknown vulnerabilities in 48 hours."
+            ],
+            "status": "research_report",
+            "title": "Gemini Titanium Cybersecurity Model",
+            "why": "It marks a shift toward specialized frontier models trained explicitly for offensive and defensive security operations."
+          },
+          {
+            "basis": "leaderboard is live on Hugging Face spaces",
+            "bullets": [
+              "OpenEvals launched a Hugging Face leaderboard tracking quantizations of local models tested via agent Pi and terminal tasks.",
+              "Entries include Muse Glimmer 1.5, Qwen variants, and an extremely compressed 233 GB DeepSeek V4.1 Flash model."
+            ],
+            "status": "official_release",
+            "title": "OpenEvals Local LLM Quantization Leaderboard",
+            "why": "It gives developers empirical baseline data on how heavily compressed local quants perform on actual coding and terminal tasks."
+          }
+        ],
+        "summary": "This week features local quantization benchmarks from OpenEvals, OpenBMB's multimodal MiniCPM-o 5.5, a memory-optimized Qwen variant handling a million tokens, and Google's new cybersecurity model Gemini Titanium.",
+        "unconfirmed_claims": [
+          "ByteDance SeedWorld 1.0 Preview interactive world generator",
+          "OpenAI Codex limit resets and scheduling",
+          "Grok 4.8 code references and beta testing"
+        ],
+        "why_devs": "These updates directly impact how efficiently we can run local inference, manage massive context windows, and integrate multimodal voice assistants into our coding loops."
+      },
+      "headline": "Three new models and a local quantization leaderboard landed on Hugging Face this week.",
+      "image_url": "https://i.ibb.co/0ph77XQC/ai-brief-2980a98a2ff9.png",
+      "models": [
+        "PhaseQwen4-35B-A3B",
+        "MiniCPM-o 5.5",
+        "Gemini Titanium",
+        "Muse Glimmer 1.5",
+        "DeepSeek V4.1 Flash",
+        "SeedWorld 1.0 Preview",
+        "Grok 4.8",
+        "Qwen4-35B-A3B"
+      ],
+      "narrative_hook": "Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.</b>\n\n🧬 <b>In this brief:</b> PhaseQwen4-35B-A3B · MiniCPM-o 5.5 · Gemini Titanium · Muse Glimmer 1.5 · DeepSeek V4.1 Flash\n\n<b>1/ PhaseQwen4-35B-A3B KV-State Optimization</b>\nDevelopers released a 35 billion parameter model on Hugging Face that runs a million tokens in roughly 2 GB of GPU memory.\nBy altering the geometry of the KV-state rather than changing base weights, the model delivers 43 tokens per second.\nIt proves that memory limits in long-context agents are driven by KV-state geometry rather than hardware constraints.\n<i>the model card and code are up on Hugging Face</i>\n\n<b>2/ MiniCPM-o 5.5 Desktop App</b>\nOpenBMB released the open-weights MiniCPM-o 5.5 model alongside the CPM-o Desktop application.\nThe app allows voice interaction, screen viewing, and task interruption while background models handle coding tools like Claude Code or Codex.\nIt brings fully multimodal, low-latency local voice and vision agents directly to local developer workflows.\n<i>weights and repository are available on Hugging Face and GitHub</i>\n\n<b>3/ Gemini Titanium Cybersecurity Model</b>\nGoogle showed Gemini Titanium, a specialized model built for cybersecurity defense, vulnerability discovery, and malware analysis.\nEarly testing with security researchers uncovered over 100 unknown vulnerabilities in 48 hours.\nIt marks a shift toward specialized frontier models trained explicitly for offensive and defensive security operations.\n<i>announced on the official Google blog</i>\n\n<b>4/ OpenEvals Local LLM Quantization Leaderboard</b>\nOpenEvals launched a Hugging Face leaderboard tracking quantizations of local models tested via agent Pi and terminal tasks.\nEntries include Muse Glimmer 1.5, Qwen variants, and an extremely compressed 233 GB DeepSeek V4.1 Flash model.\nIt gives developers empirical baseline data on how heavily compressed local quants perform on actual coding and terminal tasks.\n<i>leaderboard is live on Hugging Face spaces</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>ByteDance SeedWorld 1.0 Preview interactive world generator</i>\n◻️ <i>OpenAI Codex limit resets and scheduling</i>\n◻️ <i>Grok 4.8 code references and beta testing</i>\n\n<i>How are you currently handling context memory limits in your local agent setups?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2026-12-31T12:49:47.503315Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "research_report",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3789,
+      "topic_key": "local-llms-and-memory",
+      "video_id": "tg-20261231-cf8e8070d1",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -38344,14 +38445,14 @@
   "rumour_memory": {
     "2027 already don grok imagine you": "2026-12-29",
     "2027 availability grok rumours": "2026-12-29",
-    "aileak engineer roadmap zip": "2026-12-27",
     "anonymous code contains github langlands lean lines million problems program solving upload": "2026-12-30",
-    "anthropic claude developing pages playable": "2026-12-27",
     "antigravity gemini quota reset users": "2026-12-30",
     "astra desk gpt prompts shooter six tactical turned user using": "2026-12-28",
+    "beta code grok references testing": "2026-12-31",
     "brief daily": "2026-12-29",
+    "bytedance generator interactive preview seedworld world": "2026-12-31",
     "carbon cryptanalysis deepmind gemini google neon rolling safeguards": "2026-12-28",
-    "christmas codex limit resets": "2026-12-27",
+    "codex limit openai resets scheduling": "2026-12-31",
     "face hugging model speech tinyasr top trending": "2026-12-30",
     "grok hints release": "2026-12-28"
   },
