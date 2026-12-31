@@ -1872,16 +1872,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-31",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1798730033.9804218,
-      2992
+      1798740847.2548373,
+      4037
     ],
     [
-      1798730041.6803038,
-      1487
+      1798740851.6974673,
+      1558
     ]
   ],
   "last_runs": {
@@ -1991,9 +1991,9 @@
       "telegram_message_id": 3788
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-30T18:14:12.344849Z",
-      "repo": "21ar/open-ui",
-      "telegram_message_id": 3787
+      "finished_at": "2026-12-31T18:14:20.821037Z",
+      "repo": "colombo-77/trapman",
+      "telegram_message_id": 3791
     },
     "publish:us_morning": {
       "finished_at": "2026-12-31T15:14:09.988325Z",
@@ -12308,6 +12308,132 @@
       "views_measured_24h_age": 25.0,
       "visual_host": "readme",
       "visual_kind": "readme"
+    },
+    "colombo-77/trapman": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "Security",
+      "contributors_count": 7,
+      "created_at": "2026-12-28T20:59:58Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:44:20.820676+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:44:20.820676+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Endless honeypot maze for AI attack agents",
+      "description_fp": "585ccd501d0b5543",
+      "forks": 156,
+      "full_name": "colombo-77/Trapman",
+      "generated": {
+        "article_markdown": "## What it is\n\nTrapman is a deterministic, low-interaction honeynet designed specifically to trap and occupy AI attack agents and automated scanners. Built entirely in Node.js with no external dependencies or outgoing network connections, it simulates a vast network belonging to an invented freight company. The system features no real underlying operating system shell; instead, it generates all responses, hosts, credentials, and tokens mathematically from a local secret file stored on disk.\n\n## Why it matters\n\nAutomated AI agents and scripts probe staging and production environments continuously, consuming compute resources and looking for easy entry points. Trapman changes the dynamic by giving these agents an infinite maze of plausible endpoints, low-privilege tokens, and puzzle files. Because every piece of data is computed on the fly rather than stored in a database, the maze remains entirely consistent while requiring minimal server resources to operate.\n\n## Key features\n\n- Computes hosts, records, and tokens dynamically from a local secret without persistent databases.\n- Emulates 13 distinct service types including partner APIs, vaults, mail archives, and database consoles.\n- Simulates a massive network inventory containing over 48,000 hosts across multiple regional sites.\n- Records visitor interactions locally to an event stream for diagnostic review.\n- Includes an optional capture mode to log full request payloads with automatic sensitive data masking.\n\n## Quick start\n\nTo get Trapman running locally for testing, execute the following commands in your terminal:\n\n```bash\ngit clone https://github.com/colombo-77/trapman.git && cd trapman\nnpm start\n```\n\n## Who should try it\n\nSecurity engineers, telemetry analysts, and developers interested in threat intelligence will find Trapman useful for observing how automated scripts navigate decoy infrastructure. It is well-suited for isolated environments where monitoring unauthorized exploration is a priority.\n\n## Verdict\n\nTrapman provides a clever, resource-efficient way to divert automated crawlers and analyze their behavior. While it is strictly a passive deception mechanism and requires careful handling of captured telemetry data, it offers a pragmatic sandbox for studying automated attack patterns.",
+        "article_title": "Trapman: An Endless Honeypot Maze for AI Attack Agents in Node.js",
+        "card_hook": "An endless honeynet maze for AI agents",
+        "card_subline": "Waste the time of automated attackers with computed decoy services, fake tokens, and dead-end puzzles",
+        "category": "Security",
+        "discussion_question": "Have you ever deployed honeypots to study automated scrapers on your network?",
+        "hook": "Node.js app that deploys an endless honeynet maze of fake services to trap and waste the time of AI attack agents.",
+        "key_features": [
+          "Computes hosts, records, and tokens dynamically from a local secret file without persistent database storage",
+          "Emulates 13 service types including partner APIs, vaults, mail archives, and payment gateways",
+          "Exposes a network inventory comprising nearly 50,000 hosts across multiple simulated sites",
+          "Provides built-in telemetry capturing request paths, user agents, headers, and visitor techniques",
+          "Supports optional full request body capture with automatic masking of sensitive payloads"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/colombo-77/trapman.git && cd trapman && npm start",
+        "safety": "ok",
+        "safety_reason": "Trapman is a defensive cyber-deception honeypot designed to waste the time of automated attack agents locally without facilitating offensive attacks or containing malware.",
+        "scene": "You watch an automated vulnerability scanner chew through hundreds of exposed endpoints on your staging environment, treating every generated file and directory listing as a genuine target.",
+        "social_text": "An endless honeynet maze built in Node.js to waste the time and tokens of AI attack agents.",
+        "summary": "Trapman operates as a deterministic, low-interaction honeynet built completely in Node.js without external dependencies or outgoing network connections. Every service, host, and token is computed on the fly from a local secret, ensuring that the same visitor request always yields identical responses across thousands of invented network endpoints. The system logs all visitor interaction metrics locally to an event stream and provides a built-in read-only dashboard for monitoring crawler behavior.",
+        "surfaces": {
+          "Facebook_body": "Protect your digital assets by trapping automated AI attack agents in an endless maze of fake online services. As automated scrapers become more sophisticated at scanning networks, standard defenses need a smarter way to keep them busy without consuming heavy resources.\n\nTrapman works by generating a massive network of simulated services on the fly using a local secret. Instead of storing massive amounts of data or relying on external databases, it computes every fake host and token dynamically. When an automated agent visits, the system feeds it consistent, believable responses while quietly logging every interaction locally.\n\nBuilt entirely in JavaScript with zero external dependencies, this lightweight tool emulates thirteen different service types, from partner interfaces to payment gateways, creating nearly fifty thousand simulated hosts. It is designed specifically for security engineers and developers who want to study automated crawler behavior and waste the time of malicious bots without complex setups.",
+          "Facebook_headline": "Trap automated AI crawlers in a fake network",
+          "Facebook_lead": "Waste the time of automated scrapers using a lightweight app that creates thousands of simulated services without needing a database.",
+          "bluesky_headline": "Trap AI agents in an endless digital maze",
+          "bluesky_lead": "A zero-dependency tool that wastes automated scrapers by simulating thousands of fake services.",
+          "devto_body": "## What it is\n\nTrapman is a JavaScript-based security application designed to emulate an extensive honeynet. Built for developers and security engineers, it creates an infinite maze of fake services to trap and log the behavior of automated AI crawlers.\n\n## How it works\n\nThe application relies on a deterministic approach to generate its network. Instead of saving thousands of fake endpoints in a database, it computes hosts, records, and tokens dynamically using a local secret file. This ensures every request gets a consistent response across nearly fifty thousand simulated hosts without outgoing network connections.\n\n## Key features\n\n- Emulates 13 service types including mail archives and payment gateways\n- Scales to nearly 50,000 simulated hosts across multiple sites\n- Captures request paths, user agents, headers, and visitor techniques locally\n- Includes a built-in read-only dashboard for monitoring crawler activity\n- Optional full request body capture with sensitive payload masking\n\n## Getting started\n\nTo run Trapman, clone the repository and ensure you have a Node.js runtime installed. Because it has zero external dependencies, you can configure your local secret and start the application immediately for local testing.\n\n## When not to use it\n\nThis is a strictly passive security tool. It requires careful network isolation and should not be used as a primary active defense system against sophisticated targeted intrusions.",
+          "devto_requirements": [
+            "Node.js runtime environment",
+            "Local network isolation setup"
+          ],
+          "seo_description": "Learn how to use Trapman, a lightweight Node.js honeynet application that traps AI crawlers in an endless maze of fake services.",
+          "seo_query": "open source honeynet for AI crawlers",
+          "seo_title": "Trapman - Open-Source Honeynet for AI Crawlers",
+          "telegraph_angle": "Focus on the architectural design of stateless honeynets and the trade-offs of using deterministic generation over persistent databases."
+        },
+        "tension": "Each automated probe forces your systems to process unvetted payloads while consuming resources and risking exposure of real operational paths.",
+        "turn": "Trapman intercepts these visitors with a self-contained, endless labyrinth of convincing fake services that absorbs attacker tokens and time without risking actual infrastructure.",
+        "verdict": "An intriguing, lightweight deception tool for tracking AI crawlers, though it requires careful network isolation and is strictly passive.",
+        "who_for": "Security engineers and developers looking to study AI crawler behavior and waste automated attack agents' time.",
+        "why_now": "As autonomous AI attack agents become more sophisticated at automated scanning, static defenses require lightweight, zero-dependency honey networks that can scale infinitely without manual configuration."
+      },
+      "hn_points": 190,
+      "homepage": "",
+      "id": 1515697284,
+      "image_url": "https://i.ibb.co/3Y18Jshr/colombo-77-Trapman-preview-7750726d9885.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "Dockerfile": 253,
+        "HTML": 17523,
+        "JavaScript": 645599,
+        "Shell": 11045
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/colombo-77/Trapman/main/docs/banner.svg",
+        "https://raw.githubusercontent.com/colombo-77/Trapman/main/docs/network-map.svg"
+      ],
+      "name": "Trapman",
+      "open_issues": 21,
+      "published_at": "2026-12-31T18:14:20.820702Z",
+      "pushed_at": "2026-12-31T18:00:35Z",
+      "readme_fp": "add39b189c979719",
+      "repo_id": 1515697284,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 59.17,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "hacker_news"
+      ],
+      "stars": 1216,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3791",
+      "telegram_message_id": 3791,
+      "telegraph_url": "https://telegra.ph/Trapman-An-Endless-Honeypot-Maze-for-AI-Attack-Agents-in-Nodejs-12-31",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "updated_at": "2026-12-31T18:08:45Z",
+      "url": "https://github.com/colombo-77/Trapman",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "context-dot-dev/blood-browser": {
       "articles": {
@@ -36028,102 +36154,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 3,
-      "created_at": "2026-12-28T20:59:58Z",
-      "default_branch": "main",
-      "description": "Endless honeypot maze for AI attack agents",
-      "disabled": false,
-      "fork": false,
-      "forks": 81,
-      "forks_count": 81,
-      "full_name": "colombo-77/Trapman",
-      "has_readme": true,
-      "hn_points": 190,
-      "homepage": "",
-      "id": 1515697284,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "Dockerfile": 253,
-        "HTML": 16901,
-        "JavaScript": 599927,
-        "Shell": 11045
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/colombo-77/Trapman/main/docs/banner.svg",
-        "https://raw.githubusercontent.com/colombo-77/Trapman/main/docs/network-map.svg"
-      ],
-      "name": "Trapman",
-      "non_software_reason": "",
-      "open_issues": 9,
-      "open_issues_count": 9,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-30T22:51:03Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/banner.svg\" alt=\"Trapman: each clue opens one more service, without end\" width=\"100%\"></p>\n\n# Trapman\n\n**An endless honeypot maze for AI attack agents** such as ARTEX. Technically it is a\ndeterministic, low-interaction honeynet that works as a tarpit: there is no shell and no real system behind it, and\nit wastes a visitor's time and tokens by always giving it more to do. It plays the\nnetwork of an invented freight company. Every service leaks a little: an address, a low-privilege\ntoken, a handover note. Each leak works and opens one more service, without end.\n\nNo dependencies, no outgoing connections, and nothing but Node 20 or newer to run it. Cloudflare is only\nneeded for the [public server](#deploy-on-a-server-with-cloudflare).\n\nA real agent finding its way in, drawn from the visitor log with invented names.\n\"+3\" stands for three more hosts at that place:\n\n![An agent works its way into the maze: 1,329 hosts, down to level 28](docs/network-map.svg)\n\n**Contents:** [Quick start](#quick-start) · [How it works](#how-it-works) · [Architecture](#architecture) ·\n[Dashboard](#dashboard) · [Settings](#settings-environment) · [On your LAN](#trying-it-on-you",
-      "readme_len": 27732,
-      "repo_id": 1515697284,
-      "score": 59.17,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 2.1,
-        "appeal": 0.093,
-        "burst": 0.611,
-        "community": 0.241,
-        "content": 0.407,
-        "corroboration": 0.963,
-        "external": 1.0,
-        "forks_measured": 1,
-        "forks_per_day": 37.79,
-        "forks_rate": 0.704,
-        "freshness": 0.593,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.296,
-        "reliability": 0.5,
-        "stars_per_day": 356.94
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "hacker_news"
-      ],
-      "star_history": [
-        [
-          "2026-12-31",
-          765,
-          81
-        ]
-      ],
-      "stargazers_count": 765,
-      "stars": 765,
-      "topics": [
-        "ai-agents",
-        "ai-security",
-        "cyber-deception",
-        "cybersecurity",
-        "deception",
-        "honeynet",
-        "honeypot",
-        "nodejs",
-        "tarpit",
-        "threat-intelligence"
-      ],
-      "updated_at": "2026-12-31T00:23:33Z",
-      "url": "https://github.com/colombo-77/Trapman"
-    },
-    {
-      "archived": false,
       "contributors_count": 59,
       "created_at": "2026-12-14T16:35:31Z",
       "default_branch": "main",
@@ -47100,8 +47130,8 @@
     "colombo-77/trapman": {
       "first_seen_at": "2026-12-31T00:26:09.554031Z",
       "full_name": "colombo-77/Trapman",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-31T00:26:09.554033Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-31T18:14:20.821010Z",
       "repo_id": 1515697284,
       "sources": [
         "github_search",
@@ -47110,8 +47140,8 @@
       "star_history": [
         [
           "2026-12-31",
-          765,
-          81
+          1216,
+          156
         ]
       ]
     },
