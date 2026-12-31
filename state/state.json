@@ -1872,16 +1872,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-31",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1798679630.7967062,
-      4001
+      1798730033.9804218,
+      2992
     ],
     [
-      1798679637.775808,
-      1501
+      1798730041.6803038,
+      1487
     ]
   ],
   "last_runs": {
@@ -1996,9 +1996,9 @@
       "telegram_message_id": 3787
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-30T15:14:10.419159Z",
-      "repo": "yetone/alma",
-      "telegram_message_id": 3786
+      "finished_at": "2026-12-31T15:14:09.988325Z",
+      "repo": "s-kris/transfuse",
+      "telegram_message_id": 3790
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -29828,6 +29828,124 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "s-kris/transfuse": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 5,
+      "created_at": "2026-12-29T10:14:30Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
+      "description_fp": "9626b26fcf2f064a",
+      "forks": 41,
+      "full_name": "s-kris/transfuse",
+      "generated": {
+        "article_markdown": "## What it is\n\nTransfuse is an open-source API client designed for Mac, Windows, and Linux that strips away cloud sync, accounts, and heavy runtime overhead. Weighing in at just over two megabytes, it provides a streamlined interface for testing HTTP queries, WebSockets, gRPC, and GraphQL endpoints without consuming hundreds of megabytes of memory.\n\n## Why it matters\n\nModern developer tooling has increasingly drifted toward heavy, cloud-dependent applications that demand authentication and constant telemetry just to send local requests. Transfuse returns to a simpler model where your work stays entirely on your machine in plain text format.\n\n## Key features\n\n- Imports Postman, Bruno, OpenAPI, and Swagger configurations effortlessly\n- Saves requests as standard .http files inside local directories for easy Git tracking\n- Includes a command-line runner suitable for automated pipelines and local scripts\n- Offers an integrated mock server to simulate API responses locally\n- Connects with AI assistants via MCP to streamline request generation\n\n## Quick start\n\nTo run collections from your terminal or CI environment, use the CLI command:\n\n```bash\ntransfuse run collection.json\n```\n\n## Who should try it\n\nThis tool fits backend engineers, frontend developers, and API designers who want an instant, offline-capable client that respects local file ownership and avoids telemetry.\n\n## Verdict\n\nTransfuse is a breath of fresh air for anyone frustrated by sluggish, account-gated API tools. While it intentionally leaves out complex programmatic test scripts, its speed and local-first architecture make it a compelling daily driver.",
+        "article_title": "Transfuse: A 2 MB Open-Source API Client for Local Collections",
+        "card_hook": "Lightweight API client with zero tracking",
+        "card_subline": "Import Postman and Bruno collections into a 2 MB desktop app that needs no cloud account",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer file-based API collections or cloud-synced workspaces?",
+        "hook": "Open-source alternative to Postman that weighs 2.05 MB and stores collections locally as plain text files.",
+        "key_features": [
+          "Imports existing Postman collections, Bruno formats, and OpenAPI specs",
+          "Stores requests locally as plain text .http files inside user-defined directories",
+          "Executes requests and streams data using underlying system mechanisms",
+          "Provides built-in mock servers and command-line execution for CI pipelines",
+          "Supports MCP integration for AI coding tools like Claude Code and Cursor"
+        ],
+        "llm_used": true,
+        "quick_start": "transfuse run collection.json",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source API client and HTTP testing tool.",
+        "scene": "You open your default API client just to check a quick payload, and watch your fan spin while it checks for updates and loads account dashboards.",
+        "social_text": "Test APIs without heavy Electron apps using a 2 MB offline client that saves requests as local files.",
+        "summary": "Transfuse is a lightweight desktop API client built to run without cloud sync or heavy runtime overhead. It stores every request as an individual plain text file directly on your local disk rather than locking your work into a proprietary database. Network operations rely on system-level utilities for execution, keeping resource consumption minimal.",
+        "surfaces": {
+          "Facebook_body": "Testing how software talks to servers usually requires heavy programs that demand constant internet connections and cloud accounts. Transfuse offers a completely different approach by packing essential web testing tools into a tiny two-megabyte application that runs entirely on your local machine.\n\nInstead of hiding your work inside complex databases, this tool saves every request as a simple plain text file inside folders you control. It handles network operations using built-in system utilities, keeping memory and processor usage to an absolute minimum while you work offline.\n\nThis utility is built specifically for developers and programmers who want a fast, distraction-free environment for testing web connections without telemetry, sign-up walls, or resource-heavy background processes slowing down their computers.",
+          "Facebook_headline": "A tiny app to test web connections offline",
+          "Facebook_lead": "Replace bulky web testing tools with a two-megabyte app that runs entirely on your computer without cloud accounts or hidden tracking.",
+          "bluesky_headline": "Test web requests locally without the cloud bloat",
+          "bluesky_lead": "A 2-megabyte API client that saves your requests as plain text files on your disk.",
+          "devto_body": "## What it is\n\nTransfuse is an open-source, lightweight desktop API client written in Python that weighs just over 2 megabytes. Designed as an alternative to bloated electron-based clients like Postman, it operates completely offline without cloud synchronization or account walls.\n\n## How it works\n\nRather than locking your collections into a proprietary database, Transfuse stores every request as an individual plain text file directly on your local disk. Network operations rely on system-level utilities for execution, keeping resource consumption minimal.\n\n## Key features\n\n- Imports existing Postman collections, Bruno formats, and OpenAPI specs\n- Stores requests locally as plain text .http files inside user-defined directories\n- Executes requests and streams data using underlying system mechanisms\n- Provides built-in mock servers and command-line execution for CI pipelines\n- Supports MCP integration for AI coding tools like Claude Code and Cursor\n\n## Getting started\n\nTo run Transfuse locally, clone the repository from s-kris/transfuse and ensure you have Python installed on your system. Follow the documentation in the repository to launch the desktop client.\n\n## When not to use it\n\nSkip this tool if you rely heavily on complex custom test scripts or require seamless cloud synchronization across multiple team devices.",
+          "devto_requirements": [
+            "Mac, Windows, or Linux",
+            "Python runtime"
+          ],
+          "seo_description": "Test web requests offline with Transfuse, a two-megabyte open-source API client that stores collections locally as plain text files.",
+          "seo_query": "lightweight open-source api client",
+          "seo_title": "Lightweight Open-Source API Client - Transfuse",
+          "telegraph_angle": "Explain the architectural shift from bloated cloud-synced API clients to local plain-text file storage."
+        },
+        "tension": "You burn hundreds of megabytes of RAM just to send simple HTTP requests and risk leaking collection data to proprietary cloud backends.",
+        "turn": "Transfuse drops the binary footprint to just over two megabytes and stores everything in local files, though it skips test scripting engines entirely.",
+        "verdict": "An exceptionally fast, offline-first client for developers tired of cloud-synced bloat, provided you do not rely heavily on custom test scripts.",
+        "who_for": "Developers who want a fast, offline-first API client without telemetry or account walls.",
+        "why_now": "Bloated Electron-based API clients have made basic HTTP testing slow and resource-heavy, creating demand for lean native alternatives."
+      },
+      "homepage": "https://transfuseapp.com",
+      "id": 1516434041,
+      "image_url": "https://i.ibb.co/mCBQ7Qkv/s-kris-transfuse-preview-db20d69e6d9d.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "C": 26028,
+        "Objective-C": 13863,
+        "PowerShell": 19627,
+        "Python": 42640,
+        "Shell": 39234
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/s-kris/transfuse/main/docs/window-light.webp"
+      ],
+      "name": "transfuse",
+      "open_issues": 9,
+      "published_at": "2026-12-31T15:14:09.987933Z",
+      "pushed_at": "2026-12-31T14:41:36Z",
+      "readme_fp": "ca3df46f7b203422",
+      "repo_id": 1516434041,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 51.11,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 672,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3790",
+      "telegram_message_id": 3790,
+      "telegraph_url": "https://telegra.ph/Transfuse-A-2-MB-Open-Source-API-Client-for-Local-Collections-12-31",
+      "topics": [
+        "api-client",
+        "blood-lang",
+        "http-client",
+        "postman-alternative"
+      ],
+      "updated_at": "2026-12-31T15:11:28Z",
+      "url": "https://github.com/s-kris/transfuse",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "s1dashu/quiet-md": {
       "articles": {},
       "card_style": "",
@@ -36656,97 +36774,6 @@
       ],
       "updated_at": "2026-12-31T00:12:36Z",
       "url": "https://github.com/farrashaykar/not-just-x"
-    },
-    {
-      "archived": false,
-      "contributors_count": 3,
-      "created_at": "2026-12-29T10:14:30Z",
-      "default_branch": "main",
-      "description": "A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-      "disabled": false,
-      "fork": false,
-      "forks": 35,
-      "forks_count": 35,
-      "full_name": "s-kris/transfuse",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1516434041,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Shell",
-      "languages": {
-        "C": 14591,
-        "Objective-C": 8091,
-        "PowerShell": 15021,
-        "Python": 26890,
-        "Shell": 29351
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/s-kris/transfuse/main/docs/film.jpg",
-        "https://raw.githubusercontent.com/s-kris/transfuse/main/docs/mac.png",
-        "https://raw.githubusercontent.com/s-kris/transfuse/main/docs/windows.png",
-        "https://raw.githubusercontent.com/s-kris/transfuse/main/docs/linux.png"
-      ],
-      "name": "transfuse",
-      "non_software_reason": "",
-      "open_issues": 12,
-      "open_issues_count": 12,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-31T00:10:39Z",
-      "readme": "",
-      "readme_excerpt": "# Transfuse\n\nA 1.98 MB API client for Mac, Windows and Linux. It imports your Postman and Bruno collections and OpenAPI files, and needs no account. Written in [Blood](https://blood-lang.org).\n\n> **Transfuse is new.** Version 0.1.0 came out in December 2026, and it's built with Blood, a language that is still in early development. Expect some bugs, and keep a backup of requests you can't lose. Your requests are sent by your system's own `curl`, and [WebSockets](#websockets) and encrypted [gRPC](#grpc) calls use other parts of your system for the connection. Blood's own encryption isn't used.\n\n[![Watch the 21-second film](docs/film.jpg)](docs/film.mp4)\n\n[Watch the 21-second film](docs/film.mp4)\n\n## Download\n\nGet it from [Releases](https://github.com/s-kris/transfuse/releases).\n\n- **Mac:** Apple silicon, macOS 15 or later. Apple hasn't checked this app, so your Mac blocks it the first time. Try to open it once, then go to System Settings, Privacy & Security, and choose Open Anyway.\n- **Windows (beta):** Windows 10 or 11, x64. `transfuse-windows-x86_64-setup.exe` installs the app for you, without an administrator, and adds it to the Start menu. The `.zip` has only the app, which runs ",
-      "readme_len": 46208,
-      "repo_id": 1516434041,
-      "score": 51.11,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 1.6,
-        "appeal": 0.389,
-        "burst": 0.611,
-        "community": 0.074,
-        "content": 0.148,
-        "corroboration": 0.444,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 21.99,
-        "forks_rate": 0.407,
-        "freshness": 0.926,
-        "growth": 0.759,
-        "growth_measured": 0,
-        "popularity": 0.037,
-        "reliability": 0.5,
-        "stars_per_day": 349.37
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-31",
-          556,
-          35
-        ]
-      ],
-      "stargazers_count": 556,
-      "stars": 556,
-      "topics": [
-        "api-client",
-        "blood-lang",
-        "http-client",
-        "postman-alternative"
-      ],
-      "updated_at": "2026-12-31T00:22:58Z",
-      "url": "https://github.com/s-kris/transfuse"
     },
     {
       "archived": false,
@@ -78687,8 +78714,8 @@
     "s-kris/transfuse": {
       "first_seen_at": "2026-12-31T00:26:09.560481Z",
       "full_name": "s-kris/transfuse",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-31T00:26:09.560483Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-31T15:14:09.988282Z",
       "repo_id": 1516434041,
       "sources": [
         "github_search"
@@ -78696,8 +78723,8 @@
       "star_history": [
         [
           "2026-12-31",
-          556,
-          35
+          672,
+          41
         ]
       ]
     },
