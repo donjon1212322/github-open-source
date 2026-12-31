@@ -1873,16 +1873,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-30",
-    "units": 30
+    "units": 36
   },
   "gemini_window": [
     [
-      1798654435.0827036,
-      4000
+      1798679630.7967062,
+      4001
     ],
     [
-      1798654439.0349214,
-      1481
+      1798679637.775808,
+      1501
     ]
   ],
   "last_runs": {
@@ -1986,9 +1986,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-30T01:14:08.193440Z",
-      "repo": "naryuki/droidmony",
-      "telegram_message_id": 3784
+      "finished_at": "2026-12-31T01:14:03.256466Z",
+      "repo": "fursonek/smooth",
+      "telegram_message_id": 3788
     },
     "publish:us_midday": {
       "finished_at": "2026-12-30T18:14:12.344849Z",
@@ -14646,6 +14646,123 @@
           "views": 121
         }
       ],
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "fursonek/smooth": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 210,
+      "created_at": "2026-12-24T22:29:12Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2026-12-31T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "description_fp": "4b13d087ee1bb79f",
+      "forks": 1444,
+      "full_name": "fursonek/smooth",
+      "generated": {
+        "article_markdown": "## What it is\n\nSmooth is a native shell for Windows 11 written in Rust that completely replaces the standard taskbar, Start menu, Alt+Tab interface, and quick settings panel. Instead of relying on heavy web rendering engines or background browser processes, it hooks directly into the compositor that Windows itself uses. The interface consists of a floating bar of glass islands and an interactive central pill that expands into media controls, timers, and notifications.\n\n## Why it matters\n\nCustomizing the Windows desktop has historically meant running resource-heavy companion apps that add latency and consume unnecessary memory. Because Smooth is built in Rust and uses native composition primitives, it aims to provide deep layout customization—from floating bars to app-specific usage tracking—while remaining lightweight and respectful of system resources.\n\n## Key features\n\n- Draws a native glass bar using the internal Windows compositor\n- Tracks AI plan usage limits across multiple coding assistants\n- Provides an interactive pill for media controls, timers, and quick notes\n- Includes a clipboard history manager supporting images, texts, and colors\n- Offers alternative layouts for Start menu, window switching, and quick settings\n\n## Quick start\n\nYou can test the shell safely without modifying your current environment by running:\n\n```bash\nsmooth --try\n```\n\n## Who should try it\n\nThis project fits Windows 11 developers and power users who want a deeply customizable, keyboard-driven desktop environment and enjoy living on the edge with early-stage open-source tools.\n\n## Verdict\n\nSmooth is a remarkably ambitious desktop shell that trades default stability for speed, native Rust performance, and modular design. It is young and has rough edges, but it succeeds in making Windows feel entirely your own.",
+        "article_title": "Smooth: A Rust Shell and Taskbar Replacement for Windows 11",
+        "card_hook": "Windows shell in Rust",
+        "card_subline": "A floating glass taskbar, Start menu, and window switcher for Windows 11",
+        "category": "DevTools",
+        "discussion_question": "Which default Windows 11 shell component would you replace first?",
+        "hook": "Rust shell for Windows 11 that replaces the taskbar and Start menu with a floating glass bar and interactive pill.",
+        "key_features": [
+          "Draws a native glass bar using the internal Windows compositor",
+          "Tracks AI plan usage limits across multiple coding assistants",
+          "Provides an interactive pill for media controls, timers, and quick notes",
+          "Includes a clipboard history manager supporting images, texts, and colors",
+          "Offers alternative layouts for Start menu, window switching, and quick settings"
+        ],
+        "llm_used": true,
+        "quick_start": "smooth --try",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate open-source Windows desktop shell and window manager written in Rust.",
+        "scene": "You press the Windows key to launch an app, and you wait while the heavy default shell stutters, dragging down your workflow.",
+        "social_text": "Replace the Windows 11 taskbar and Start menu with a native, high-performance glass shell written in Rust.",
+        "summary": "Smooth replaces standard Windows 11 desktop UI components with a native Rust application that uses the operating system's internal compositor. It aggregates system stats, media controls, and AI plan usage into a modular bar without relying on web technologies or background electron services. The interface handles window previews, clipboard history, and app launching directly through native OS hooks.",
+        "surfaces": {
+          "Facebook_body": "If you are tired of heavy background programs slowing down your computer just to change how the desktop looks, there is a new way to customize your workspace.\n\nThis tool replaces standard Windows interface elements with a fast, native application built entirely for speed. Instead of relying on resource-heavy web technologies, it hooks directly into the operating system to draw a clean glass bar on your screen. It brings together your media controls, system stats, timers, and clipboard history into a single interactive space.\n\nDesigned specifically for Windows 11 users who love personalization but hate computer lag, this project offers an alternative layout for app launching and window switching. It is built for people who want a more responsive and tailored desktop experience without sacrificing system performance.",
+          "Facebook_headline": "Customize your Windows desktop without slowing it down",
+          "Facebook_lead": "Swap out the standard Windows taskbar and start menu for a clean, floating bar that shows your music controls, clipboard history, and system stats in one lightweight place.",
+          "bluesky_headline": "Replace the Windows taskbar with a fast glass bar",
+          "bluesky_lead": "A native Rust shell for Windows 11 that handles window previews and app launching without heavy web tools.",
+          "devto_body": "## What it is\n\nSmooth is an open-source native shell replacement for Windows 11 written in Rust. It swaps out standard desktop UI components like the taskbar and Start menu for a floating glass bar and an interactive pill, operating without web technologies or background electron services.\n\n## How it works\n\nThe application bypasses heavy web-based wrappers by using the operating system's internal compositor directly. Through native OS hooks, it manages window previews, clipboard history, app launching, and system stats with minimal resource overhead.\n\n## Key features\n\n- Draws a native glass bar using the internal Windows compositor\n- Tracks AI plan usage limits across multiple coding assistants\n- Provides an interactive pill for media controls, timers, and quick notes\n- Includes a clipboard history manager supporting images, texts, and colors\n- Offers alternative layouts for Start menu, window switching, and quick settings\n\n## Getting started\n\nClone the repository from GitHub and compile the Rust project to run it on your Windows 11 machine. Ensure you have the necessary Rust toolchain installed.\n\n## When not to use it\n\nWhile performant and customizable, this project is in an early release stage. If you rely on absolute system stability and cannot tolerate early-release bugs, stick to the default Windows shell for now.",
+          "devto_requirements": [
+            "Operating system: Windows 11",
+            "Language runtime: Rust toolchain"
+          ],
+          "seo_description": "Replace the Windows 11 taskbar with a lightweight native Rust shell. Manage windows, clipboard history, and media controls without heavy background tools.",
+          "seo_query": "rust shell for windows 11",
+          "seo_title": "Rust shell for Windows 11 - Smooth desktop alternative",
+          "telegraph_angle": "Explain the architectural shift from Electron-based desktop customization to native Rust shells on Windows 11, focusing on resource management and early-release stability."
+        },
+        "tension": "The default Windows 11 taskbar and Start menu lock you into rigid interfaces, consume unnecessary memory with background web services, and offer zero customization for your exact developer workflow.",
+        "turn": "Smooth drops a native Rust shell right onto your desktop compositor, replacing the taskbar, Start menu, and Alt+Tab with snappy glass islands, though it is still early software with occasional rough edges.",
+        "verdict": "An impressive, lightweight alternative to the default Windows shell for developers who love customization, provided you can tolerate early-release bugs.",
+        "who_for": "Windows 11 developers who want a lightweight, customizable desktop shell written in Rust.",
+        "why_now": "Desktop customization on Windows 11 has increasingly relied on heavy Electron-based tools, making a performant, native Rust shell timely for developers seeking lower resource overhead."
+      },
+      "homepage": "",
+      "id": 1510691550,
+      "image_url": "https://i.ibb.co/zW2pkPCp/fursonek-smooth-readme-preview-1ade89ce52f9.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Rust",
+      "languages": {
+        "GLSL": 1758,
+        "HTML": 7265,
+        "Python": 101863,
+        "Rust": 2841708,
+        "Shell": 2148
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/banner.webp",
+        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/dark.jpg",
+        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/clipboard.jpg",
+        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/light.jpg"
+      ],
+      "name": "smooth",
+      "open_issues": 831,
+      "published_at": "2026-12-31T01:14:03.256095Z",
+      "pushed_at": "2026-12-29T15:32:21Z",
+      "readme_fp": "c956d425765c9dfc",
+      "repo_id": 1510691550,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.09,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 13221,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3788",
+      "telegram_message_id": 3788,
+      "telegraph_url": "https://telegra.ph/Smooth-A-Rust-Shell-and-Taskbar-Replacement-for-Windows-11-12-31",
+      "topics": [],
+      "updated_at": "2026-12-31T01:11:34Z",
+      "url": "https://github.com/fursonek/smooth",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -35604,98 +35721,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 210,
-      "created_at": "2026-12-24T22:29:12Z",
-      "default_branch": "main",
-      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "disabled": false,
-      "fork": false,
-      "forks": 1438,
-      "forks_count": 1438,
-      "full_name": "fursonek/smooth",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1510691550,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Rust",
-      "languages": {
-        "GLSL": 1758,
-        "HTML": 7265,
-        "Python": 101863,
-        "Rust": 2841708,
-        "Shell": 2148
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/banner.webp",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/dark.jpg",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/clipboard.jpg",
-        "https://raw.githubusercontent.com/fursonek/smooth/main/docs/images/light.jpg"
-      ],
-      "name": "smooth",
-      "non_software_reason": "",
-      "open_issues": 827,
-      "open_issues_count": 827,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-29T15:32:21Z",
-      "readme": "",
-      "readme_excerpt": "<p align=\"center\"><img src=\"docs/images/banner.webp\" width=\"100%\" alt=\"The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume\"></p>\n<h1 align=\"center\">Smooth</h1>\n<p align=\"center\">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>\n<p align=\"center\"><a href=\"https://github.com/fursonek/smooth/releases/latest\">Download</a> · <a href=\"https://discord.gg/ypYdthMUR6\">Discord</a> · <a href=\"CHANGELOG.md\">What is new</a></p>\n\n![Dark theme: quick settings, home panel and Start above the bar](docs/images/dark.jpg)\n\nSmooth takes the place of the taskbar, the Start menu, Alt+Tab and the quick settings. It is one native program\nwritten in Rust, drawn by the compositor that Windows itself uses. No browser engine, no background service, no account.\n\n> **State: 0.7, early.** It runs, and it is careful with your taskbar, but it is young, so expect\n> rough edges. `smooth --try` starts it next to the normal taskbar and changes nothing.\n\n<p align=\"center\"><a href=\"https://discord.gg/ypYdthMUR6\"><img src=\"docs/images/discord.webp\" width=\"100%\" alt=\"Join us on Discord: get help, show yo",
-      "readme_len": 25174,
-      "repo_id": 1510691550,
-      "score": 60.09,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 6.1,
-        "appeal": 0.389,
-        "burst": 0.611,
-        "community": 0.907,
-        "content": 0.093,
-        "corroboration": 0.963,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 299.5,
-        "forks_rate": 1.0,
-        "freshness": 0.111,
-        "growth": 0.759,
-        "growth_measured": 1,
-        "popularity": 0.926,
-        "reliability": 0.5,
-        "stars_per_day": 2614.25
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-26",
-          2740,
-          240
-        ],
-        [
-          "2026-12-30",
-          12916,
-          1415
-        ]
-      ],
-      "stargazers_count": 13197,
-      "stars": 13197,
-      "topics": [],
-      "updated_at": "2026-12-31T00:21:53Z",
-      "url": "https://github.com/fursonek/smooth"
-    },
-    {
-      "archived": false,
       "contributors_count": 3,
       "created_at": "2026-12-28T20:59:58Z",
       "default_branch": "main",
@@ -54233,8 +54258,8 @@
     "fursonek/smooth": {
       "first_seen_at": "2026-12-26T00:26:10.293539Z",
       "full_name": "fursonek/smooth",
-      "last_decision": "queued",
-      "last_seen_at": "2026-12-31T00:26:09.557287Z",
+      "last_decision": "published",
+      "last_seen_at": "2026-12-31T01:14:03.256436Z",
       "repo_id": 1510691550,
       "sources": [
         "github_search",
@@ -54253,8 +54278,8 @@
         ],
         [
           "2026-12-31",
-          13197,
-          1438
+          13221,
+          1444
         ]
       ]
     },
