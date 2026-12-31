@@ -1848,6 +1848,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2026-12-31T20:23:48.583759+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 124,
+        "missing": 0,
+        "ok": true,
+        "posts": 89,
+        "replies": 5,
+        "reposts": 1
+      },
+      "date": "2026-12-31",
+      "devto": {
+        "articles": 61,
+        "comments": 0,
+        "complete": true,
+        "ok": true,
+        "reactions": 0,
+        "top_articles": [
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Train LLMs on Consumer GPUs - Lyra Project",
+            "views": 80
+          },
+          {
+            "reactions": 0,
+            "title": "Navigating Qwen4-35B-A3B, Apple Neural Engine Bypasses, and New Open Weights",
+            "views": 64
+          }
+        ],
+        "views": 984,
+        "views_available": true,
+        "views_per_article": 16.1,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1921,7 +1972,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-30T20:23:51.755403Z",
+      "finished_at": "2026-12-31T20:23:48.583759Z",
       "reason": "measured",
       "updated": 12
     },
@@ -8545,9 +8596,9 @@
       "topic_key": "ai-models-and-hardware",
       "video_id": "tg-20261228-ffb1967d6d",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 107,
-      "views_age_hours": 52.6,
-      "views_at_24h": 76,
+      "views": 114,
+      "views_age_hours": 70.6,
+      "views_at_24h": 75,
       "views_history": [
         {
           "at": "2026-12-29T02:24:09.489831Z",
@@ -8573,6 +8624,11 @@
           "at": "2026-12-31T02:24:00.767922Z",
           "reactions": 0,
           "views": 107
+        },
+        {
+          "at": "2026-12-31T20:23:53.697454Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 90,
@@ -8704,9 +8760,9 @@
       "topic_key": "local-models-and-harness-updates",
       "video_id": "tg-20261229-18c2c9502f",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 74,
-      "views_age_hours": 28.6,
-      "views_at_24h": 69,
+      "views": 85,
+      "views_age_hours": 46.6,
+      "views_at_24h": 62,
       "views_history": [
         {
           "at": "2026-12-30T02:23:59.857729Z",
@@ -8722,6 +8778,11 @@
           "at": "2026-12-31T02:24:00.330587Z",
           "reactions": 0,
           "views": 74
+        },
+        {
+          "at": "2026-12-31T20:23:53.379930Z",
+          "reactions": 0,
+          "views": 85
         }
       ],
       "views_measured_24h": 74,
@@ -8834,9 +8895,9 @@
       "topic_key": "multimodal-models",
       "video_id": "tg-20261230-42c7f7f6b6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 59,
-      "views_age_hours": 13.6,
-      "views_at_24h": 85,
+      "views": 83,
+      "views_age_hours": 31.6,
+      "views_at_24h": 74,
       "views_history": [
         {
           "at": "2026-12-30T20:23:56.438127Z",
@@ -8847,8 +8908,15 @@
           "at": "2026-12-31T02:23:59.885076Z",
           "reactions": 0,
           "views": 59
+        },
+        {
+          "at": "2026-12-31T20:23:53.054363Z",
+          "reactions": 0,
+          "views": 83
         }
-      ]
+      ],
+      "views_measured_24h": 83,
+      "views_measured_24h_age": 31.6
     },
     {
       "Gemini_video_input": false,
@@ -8939,6 +9007,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three model launches showed up in four channels this week. The thing I can't stop thinking about is a 35-billion parameter model running a million tokens on a laptop in just 2 GB of memory.</b>\n\n🧬 <b>In this brief:</b> PhaseQwen4-35B-A3B · MiniCPM-o 5.5 · Gemini Titanium · Muse Glimmer 1.5 · DeepSeek V4.1 Flash\n\n<b>1/ PhaseQwen4-35B-A3B KV-State Optimization</b>\nDevelopers released a 35 billion parameter model on Hugging Face that runs a million tokens in roughly 2 GB of GPU memory.\nBy altering the geometry of the KV-state rather than changing base weights, the model delivers 43 tokens per second.\nIt proves that memory limits in long-context agents are driven by KV-state geometry rather than hardware constraints.\n<i>the model card and code are up on Hugging Face</i>\n\n<b>2/ MiniCPM-o 5.5 Desktop App</b>\nOpenBMB released the open-weights MiniCPM-o 5.5 model alongside the CPM-o Desktop application.\nThe app allows voice interaction, screen viewing, and task interruption while background models handle coding tools like Claude Code or Codex.\nIt brings fully multimodal, low-latency local voice and vision agents directly to local developer workflows.\n<i>weights and repository are available on Hugging Face and GitHub</i>\n\n<b>3/ Gemini Titanium Cybersecurity Model</b>\nGoogle showed Gemini Titanium, a specialized model built for cybersecurity defense, vulnerability discovery, and malware analysis.\nEarly testing with security researchers uncovered over 100 unknown vulnerabilities in 48 hours.\nIt marks a shift toward specialized frontier models trained explicitly for offensive and defensive security operations.\n<i>announced on the official Google blog</i>\n\n<b>4/ OpenEvals Local LLM Quantization Leaderboard</b>\nOpenEvals launched a Hugging Face leaderboard tracking quantizations of local models tested via agent Pi and terminal tasks.\nEntries include Muse Glimmer 1.5, Qwen variants, and an extremely compressed 233 GB DeepSeek V4.1 Flash model.\nIt gives developers empirical baseline data on how heavily compressed local quants perform on actual coding and terminal tasks.\n<i>leaderboard is live on Hugging Face spaces</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>ByteDance SeedWorld 1.0 Preview interactive world generator</i>\n◻️ <i>OpenAI Codex limit resets and scheduling</i>\n◻️ <i>Grok 4.8 code references and beta testing</i>\n\n<i>How are you currently handling context memory limits in your local agent setups?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2026-12-31T12:49:47.503315Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -8949,7 +9018,17 @@
       "telegram_message_id": 3789,
       "topic_key": "local-llms-and-memory",
       "video_id": "tg-20261231-cf8e8070d1",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 51,
+      "views_age_hours": 7.6,
+      "views_at_24h": 102,
+      "views_history": [
+        {
+          "at": "2026-12-31T20:23:52.742383Z",
+          "reactions": 0,
+          "views": 51
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -9380,9 +9459,9 @@
       "topics": [],
       "updated_at": "2026-12-30T18:10:02Z",
       "url": "https://github.com/21ar/open-ui",
-      "value_score": 16.75,
-      "views": 41,
-      "views_age_hours": 8.2,
+      "value_score": 32.75,
+      "views": 82,
+      "views_age_hours": 26.2,
       "views_at_24h": 79,
       "views_history": [
         {
@@ -9394,8 +9473,15 @@
           "at": "2026-12-31T02:23:54.932443Z",
           "reactions": 0,
           "views": 41
+        },
+        {
+          "at": "2026-12-31T20:23:49.900432Z",
+          "reactions": 0,
+          "views": 82
         }
       ],
+      "views_measured_24h": 82,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -10587,10 +10673,10 @@
       "topics": [],
       "updated_at": "2026-12-29T18:12:25Z",
       "url": "https://github.com/anomalyco/bloodshot",
-      "value_score": 23.5,
-      "views": 79,
-      "views_age_hours": 32.2,
-      "views_at_24h": 70,
+      "value_score": 27.18,
+      "views": 92,
+      "views_age_hours": 50.2,
+      "views_at_24h": 66,
       "views_history": [
         {
           "at": "2026-12-29T20:23:51.848077Z",
@@ -10611,6 +10697,11 @@
           "at": "2026-12-31T02:23:56.266873Z",
           "reactions": 0,
           "views": 79
+        },
+        {
+          "at": "2026-12-31T20:23:50.848661Z",
+          "reactions": 0,
+          "views": 92
         }
       ],
       "views_measured_24h": 79,
@@ -12437,6 +12528,7 @@
       "open_issues": 21,
       "published_at": "2026-12-31T18:14:20.820702Z",
       "pushed_at": "2026-12-31T18:00:35Z",
+      "reactions": 0,
       "readme_fp": "add39b189c979719",
       "repo_id": 1515697284,
       "revisit_of": "",
@@ -12466,6 +12558,17 @@
       ],
       "updated_at": "2026-12-31T18:08:45Z",
       "url": "https://github.com/colombo-77/Trapman",
+      "value_score": 48.06,
+      "views": 31,
+      "views_age_hours": 2.2,
+      "views_at_24h": 115,
+      "views_history": [
+        {
+          "at": "2026-12-31T20:23:48.940023Z",
+          "reactions": 0,
+          "views": 31
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -12609,10 +12712,10 @@
       ],
       "updated_at": "2026-12-28T01:13:42Z",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "value_score": 36.27,
-      "views": 145,
-      "views_age_hours": 73.2,
-      "views_at_24h": 94,
+      "value_score": 40.54,
+      "views": 163,
+      "views_age_hours": 91.2,
+      "views_at_24h": 98,
       "views_history": [
         {
           "at": "2026-12-28T02:23:50.588067Z",
@@ -12648,6 +12751,11 @@
           "at": "2026-12-31T02:23:58.514365Z",
           "reactions": 0,
           "views": 145
+        },
+        {
+          "at": "2026-12-31T20:23:52.421262Z",
+          "reactions": 0,
+          "views": 163
         }
       ],
       "views_measured_24h": 121,
@@ -12807,10 +12915,10 @@
       ],
       "updated_at": "2026-12-29T01:09:48Z",
       "url": "https://github.com/daedlock/hyperbox",
-      "value_score": 31.44,
-      "views": 114,
-      "views_age_hours": 49.2,
-      "views_at_24h": 82,
+      "value_score": 32.89,
+      "views": 120,
+      "views_age_hours": 67.2,
+      "views_at_24h": 80,
       "views_history": [
         {
           "at": "2026-12-29T02:24:03.174363Z",
@@ -12836,6 +12944,11 @@
           "at": "2026-12-31T02:23:57.156150Z",
           "reactions": 0,
           "views": 114
+        },
+        {
+          "at": "2026-12-31T20:23:51.470505Z",
+          "reactions": 0,
+          "views": 120
         }
       ],
       "views_measured_24h": 99,
@@ -15077,15 +15190,20 @@
       "topics": [],
       "updated_at": "2026-12-31T01:11:34Z",
       "url": "https://github.com/fursonek/smooth",
-      "value_score": 4.54,
-      "views": 9,
-      "views_age_hours": 1.2,
-      "views_at_24h": 44,
+      "value_score": 44.66,
+      "views": 93,
+      "views_age_hours": 19.2,
+      "views_at_24h": 108,
       "views_history": [
         {
           "at": "2026-12-31T02:23:54.492275Z",
           "reactions": 0,
           "views": 9
+        },
+        {
+          "at": "2026-12-31T20:23:49.582204Z",
+          "reactions": 0,
+          "views": 93
         }
       ],
       "visual_host": "imgbb",
@@ -23867,10 +23985,10 @@
       ],
       "updated_at": "2026-12-28T15:15:11.007430Z",
       "url": "https://github.com/Meenic/firing-order",
-      "value_score": 24.6,
-      "views": 93,
-      "views_age_hours": 59.2,
-      "views_at_24h": 64,
+      "value_score": 27.61,
+      "views": 105,
+      "views_age_hours": 77.2,
+      "views_at_24h": 67,
       "views_history": [
         {
           "at": "2026-12-28T20:23:59.543695Z",
@@ -23901,6 +24019,11 @@
           "at": "2026-12-31T02:23:58.063986Z",
           "reactions": 0,
           "views": 93
+        },
+        {
+          "at": "2026-12-31T20:23:52.099180Z",
+          "reactions": 0,
+          "views": 105
         }
       ],
       "views_measured_24h": 81,
@@ -25354,10 +25477,10 @@
       "topics": [],
       "updated_at": "2026-12-30T01:10:10Z",
       "url": "https://github.com/NarYuki/Droidmony",
-      "value_score": 28.96,
-      "views": 90,
-      "views_age_hours": 25.2,
-      "views_at_24h": 88,
+      "value_score": 33.83,
+      "views": 107,
+      "views_age_hours": 43.2,
+      "views_at_24h": 82,
       "views_history": [
         {
           "at": "2026-12-30T02:23:54.554311Z",
@@ -25373,6 +25496,11 @@
           "at": "2026-12-31T02:23:55.820913Z",
           "reactions": 0,
           "views": 90
+        },
+        {
+          "at": "2026-12-31T20:23:50.538485Z",
+          "reactions": 0,
+          "views": 107
         }
       ],
       "views_measured_24h": 90,
@@ -27563,10 +27691,10 @@
       "topics": [],
       "updated_at": "2026-12-28T17:41:03Z",
       "url": "https://github.com/Ping-2o/lara-f2",
-      "value_score": 27.58,
-      "views": 103,
-      "views_age_hours": 56.2,
-      "views_at_24h": 72,
+      "value_score": 30.08,
+      "views": 113,
+      "views_age_hours": 74.2,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-28T20:23:59.064629Z",
@@ -27597,6 +27725,11 @@
           "at": "2026-12-31T02:23:57.603317Z",
           "reactions": 0,
           "views": 103
+        },
+        {
+          "at": "2026-12-31T20:23:51.787224Z",
+          "reactions": 0,
+          "views": 113
         }
       ],
       "views_measured_24h": 87,
@@ -30092,6 +30225,7 @@
       "open_issues": 9,
       "published_at": "2026-12-31T15:14:09.987933Z",
       "pushed_at": "2026-12-31T14:41:36Z",
+      "reactions": 0,
       "readme_fp": "ca3df46f7b203422",
       "repo_id": 1516434041,
       "revisit_of": "",
@@ -30114,6 +30248,17 @@
       ],
       "updated_at": "2026-12-31T15:11:28Z",
       "url": "https://github.com/s-kris/transfuse",
+      "value_score": 42.12,
+      "views": 43,
+      "views_age_hours": 5.2,
+      "views_at_24h": 102,
+      "views_history": [
+        {
+          "at": "2026-12-31T20:23:49.258594Z",
+          "reactions": 0,
+          "views": 43
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -32572,10 +32717,10 @@
       ],
       "updated_at": "2026-12-29T15:02:38Z",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "value_score": 27.29,
-      "views": 93,
-      "views_age_hours": 35.1,
-      "views_at_24h": 79,
+      "value_score": 30.32,
+      "views": 104,
+      "views_age_hours": 53.1,
+      "views_at_24h": 73,
       "views_history": [
         {
           "at": "2026-12-29T20:23:52.359148Z",
@@ -32596,6 +32741,11 @@
           "at": "2026-12-31T02:23:56.708225Z",
           "reactions": 0,
           "views": 93
+        },
+        {
+          "at": "2026-12-31T20:23:51.156583Z",
+          "reactions": 0,
+          "views": 104
         }
       ],
       "views_measured_24h": 93,
@@ -35357,7 +35507,7 @@
       "open_issues": 1228,
       "published_at": "2026-12-30T15:14:10.418825Z",
       "pushed_at": "2026-12-30T13:57:12Z",
-      "reactions": 0,
+      "reactions": 1,
       "readme_fp": "953432f133a489f9",
       "repo_id": 1510069953,
       "revisit_of": "",
@@ -35376,10 +35526,10 @@
       "topics": [],
       "updated_at": "2026-12-30T15:12:15Z",
       "url": "https://github.com/yetone/alma",
-      "value_score": 19.5,
-      "views": 50,
-      "views_age_hours": 11.2,
-      "views_at_24h": 81,
+      "value_score": 31.77,
+      "views": 78,
+      "views_age_hours": 29.2,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-30T20:23:52.476970Z",
@@ -35390,8 +35540,15 @@
           "at": "2026-12-31T02:23:55.370223Z",
           "reactions": 0,
           "views": 50
+        },
+        {
+          "at": "2026-12-31T20:23:50.221790Z",
+          "reactions": 1,
+          "views": 78
         }
       ],
+      "views_measured_24h": 78,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
