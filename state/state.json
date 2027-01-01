@@ -1902,16 +1902,16 @@
   ],
   "gemini_daily": {
     "day": "2027-01-01",
-    "units": 15
+    "units": 21
   },
   "gemini_window": [
     [
-      1798816439.7392702,
-      4016
+      1798827229.0581567,
+      3417
     ],
     [
-      1798816446.7037888,
-      1538
+      1798827234.9113176,
+      1515
     ]
   ],
   "last_runs": {
@@ -2017,9 +2017,9 @@
       "telegram_message_id": 3792
     },
     "publish:us_midday": {
-      "finished_at": "2026-12-31T18:14:20.821037Z",
-      "repo": "colombo-77/trapman",
-      "telegram_message_id": 3791
+      "finished_at": "2027-01-01T18:14:03.883452Z",
+      "repo": "cihataykas/talktofit-3d-exercises",
+      "telegram_message_id": 3795
     },
     "publish:us_morning": {
       "finished_at": "2027-01-01T15:14:13.932554Z",
@@ -12365,6 +12365,117 @@
       ],
       "views_measured_24h": 93,
       "views_measured_24h_age": 26.1,
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
+    "cihataykas/talktofit-3d-exercises": {
+      "articles": {},
+      "card_style": "",
+      "category": "DevTools",
+      "contributors_count": 13,
+      "created_at": "2026-12-23T12:08:43Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:44:03.882917+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:44:03.882917+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "description_fp": "da24219f7868c369",
+      "forks": 331,
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "generated": {
+        "article_markdown": "## What it is\n\nTalktoFit 3D Exercises is an open-source library containing 685 exercises rendered in 3D on male and female body models. Instead of relying on pre-recorded video files or heavy motion capture rigs, every movement is defined through code and key poses. Each exercise motion file is roughly 160 KB and gets drawn live by native players built for the web, iOS, and Android.\n\n## Why it matters\n\nDisplaying exercise forms in fitness software traditionally forces developers to choose between massive video bundles that bloat app downloads or complex 3D asset pipelines that consume extensive client resources. By computing movements programmatically and rendering them via Three.js, Swift, or OpenGL ES, this project reduces asset overhead while enabling dynamic features like form correction overlays and muscle activation highlights.\n\n## Key features\n\n- Contains 685 exercises built for male and female 3D body models.\n- Ships native players for web, iOS, and Android applications.\n- Renders individual motion files averaging around 160 KB.\n- Displays common form mistakes alongside correct execution with visual indicators.\n- Visualizes estimated muscle activation shares dynamically during movement.\n\n## Quick start\n\nTo run the web development environment locally, use the following commands:\n\n```bash\nnpm install\nnpm run dev\n```\n\n## Who should try it\n\nMobile and web developers building fitness applications who want to display detailed exercise animations and form corrections without shipping gigabytes of video content.\n\n## Verdict\n\nA remarkably efficient way to add 3D exercise animations to fitness software, though developers should note that rapid multi-step transitions can occasionally appear slightly mechanical.",
+        "article_title": "TalktoFit 3D Exercises: Open-Source 3D Exercise Library for Web and Mobile",
+        "card_hook": "685 3D exercises as code",
+        "card_subline": "Lightweight body and movement players for web, iOS, and Android apps",
+        "category": "DevTools",
+        "discussion_question": "Which platform player would you integrate first: web, iOS, or Android?",
+        "hook": "Open-source 3D exercise library for web, iOS, and Android with 685 programmed movements",
+        "key_features": [
+          "Includes 685 exercises rendered in 3D for both male and female body models",
+          "Provides native players for the web using Three.js, iOS using Swift, and Android via OpenGL ES",
+          "Weighs roughly 160 KB per exercise motion file drawn live on the client",
+          "Compares correct form against common mistakes with visual error indicators",
+          "Highlights muscle activation shares on the body models during movement"
+        ],
+        "llm_used": true,
+        "quick_start": "npm install\nnpm run dev",
+        "safety": "ok",
+        "safety_reason": "Open-source 3D exercise animation library and rendering code for fitness applications.",
+        "scene": "You are building a fitness app and trying to embed exercise demonstration videos, but your bundle size explodes past a gigabyte and loading states lag on mobile connections.",
+        "social_text": "Embed 685 programmatic 3D exercises into your web, iOS, or Android fitness apps without heavy video assets.",
+        "summary": "This repository provides 685 exercises rendered in real time on male and female 3D body models without relying on bulky video assets or motion capture files. Every movement is generated programmatically from code and key poses, packing data efficiently into small files supported by dedicated players for Three.js, Swift, and Android OpenGL.",
+        "surfaces": {
+          "Facebook_body": "Building a fitness app often means dealing with heavy video files or complex assets just to show users how to perform exercises correctly. This open-source tool offers an easier way by providing 685 exercise movements rendered in real time on both male and female 3D body models. Instead of relying on bulky video downloads, every movement is generated programmatically from code and key poses, keeping each motion file to a lightweight 160 kilobytes. The package includes native players for web browsers, iPhones, and Android devices, making it simple to add detailed exercise demonstrations to mobile and web applications. It also highlights active muscles during movements and compares correct form against common mistakes to help users. This resource is built specifically for mobile and web developers who want to add exercise animations to their fitness projects without bloating file sizes or depending on heavy video pipelines.",
+          "Facebook_headline": "Add 3D exercise animations to your fitness app",
+          "Facebook_lead": "Build a fitness app with 685 animated exercises rendered in real time on male and female 3D body models, using lightweight files instead of bulky videos.",
+          "bluesky_headline": "Add 685 3D exercise animations to your fitness app",
+          "bluesky_lead": "Render real-time movements on male and female body models without heavy video files.",
+          "devto_body": "## What it is\n\nTalkToFit 3D Exercises is an open-source library providing 685 programmed exercise movements rendered in real time on male and female 3D body models. Built with Python, it avoids bulky video assets by generating movements from code and key poses, resulting in files around 160 KB each.\n\n## How it works\n\nThe repository supplies dedicated native players for different platforms: Three.js for the web, Swift for iOS, and OpenGL ES for Android. These players take the lightweight motion data and render the exercises directly on the client side, highlighting muscle activation and comparing proper form against common errors.\n\n## Key features\n\n- 685 exercises available for male and female 3D body models\n- Native players for web, iOS, and Android\n- Motion files weigh approximately 160 KB each\n- Built-in visual error indicators for form correction\n- Muscle activation share highlighting during movements\n\n## Getting started\n\nClone the repository from GitHub to access the exercise library and platform-specific players. Integrate the appropriate player for your target platform and load the motion data files into your application project.\n\n## When not to use it\n\nFast multi-step lifts can occasionally look slightly mechanical due to programmatic key pose interpolation. If your application demands ultra-fluid motion capture quality for complex gymnastics or high-speed lifts, programmatic generation may fall short.",
+          "seo_description": "Discover an open-source 3D exercise library with 685 animated movements for web, iOS, and Android fitness app developers.",
+          "seo_query": "open source 3d exercise library for fitness apps",
+          "seo_title": "Open-Source 3D Exercise Library for Apps - TalkToFit",
+          "telegraph_angle": "Explain the architectural trade-offs of programmatic 3D motion generation versus traditional video assets for fitness applications."
+        },
+        "tension": "Heavy video files or traditional 3D rigs bloat application binaries, drain client bandwidth, and make it difficult to dynamically highlight specific muscle groups or display common form mistakes.",
+        "turn": "This project replaces video clips with programmatic 160 KB motion files and native players that render male and female body models directly in your web, iOS, or Android app.",
+        "verdict": "An exceptional resource for fitness app developers, though fast multi-step lifts can occasionally look slightly mechanical due to programmatic key pose interpolation.",
+        "who_for": "Mobile and web developers building fitness apps who need lightweight exercise animations.",
+        "why_now": "Delivering complex 3D character animations across platforms usually requires heavy video pipelines or massive assets, but programmatic motion generation makes it feasible to ship hundreds of exercises in a lightweight package."
+      },
+      "homepage": "https://cihataykas.github.io/talktofit-3d-exercises/",
+      "id": 1508604490,
+      "image_url": "https://i.ibb.co/TMbsnwW8/cihataykas-talktofit-3d-exercises-readme-preview-2d5a943063e8.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "Python",
+      "languages": {
+        "JavaScript": 28703,
+        "Kotlin": 111641,
+        "Python": 539365,
+        "Swift": 72366,
+        "TypeScript": 95281
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/cihataykas/talktofit-3d-exercises/main/docs/images/demo.gif",
+        "https://raw.githubusercontent.com/cihataykas/talktofit-3d-exercises/main/docs/images/logo.png"
+      ],
+      "name": "talktofit-3d-exercises",
+      "open_issues": 16,
+      "published_at": "2027-01-01T18:14:03.882954Z",
+      "pushed_at": "2027-01-01T16:38:02Z",
+      "readme_fp": "54674903e42c238c",
+      "repo_id": 1508604490,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 64.35,
+      "slot": "us_midday",
+      "sources": [
+        "github_search",
+        "telegram:github_repos"
+      ],
+      "stars": 1832,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3795",
+      "telegram_message_id": 3795,
+      "telegraph_url": "https://telegra.ph/TalktoFit-3D-Exercises-Open-Source-3D-Exercise-Library-for-Web-and-Mobile-01-01",
+      "topics": [],
+      "updated_at": "2027-01-01T17:54:53Z",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -36559,101 +36670,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 10,
-      "created_at": "2026-12-23T12:08:43Z",
-      "default_branch": "main",
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "disabled": false,
-      "fork": false,
-      "forks": 322,
-      "forks_count": 322,
-      "full_name": "cihataykas/talktofit-3d-exercises",
-      "has_readme": true,
-      "homepage": "https://cihataykas.github.io/talktofit-3d-exercises/",
-      "id": 1508604490,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "Python",
-      "languages": {
-        "JavaScript": 28703,
-        "Kotlin": 111383,
-        "Python": 528944,
-        "Swift": 72366,
-        "TypeScript": 59858
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/cihataykas/talktofit-3d-exercises/main/docs/images/demo.gif",
-        "https://raw.githubusercontent.com/cihataykas/talktofit-3d-exercises/main/docs/images/logo.png"
-      ],
-      "name": "talktofit-3d-exercises",
-      "non_software_reason": "",
-      "open_issues": 19,
-      "open_issues_count": 19,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-31T17:00:39Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"docs/images/logo.png\" alt=\"TalktoFit\" width=\"260\" />\n\n# TalktoFit 3D Exercises\n\n684 exercises in 3D, on a male and a female body, with players for the web, iPhone and Android.\n\n**[Try it in your browser](https://cihataykas.github.io/talktofit-3d-exercises/)**\n\n[![Version](https://img.shields.io/github/v/release/cihataykas/talktofit-3d-exercises?label=version&color=2f6fed)](https://github.com/cihataykas/talktofit-3d-exercises/releases)\n[![Release](https://img.shields.io/github/actions/workflow/status/cihataykas/talktofit-3d-exercises/release.yml?branch=main&label=release)](https://github.com/cihataykas/talktofit-3d-exercises/actions/workflows/release.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-1e5a48)](LICENSE)\n\n<img src=\"docs/images/demo.gif\" alt=\"The web player: showing one muscle, the wrong and the correct form of the bench press, turning the body, changing to the female body, moving through the frames, and opening a squat, a leg press, a lat pulldown and a treadmill run from the list\" width=\"840\" />\n\n</div>\n\nTurn the body, slow it down, look at one muscle, or switch between the correct form and two or three common mistakes while",
-      "readme_len": 7523,
-      "repo_id": 1508604490,
-      "score": 64.35,
-      "score_parts": {
-        "acceleration": 0.429,
-        "acceleration_known": 1,
-        "acceleration_ratio": 0.69,
-        "age_days": 8.5,
-        "appeal": 0.685,
-        "burst": 0.611,
-        "community": 0.519,
-        "content": 0.296,
-        "corroboration": 0.944,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 46.67,
-        "forks_rate": 0.852,
-        "freshness": 0.63,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.667,
-        "reliability": 0.5,
-        "stars_per_day": 244.0
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github_repos"
-      ],
-      "star_history": [
-        [
-          "2026-12-25",
-          312,
-          42
-        ],
-        [
-          "2026-12-30",
-          1599,
-          282
-        ],
-        [
-          "2026-12-31",
-          1721,
-          315
-        ]
-      ],
-      "stargazers_count": 1776,
-      "stars": 1776,
-      "topics": [],
-      "updated_at": "2027-01-01T00:13:09Z",
-      "url": "https://github.com/cihataykas/talktofit-3d-exercises"
-    },
-    {
-      "archived": false,
       "contributors_count": 186,
       "created_at": "2026-12-08T23:15:03Z",
       "default_branch": "main",
@@ -47388,8 +47404,8 @@
     "cihataykas/talktofit-3d-exercises": {
       "first_seen_at": "2026-12-25T00:26:03.591239Z",
       "full_name": "cihataykas/talktofit-3d-exercises",
-      "last_decision": "queued",
-      "last_seen_at": "2027-01-01T00:26:01.521561Z",
+      "last_decision": "published",
+      "last_seen_at": "2027-01-01T18:14:03.883388Z",
       "repo_id": 1508604490,
       "sources": [
         "github_search",
@@ -47413,8 +47429,8 @@
         ],
         [
           "2027-01-01",
-          1776,
-          322
+          1832,
+          331
         ]
       ]
     },
