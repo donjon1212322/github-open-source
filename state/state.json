@@ -2033,13 +2033,13 @@
       "reason": "already_published"
     },
     "news-article": {
-      "devto_id": 5427607,
-      "finished_at": "2026-12-31T22:24:07.470072Z",
+      "devto_id": 5435020,
+      "finished_at": "2027-01-01T22:23:52.202545Z",
       "published": true,
-      "title": "Local Quantization Leaderboards, Million-Token Memory Optimization, and Multimodal MiniCPM-o 5.5",
-      "topic_key": "local-llms-and-memory",
-      "url": "https://dev.to/githubopensource/local-quantization-leaderboards-million-token-memory-optimization-and-multimodal-minicpm-o-55-1bn5",
-      "words": 1084
+      "title": "River-1-Base: Massive 2.66-Trillion-Parameter Base Models and Quantized Video Generators",
+      "topic_key": "frontier-models-and-quantization",
+      "url": "https://dev.to/githubopensource/river-1-base-massive-266-trillion-parameter-base-models-and-quantized-video-generators-cd2",
+      "words": 1032
     },
     "poll-close": {
       "finished_at": "2026-12-31T18:53:47.322799Z",
@@ -9201,6 +9201,7 @@
         "Kimi K3"
       ],
       "narrative_hook": "Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.",
+      "news_cover_url": "https://i.ibb.co/nsj4dSqg/project-news-cover-95701da39dcf.png",
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.</b>\n\n🧬 <b>In this brief:</b> River-1-Base · GPT-Live-1.2 · MAGI-2-INT4 · Opus 5.6 · GPT-6.3 Astra · Gemini 4 Helium · DeepSeek V4 · Kimi K3\n\n<b>1/ River-1-Base</b>\nA four-person startup released River-1-Base, a 2.66-trillion-parameter base model trained on 15.42 trillion tokens.\nThe model features 1536 experts per layer with 52.8 billion active parameters per token and a 1-million-token context window.\nIt was trained using 2304 NVIDIA GB300 accelerators over 1.38 million GPU-hours for an estimated $7.5 million.\nIt offers developers a massive base model with high performance on coding benchmarks before any instruction tuning or RL, all ready for downstream fine-tuning.\n<i>the model weights and technical breakdown are up on Hugging Face</i>\n\n<b>2/ GPT-Live-1.2</b>\nOpenAI released GPT-Live-1.2, integrating simultaneous listening, speaking, and vision capabilities into its real-time voice model.\nUsers can share camera feeds or phone screens while talking for real-time troubleshooting and feedback.\nThe update also introduces 15 new voices and improved instruction following.\nIt gives developers native multimodal real-time streaming capabilities directly through the API for voice and vision agents.\n<i>the official OpenAI release notes are live</i>\n\n<b>3/ MAGI-2-INT4</b>\nRadixArk released an INT4-quantized version of Sand AI's MAGI-2 video generator, shrinking the weight footprint from 965 GB to 291 GB.\nThe 482-billion-parameter MoE model retains all experts while quantizing expert weights to INT4 and preserving other tensors at native precision.\nIt supports SGLang, NVIDIA Hopper, and RTX Blackwell architectures, generating 720p video with stereo sound.\nShrinking a massive video generation MoE model by nearly 70% makes local experimentation on high-end hardware much more viable.\n<i>the model weights and code repository are available on ModelScope</i>\n\n<b>4/ A Look Back at 2026 AI Evolution</b>\nA retrospective technical review highlighted the rapid evolution of foundational models across 2026.\nIndustry flagships transitioned from early thinking models to advanced systems like Anthropic's Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 generation.\nOpen weights models like DeepSeek V4 and Kimi K3 reached the top tiers of performance benchmarks.\nIt maps out how reasoning models and massive open-weight architectures shifted the baseline capabilities expected by developers over the past twelve months.\n<i>industry benchmark tracking and retrospective technical logs</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Grok 5 entered a closed beta with a looped transformer architecture and 1.8 trillion parameters</i>\n\n<i>What is your preferred strategy for fine-tuning trillion-parameter base models when compute budgets are tight?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2027-01-01T12:49:16.102034Z",
