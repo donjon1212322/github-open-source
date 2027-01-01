@@ -1902,16 +1902,16 @@
   ],
   "gemini_daily": {
     "day": "2027-01-01",
-    "units": 9
+    "units": 15
   },
   "gemini_window": [
     [
-      1798766032.0996644,
-      4112
+      1798816439.7392702,
+      4016
     ],
     [
-      1798766035.7047188,
-      1548
+      1798816446.7037888,
+      1538
     ]
   ],
   "last_runs": {
@@ -2022,9 +2022,9 @@
       "telegram_message_id": 3791
     },
     "publish:us_morning": {
-      "finished_at": "2026-12-31T15:14:09.988325Z",
-      "repo": "s-kris/transfuse",
-      "telegram_message_id": 3790
+      "finished_at": "2027-01-01T15:14:13.932554Z",
+      "repo": "recompdev/tequila",
+      "telegram_message_id": 3794
     },
     "publish:us_peak": {
       "finished_at": "2026-11-11T17:19:17.006267Z",
@@ -29534,6 +29534,113 @@
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
+    "recompdev/tequila": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "DevTools",
+      "contributors_count": 59,
+      "created_at": "2026-12-11T20:13:49Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+      "description_fp": "e1534d176196a150",
+      "forks": 269,
+      "full_name": "recompdev/tequila",
+      "generated": {
+        "article_markdown": "## What it is\n\nTequila is a D3D12 compatibility runtime and desktop launcher designed for Windows. Rather than just wrapping the game, it hooks into the rendering pipeline to manage how the engine handles VRAM, shader compilation, and texture streaming. It is primarily built to address the common stuttering issues found in modern open-world titles, particularly those that struggle with asset pop-in or frame pacing on NVIDIA RTX hardware.\n\n## Why it matters\n\nIf you have ever spent hours tweaking settings only to have the game stutter when you turn the camera, you know the frustration of poor engine optimization. Most games rely on default VRAM management that isn't always tuned for high-end hardware. Tequila changes this by acting as a governor, proactively trimming caches before they spill into PCIe, and using custom compute and pixel shaders to handle volumetric lighting and shadows more efficiently. It effectively gives you control over the engine's internal behavior without requiring you to decompile the game yourself.\n\n## Key features\n\n- **Proactive VRAM Governor:** Trims caches before PCIe spills, reducing micro-stutter during heavy texture streaming.\n- **Custom Shader Pipeline:** Includes 15 optimized Native compute, pixel, and volumetric shaders to improve visual fidelity.\n- **Mod Management:** Features a built-in manager that supports package-based installs, updates, and one-click rollbacks.\n- **Deep Configuration:** Exposes ~1,689 internal engine variables via a searchable launcher, allowing for granular control over settings usually hidden from the user.\n- **Upscaling Support:** Native support for DLSS Frame Generation and Ray Reconstruction with customizable presets.\n\n## Quick start\n\nTo get started with the source code, you can clone the repository:\n\n```bash\ngit clone https://github.com/recompdev/tequila\n```\n\n## Who should try it\n\nThis is for power users who are comfortable with modding their games and want to squeeze every bit of performance out of their NVIDIA RTX setup. If you are the type of person who enjoys benchmarking different shader settings or managing complex mod lists, this will be right up your alley. If you prefer a \"plug-and-play\" experience, the sheer volume of variables might be more than you need.\n\n## Verdict\n\nTequila is a highly technical tool that solves real problems with frame pacing and VRAM management. It is not for everyone, but for those who find the default engine behavior lacking, it provides the necessary hooks to fix it. Just be prepared to spend some time in the launcher settings to find the right balance for your specific hardware.",
+        "article_title": "Tequila: Open-source D3D12 runtime for Windows performance tuning",
+        "card_hook": "D3D12 runtime for Windows stability",
+        "card_subline": "Improve frame pacing, shader compilation, and visual fidelity on NVIDIA RTX hardware",
+        "category": "DevTools",
+        "discussion_question": "Do you prefer using a dedicated launcher for game tweaks, or do you stick to editing config files manually?",
+        "hook": "Open-source D3D12 runtime for Windows that optimizes frame pacing and shader compilation.",
+        "key_features": [
+          "Implements a proactive VRAM governor to trim caches before PCIe spills",
+          "Provides 15 optimized Native compute, pixel, and volumetric shaders",
+          "Includes a mod manager with package-based installs, updates, and rollback support",
+          "Exposes ~1,689 internal engine variables via a searchable launcher",
+          "Supports DLSS Frame Generation and Ray Reconstruction with custom presets"
+        ],
+        "llm_used": true,
+        "quick_start": "git clone https://github.com/recompdev/tequila",
+        "safety": "ok",
+        "safety_reason": "The project is a legitimate game modification and compatibility runtime.",
+        "scene": "You are playing a demanding open-world title, and every time you turn the camera quickly or enter a new district, the frame rate tanks as the engine struggles to stream assets and compile shaders on the fly.",
+        "social_text": "Stop fighting with game engine stutters. Tequila is an open-source D3D12 runtime that optimizes shader compilation and VRAM management for smoother frame pacing on Windows.",
+        "summary": "Tequila acts as a D3D12 compatibility layer and launcher, intercepting graphics calls to optimize shader compilation and memory management. It replaces standard game-engine rendering pipelines with custom compute and pixel shaders, while managing VRAM governors to prevent stutter during texture streaming. The project includes a mod manager and a configuration launcher that exposes internal engine variables typically hidden from the user.",
+        "surfaces": {
+          "Facebook_body": "Playing modern computer games can sometimes feel frustrating when sudden stutters ruin the action, even on expensive hardware. Often, this happens because the game struggles to manage its memory and process graphics data efficiently while you play.\n\nA new open-source tool helps solve this problem by stepping in between your game and your system's graphics processor. It actively manages your memory to prevent bottlenecks and optimizes how visual effects are loaded before they cause hiccups on screen. Instead of accepting default settings that cause performance drops, you gain the ability to fine-tune how the game runs.\n\nThis project is built specifically for Windows gamers and modders using NVIDIA RTX hardware who want more control over their system performance and visual stability. While casual players might find the sheer number of configuration options overwhelming, power users will appreciate the deep level of control over their gaming experience.",
+          "Facebook_headline": "Make your PC games run smoother and stop stuttering",
+          "Facebook_lead": "Stop frustrating stutters in your favorite Windows games. This open-source tool optimizes how your computer handles graphics and memory to deliver smoother gameplay on NVIDIA hardware.",
+          "bluesky_headline": "Fix stutters and smooth frame rates in PC games",
+          "bluesky_lead": "An open-source graphics layer for Windows games that optimizes shader compilation and VRAM usage.",
+          "devto_body": "## What it is\n\nTequila is an open-source D3D12 compatibility layer and launcher for Windows. Written in HLSL, it intercepts graphics calls to optimize shader compilation and memory management, helping developers and power users eliminate stuttering and improve frame pacing in DirectX 12 titles.\n\n## How it works\n\nThe runtime replaces standard rendering pipelines with custom compute and pixel shaders. It features a proactive VRAM governor that trims caches before PCIe spills occur, alongside a configuration launcher that exposes nearly 1,700 internal engine variables typically hidden from standard users.\n\n## Key features\n\n- Proactive VRAM governor to prevent PCIe memory spills\n- 15 optimized native compute, pixel, and volumetric shaders\n- Integrated mod manager with package installs, updates, and rollbacks\n- Exposes ~1,689 internal engine variables via a searchable desktop launcher\n- Native support for DLSS Frame Generation and Ray Reconstruction presets\n\n## Getting started\n\nClone the repository from GitHub and ensure you are running a compatible Windows environment with an NVIDIA RTX GPU. Configure your settings through the included launcher interface before launching your target D3D12 title.\n\n## When not to use it\n\nIf you prefer plug-and-play gaming without tweaking configuration files, or if you are not running Windows with NVIDIA RTX hardware, this tool will not suit your needs. The vast array of configuration variables can also be overwhelming for casual users.",
+          "seo_description": "Fix stutter and manage VRAM in Windows games with Tequila, an open-source D3D12 compatibility layer and launcher for power users.",
+          "seo_query": "open source d3d12 runtime windows",
+          "seo_title": "Open-source D3D12 runtime - Tequila",
+          "telegraph_angle": "Explain how the D3D12 compatibility layer intercepts graphics calls to manage VRAM and improve frame pacing for power users."
+        },
+        "tension": "The game engine's default VRAM management often causes micro-stuttering and asset pop-in, forcing you to choose between high-fidelity settings that crash or low-fidelity settings that look muddy.",
+        "turn": "Tequila intercepts these D3D12 calls to manage the VRAM governor and shader pipeline more aggressively, though it requires a compatible NVIDIA RTX GPU to see the full benefits of its custom compute paths.",
+        "verdict": "A powerful, if niche, tool for power users who want to squeeze performance out of their hardware; casual players might find the sheer number of configuration variables overwhelming.",
+        "who_for": "Windows gamers and modders looking to stabilize frame times and improve visual fidelity on NVIDIA RTX hardware.",
+        "why_now": "Modern Windows titles often suffer from shader compilation stutter and poor VRAM management; this project provides a granular, open-source way to tune these behaviors."
+      },
+      "homepage": "",
+      "id": 1493139740,
+      "image_url": "https://i.ibb.co/NdbZRm2H/recompdev-tequila-preview-6be2130b1055.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "HLSL",
+      "languages": {
+        "C++": 619190,
+        "HLSL": 75792282,
+        "LLVM": 657417,
+        "Rust": 54252324,
+        "TypeScript": 7072133
+      },
+      "license": {
+        "key": "gpl-3.0",
+        "name": "GNU General Public License v3.0",
+        "node_id": "MDc6TGljZW5zZTk=",
+        "spdx_id": "GPL-3.0",
+        "url": "https://api.github.com/licenses/gpl-3.0"
+      },
+      "media_urls": [],
+      "name": "tequila",
+      "open_issues": 479,
+      "published_at": "2027-01-01T15:14:13.932183Z",
+      "pushed_at": "2026-12-31T13:27:42Z",
+      "readme_fp": "6a35d33537c75ff4",
+      "repo_id": 1493139740,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 60.17,
+      "slot": "us_morning",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 3248,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3794",
+      "telegram_message_id": 3794,
+      "telegraph_url": "https://telegra.ph/Tequila-Open-source-D3D12-runtime-for-Windows-performance-tuning-01-01",
+      "topics": [],
+      "updated_at": "2027-01-01T15:07:25Z",
+      "url": "https://github.com/recompdev/tequila",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
+    },
     "rehan-remade/universal-modder": {
       "articles": {
         "devto_duplicate": {
@@ -36659,92 +36766,6 @@
       ],
       "updated_at": "2027-01-01T00:14:49Z",
       "url": "https://github.com/stencil-hq/tern"
-    },
-    {
-      "archived": false,
-      "contributors_count": 59,
-      "created_at": "2026-12-11T20:13:49Z",
-      "default_branch": "main",
-      "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
-      "disabled": false,
-      "fork": false,
-      "forks": 254,
-      "forks_count": 254,
-      "full_name": "recompdev/tequila",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1493139740,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "HLSL",
-      "languages": {
-        "C++": 619190,
-        "HLSL": 75792282,
-        "LLVM": 657417,
-        "Rust": 54252324,
-        "TypeScript": 7072133
-      },
-      "license": {
-        "key": "gpl-3.0",
-        "name": "GNU General Public License v3.0",
-        "node_id": "MDc6TGljZW5zZTk=",
-        "spdx_id": "GPL-3.0",
-        "url": "https://api.github.com/licenses/gpl-3.0"
-      },
-      "media_urls": [],
-      "name": "tequila",
-      "non_software_reason": "",
-      "open_issues": 422,
-      "open_issues_count": 422,
-      "owner_repo_count": 1,
-      "pushed_at": "2026-12-31T13:27:42Z",
-      "readme": "",
-      "readme_excerpt": "# Tequila\n\n**[💬 Join Tequila on Fluxer](https://fluxer.gg/bRXXJq3X)** · **[☕ Support on Buy Me a Coffee](https://buymeacoffee.com/recompdev)**\n\n**Tequila v1.1.0** is a Windows D3D12 compatibility runtime with its own desktop launcher, focused on clean visuals, smooth frame pacing, and stability on NVIDIA RTX GPUs (8 GB to 16 GB+) and modern multi-core CPUs.\n\n> **GPU support: NVIDIA RTX recommended.** AMD Radeon and Intel Arc are supported since v0.8 as **early support** (with major AMD RDNA layout, probe, and water-sparkle UX improvements in v1.0.0): it does not work on every card yet.\n\n> **Free and open-source, GPL-3.0-or-later** ([LICENSE](LICENSE)). Tequila builds on earlier open-source projects: where the code comes from and who made what is in [ATTRIBUTION.md](ATTRIBUTION.md).  \n> **No game files, copyrighted assets, or proprietary NVIDIA/AMD/Intel runtime DLLs are distributed in this repository or its releases.**\n\n## Community & Support\n\n- **Chat, updates & support:** [Tequila on Fluxer](https://fluxer.gg/bRXXJq3X)\n- **Support development:** [Buy Me a Coffee](https://buymeacoffee.com/recompdev)\n\n---\n\n## What's New in v1.1.0\n\nThe full list is in [CHANGELOG.md](CHANGELOG.md).\n\n",
-      "readme_len": 19504,
-      "repo_id": 1493139740,
-      "score": 60.17,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 20.2,
-        "appeal": 0.389,
-        "burst": 0.611,
-        "community": 0.741,
-        "content": 0.019,
-        "corroboration": 0.426,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 94.0,
-        "forks_rate": 0.963,
-        "freshness": 0.519,
-        "growth": 0.833,
-        "growth_measured": 1,
-        "popularity": 0.815,
-        "reliability": 0.5,
-        "stars_per_day": 1011.5
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-27",
-          1083,
-          66
-        ],
-        [
-          "2026-12-29",
-          1883,
-          130
-        ]
-      ],
-      "stargazers_count": 3106,
-      "stars": 3106,
-      "topics": [],
-      "updated_at": "2027-01-01T00:22:53Z",
-      "url": "https://github.com/recompdev/tequila"
     },
     {
       "archived": false,
@@ -78001,8 +78022,8 @@
     "recompdev/tequila": {
       "first_seen_at": "2026-12-27T00:26:04.927619Z",
       "full_name": "recompdev/tequila",
-      "last_decision": "queued",
-      "last_seen_at": "2027-01-01T00:26:01.530185Z",
+      "last_decision": "published",
+      "last_seen_at": "2027-01-01T15:14:13.932509Z",
       "repo_id": 1493139740,
       "sources": [
         "github_search"
@@ -78020,8 +78041,8 @@
         ],
         [
           "2027-01-01",
-          3106,
-          254
+          3248,
+          269
         ]
       ]
     },
