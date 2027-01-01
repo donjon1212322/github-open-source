@@ -1916,11 +1916,11 @@
   ],
   "last_runs": {
     "article": {
-      "finished_at": "2026-12-31T13:34:07.779321Z",
+      "finished_at": "2027-01-01T13:34:09.909521Z",
       "published": true,
       "reason": "published",
-      "repo": "fursonek/smooth",
-      "url": "https://dev.to/githubopensource/rust-shell-for-windows-11-smooth-desktop-alternative-bdl"
+      "repo": "dkaraush/tinyasr",
+      "url": "https://dev.to/githubopensource/offline-speech-recognition-library-in-rust-tinyasr-open-source-hhl"
     },
     "collect": {
       "discovered": 492,
@@ -13455,7 +13455,13 @@
       "visual_kind": "readme"
     },
     "dkaraush/tinyasr": {
-      "articles": {},
+      "articles": {
+        "devto": {
+          "id": 5432317,
+          "published_at": "2027-01-01T13:34:09.909366Z",
+          "url": "https://dev.to/githubopensource/offline-speech-recognition-library-in-rust-tinyasr-open-source-hhl"
+        }
+      },
       "card_style": "editorial_daily",
       "category": "AI",
       "contributors_count": 5,
@@ -13474,6 +13480,7 @@
       },
       "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
       "description_fp": "f094cf50f45136f4",
+      "devto_cover_url": "https://i.ibb.co/qYjtMbdM/dkaraush-tinyasr-devto-cover-1734768cb14b.png",
       "forks": 1563,
       "full_name": "dkaraush/tinyasr",
       "generated": {
