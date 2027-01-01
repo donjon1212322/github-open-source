@@ -2471,3 +2471,4 @@
 {"minutes_late": 128.0, "schedule": "47 */3 * * *", "ts": "2026-12-31T23:55:00.993105Z", "type": "late_schedule_ignored"}
 {"minutes_late": 299.2, "schedule": "57 18 * * 4", "ts": "2026-12-31T23:56:13.978820Z", "type": "late_schedule_ignored"}
 {"discovered": 492, "enriched": 120, "passed_gate": 72, "queued": 28, "rejections": {"blocklist:jailbreak": 1, "curation_repo": 1, "description_not_english": 5, "fork": 1, "narrow:library:protocol-impl": 1, "narrow:topic:awesome-list": 1, "no_community": 8, "no_license": 26, "no_readme": 1, "not_software:topic:awesome": 1, "not_software:topic:learning": 1, "not_software:topic:music": 2, "readme_not_english": 6, "stars<100": 7, "velocity_too_high": 1}, "ts": "2027-01-01T00:26:01.582439Z", "type": "collect_completed"}
+{"deleted": 0, "ts": "2027-01-01T00:48:07.569999Z", "type": "moderation_completed", "updates": 0}
