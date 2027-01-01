@@ -1898,6 +1898,57 @@
         "views": 0
       },
       "version": 2
+    },
+    {
+      "at": "2027-01-01T20:23:46.947638+00:00",
+      "bluesky": {
+        "failed_batches": 0,
+        "followers": 10,
+        "likes": 127,
+        "missing": 0,
+        "ok": true,
+        "posts": 92,
+        "replies": 5,
+        "reposts": 1
+      },
+      "date": "2027-01-01",
+      "devto": {
+        "articles": 61,
+        "comments": 0,
+        "complete": true,
+        "ok": true,
+        "reactions": 0,
+        "top_articles": [
+          {
+            "reactions": 0,
+            "title": "Qwen4-35B-A3B: Looped Qwen Models, Google Reliability Exams, and New Math Proofs",
+            "views": 93
+          },
+          {
+            "reactions": 0,
+            "title": "Train LLMs on Consumer GPUs - Lyra Project",
+            "views": 80
+          },
+          {
+            "reactions": 0,
+            "title": "Navigating Qwen4-35B-A3B, Apple Neural Engine Bypasses, and New Open Weights",
+            "views": 64
+          }
+        ],
+        "views": 963,
+        "views_available": true,
+        "views_per_article": 15.8,
+        "window_days": 30
+      },
+      "mastodon": {
+        "articles": 0,
+        "comments": 0,
+        "ok": false,
+        "reactions": 0,
+        "reason": "not_configured",
+        "views": 0
+      },
+      "version": 2
     }
   ],
   "gemini_daily": {
@@ -1967,7 +2018,7 @@
     },
     "metrics": {
       "checked": 12,
-      "finished_at": "2026-12-31T20:23:48.583759Z",
+      "finished_at": "2027-01-01T20:23:46.947638Z",
       "reason": "measured",
       "updated": 12
     },
@@ -8760,9 +8811,9 @@
       "topic_key": "local-models-and-harness-updates",
       "video_id": "tg-20261229-18c2c9502f",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 87,
-      "views_age_hours": 52.6,
-      "views_at_24h": 62,
+      "views": 91,
+      "views_age_hours": 70.6,
+      "views_at_24h": 59,
       "views_history": [
         {
           "at": "2026-12-30T02:23:59.857729Z",
@@ -8788,6 +8839,11 @@
           "at": "2027-01-01T02:23:52.755409Z",
           "reactions": 0,
           "views": 87
+        },
+        {
+          "at": "2027-01-01T20:23:53.368415Z",
+          "reactions": 0,
+          "views": 91
         }
       ],
       "views_measured_24h": 74,
@@ -8900,9 +8956,9 @@
       "topic_key": "multimodal-models",
       "video_id": "tg-20261230-42c7f7f6b6",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 85,
-      "views_age_hours": 37.6,
-      "views_at_24h": 70,
+      "views": 93,
+      "views_age_hours": 55.6,
+      "views_at_24h": 65,
       "views_history": [
         {
           "at": "2026-12-30T20:23:56.438127Z",
@@ -8923,6 +8979,11 @@
           "at": "2027-01-01T02:23:52.454520Z",
           "reactions": 0,
           "views": 85
+        },
+        {
+          "at": "2027-01-01T20:23:52.992341Z",
+          "reactions": 0,
+          "views": 93
         }
       ],
       "views_measured_24h": 83,
@@ -9030,9 +9091,9 @@
       "topic_key": "local-llms-and-memory",
       "video_id": "tg-20261231-cf8e8070d1",
       "video_url": "https://t.me/GitHub_Open_Source",
-      "views": 60,
-      "views_age_hours": 13.6,
-      "views_at_24h": 87,
+      "views": 83,
+      "views_age_hours": 31.6,
+      "views_at_24h": 74,
       "views_history": [
         {
           "at": "2026-12-31T20:23:52.742383Z",
@@ -9043,8 +9104,15 @@
           "at": "2027-01-01T02:23:52.146940Z",
           "reactions": 0,
           "views": 60
+        },
+        {
+          "at": "2027-01-01T20:23:52.622566Z",
+          "reactions": 0,
+          "views": 83
         }
-      ]
+      ],
+      "views_measured_24h": 83,
+      "views_measured_24h_age": 31.6
     },
     {
       "Gemini_video_input": false,
@@ -9137,6 +9205,7 @@
       "official_url": "",
       "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.</b>\n\n🧬 <b>In this brief:</b> River-1-Base · GPT-Live-1.2 · MAGI-2-INT4 · Opus 5.6 · GPT-6.3 Astra · Gemini 4 Helium · DeepSeek V4 · Kimi K3\n\n<b>1/ River-1-Base</b>\nA four-person startup released River-1-Base, a 2.66-trillion-parameter base model trained on 15.42 trillion tokens.\nThe model features 1536 experts per layer with 52.8 billion active parameters per token and a 1-million-token context window.\nIt was trained using 2304 NVIDIA GB300 accelerators over 1.38 million GPU-hours for an estimated $7.5 million.\nIt offers developers a massive base model with high performance on coding benchmarks before any instruction tuning or RL, all ready for downstream fine-tuning.\n<i>the model weights and technical breakdown are up on Hugging Face</i>\n\n<b>2/ GPT-Live-1.2</b>\nOpenAI released GPT-Live-1.2, integrating simultaneous listening, speaking, and vision capabilities into its real-time voice model.\nUsers can share camera feeds or phone screens while talking for real-time troubleshooting and feedback.\nThe update also introduces 15 new voices and improved instruction following.\nIt gives developers native multimodal real-time streaming capabilities directly through the API for voice and vision agents.\n<i>the official OpenAI release notes are live</i>\n\n<b>3/ MAGI-2-INT4</b>\nRadixArk released an INT4-quantized version of Sand AI's MAGI-2 video generator, shrinking the weight footprint from 965 GB to 291 GB.\nThe 482-billion-parameter MoE model retains all experts while quantizing expert weights to INT4 and preserving other tensors at native precision.\nIt supports SGLang, NVIDIA Hopper, and RTX Blackwell architectures, generating 720p video with stereo sound.\nShrinking a massive video generation MoE model by nearly 70% makes local experimentation on high-end hardware much more viable.\n<i>the model weights and code repository are available on ModelScope</i>\n\n<b>4/ A Look Back at 2026 AI Evolution</b>\nA retrospective technical review highlighted the rapid evolution of foundational models across 2026.\nIndustry flagships transitioned from early thinking models to advanced systems like Anthropic's Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 generation.\nOpen weights models like DeepSeek V4 and Kimi K3 reached the top tiers of performance benchmarks.\nIt maps out how reasoning models and massive open-weight architectures shifted the baseline capabilities expected by developers over the past twelve months.\n<i>industry benchmark tracking and retrospective technical logs</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Grok 5 entered a closed beta with a looped transformer architecture and 1.8 trillion parameters</i>\n\n<i>What is your preferred strategy for fine-tuning trillion-parameter base models when compute budgets are tight?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
       "published_at": "2027-01-01T12:49:16.102034Z",
+      "reactions": 0,
       "statuses": [
         "official_release",
         "official_release",
@@ -9147,7 +9216,17 @@
       "telegram_message_id": 3793,
       "topic_key": "frontier-models-and-quantization",
       "video_id": "tg-20270101-626693eef6",
-      "video_url": "https://t.me/GitHub_Open_Source"
+      "video_url": "https://t.me/GitHub_Open_Source",
+      "views": 52,
+      "views_age_hours": 7.6,
+      "views_at_24h": 104,
+      "views_history": [
+        {
+          "at": "2027-01-01T20:23:52.268858Z",
+          "reactions": 0,
+          "views": 52
+        }
+      ]
     }
   ],
   "poll_history": [
@@ -9578,10 +9657,10 @@
       "topics": [],
       "updated_at": "2026-12-30T18:10:02Z",
       "url": "https://github.com/21ar/open-ui",
-      "value_score": 31.92,
-      "views": 87,
-      "views_age_hours": 32.2,
-      "views_at_24h": 77,
+      "value_score": 28.78,
+      "views": 97,
+      "views_age_hours": 50.2,
+      "views_at_24h": 69,
       "views_history": [
         {
           "at": "2026-12-30T20:23:52.160745Z",
@@ -9602,6 +9681,11 @@
           "at": "2027-01-01T02:23:49.640555Z",
           "reactions": 0,
           "views": 87
+        },
+        {
+          "at": "2027-01-01T20:23:50.209029Z",
+          "reactions": 0,
+          "views": 97
         }
       ],
       "views_measured_24h": 82,
@@ -10797,10 +10881,10 @@
       "topics": [],
       "updated_at": "2026-12-29T18:12:25Z",
       "url": "https://github.com/anomalyco/bloodshot",
-      "value_score": 27.43,
-      "views": 95,
-      "views_age_hours": 56.2,
-      "views_at_24h": 66,
+      "value_score": 26.2,
+      "views": 98,
+      "views_age_hours": 74.2,
+      "views_at_24h": 63,
       "views_history": [
         {
           "at": "2026-12-29T20:23:51.848077Z",
@@ -10831,6 +10915,11 @@
           "at": "2027-01-01T02:23:50.549217Z",
           "reactions": 0,
           "views": 95
+        },
+        {
+          "at": "2027-01-01T20:23:51.238672Z",
+          "reactions": 0,
+          "views": 98
         }
       ],
       "views_measured_24h": 79,
@@ -12475,6 +12564,7 @@
       "open_issues": 16,
       "published_at": "2027-01-01T18:14:03.882954Z",
       "pushed_at": "2027-01-01T16:38:02Z",
+      "reactions": 0,
       "readme_fp": "54674903e42c238c",
       "repo_id": 1508604490,
       "revisit_of": "",
@@ -12493,6 +12583,17 @@
       "topics": [],
       "updated_at": "2027-01-01T17:54:53Z",
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "value_score": 44.92,
+      "views": 29,
+      "views_age_hours": 2.2,
+      "views_at_24h": 108,
+      "views_history": [
+        {
+          "at": "2027-01-01T20:23:47.489321Z",
+          "reactions": 0,
+          "views": 29
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
@@ -12806,10 +12907,10 @@
       ],
       "updated_at": "2026-12-31T18:08:45Z",
       "url": "https://github.com/colombo-77/Trapman",
-      "value_score": 42.47,
-      "views": 53,
-      "views_age_hours": 8.2,
-      "views_at_24h": 102,
+      "value_score": 35.7,
+      "views": 89,
+      "views_age_hours": 26.2,
+      "views_at_24h": 86,
       "views_history": [
         {
           "at": "2026-12-31T20:23:48.940023Z",
@@ -12820,8 +12921,15 @@
           "at": "2027-01-01T02:23:48.717976Z",
           "reactions": 0,
           "views": 53
+        },
+        {
+          "at": "2027-01-01T20:23:49.010497Z",
+          "reactions": 0,
+          "views": 89
         }
       ],
+      "views_measured_24h": 89,
+      "views_measured_24h_age": 26.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -13168,9 +13276,9 @@
       ],
       "updated_at": "2026-12-29T01:09:48Z",
       "url": "https://github.com/daedlock/hyperbox",
-      "value_score": 32.88,
-      "views": 123,
-      "views_age_hours": 73.2,
+      "value_score": 33.22,
+      "views": 133,
+      "views_age_hours": 91.2,
       "views_at_24h": 80,
       "views_history": [
         {
@@ -13207,6 +13315,11 @@
           "at": "2027-01-01T02:23:51.172761Z",
           "reactions": 0,
           "views": 123
+        },
+        {
+          "at": "2027-01-01T20:23:51.924335Z",
+          "reactions": 0,
+          "views": 133
         }
       ],
       "views_measured_24h": 99,
@@ -13716,15 +13829,20 @@
       ],
       "updated_at": "2027-01-01T01:12:21Z",
       "url": "https://github.com/dkaraush/tinyasr",
-      "value_score": 16.37,
-      "views": 8,
-      "views_age_hours": 1.2,
-      "views_at_24h": 39,
+      "value_score": 38.1,
+      "views": 79,
+      "views_age_hours": 19.2,
+      "views_at_24h": 92,
       "views_history": [
         {
           "at": "2027-01-01T02:23:48.412236Z",
           "reactions": 0,
           "views": 8
+        },
+        {
+          "at": "2027-01-01T20:23:48.644514Z",
+          "reactions": 0,
+          "views": 79
         }
       ],
       "visual_host": "imgbb",
@@ -15596,10 +15714,10 @@
       "topics": [],
       "updated_at": "2026-12-31T01:11:34Z",
       "url": "https://github.com/fursonek/smooth",
-      "value_score": 39.51,
-      "views": 97,
-      "views_age_hours": 25.2,
-      "views_at_24h": 95,
+      "value_score": 34.92,
+      "views": 110,
+      "views_age_hours": 43.2,
+      "views_at_24h": 84,
       "views_history": [
         {
           "at": "2026-12-31T02:23:54.492275Z",
@@ -15615,6 +15733,11 @@
           "at": "2027-01-01T02:23:49.337269Z",
           "reactions": 0,
           "views": 97
+        },
+        {
+          "at": "2027-01-01T20:23:49.743925Z",
+          "reactions": 0,
+          "views": 110
         }
       ],
       "views_measured_24h": 97,
@@ -25895,10 +26018,10 @@
       "topics": [],
       "updated_at": "2026-12-30T01:10:10Z",
       "url": "https://github.com/NarYuki/Droidmony",
-      "value_score": 32.49,
-      "views": 109,
-      "views_age_hours": 49.2,
-      "views_at_24h": 78,
+      "value_score": 31.38,
+      "views": 114,
+      "views_age_hours": 67.2,
+      "views_at_24h": 76,
       "views_history": [
         {
           "at": "2026-12-30T02:23:54.554311Z",
@@ -25924,6 +26047,11 @@
           "at": "2027-01-01T02:23:50.248556Z",
           "reactions": 0,
           "views": 109
+        },
+        {
+          "at": "2027-01-01T20:23:50.935416Z",
+          "reactions": 0,
+          "views": 114
         }
       ],
       "views_measured_24h": 90,
@@ -29755,6 +29883,7 @@
       "open_issues": 479,
       "published_at": "2027-01-01T15:14:13.932183Z",
       "pushed_at": "2026-12-31T13:27:42Z",
+      "reactions": 0,
       "readme_fp": "6a35d33537c75ff4",
       "repo_id": 1493139740,
       "revisit_of": "",
@@ -29772,6 +29901,17 @@
       "topics": [],
       "updated_at": "2027-01-01T15:07:25Z",
       "url": "https://github.com/recompdev/tequila",
+      "value_score": 55.09,
+      "views": 56,
+      "views_age_hours": 5.2,
+      "views_at_24h": 132,
+      "views_history": [
+        {
+          "at": "2027-01-01T20:23:47.834155Z",
+          "reactions": 0,
+          "views": 56
+        }
+      ],
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -30786,10 +30926,10 @@
       ],
       "updated_at": "2026-12-31T15:11:28Z",
       "url": "https://github.com/s-kris/transfuse",
-      "value_score": 38.51,
-      "views": 57,
-      "views_age_hours": 11.2,
-      "views_at_24h": 93,
+      "value_score": 31.81,
+      "views": 83,
+      "views_age_hours": 29.2,
+      "views_at_24h": 77,
       "views_history": [
         {
           "at": "2026-12-31T20:23:49.258594Z",
@@ -30800,8 +30940,15 @@
           "at": "2027-01-01T02:23:49.037588Z",
           "reactions": 0,
           "views": 57
+        },
+        {
+          "at": "2027-01-01T20:23:49.400748Z",
+          "reactions": 0,
+          "views": 83
         }
       ],
+      "views_measured_24h": 83,
+      "views_measured_24h_age": 29.2,
       "visual_host": "imgbb",
       "visual_kind": "card"
     },
@@ -33260,10 +33407,10 @@
       ],
       "updated_at": "2026-12-29T15:02:38Z",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "value_score": 30.78,
-      "views": 108,
-      "views_age_hours": 59.1,
-      "views_at_24h": 74,
+      "value_score": 29.84,
+      "views": 113,
+      "views_age_hours": 77.1,
+      "views_at_24h": 72,
       "views_history": [
         {
           "at": "2026-12-29T20:23:52.359148Z",
@@ -33294,6 +33441,11 @@
           "at": "2027-01-01T02:23:50.867386Z",
           "reactions": 0,
           "views": 108
+        },
+        {
+          "at": "2027-01-01T20:23:51.585106Z",
+          "reactions": 0,
+          "views": 113
         }
       ],
       "views_measured_24h": 93,
@@ -36074,10 +36226,10 @@
       "topics": [],
       "updated_at": "2026-12-30T15:12:15Z",
       "url": "https://github.com/yetone/alma",
-      "value_score": 30.86,
-      "views": 82,
-      "views_age_hours": 35.2,
-      "views_at_24h": 70,
+      "value_score": 27.76,
+      "views": 88,
+      "views_age_hours": 53.2,
+      "views_at_24h": 62,
       "views_history": [
         {
           "at": "2026-12-30T20:23:52.476970Z",
@@ -36098,6 +36250,11 @@
           "at": "2027-01-01T02:23:49.944585Z",
           "reactions": 1,
           "views": 82
+        },
+        {
+          "at": "2027-01-01T20:23:50.551808Z",
+          "reactions": 1,
+          "views": 88
         }
       ],
       "views_measured_24h": 78,
