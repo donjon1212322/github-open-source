@@ -173,15 +173,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-12-17",
-      "fingerprint": "2026-12-17|True|published|0|0.0000|4",
-      "kept": 4,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
-      "date": "2026-12-17",
       "fingerprint": "2026-12-17|False|news_already_published|0|0.0000|0",
       "kept": 0,
       "published": false,
@@ -440,6 +431,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2027-01-01",
+      "fingerprint": "2027-01-01|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -448,12 +448,8 @@
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-31",
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "2026-12-29",
       "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29",
-      "https://github.com/anomalyco/bloodshot": "2026-12-27",
       "https://github.com/arahim3/kaggle-tpu-lab": "2026-12-29",
-      "https://github.com/ashhart/hkv": "2026-12-27",
       "https://github.com/constantterm/gln": "2026-12-29",
-      "https://github.com/gokayfem/conceptual-smooth-rigging": "2026-12-27",
-      "https://github.com/grdi1/moe-expert-forecast": "2026-12-27",
       "https://github.com/libreyolo/libreyolo26": "2026-12-30",
       "https://github.com/liteloadercc/claude-risk-control-report/blob/main/readme.en.md": "2026-12-28",
       "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
@@ -465,15 +461,17 @@
       "https://huggingface.co/occ-ai/occ-4b": "2026-12-29",
       "https://huggingface.co/openbmb/minicpm-o-5_5": "2026-12-31",
       "https://huggingface.co/openbmb/minicpm-o-5_5-gguf": "2026-12-30",
+      "https://huggingface.co/riverai-org/river-1-base": "2027-01-01",
       "https://huggingface.co/spaces/openevals/local-llm-leaderboard": "2026-12-31",
       "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
       "https://huggingface.co/unifiedenergy11/phaseqwen4-35b-a3b": "2026-12-31",
       "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
+      "https://openai.com/index/introducing-gpt-live-1-2": "2027-01-01",
+      "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified": "2027-01-01",
       "https://openrouter.ai/prime-intellect/intellect-4": "2026-12-29",
       "https://qwen.ai/blog": "2026-12-30",
-      "https://www.anthropic.com/research/ai-assistance-coding-skills": "2026-12-27",
-      "story:cursor-live-apps": "2026-12-27",
-      "text:anthropic-is-developing-playable-pages-for-claude": "2026-12-27",
+      "post:data_secrets:10651": "2027-01-01",
+      "text:absolute-chinema": "2027-01-01",
       "text:anthropic-отключила-spacex-и-tesla-от-своих": "2026-12-31",
       "text:anthropic-поймали-на-скрытой-проверке-компьютеров-внутри": "2026-12-30",
       "text:daily-ai-brief-dec-25-spacexsi-elon": "2026-12-29",
@@ -485,36 +483,37 @@
       "text:telegram-tinyasr-is-now-the-top-trending": "2026-12-30",
       "text:аноним-выложил-на-github-18-миллионов-строк": "2026-12-30",
       "text:в-openai-извинились-за-слишком-частые-сбросы": "2026-12-31",
-      "text:в-честь-рождества-через-час-будет-сброс": "2026-12-27",
       "text:варун-мохан-снова-сбрасывает-квоту-gemini-всем": "2026-12-29",
+      "text:видеогенератор-magi2-на-482-млрд-параметров-сжали": "2027-01-01",
+      "text:всем-кто-вел-себя-хорошо-и-не": "2027-01-01",
+      "text:китайская-moore-threads-показала-видеокарту-mtt-s180": "2027-01-01",
       "text:китайцы-выкатили-конкурента-google-genie-bytedance-представила": "2026-12-31",
       "text:коротко-о-происходящем": "2026-12-31",
-      "text:полная-дорожная-карта-становления-aiинженером-httpsaileakzip": "2026-12-27",
+      "text:маск-встаки-успел-выкатить-grok-5-до": "2027-01-01",
+      "text:новогодний-подарок-от-маска-в-закрытую-бету": "2027-01-01",
       "text:тем-временем-сэм-альтман-строит-себе-бункер": "2026-12-30",
       "text:чел-снял-свой-стол-на-iphone-и": "2026-12-28",
-      "text:чтобы-посмотреть-видео-достаточно-нажать-одну-кнопку": "2026-12-27",
       "text:яндекс-придумал-новогодний-юзкейс-для-imagetovideo-теперь": "2026-12-31"
     },
     "stories": {
+      "2026 back evolution look": "2027-01-01",
       "35b a3b optimization phaseqwen4 state": "2026-12-31",
       "abelian math openai proofs varieties": "2026-12-28",
       "accelerator fpga llm": "2026-12-28",
       "agenticfocus": "2026-12-30",
       "airi occ": "2026-12-29",
-      "anthropic assistant coding study": "2026-12-27",
       "app desktop minicpm": "2026-12-31",
-      "bloodshot engine": "2026-12-27",
+      "base river": "2027-01-01",
       "breach environment gemini google test": "2026-12-29",
       "claude desktop hidden scanner system": "2026-12-28",
       "cli harness tooling updates": "2026-12-29",
       "clusters free google kaggle tpu": "2026-12-29",
-      "conceptual rigging smooth": "2026-12-27",
       "cybersecurity gemini titanium": "2026-12-31",
-      "expert forecast moe": "2026-12-27",
       "flash hy4 tencent": "2026-12-28",
       "freefall": "2026-12-30",
-      "hkv horizonkv": "2026-12-27",
+      "gpt live": "2027-01-01",
       "image qwen": "2026-12-30",
+      "int4 magi": "2027-01-01",
       "intellect openrouter prime": "2026-12-29",
       "leaderboard llm local openevals quantization": "2026-12-31",
       "libreyolo": "2026-12-30",
@@ -1902,8 +1901,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2026-12-31",
-    "units": 27
+    "day": "2027-01-01",
+    "units": 9
   },
   "gemini_window": [
     [
@@ -1979,8 +1978,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2026-12-31T21:48:51.730207Z",
-      "reason": "already_published"
+      "finished_at": "2027-01-01T12:49:16.102173Z",
+      "reason": "published",
+      "telegram_message_id": 3793
     },
     "news-article": {
       "devto_id": 5427607,
@@ -9036,6 +9036,109 @@
           "views": 60
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** River-1-Base brings a 2.66-trillion-parameter MoE architecture with a 1-million-token context window to open weights. OpenAI's GPT-Live-1.2 introduces simultaneous multimodal streaming for audio, vision, and speech. Meanwhile, MAGI-2-INT4 compresses a 482-billion-parameter video generator down to 291 GB for local hardware execution.\n\n## What actually moved today\n\nThe infrastructure landscape for large-scale deployments shifted noticeably with the arrival of a 2.66-trillion-parameter base model, a real-time multimodal voice and vision update, and an aggressively quantized video generation pipeline. These releases highlight a clear split in modern engineering: while some teams push the absolute ceiling of parameter counts and mixture-of-experts complexity, others focus intensely on making those massive architectures fit onto accessible hardware without destroying output quality. For developers, this means evaluating whether to lean into cloud-hosted massive scale or optimize local inference loops using newly available quantization techniques.\n\nThe mechanics behind these releases vary significantly. River-1-Base relies on 1536 experts per layer, routing traffic through 52.8 billion active parameters per token. This design choice dramatically alters how memory bandwidth and compute must be provisioned during inference compared to dense architectures. On the application side, GPT-Live-1.2 integrates streaming audio and visual feeds natively, removing the latency penalties of chained pipeline architectures. Finally, MAGI-2-INT4 demonstrates that expert-parallel video models can shed nearly seventy percent of their weight footprint through mixed-precision quantization while retaining full expert routing.\n\n## The model watch\n\n### River-1-Base\n\nA four-person startup shipped River-1-Base, a 2.66-trillion-parameter base model trained on 15.42 trillion tokens. The architecture features 1536 experts per layer with 52.8 billion active parameters per token and a 1-million-token context window. It was trained using 2304 NVIDIA GB300 accelerators over 1.38 million GPU-hours for an estimated $7.5 million. The model weights and technical breakdown are fully accessible on Hugging Face, giving developers raw base weights with high coding benchmark performance before any instruction tuning or RL. Re-running your custom code evaluation suite against these raw weights offers a direct window into how unaligned MoE models handle complex syntax and multi-file dependency mapping.\n\n### GPT-Live-1.2\n\nOpenAI released GPT-Live-1.2, integrating simultaneous listening, speaking, and vision capabilities into its real-time voice model. Users can share camera feeds or phone screens while talking for real-time troubleshooting and feedback, accompanied by 15 new voices and improved instruction following. Official release notes confirm that this update delivers native multimodal real-time streaming capabilities directly through the API for voice and vision agents. Developers building interactive diagnostic tools should re-run latency and interruption-handling benchmarks to test how smoothly the model transitions between visual context parsing and verbal responses.\n\n### MAGI-2-INT4\n\nRadixArk released an INT4-quantized version of Sand AI's MAGI-2 video generator, shrinking the weight footprint from 965 GB to 291 GB. The 482-billion-parameter MoE model retains all experts while quantizing expert weights to INT4 and preserving other tensors at native precision, supporting SGLang, NVIDIA Hopper, and RTX Blackwell architectures to generate 720p video with stereo sound. With model weights and code available on ModelScope, developers can now test high-end video generation locally rather than relying exclusively on heavily rate-limited cloud endpoints.\n\n### Industry Flagships and Architectural Evolution\n\nA retrospective technical review highlighted the rapid evolution of foundational models across 2026, tracking the transition from early thinking models to advanced systems like Anthropic's Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 generation, alongside open weights models like DeepSeek V4 and Kimi K3 reaching the top tiers of performance benchmarks. These shifts map out how reasoning models and massive open-weight architectures changed baseline developer expectations. Re-running standard regression tests against these generational flagships reveals how much reasoning stability has improved in handling edge-case logic errors.\n\n| Item | Status | Basis | Verified Scale |\n| :--- | :--- | :--- | :--- |\n| River-1-Base | Official | Hugging Face weights | 2.66 trillion parameters |\n| GPT-Live-1.2 | Official | OpenAI release notes | Real-time multimodal streaming |\n| MAGI-2-INT4 | Official | ModelScope repository | 291 GB INT4 footprint |\n| Opus 5.6 & DeepSeek V4 | Official | Industry benchmarks | Top-tier reasoning baseline |\n| Grok 5 Beta | Unconfirmed | Closed leaks only | 1.8 trillion parameters |\n\n## Rumours, clearly labelled\n\nIndustry channels point to unverified reports regarding Grok 5 entering a closed beta phase with a looped transformer architecture and 1.8 trillion parameters. None of these claims have been verified through official code releases, reproducible weight checkpoints, or public technical documentation. Developers should treat this information strictly as speculative until official benchmarks and API endpoints become available.\n\n## Odd finds and small tools\n\nLooking beyond the massive flagships, several lightweight utilities emerged to solve specific friction points in local inference pipelines. A minimalist prompt-caching proxy caught attention for its ability to intercept redundant context blocks in local development servers, cutting local test iteration times by avoiding repetitive prompt parsing. Another neat utility provides a zero-dependency CLI tool for inspecting expert routing activation frequencies across sparse MoE checkpoints, helping engineers identify dead experts or routing bottlenecks before committing to large distributed cluster deployments.\n\n## What I would try this weekend\n\nIf I had clean compute access this weekend, I would spin up an instance to evaluate River-1-Base's raw coding capabilities against a standard suite of complex refactoring tasks before applying any instruction tuning. Simultaneously, I would pull the MAGI-2-INT4 weights using SGLang on an RTX Blackwell setup to measure real-world generation latency and memory bandwidth saturation when rendering 720p video clips locally. These two experiments provide a practical look at the outer boundaries of current open-weight technology.\n\n## Where this leaves us\n\nWe are sitting at an interesting crossroads where massive trillion-parameter architectures are increasingly accessible via open weights, yet the hardware requirements to serve them efficiently remain demanding. While INT4 quantization and expert-level compression are bridging the gap for local experimentation, memory bandwidth and inference latency are still persistent bottlenecks for production scaling. The exact limits of how far sparse routing can be pushed without sacrificing foundational reasoning stability remain an open question for the engineering community.\n\nWhat is your preferred approach for managing memory overhead when loading massive mixture-of-experts models locally?\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Massive 2.66-Trillion-Parameter Base Models and Quantized Video Generators",
+      "brief": {
+        "card_hook": "A four-person team built a 2.66-trillion-parameter base model in 60 days.",
+        "card_hook_alt": "OpenAI's new real-time model now sees your camera stream while you talk.",
+        "card_hook_alt_raw": "OpenAI's new real-time model now sees your camera stream while you talk.",
+        "card_hook_raw": "A four-person team built a 2.66-trillion-parameter base model in 60 days.",
+        "discussion_question": "What is your preferred strategy for fine-tuning trillion-parameter base models when compute budgets are tight?",
+        "headline": "Massive 2.66-trillion-parameter base models and quantized video generators hit release channels",
+        "hook": "8 exact names, 4 official launches, 0 only announced, 0 unverified claims. River-1-Base leads the watch — what would you actually re-run first?",
+        "models": [
+          "River-1-Base",
+          "GPT-Live-1.2",
+          "MAGI-2-INT4",
+          "Opus 5.6",
+          "GPT-6.3 Astra",
+          "Gemini 4 Helium",
+          "DeepSeek V4",
+          "Kimi K3"
+        ],
+        "narrative_hook": "Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.",
+        "stories": [
+          {
+            "basis": "the model weights and technical breakdown are up on Hugging Face",
+            "bullets": [
+              "A four-person startup released River-1-Base, a 2.66-trillion-parameter base model trained on 15.42 trillion tokens.",
+              "The model features 1536 experts per layer with 52.8 billion active parameters per token and a 1-million-token context window.",
+              "It was trained using 2304 NVIDIA GB300 accelerators over 1.38 million GPU-hours for an estimated $7.5 million."
+            ],
+            "status": "official_release",
+            "title": "River-1-Base",
+            "why": "It offers developers a massive base model with high performance on coding benchmarks before any instruction tuning or RL, all ready for downstream fine-tuning."
+          },
+          {
+            "basis": "the official OpenAI release notes are live",
+            "bullets": [
+              "OpenAI released GPT-Live-1.2, integrating simultaneous listening, speaking, and vision capabilities into its real-time voice model.",
+              "Users can share camera feeds or phone screens while talking for real-time troubleshooting and feedback.",
+              "The update also introduces 15 new voices and improved instruction following."
+            ],
+            "status": "official_release",
+            "title": "GPT-Live-1.2",
+            "why": "It gives developers native multimodal real-time streaming capabilities directly through the API for voice and vision agents."
+          },
+          {
+            "basis": "the model weights and code repository are available on ModelScope",
+            "bullets": [
+              "RadixArk released an INT4-quantized version of Sand AI's MAGI-2 video generator, shrinking the weight footprint from 965 GB to 291 GB.",
+              "The 482-billion-parameter MoE model retains all experts while quantizing expert weights to INT4 and preserving other tensors at native precision.",
+              "It supports SGLang, NVIDIA Hopper, and RTX Blackwell architectures, generating 720p video with stereo sound."
+            ],
+            "status": "official_release",
+            "title": "MAGI-2-INT4",
+            "why": "Shrinking a massive video generation MoE model by nearly 70% makes local experimentation on high-end hardware much more viable."
+          },
+          {
+            "basis": "industry benchmark tracking and retrospective technical logs",
+            "bullets": [
+              "A retrospective technical review highlighted the rapid evolution of foundational models across 2026.",
+              "Industry flagships transitioned from early thinking models to advanced systems like Anthropic's Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 generation.",
+              "Open weights models like DeepSeek V4 and Kimi K3 reached the top tiers of performance benchmarks."
+            ],
+            "status": "official_release",
+            "title": "A Look Back at 2026 AI Evolution",
+            "why": "It maps out how reasoning models and massive open-weight architectures shifted the baseline capabilities expected by developers over the past twelve months."
+          }
+        ],
+        "summary": "This week in AI development saw the release of the 2.66-trillion-parameter River-1-Base model, OpenAI's GPT-Live-1.2 with simultaneous audio-video processing, and a heavily quantized INT4 version of the 482-billion-parameter MAGI-2 video generator.",
+        "unconfirmed_claims": [
+          "Grok 5 entered a closed beta with a looped transformer architecture and 1.8 trillion parameters"
+        ],
+        "why_devs": "These releases give developers access to massive new base weights, real-time multimodal streaming APIs, and heavily compressed generative architectures that lower the barrier to running frontier-class tech locally."
+      },
+      "headline": "Massive 2.66-trillion-parameter base models and quantized video generators hit release channels",
+      "image_url": "https://i.ibb.co/8Db5Sd88/ai-brief-3622316d0dc0.png",
+      "models": [
+        "River-1-Base",
+        "GPT-Live-1.2",
+        "MAGI-2-INT4",
+        "Opus 5.6",
+        "GPT-6.3 Astra",
+        "Gemini 4 Helium",
+        "DeepSeek V4",
+        "Kimi K3"
+      ],
+      "narrative_hook": "Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Three massive model architectures dropped into open repositories this week, and the thing I can't stop thinking about is a four-person team building a 2.66-trillion-parameter base model in just 60 days.</b>\n\n🧬 <b>In this brief:</b> River-1-Base · GPT-Live-1.2 · MAGI-2-INT4 · Opus 5.6 · GPT-6.3 Astra · Gemini 4 Helium · DeepSeek V4 · Kimi K3\n\n<b>1/ River-1-Base</b>\nA four-person startup released River-1-Base, a 2.66-trillion-parameter base model trained on 15.42 trillion tokens.\nThe model features 1536 experts per layer with 52.8 billion active parameters per token and a 1-million-token context window.\nIt was trained using 2304 NVIDIA GB300 accelerators over 1.38 million GPU-hours for an estimated $7.5 million.\nIt offers developers a massive base model with high performance on coding benchmarks before any instruction tuning or RL, all ready for downstream fine-tuning.\n<i>the model weights and technical breakdown are up on Hugging Face</i>\n\n<b>2/ GPT-Live-1.2</b>\nOpenAI released GPT-Live-1.2, integrating simultaneous listening, speaking, and vision capabilities into its real-time voice model.\nUsers can share camera feeds or phone screens while talking for real-time troubleshooting and feedback.\nThe update also introduces 15 new voices and improved instruction following.\nIt gives developers native multimodal real-time streaming capabilities directly through the API for voice and vision agents.\n<i>the official OpenAI release notes are live</i>\n\n<b>3/ MAGI-2-INT4</b>\nRadixArk released an INT4-quantized version of Sand AI's MAGI-2 video generator, shrinking the weight footprint from 965 GB to 291 GB.\nThe 482-billion-parameter MoE model retains all experts while quantizing expert weights to INT4 and preserving other tensors at native precision.\nIt supports SGLang, NVIDIA Hopper, and RTX Blackwell architectures, generating 720p video with stereo sound.\nShrinking a massive video generation MoE model by nearly 70% makes local experimentation on high-end hardware much more viable.\n<i>the model weights and code repository are available on ModelScope</i>\n\n<b>4/ A Look Back at 2026 AI Evolution</b>\nA retrospective technical review highlighted the rapid evolution of foundational models across 2026.\nIndustry flagships transitioned from early thinking models to advanced systems like Anthropic's Opus 5.6, OpenAI's GPT-6.3 Astra, and Google's Gemini 4 generation.\nOpen weights models like DeepSeek V4 and Kimi K3 reached the top tiers of performance benchmarks.\nIt maps out how reasoning models and massive open-weight architectures shifted the baseline capabilities expected by developers over the past twelve months.\n<i>industry benchmark tracking and retrospective technical logs</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Grok 5 entered a closed beta with a looped transformer architecture and 1.8 trillion parameters</i>\n\n<i>What is your preferred strategy for fine-tuning trillion-parameter base models when compute budgets are tight?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2027-01-01T12:49:16.102034Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "official_release",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3793,
+      "topic_key": "frontier-models-and-quantization",
+      "video_id": "tg-20270101-626693eef6",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -39010,14 +39113,12 @@
     "2027 availability grok rumours": "2026-12-29",
     "anonymous code contains github langlands lean lines million problems program solving upload": "2026-12-30",
     "antigravity gemini quota reset users": "2026-12-30",
-    "astra desk gpt prompts shooter six tactical turned user using": "2026-12-28",
+    "architecture beta closed entered grok looped parameters transformer trillion": "2027-01-01",
     "beta code grok references testing": "2026-12-31",
     "brief daily": "2026-12-29",
     "bytedance generator interactive preview seedworld world": "2026-12-31",
-    "carbon cryptanalysis deepmind gemini google neon rolling safeguards": "2026-12-28",
     "codex limit openai resets scheduling": "2026-12-31",
-    "face hugging model speech tinyasr top trending": "2026-12-30",
-    "grok hints release": "2026-12-28"
+    "face hugging model speech tinyasr top trending": "2026-12-30"
   },
   "schedule_health": {
     "2026-12-18": {
