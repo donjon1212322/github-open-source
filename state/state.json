@@ -1903,16 +1903,16 @@
   ],
   "gemini_daily": {
     "day": "2026-12-31",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1798740847.2548373,
-      4037
+      1798766032.0996644,
+      4112
     ],
     [
-      1798740851.6974673,
-      1558
+      1798766035.7047188,
+      1548
     ]
   ],
   "last_runs": {
@@ -2012,9 +2012,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2026-12-31T01:14:03.256466Z",
-      "repo": "fursonek/smooth",
-      "telegram_message_id": 3788
+      "finished_at": "2027-01-01T01:14:03.206064Z",
+      "repo": "dkaraush/tinyasr",
+      "telegram_message_id": 3792
     },
     "publish:us_midday": {
       "finished_at": "2026-12-31T18:14:20.821037Z",
@@ -13310,6 +13310,132 @@
       ],
       "visual_host": "imgbb",
       "visual_kind": "readme"
+    },
+    "dkaraush/tinyasr": {
+      "articles": {},
+      "card_style": "editorial_daily",
+      "category": "AI",
+      "contributors_count": 5,
+      "created_at": "2026-11-09T11:36:19Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2027-01-01T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "description_fp": "f094cf50f45136f4",
+      "forks": 1563,
+      "full_name": "dkaraush/tinyasr",
+      "generated": {
+        "article_markdown": "## What it is\n\nTinyasr is a lightweight speech recognition library built around a collection of quantized INT4 Zipformer models. It brings multilingual ASR accuracy across 75 languages to edge devices including mobile phones, desktop computers, and browsers via WebAssembly. The project relies on a multi-threaded Rust core with architecture-specific SIMD kernels to execute inference locally.\n\n## Why it matters\n\nDeploying speech-to-text capabilities usually forces a trade-off between massive cloud API costs, privacy risks, or bloated local binaries that exceed device memory budgets. By compressing models down to roughly 30 to 38 MiB with a footprint of about 120 MiB in RAM, tinyasr makes offline transcription viable for resource-constrained environments without sacrificing multi-language support.\n\n## Key features\n\n- Delivers 30 to 38 MiB quantized models covering 75 languages and taking around 120 MiB in RAM.\n- Runs on-device inference with SIMD kernels across ARM, x86_64, and WebAssembly targets.\n- Includes spoken language identification via a 4-bit Whisper-tiny encoder in a 4 MiB footprint.\n- Provides built-in Silero VAD to filter out music, noise, and silence before processing speech.\n- Outputs punctuation, capitalization, word timestamps, and automatic paragraph splits.\n\n## Quick start\n\nTo build the native library with C API support, run:\n\n```bash\ncargo build --release --features c-api\n```\n\n## Who should try it\n\nThis library fits developers building offline-first mobile applications, desktop utilities, or web tools who want to avoid external speech transcription services.\n\n## Verdict\n\ntinyasr is a practical toolkit for local speech recognition on edge devices. It delivers impressive compression and performance, though integrating a native or WebAssembly library requires more effort than plugging in a hosted API.",
+        "article_title": "tinyasr: Lightweight Rust Speech Recognition Library",
+        "card_hook": "Speech recognition in 30 MiB",
+        "card_subline": "Multilingual ASR models for mobile, desktop, and web browsers",
+        "category": "AI",
+        "discussion_question": "Which language model size is your hard limit for edge deployments?",
+        "hook": "Rust speech-recognition library that packs INT4 quantized models into 30 to 38 MiB downloads for 75 languages",
+        "key_features": [
+          "Delivers 30 to 38 MiB quantized models covering 75 languages and taking around 120 MiB in RAM",
+          "Runs on-device inference with SIMD kernels across ARM, x86_64, and WebAssembly",
+          "Includes spoken language identification via a 4-bit Whisper-tiny encoder in a 4 MiB footprint",
+          "Provides built-in Silero VAD to filter out music, noise, and silence before processing",
+          "Outputs punctuation, capitalization, word timestamps, and automatic paragraph splits"
+        ],
+        "llm_used": true,
+        "quick_start": "cargo build --release --features c-api",
+        "safety": "ok",
+        "safety_reason": "",
+        "scene": "You are trying to bundle a speech recognition feature into a mobile app, but the available models demand hundreds of megabytes of storage and push your binary size past acceptable limits.",
+        "social_text": "Rust speech-recognition library packing INT4 quantized models into 30 to 38 MiB downloads for 75 languages on edge devices.",
+        "summary": "Tinyasr provides lightweight speech recognition by combining quantized INT4 Zipformer models with a multi-threaded Rust backend. It handles streaming transcription alongside a chunked full-context second pass, keeping audio RAM usage flat while adding punctuation and paragraph splitting through auxiliary modules.",
+        "surfaces": {
+          "Facebook_body": "Converting spoken words into written text usually requires heavy cloud services or massive software downloads. A new approach allows developers to add offline speech recognition directly into mobile apps, desktop clients, and browser tools while keeping memory usage remarkably low. By combining compact quantized models with an efficient multi-threaded backend, the library handles live streaming transcription as well as full-context processing. It automatically adds punctuation, splits paragraphs, filters out background noise, and identifies spoken languages without sending any audio data to external servers. This makes local multilingual transcription practical for constrained devices and edge computing environments where storage and memory are tightly limited. It is specifically built for software developers who want to embed reliable speech-to-text capabilities into their own applications while maintaining complete user privacy and offline functionality.",
+          "Facebook_headline": "Turn speech into text on your device offline",
+          "Facebook_lead": "Convert spoken words into written text across 75 languages using a tiny download that runs entirely on your own hardware without cloud services.",
+          "bluesky_headline": "Transcribe speech locally in 75 languages",
+          "bluesky_lead": "A 30-megabyte speech-to-text library written in Rust for offline apps on mobile, desktop, and the web.",
+          "devto_body": "## What it is\n\nTinyasr is an open-source Rust speech-recognition library designed for developers who need efficient, offline speech-to-text capabilities. It combines quantized INT4 Zipformer models with a multi-threaded backend to deliver multilingual transcription in a remarkably small footprint.\n\n## How it works\n\nThe library processes audio locally using SIMD kernels optimized for ARM, x86_64, and WebAssembly. It features a built-in Silero voice activity detector to filter out silence and noise before processing. It handles both streaming transcription and a chunked full-context second pass, keeping audio RAM usage flat while auxiliary modules handle punctuation and paragraph splitting.\n\n## Key features\n\n- Model downloads ranging from 30 to 38 MiB covering 75 languages\n- Runtime memory footprint of around 120 MiB\n- Built-in spoken language identification via a 4-bit Whisper-tiny encoder\n- Automatic punctuation, capitalization, word timestamps, and paragraph splits\n- Cross-platform support including mobile, desktop, and browser environments\n\n## Getting started\n\nClone the repository from GitHub and integrate it into your Rust project or compile it for WebAssembly. Ensure your target environment supports the necessary CPU instructions or WASM runtime.\n\n## When not to use it\n\nWhile highly efficient for edge devices and local applications, large-scale enterprise deployments requiring specialized server-side tuning or massive concurrent scaling might still demand heavier dedicated infrastructure.",
+          "seo_description": "Explore tinyasr, a lightweight Rust speech recognition library offering offline multilingual transcription in a 30MB download for developers.",
+          "seo_query": "offline speech recognition library rust",
+          "seo_title": "Offline speech recognition library in Rust - tinyasr",
+          "telegraph_angle": "Explain the architectural trade-offs of using quantized INT4 models for on-device multilingual speech recognition and who benefits most from offline Rust-based transcription."
+        },
+        "tension": "Using cloud transcription APIs leaks user audio data and introduces recurring costs, while standard on-device models bloat your app bundle and crawl on non-flagship hardware.",
+        "turn": "Tinyasr drops model sizes to roughly 30 MiB per language while maintaining competitive accuracy, though you still need to handle integration of the C API or WebAssembly bindings in your stack.",
+        "verdict": "An efficient choice if you need local multilingual transcription on constrained devices, though large-scale enterprise deployments might still demand specialized tuning.",
+        "who_for": "Developers embedding offline speech-to-text into mobile apps, desktop clients, or browser-based tools.",
+        "why_now": "Running multilingual ASR accurately on edge devices without heavy cloud dependencies has historically required bloated binaries, making an optimized 30 MiB Rust library practical."
+      },
+      "homepage": "https://dkaraush.github.io/tinyasr/web/",
+      "id": 1451288212,
+      "image_url": "https://i.ibb.co/QWrVJS4/dkaraush-tinyasr-preview-e9d09870d4bc.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "HTML",
+      "languages": {
+        "C": 19649,
+        "HTML": 1297918,
+        "JavaScript": 927,
+        "Rust": 734049,
+        "Shell": 2084
+      },
+      "license": {
+        "key": "apache-2.0",
+        "name": "Apache License 2.0",
+        "node_id": "MDc6TGljZW5zZTI=",
+        "spdx_id": "Apache-2.0",
+        "url": "https://api.github.com/licenses/apache-2.0"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/dkaraush/tinyasr/main/benchmark.svg"
+      ],
+      "name": "tinyasr",
+      "open_issues": 113,
+      "published_at": "2027-01-01T01:14:03.205646Z",
+      "pushed_at": "2026-12-31T21:13:02Z",
+      "readme_fp": "6efe794ff7080f9f",
+      "repo_id": 1451288212,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 61.87,
+      "slot": "us_evening",
+      "sources": [
+        "github_search",
+        "telegram:github"
+      ],
+      "stars": 14635,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3792",
+      "telegram_message_id": 3792,
+      "telegraph_url": "https://telegra.ph/tinyasr-Lightweight-Rust-Speech-Recognition-Library-01-01",
+      "topics": [
+        "english",
+        "farsi",
+        "italian",
+        "khmer",
+        "model",
+        "persian",
+        "portuguese",
+        "rust",
+        "spanish",
+        "speech",
+        "speech-recognition",
+        "speech-to-text",
+        "ukrainian",
+        "uzbek",
+        "zipformer"
+      ],
+      "updated_at": "2027-01-01T01:12:21Z",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "visual_host": "imgbb",
+      "visual_kind": "card"
     },
     "donchitos/claude-code-game-studios": {
       "articles": {},
@@ -36222,106 +36348,6 @@
     },
     {
       "archived": false,
-      "contributors_count": 5,
-      "created_at": "2026-11-09T11:36:19Z",
-      "default_branch": "main",
-      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
-      "disabled": false,
-      "fork": false,
-      "forks": 1559,
-      "forks_count": 1559,
-      "full_name": "dkaraush/tinyasr",
-      "has_readme": true,
-      "homepage": "https://dkaraush.github.io/tinyasr/web/",
-      "id": 1451288212,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "HTML",
-      "languages": {
-        "C": 19649,
-        "HTML": 1297918,
-        "JavaScript": 927,
-        "Rust": 734049,
-        "Shell": 2084
-      },
-      "license": {
-        "key": "apache-2.0",
-        "name": "Apache License 2.0",
-        "node_id": "MDc6TGljZW5zZTI=",
-        "spdx_id": "Apache-2.0",
-        "url": "https://api.github.com/licenses/apache-2.0"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/dkaraush/tinyasr/main/benchmark.svg"
-      ],
-      "name": "tinyasr",
-      "non_software_reason": "",
-      "open_issues": 111,
-      "open_issues_count": 111,
-      "owner_repo_count": 2,
-      "pushed_at": "2026-12-31T21:13:02Z",
-      "readme": "",
-      "readme_excerpt": "# tinyasr\n\n**tinyasr** is a lightweight speech recognition library and collection of quantized INT4 Zipformer models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).\n\n**Live Web Demo**: https://dkaraush.github.io/tinyasr/web/\n\n**HuggingFace**: https://huggingface.co/TelegramMessenger/TinyASR\n\n**Full Benchmark**: https://dkaraush.github.io/tinyasr/benchmark.html\n\n<img src=\"benchmark.svg\" width=\"1160\">\n\n### Features\n\n- **Tiny download & memory footprint**: ~30–38 MiB gzipped models covering 75 languages and script variants, taking around 120 MiB in RAM.\n- **Fast on-device inference**: ~48× realtime on Samsung Galaxy Z Fold7, ~155× realtime on Apple Silicon (M5 Pro, 4 threads), ~65× realtime on single-threaded WebAssembly (M5 Pro, relaxed SIMD; ~90×+ with 4 threads in Chrome) in full-context second-pass mode (`beam=4`).\n- **Streaming + second pass**: live streaming with real-time updates for the open sentence, plus a higher-accuracy chunked full-context pass over finished recordings with constant ~2–3 MiB audio RAM.\n- **Ready-to-use output**: punctuation, capita",
-      "readme_len": 26035,
-      "repo_id": 1451288212,
-      "score": 61.87,
-      "score_parts": {
-        "acceleration": 0.5,
-        "acceleration_known": 0,
-        "acceleration_ratio": 0.0,
-        "age_days": 52.5,
-        "appeal": 0.093,
-        "burst": 0.056,
-        "community": 0.37,
-        "content": 0.833,
-        "corroboration": 0.944,
-        "external": 0.481,
-        "forks_measured": 1,
-        "forks_per_day": 29.68,
-        "forks_rate": 0.593,
-        "freshness": 0.778,
-        "growth": 0.833,
-        "growth_measured": 0,
-        "popularity": 0.963,
-        "reliability": 0.5,
-        "stars_per_day": 277.84
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search",
-        "telegram:github"
-      ],
-      "star_history": [
-        [
-          "2027-01-01",
-          14596,
-          1559
-        ]
-      ],
-      "stargazers_count": 14596,
-      "stars": 14596,
-      "topics": [
-        "english",
-        "farsi",
-        "italian",
-        "khmer",
-        "model",
-        "persian",
-        "portuguese",
-        "rust",
-        "spanish",
-        "speech",
-        "speech-recognition",
-        "speech-to-text",
-        "ukrainian",
-        "uzbek",
-        "zipformer"
-      ],
-      "updated_at": "2027-01-01T00:23:07Z",
-      "url": "https://github.com/dkaraush/tinyasr"
-    },
-    {
-      "archived": false,
       "contributors_count": 186,
       "created_at": "2026-12-08T23:15:03Z",
       "default_branch": "main",
@@ -50615,8 +50641,8 @@
     "dkaraush/tinyasr": {
       "first_seen_at": "2027-01-01T00:26:01.526077Z",
       "full_name": "dkaraush/tinyasr",
-      "last_decision": "queued",
-      "last_seen_at": "2027-01-01T00:26:01.526080Z",
+      "last_decision": "published",
+      "last_seen_at": "2027-01-01T01:14:03.206008Z",
       "repo_id": 1451288212,
       "sources": [
         "github_search",
@@ -50625,8 +50651,8 @@
       "star_history": [
         [
           "2027-01-01",
-          14596,
-          1559
+          14635,
+          1563
         ]
       ]
     },
