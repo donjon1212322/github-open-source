@@ -2516,3 +2516,4 @@
 {"minutes_late": 332.2, "schedule": "23 18 * * *", "ts": "2027-01-01T23:55:13.794126Z", "type": "late_schedule_ignored"}
 {"minutes_late": 148.2, "schedule": "47 */3 * * *", "ts": "2027-01-02T00:15:12.665280Z", "type": "late_schedule_ignored"}
 {"discovered": 522, "enriched": 120, "passed_gate": 72, "queued": 28, "rejections": {"blocklist:without an account": 1, "curation_repo": 4, "description_not_english": 4, "fork": 1, "lookalike_installer:topic:activation-steering": 1, "narrow:topic:awesome-list": 4, "narrow:topic:dataset": 1, "no_community": 10, "no_license": 29, "no_readme": 2, "not_software:topic:awesome": 3, "not_software:topic:awesome-list": 1, "not_software:topic:dataset": 1, "readme_not_english": 1, "stars<100": 7}, "ts": "2027-01-02T00:26:01.402597Z", "type": "collect_completed"}
+{"deleted": 0, "ts": "2027-01-02T00:47:55.612122Z", "type": "moderation_completed", "updates": 0}
