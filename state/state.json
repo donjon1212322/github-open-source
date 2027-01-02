@@ -1953,16 +1953,16 @@
   ],
   "gemini_daily": {
     "day": "2027-01-01",
-    "units": 21
+    "units": 27
   },
   "gemini_window": [
     [
-      1798827229.0581567,
-      3417
+      1798852432.2761042,
+      3044
     ],
     [
-      1798827234.9113176,
-      1515
+      1798852436.0846777,
+      1451
     ]
   ],
   "last_runs": {
@@ -2062,9 +2062,9 @@
       "telegram_message_id": 3550
     },
     "publish:us_evening": {
-      "finished_at": "2027-01-01T01:14:03.206064Z",
-      "repo": "dkaraush/tinyasr",
-      "telegram_message_id": 3792
+      "finished_at": "2027-01-02T01:14:02.720663Z",
+      "repo": "samg-coder/procthreetree",
+      "telegram_message_id": 3796
     },
     "publish:us_midday": {
       "finished_at": "2027-01-01T18:14:03.883452Z",
@@ -31281,6 +31281,122 @@
       "visual_host": "imgbb",
       "visual_kind": "readme"
     },
+    "samg-coder/procthreetree": {
+      "articles": {},
+      "card_style": "",
+      "category": "Web",
+      "contributors_count": 11,
+      "created_at": "2026-12-11T20:35:36Z",
+      "crossposts": {
+        "bluesky": {
+          "attempts": 0,
+          "due_at": "2027-01-02T18:00:00+00:00",
+          "status": "pending"
+        },
+        "mastodon": {
+          "attempts": 0,
+          "due_at": "2027-01-02T18:00:00+00:00",
+          "status": "disabled"
+        }
+      },
+      "description": "",
+      "description_fp": "",
+      "forks": 330,
+      "full_name": "SamG-Coder/ProcThreeTree",
+      "generated": {
+        "article_markdown": "## What it is\n\nTreeGen Studio is a browser-based application for generating procedural trees, plants, and entire environments. Instead of relying on static models, every tree comes from a parametric recipe. You can modify parameters such as height, age, and branch structure while keeping the underlying geometry completely editable. All geometry and texture generation runs locally on your machine via WebGL2, with an available offline version.\n\n## Why it matters\n\nManaging vegetation in game development often means choosing between bloated static asset packs or writing custom generation scripts for every engine. TreeGen Studio decouples tree creation from specific DCC tools, providing a unified workspace that targets multiple runtimes. Because nothing is uploaded to a server, asset generation remains private and fast.\n\n## Key features\n\n- Access a library of over 2,200 models including trees, crops, rocks, and minerals.\n- Draw branches manually, grow trees incrementally, or use natural language prompts.\n- Paint bark and leaves with real-time feedback and automatic material map generation.\n- Sculpt terrain, paint foliage, and manage scene lighting directly in the browser.\n- Export assets with wind animations, collision data, and LODs to Unity, Unreal, Godot, Blender, and Three.js.\n\n## Quick start\n\nTo integrate procedural trees directly into a Three.js project, install the package via npm:\n\n```sh\nnpm install three@0.187.0 https://github.com/SamG-Coder/ProcThreeTree/releases/download/v2.34.0/threejs-tree-gen-2.34.0.tgz\n```\n\n## Who should try it\n\nIndie developers, technical artists, and web graphics programmers looking to populate environments without heavy external DCC pipelines will find this tool immensely useful.\n\n## Verdict\n\nTreeGen Studio is a versatile tool for generating lightweight, customizable vegetation. While integrating complex scene exports into specific engine pipelines requires attention to detail, its flexibility makes it a valuable addition to any developer's asset workflow.",
+        "article_title": "TreeGen Studio: Procedural Trees and Vegetation for Game Engines",
+        "card_hook": "Procedural trees for any game engine",
+        "card_subline": "Generate, shape, and export custom trees and scenes right from your browser",
+        "category": "Web",
+        "discussion_question": "Which game engine do you primarily target for your environment assets?",
+        "hook": "Open-source JavaScript web app — Browser-based tool for procedural trees that exports to Unity, Unreal, and Godot",
+        "key_features": [
+          "Pick from 2,290 models including trees, shrubs, rocks, and minerals",
+          "Shape and draw branches, grow trees over time, or describe them in English",
+          "Paint bark and leaves with automatic material maps and shader graphs",
+          "Build scenes with terrain sculpting, grass painting, and lighting",
+          "Export to GLB, FBX, OBJ, USDZ, Roblox, and game engine plugins with LODs and wind"
+        ],
+        "llm_used": true,
+        "quick_start": "npm install three@0.187.0 https://github.com/SamG-Coder/ProcThreeTree/releases/download/v2.34.0/threejs-tree-gen-2.34.0.tgz",
+        "safety": "ok",
+        "safety_reason": "Legitimate open-source 3D asset generation and game development tool.",
+        "scene": "You are trying to populate a large forest in your game scene, but every off-the-shelf asset pack has fixed variations that look repetitive and bloated.",
+        "social_text": "Browser-based tool for procedural trees, plants, and scenes with direct export to Unity, Unreal, Godot, and Three.js.",
+        "summary": "TreeGen Studio generates procedural geometry and textures locally in the browser based on editable recipes. Users can adjust parameters like height, age, and branches to keep models fully editable before exporting. It bundles a library of models and allows offline execution without uploading assets.",
+        "surfaces": {
+          "Facebook_body": "Stop relying on rigid asset packs and start generating custom vegetation directly in your web browser. This open-source tool lets you create detailed 3D trees, shrubs, and rocks using editable recipes that keep your models fully customizable before export.\n\nYou can shape branches, grow plants over time, paint bark and leaves with automatic material maps, and even sculpt surrounding terrain with grass and lighting. Everything runs locally in your browser without requiring server roundtrips or uploading your assets anywhere.\n\nOnce your scene is ready, export your models with built-in level of detail and wind effects straight into major game engines and formats like Unity, Unreal, Godot, and Roblox. It is designed specifically for game developers and 3D artists who need flexible, customizable vegetation across multiple platforms without the hassle of traditional modeling tools.",
+          "Facebook_headline": "Create custom 3D trees and plants in your browser",
+          "Facebook_lead": "Design custom 3D vegetation right in your browser without uploading assets. Adjust height, age, and branches, then export models straight to your favorite game engine.",
+          "bluesky_headline": "Generate 3D trees and rocks in your browser",
+          "bluesky_lead": "Shape vegetation locally with editable recipes and export models directly to Unity, Unreal, and Godot.",
+          "devto_body": "## What it is\n\nProcThreeTree, also known as TreeGen Studio, is an open-source JavaScript web application that runs entirely in the browser to generate procedural geometry and textures locally. It offers an alternative to rigid asset packs by letting game developers and 3D artists build customizable vegetation using editable recipes.\n\n## How it works\n\nThe application leverages local browser compute and robust WebGL capabilities to handle procedural generation and texture synthesis directly on your machine without server roundtrips. Users can adjust parameters like height, age, and branches, keeping models fully editable before export.\n\n## Key features\n\n- Choose from a library of 2,290 models including trees, shrubs, rocks, and minerals\n- Shape and draw branches, grow trees over time, or use English text descriptions\n- Paint bark and leaves with automatic material maps and shader graphs\n- Build complete scenes with terrain sculpting, grass painting, and lighting\n- Export to GLB, FBX, OBJ, USDZ, Roblox, and game engine plugins with LODs and wind\n\n## Getting started\n\nAs a JavaScript web application, you can clone the repository from GitHub (SamG-Coder/ProcThreeTree) and run it locally. Ensure you have a modern browser with robust WebGL support to handle the procedural calculations and rendering smoothly.\n\n## When not to use it\n\nWhile highly capable, complex scenes still require fine-tuning per engine after export. If you need hyper-realistic, production-ready cinematic assets out of the box without manual parameter adjustment, traditional modeling pipelines may still be necessary.",
+          "devto_requirements": [
+            "Modern web browser with WebGL support",
+            "JavaScript runtime environment"
+          ],
+          "seo_description": "Generate procedural 3D trees and vegetation locally in your browser with editable recipes, then export directly to Unity, Unreal, and Godot.",
+          "seo_query": "browser based procedural tree generator",
+          "seo_title": "Browser-based Procedural 3D Tree Generator - Open Source",
+          "telegraph_angle": "Explain the architectural shift of moving procedural 3D generation entirely into the browser and its impact on game development workflows."
+        },
+        "tension": "Manually tweaking individual trees or buying massive asset packs wastes storage space and forces rigid designs that break your visual style.",
+        "turn": "TreeGen Studio lets you generate custom editable trees from simple parameters in your browser and export them directly to your engine of choice.",
+        "verdict": "An exceptionally capable procedural generator for developers tired of rigid asset packs, though complex scenes still require fine-tuning per engine.",
+        "who_for": "Game developers and 3D artists needing customizable vegetation across multiple engines.",
+        "why_now": "Local browser compute and robust WebGL capabilities now allow complex procedural generation and local texture synthesis without server roundtrips."
+      },
+      "homepage": "",
+      "id": 1493158862,
+      "image_url": "https://i.ibb.co/S748Z0Qr/samg-coder-procthreetree-readme-preview-15884e325413.jpg",
+      "is_dual_use": false,
+      "is_hidden_gem": false,
+      "language": "JavaScript",
+      "languages": {
+        "C#": 55803,
+        "CSS": 220717,
+        "HTML": 82853,
+        "JavaScript": 7471973,
+        "Python": 185390
+      },
+      "license": {
+        "key": "mit",
+        "name": "MIT License",
+        "node_id": "MDc6TGljZW5zZTEz",
+        "spdx_id": "MIT",
+        "url": "https://api.github.com/licenses/mit"
+      },
+      "media_urls": [
+        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/screens/grove.webp",
+        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/scene-designer.webp",
+        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/christmas.webp",
+        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/treegen.svg"
+      ],
+      "name": "ProcThreeTree",
+      "open_issues": 2,
+      "published_at": "2027-01-02T01:14:02.720347Z",
+      "pushed_at": "2027-01-01T22:42:38Z",
+      "readme_fp": "1cfb5fef832f4978",
+      "repo_id": 1493158862,
+      "revisit_of": "",
+      "revisit_reason": "",
+      "score": 59.93,
+      "slot": "us_evening",
+      "sources": [
+        "github_search"
+      ],
+      "stars": 2361,
+      "telegram_chat_id": "@GitHub_Open_Source",
+      "telegram_link": "https://t.me/GitHub_Open_Source/3796",
+      "telegram_message_id": 3796,
+      "telegraph_url": "https://telegra.ph/TreeGen-Studio-Procedural-Trees-and-Vegetation-for-Game-Engines-01-02",
+      "topics": [],
+      "updated_at": "2027-01-02T00:54:53Z",
+      "url": "https://github.com/SamG-Coder/ProcThreeTree",
+      "visual_host": "imgbb",
+      "visual_kind": "readme"
+    },
     "seearms/keystone": {
       "articles": {},
       "card_style": "",
@@ -37080,122 +37196,6 @@
       ],
       "updated_at": "2027-01-02T00:10:14Z",
       "url": "https://github.com/DEEIX-AI/Winc"
-    },
-    {
-      "archived": false,
-      "contributors_count": 11,
-      "created_at": "2026-12-11T20:35:36Z",
-      "default_branch": "main",
-      "description": "",
-      "disabled": false,
-      "fork": false,
-      "forks": 330,
-      "forks_count": 330,
-      "full_name": "SamG-Coder/ProcThreeTree",
-      "has_readme": true,
-      "homepage": "",
-      "id": 1493158862,
-      "is_dual_use": false,
-      "is_hidden_gem": false,
-      "language": "JavaScript",
-      "languages": {
-        "C#": 55803,
-        "CSS": 220717,
-        "HTML": 82853,
-        "JavaScript": 7471973,
-        "Python": 185390
-      },
-      "license": {
-        "key": "mit",
-        "name": "MIT License",
-        "node_id": "MDc6TGljZW5zZTEz",
-        "spdx_id": "MIT",
-        "url": "https://api.github.com/licenses/mit"
-      },
-      "media_urls": [
-        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/screens/grove.webp",
-        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/scene-designer.webp",
-        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/images/christmas.webp",
-        "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/treegen.svg"
-      ],
-      "name": "ProcThreeTree",
-      "non_software_reason": "",
-      "open_issues": 1,
-      "open_issues_count": 1,
-      "owner_repo_count": 1,
-      "pushed_at": "2027-01-01T22:42:38Z",
-      "readme": "",
-      "readme_excerpt": "<div align=\"center\">\n  <img src=\"docs/treegen.svg\" width=\"54\" alt=\"\">\n  <h1>TreeGen Studio</h1>\n  <p>Make procedural trees, plants and whole scenes in your browser, then take them to Unity, Unreal Engine, Godot, Blender or Three.js.</p>\n  <p>\n    <a href=\"https://samg-coder.github.io/ProcThreeTree/\"><strong>Open Studio</strong></a> &nbsp;·&nbsp;\n    <a href=\"https://samg-coder.github.io/ProcThreeTree/docs/index.html\"><strong>Docs</strong></a> &nbsp;·&nbsp;\n    <a href=\"https://samg-coder.github.io/ProcThreeTree/docs/tutorials/first-tree.html\">First tutorial</a> &nbsp;·&nbsp;\n    <a href=\"docs/reference/downloads.md\">Downloads</a> &nbsp;·&nbsp;\n    <a href=\"https://github.com/SamG-Coder/ProcThreeTree/releases/tag/v2.34.0\">v2.34.0</a>\n  </p>\n  <a href=\"https://github.com/SamG-Coder/ProcThreeTree/actions/workflows/pages.yml\"><img alt=\"Build and deployment status\" src=\"https://github.com/SamG-Coder/ProcThreeTree/actions/workflows/pages.yml/badge.svg?branch=main\"></a>\n</div>\n\n[![A scene with trees, terrain and a path in Scene Designer](docs/images/scene-designer.webp)](https://samg-coder.github.io/ProcThreeTree/?view=scene)\n\nEvery tree comes from a recipe, so you can change its height, ",
-      "readme_len": 6555,
-      "repo_id": 1493158862,
-      "score": 59.93,
-      "score_parts": {
-        "acceleration": 0.722,
-        "acceleration_known": 1,
-        "acceleration_ratio": 5.76,
-        "age_days": 21.2,
-        "appeal": 0.056,
-        "burst": 0.685,
-        "community": 0.556,
-        "content": 0.148,
-        "corroboration": 0.444,
-        "external": 0.444,
-        "forks_measured": 1,
-        "forks_per_day": 29.5,
-        "forks_rate": 0.741,
-        "freshness": 0.704,
-        "growth": 0.852,
-        "growth_measured": 1,
-        "popularity": 0.593,
-        "reliability": 0.5,
-        "stars_per_day": 223.88
-      },
-      "source_name": "github_search",
-      "sources": [
-        "github_search"
-      ],
-      "star_history": [
-        [
-          "2026-12-15",
-          568,
-          94
-        ],
-        [
-          "2026-12-18",
-          873,
-          127
-        ],
-        [
-          "2026-12-19",
-          926,
-          143
-        ],
-        [
-          "2026-12-20",
-          970,
-          145
-        ],
-        [
-          "2026-12-21",
-          1000,
-          154
-        ],
-        [
-          "2026-12-22",
-          1015,
-          158
-        ],
-        [
-          "2026-12-23",
-          1089,
-          161
-        ]
-      ],
-      "stargazers_count": 2359,
-      "stars": 2359,
-      "topics": [],
-      "updated_at": "2027-01-02T00:01:07Z",
-      "url": "https://github.com/SamG-Coder/ProcThreeTree"
     },
     {
       "archived": false,
@@ -81879,8 +81879,8 @@
     "samg-coder/procthreetree": {
       "first_seen_at": "2026-12-15T00:26:04.072887Z",
       "full_name": "SamG-Coder/ProcThreeTree",
-      "last_decision": "queued",
-      "last_seen_at": "2027-01-02T00:26:01.364260Z",
+      "last_decision": "published",
+      "last_seen_at": "2027-01-02T01:14:02.720607Z",
       "repo_id": 1493158862,
       "sources": [
         "github_search",
@@ -81924,7 +81924,7 @@
         ],
         [
           "2027-01-02",
-          2359,
+          2361,
           330
         ]
       ]
