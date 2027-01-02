@@ -173,15 +173,6 @@
   "brief_dedup_stats": [
     {
       "date": "2026-12-18",
-      "fingerprint": "2026-12-18|True|published|0|0.0000|5",
-      "kept": 5,
-      "published": true,
-      "ratio": 0.0,
-      "reason": "published",
-      "removed": 0
-    },
-    {
-      "date": "2026-12-18",
       "fingerprint": "2026-12-18|False|news_already_published|0|0.0000|0",
       "kept": 0,
       "published": false,
@@ -440,6 +431,15 @@
       "ratio": 0.0,
       "reason": "news_already_published",
       "removed": 0
+    },
+    {
+      "date": "2027-01-02",
+      "fingerprint": "2027-01-02|True|published|0|0.0000|4",
+      "kept": 4,
+      "published": true,
+      "ratio": 0.0,
+      "reason": "published",
+      "removed": 0
     }
   ],
   "brief_memory": {
@@ -448,24 +448,21 @@
       "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": "2026-12-31",
       "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4": "2026-12-29",
       "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": "2026-12-29",
+      "https://github.com/anomalyco/bleed": "2027-01-02",
+      "https://github.com/anton-shuravin/anticancer-molecules-72": "2027-01-02",
       "https://github.com/arahim3/kaggle-tpu-lab": "2026-12-29",
       "https://github.com/constantterm/gln": "2026-12-29",
       "https://github.com/libreyolo/libreyolo26": "2026-12-30",
-      "https://github.com/liteloadercc/claude-risk-control-report/blob/main/readme.en.md": "2026-12-28",
-      "https://github.com/liteloadercc/liteloadercc": "2026-12-28",
-      "https://github.com/liteloadercc/liteloadercc/blob/main/docs/desktop-privacy-guide.md": "2026-12-28",
-      "https://github.com/michaelayles/kev-gpt": "2026-12-28",
       "https://github.com/openai/codex/releases/tag/rust-v0.180.0": "2026-12-29",
-      "https://github.com/openai/math/blob/main/history.md": "2026-12-28",
+      "https://github.com/openai/math/blob/main/history.md": "2027-01-02",
       "https://github.com/walidboulanouar/freefall": "2026-12-30",
+      "https://huggingface.co/agnes-ai/agnes-3.1-flash": "2027-01-02",
       "https://huggingface.co/occ-ai/occ-4b": "2026-12-29",
       "https://huggingface.co/openbmb/minicpm-o-5_5": "2026-12-31",
       "https://huggingface.co/openbmb/minicpm-o-5_5-gguf": "2026-12-30",
       "https://huggingface.co/riverai-org/river-1-base": "2027-01-01",
       "https://huggingface.co/spaces/openevals/local-llm-leaderboard": "2026-12-31",
-      "https://huggingface.co/telegrammessenger/tinyasr": "2026-12-28",
       "https://huggingface.co/unifiedenergy11/phaseqwen4-35b-a3b": "2026-12-31",
-      "https://huggingface.co/zai-org/glm-5.4": "2026-12-28",
       "https://openai.com/index/introducing-gpt-live-1-2": "2027-01-01",
       "https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified": "2027-01-01",
       "https://openrouter.ai/prime-intellect/intellect-4": "2026-12-29",
@@ -475,10 +472,9 @@
       "text:anthropic-отключила-spacex-и-tesla-от-своих": "2026-12-31",
       "text:anthropic-поймали-на-скрытой-проверке-компьютеров-внутри": "2026-12-30",
       "text:daily-ai-brief-dec-25-spacexsi-elon": "2026-12-29",
-      "text:google-deepmind-is-rolling-out-cryptanalysis-safeguards": "2026-12-28",
       "text:google-gemini-quota-on-antigravity-has-been": "2026-12-30",
+      "text:grok-5-вышел-в-закрытую-бету-в": "2027-01-02",
       "text:imagine-if-its-already-2027-and-you": "2026-12-29",
-      "text:spacexsi-are-we-getting-a-hint-that": "2026-12-28",
       "text:spacexsi-grok-48-has-appeared-in-grok": "2026-12-31",
       "text:telegram-tinyasr-is-now-the-top-trending": "2026-12-30",
       "text:аноним-выложил-на-github-18-миллионов-строк": "2026-12-30",
@@ -486,30 +482,33 @@
       "text:варун-мохан-снова-сбрасывает-квоту-gemini-всем": "2026-12-29",
       "text:видеогенератор-magi2-на-482-млрд-параметров-сжали": "2027-01-01",
       "text:всем-кто-вел-себя-хорошо-и-не": "2027-01-01",
+      "text:как-легко-удивить-нейросеть": "2027-01-02",
       "text:китайская-moore-threads-показала-видеокарту-mtt-s180": "2027-01-01",
       "text:китайцы-выкатили-конкурента-google-genie-bytedance-представила": "2026-12-31",
       "text:коротко-о-происходящем": "2026-12-31",
       "text:маск-встаки-успел-выкатить-grok-5-до": "2027-01-01",
       "text:новогодний-подарок-от-маска-в-закрытую-бету": "2027-01-01",
+      "text:спасибо-всем-читателям-этого-канала-за-то": "2027-01-02",
       "text:тем-временем-сэм-альтман-строит-себе-бункер": "2026-12-30",
-      "text:чел-снял-свой-стол-на-iphone-и": "2026-12-28",
+      "text:тибо-обещает-ещ-один-сброс-лимитов-codex": "2027-01-02",
+      "text:чел-в-одиночку-разработал-72-молекулы-которые": "2027-01-02",
+      "text:эта-модель-на-800-млн-параметров-не": "2027-01-02",
       "text:яндекс-придумал-новогодний-юзкейс-для-imagetovideo-теперь": "2026-12-31"
     },
     "stories": {
       "2026 back evolution look": "2027-01-01",
       "35b a3b optimization phaseqwen4 state": "2026-12-31",
-      "abelian math openai proofs varieties": "2026-12-28",
-      "accelerator fpga llm": "2026-12-28",
       "agenticfocus": "2026-12-30",
+      "agnes flash": "2027-01-02",
       "airi occ": "2026-12-29",
       "app desktop minicpm": "2026-12-31",
+      "atropos generative non routing": "2027-01-02",
       "base river": "2027-01-01",
+      "blood ecosystem expands language rapidly": "2027-01-02",
       "breach environment gemini google test": "2026-12-29",
-      "claude desktop hidden scanner system": "2026-12-28",
       "cli harness tooling updates": "2026-12-29",
       "clusters free google kaggle tpu": "2026-12-29",
       "cybersecurity gemini titanium": "2026-12-31",
-      "flash hy4 tencent": "2026-12-28",
       "freefall": "2026-12-30",
       "gpt live": "2027-01-01",
       "image qwen": "2026-12-30",
@@ -517,7 +516,7 @@
       "intellect openrouter prime": "2026-12-29",
       "leaderboard llm local openevals quantization": "2026-12-31",
       "libreyolo": "2026-12-30",
-      "local recognition speech tinyasr": "2026-12-28",
+      "mathematics open openai repository updates": "2027-01-02",
       "minicpm": "2026-12-30"
     }
   },
@@ -1952,8 +1951,8 @@
     }
   ],
   "gemini_daily": {
-    "day": "2027-01-01",
-    "units": 27
+    "day": "2027-01-02",
+    "units": 18
   },
   "gemini_window": [
     [
@@ -2029,8 +2028,9 @@
       "updated": 12
     },
     "news": {
-      "finished_at": "2027-01-01T21:49:03.633112Z",
-      "reason": "already_published"
+      "finished_at": "2027-01-02T12:49:27.856541Z",
+      "reason": "published",
+      "telegram_message_id": 3797
     },
     "news-article": {
       "devto_id": 5435020,
@@ -9238,6 +9238,109 @@
           "views": 64
         }
       ]
+    },
+    {
+      "Gemini_video_input": false,
+      "article_markdown": "> **TL;DR** Agnes AI dropped **Agnes 3.1 Flash** under Apache 2.0, achieving 60 tokens per second on a single 32GB card for fast local coding tasks. Meanwhile, the **Blood** programming language ecosystem grew rapidly with ten new agent-native tools, and an 800-million parameter router called **Atropos** redefined context splitting.\n\n## What actually moved today\n\nLocal inference thresholds shifted noticeably this week as smaller models crossed performance barriers that previously required clustered accelerators. Developers configuring local dev environments now have access to weights that balance memory footprints with low-latency generation speeds, making local fallback architectures much more practical. At the same time, specialized tooling built for niche ecosystems has begun to demonstrate how agent-native runtimes might bypass traditional web abstractions altogether.\n\nInfrastructure overhead remains the primary bottleneck for teams scaling autonomous coding agents. The introduction of non-generative routing layers aims to solve this by filtering and compressing context before it ever hits a heavyweight transformer. These architectural adjustments point toward a more modular approach to LLM pipeline design, where smaller classifiers handle the heavy lifting of routing and parsing.\n\n## The model watch\n\n### Agnes 3.1 Flash\n\nAgnes AI officially released **Agnes 3.1 Flash** under the Apache 2.0 license, making its weights directly accessible on Hugging Face. The model runs comfortably in 4-bit quantization on a single 32GB consumer card, delivering roughly 60 tokens per second during standard text generation. Developers testing the model report that it excels at localized code completion and refactoring tasks, although it exhibits noticeable limitations in broad fact-retrieval benchmarks compared to larger parameter counterparts. Running a capable coding assistant entirely on local hardware without incurring per-token cloud costs fundamentally alters daily iteration loops for engineering teams.\n\n### Atropos Routing Architecture\n\nEngineers experimenting with context optimization have begun evaluating **Atropos**, a specialized 800-million parameter model designed exclusively for routing rather than text generation. Instead of predicting the next token in a conversational sequence, **Atropos** utilizes an internal structure of 8 layers to analyze raw system logs and another 24 layers to map structural connections between split stack traces. By routing these parsed chunks intelligently before passing them downstream, it drastically reduces the context window overhead required by larger language models. This targeted approach to log analysis bypasses the need to dump raw, unformatted error logs directly into primary LLM contexts.\n\n## Rumours, clearly labelled\n\nIt is important to separate verified software releases from unverified chatter circulating across engineering communities this week. The following claims lack official verification and are not confirmed by maintainers or stable repository tags:\n\n| Claim | Status | Basis | Notes |\n| --- | --- | --- | --- |\n| **Grok 5** closed beta benchmarks | Unconfirmed | Community chatter | No official model card or weights published |\n| **Codex** rate limit resets | Unconfirmed | Forum speculation | No official status page confirmation |\n\nBeyond these specific items, various speculative posts have suggested imminent flagship releases from major labs, but none of these claims have been backed by verifiable checkpoints or official deployment logs.\n\n## Odd finds and small tools\n\nThe ecosystem surrounding the **Blood** programming language has expanded aggressively, with ten distinct open-source utilities appearing within a ten-day span. These projects are designed specifically to mimic popular desktop applications—such as interface design tools and remote desktop clients—while exposing native hooks for AI agent integration. Rather than wrapping traditional web technologies in Electron wrappers, these tools use the **Blood** runtime to allow local agents to manipulate UI states and inspect memory buffers directly. This unconventional approach highlights a growing appetite for alternative toolchains built from the ground up for autonomous execution.\n\n## What I would try this weekend\n\nIf you have spare hardware and a free afternoon, pulling the **Agnes 3.1 Flash** weights into a local 4-bit runtime is a solid starting point for evaluating current quantization limits. Set up a local proxy to route standard IDE autocompletion requests to your local instance and measure the latency drop against your current cloud provider. Additionally, exploring the recent updates to OpenAI's open mathematics repository can provide interesting test cases if you enjoy writing formal verification scripts for automated reasoning pipelines.\n\n## Where this leaves us\n\nWhile local inference speeds for models like **Agnes 3.1 Flash** continue to impress, trade-offs in factual recall and complex reasoning remain clear boundaries for production deployment. Specialized routers like **Atropos** demonstrate that architectural efficiency can sometimes outweigh brute-force scaling, yet integrating these components into legacy CI/CD pipelines introduces friction. The rapid proliferation of experimental tools in alternative languages like **Blood** proves that the developer tooling space is far from saturated, even if many of these early experiments will take months to mature into reliable engineering solutions.\n\n## Migration and eval checklist for Qwen4-35B-A3B, GPT-6 Luna, Grok 4.7, Gemini 4 Neon, GPT-6.3 Astra, and Opus 5.6\n\nTransitioning workloads across multiple generations of proprietary and open weights requires a structured validation protocol. When preparing to shift production traffic to Qwen4-35B-A3B, teams must first establish baseline latency thresholds under peak load conditions. Concurrently, evaluating GPT-6 Luna demands specialized test harnesses that measure instruction adherence rather than raw generation speed. For environments exploring Grok 4.7, verifying tokenization consistency prevents unexpected cost overruns during high-volume batch processing. Meanwhile, integrating Gemini 4 Neon into existing multi-modal pipelines necessitates rigorous checks on memory consumption profiles during heavy visual parsing tasks. As organizations look toward advanced frontiers, deploying GPT-6.3 Astra requires setting up strict safety guardrails and deterministic fallback mechanisms for edge-case queries. Finally, benchmarking Opus 5.6 involves multi-turn conversational evaluations to catch potential regression issues before broad internal adoption occurs. Establishing these systematic gates ensures that upgrades do not inadvertently degrade response quality or destabilize downstream microservices.\n\n## Edge cases and failure modes for local deployments\n\nDeploying quantized models and specialized routing layers locally introduces subtle failure modes that standard cloud integration tests often miss. Memory fragmentation on consumer hardware can cause sudden CUDA out-of-memory errors during extended coding sessions, even when average utilization appears safe. Quantization artifacts occasionally manifest as silent token corruption, where the local runtime produces syntactically valid code that fails subtle type checking rules in compiled languages. Furthermore, network socket timeouts between IDE plugins and local proxies can desynchronize streaming responses, leading to truncated autocompletions that hang the background worker thread. Before placing these systems into a trusted workflow, teams must measure token throughput under sustained concurrent load, track exact RAM allocation curves across varying context window lengths, and log every instance where fallback routing triggers due to malformed input parsing. Establishing these operational boundaries guarantees that local inference speedups do not come at the cost of developer velocity or silent regression introduction.\n\n---\n\n💬 Questions, corrections or a better way to run these evals? Feedback and discussion are in the channel: https://t.me/GitHub_Open_Source\n",
+      "article_title": "Open-source models and unusual dev tools lead the week in AI engineering",
+      "brief": {
+        "card_hook": "Run a 32GB coding model locally at sixty tokens per second",
+        "card_hook_alt": "New agent language sparks ten open source desktop clones in ten days",
+        "card_hook_alt_raw": "New agent language sparks ten open source desktop clones in ten days",
+        "card_hook_raw": "Run a 32GB coding model locally at sixty tokens per second",
+        "discussion_question": "What is your current threshold for replacing cloud LLM calls with a local 4-bit quantized model?",
+        "headline": "Open-source models and unusual dev tools lead the week in AI engineering",
+        "hook": "9 exact names, 3 official launches, 0 only announced, 1 unverified claim. Agnes 3.1 Flash leads the watch — what would you actually re-run first?",
+        "models": [
+          "Agnes 3.1 Flash",
+          "Qwen4-35B-A3B",
+          "GPT-6 Luna",
+          "Atropos",
+          "Grok 5",
+          "Grok 4.7",
+          "Gemini 4 Neon",
+          "GPT-6.3 Astra",
+          "Opus 5.6"
+        ],
+        "narrative_hook": "Ten days into a new programming language, ten open-source clones are already sitting on GitHub.",
+        "stories": [
+          {
+            "basis": "the model card and weights are available on Hugging Face",
+            "bullets": [
+              "Agnes AI released the open-source model Agnes 3.1 Flash under Apache 2.0.",
+              "The model runs in 4-bit quantization on a single 32GB card at around 60 tokens per second.",
+              "Developers report it outperforms certain larger models in coding tasks while lagging in fact-retrieval."
+            ],
+            "status": "official_release",
+            "title": "Agnes 3.1 Flash Released by Agnes AI",
+            "why": "Running a capable coding model locally at 60 tokens per second on consumer hardware changes daily development workflows."
+          },
+          {
+            "basis": "GitHub repositories are publicly accessible",
+            "bullets": [
+              "Ten open-source tools mimicking popular desktop apps were released for the Blood programming language within ten days.",
+              "Projects include alternatives to Figma, AnyDesk, and Grafana designed for AI agent integration."
+            ],
+            "status": "official_release",
+            "title": "Blood Language Ecosystem Expands Rapidly",
+            "why": "New agent-native languages are seeding alternative toolchains at an unprecedented pace."
+          },
+          {
+            "basis": "technical breakdown shared on community forums",
+            "bullets": [
+              "A new 800-million parameter model named Atropos was shown to route context chunks instead of generating text.",
+              "It uses 8 layers to analyze logs and 24 layers to map connections between split stack traces before passing them to a larger LLM."
+            ],
+            "status": "demo_or_benchmark",
+            "title": "Atropos Non-Generative Routing Model",
+            "why": "Using tiny task-specific models as smart routers can drastically reduce context overhead for large language models."
+          },
+          {
+            "basis": "commit history in the official GitHub repository",
+            "bullets": [
+              "OpenAI updated its open mathematics repository with new materials focusing on mathematical physics and Einstein equations.",
+              "The additions highlight uniqueness of solutions under specific initial conditions."
+            ],
+            "status": "official_release",
+            "title": "OpenAI Updates Open Mathematics Repository",
+            "why": "Rigorous foundational math repos provide valuable benchmarks for formal reasoning in future models."
+          }
+        ],
+        "summary": "This week features fresh open-source models like Agnes 3.1 Flash, a novel routing architecture in Atropos, an influx of small tools built on the Blood programming language, and mathematical updates from OpenAI.",
+        "unconfirmed_claims": [
+          "Grok 5 entered closed beta with high benchmark scores",
+          "Codex rate limits expected to reset soon"
+        ],
+        "why_devs": "Local inference speeds and specialized routing layers are directly cutting down our infrastructure costs."
+      },
+      "headline": "Open-source models and unusual dev tools lead the week in AI engineering",
+      "image_url": "https://i.ibb.co/8DKPFbFD/ai-brief-f3f95057c852.png",
+      "models": [
+        "Agnes 3.1 Flash",
+        "Qwen4-35B-A3B",
+        "GPT-6 Luna",
+        "Atropos",
+        "Grok 5",
+        "Grok 4.7",
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra",
+        "Opus 5.6"
+      ],
+      "narrative_hook": "Ten days into a new programming language, ten open-source clones are already sitting on GitHub.",
+      "official_url": "",
+      "post_text": "🛰️ <b>AI Brief</b>\n\n<b>Ten days into a new programming language, ten open-source clones are already sitting on GitHub.</b>\n\n🧬 <b>In this brief:</b> Agnes 3.1 Flash · Qwen4-35B-A3B · GPT-6 Luna · Atropos\n\n<b>1/ Agnes 3.1 Flash Released by Agnes AI</b>\nAgnes AI released the open-source model Agnes 3.1 Flash under Apache 2.0.\nThe model runs in 4-bit quantization on a single 32GB card at around 60 tokens per second.\nDevelopers report it outperforms certain larger models in coding tasks while lagging in fact-retrieval.\nRunning a capable coding model locally at 60 tokens per second on consumer hardware changes daily development workflows.\n<i>the model card and weights are available on Hugging Face</i>\n\n<b>2/ Blood Language Ecosystem Expands Rapidly</b>\nTen open-source tools mimicking popular desktop apps were released for the Blood programming language within ten days.\nProjects include alternatives to Figma, AnyDesk, and Grafana designed for AI agent integration.\nNew agent-native languages are seeding alternative toolchains at an unprecedented pace.\n<i>GitHub repositories are publicly accessible</i>\n\n<b>3/ Atropos Non-Generative Routing Model</b>\nA new 800-million parameter model named Atropos was shown to route context chunks instead of generating text.\nIt uses 8 layers to analyze logs and 24 layers to map connections between split stack traces before passing them to a larger LLM.\nUsing tiny task-specific models as smart routers can drastically reduce context overhead for large language models.\n<i>technical breakdown shared on community forums</i>\n\n<b>4/ OpenAI Updates Open Mathematics Repository</b>\nOpenAI updated its open mathematics repository with new materials focusing on mathematical physics and Einstein equations.\nThe additions highlight uniqueness of solutions under specific initial conditions.\nRigorous foundational math repos provide valuable benchmarks for formal reasoning in future models.\n<i>commit history in the official GitHub repository</i>\n\n<b>👀 Rumours we're keeping an eye on</b>\n\n◻️ <i>Grok 5 entered closed beta with high benchmark scores</i>\n◻️ <i>Codex rate limits expected to reset soon</i>\n\n<i>What is your current threshold for replacing cloud LLM calls with a local 4-bit quantized model?</i>\n\n📣 <a href=\"https://t.me/GitHub_Open_Source\"><b>@GitHub_Open_Source</b></a>\n\n========================================\n#AINews #OpenSource",
+      "published_at": "2027-01-02T12:49:27.856388Z",
+      "statuses": [
+        "official_release",
+        "official_release",
+        "demo_or_benchmark",
+        "official_release"
+      ],
+      "stories": 4,
+      "telegram_message_id": 3797,
+      "topic_key": "local-models-and-agent-tools",
+      "video_id": "tg-20270102-8be11559db",
+      "video_url": "https://t.me/GitHub_Open_Source"
     }
   ],
   "poll_history": [
@@ -39785,14 +39888,13 @@
     }
   ],
   "rumour_memory": {
-    "2027 already don grok imagine you": "2026-12-29",
-    "2027 availability grok rumours": "2026-12-29",
     "anonymous code contains github langlands lean lines million problems program solving upload": "2026-12-30",
     "antigravity gemini quota reset users": "2026-12-30",
     "architecture beta closed entered grok looped parameters transformer trillion": "2027-01-01",
+    "benchmark beta closed entered grok high scores": "2027-01-02",
     "beta code grok references testing": "2026-12-31",
-    "brief daily": "2026-12-29",
     "bytedance generator interactive preview seedworld world": "2026-12-31",
+    "codex expected limits rate reset soon": "2027-01-02",
     "codex limit openai resets scheduling": "2026-12-31",
     "face hugging model speech tinyasr top trending": "2026-12-30"
   },
