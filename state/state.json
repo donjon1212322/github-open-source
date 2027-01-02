@@ -39336,12 +39336,6 @@
     "face hugging model speech tinyasr top trending": "2026-12-30"
   },
   "schedule_health": {
-    "2026-12-18": {
-      "last_schedule": "23 20 * * *",
-      "late_ignored": 15,
-      "notified": true,
-      "skipped_brief": "already_published"
-    },
     "2026-12-19": {
       "last_schedule": "17 0,18,19,20,21,22,23 * * *",
       "late_ignored": 17,
@@ -39425,6 +39419,12 @@
       "late_ignored": 15,
       "notified": true,
       "skipped_brief": "already_published"
+    },
+    "2027-01-02": {
+      "last_schedule": "47 */3 * * *",
+      "late_ignored": 1,
+      "notified": true,
+      "skipped_brief": ""
     }
   },
   "seen_repos": {
